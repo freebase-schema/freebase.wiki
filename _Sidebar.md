@@ -1,6 +1,6 @@
 ## ** Freebase Commons**
-    * *A*
-      * [american_football  American Football]
+  * *A*
+   * [American Football] (american_football)
       * [amusement_parks Amusement Parks]
       * [architecture Architecture]
       * [astronomy Astronomy]
