@@ -1,4 +1,4 @@
-= **Freebase Commons Schemas Categories** =
+**Freebase Commons Schemas Categories**
 This wiki contains documentation for freebase commons schemas. There are currently 76   Freebase commons schemas listed here. Follow the links to navigate about each schema, their types, properties and identity criteria.
 
 ## **A**
