@@ -2,7 +2,7 @@
 This wiki contains documentation for freebase commons schemas. There are currently 68 Freebase commons schemas listed here. Follow the links to navigate about each schema, their types, properties and identity criteria.
 
 ### **A**
-* American Football
+* [American Football](american_football)
 * Amusement Parks
 * Architecture
 * Astronomy
