@@ -1,7 +1,7 @@
-## **Freebase Commons Schemas Categories**
-This wiki contains documentation for freebase commons schemas. There are currently 68 Freebase commons schemas listed here. Follow the links to navigate about each schema, their types, properties and identity criteria.
+= **Freebase Commons Schemas Categories** =
+This wiki contains documentation for freebase commons schemas. There are currently 76   Freebase commons schemas listed here. Follow the links to navigate about each schema, their types, properties and identity criteria.
 
-### **A**
+## **A**
 * [American Football](american_football)
 * Amusement Parks
 * Architecture
