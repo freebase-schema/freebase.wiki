@@ -1,12 +1,12 @@
 ## Freebase Commons
- **A**
-  * [American Football] (american_football)
-   * [amusement_parks Amusement Parks]
-   * [architecture Architecture]
-   * [astronomy Astronomy]
-   * [automotive Automotive]
-   * [aviation Aviation]
-   * [awards Awards]
+### **A**
+* [American Football](american_football)
+* Amusement Parks
+* Architecture
+* Astronomy
+* Automotive
+* Aviation
+* Awards
     * *B*
       * [baseball Baseball]
       * [basketball Basketball]
