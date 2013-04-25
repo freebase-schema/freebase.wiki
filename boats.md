@@ -1,0 +1,66 @@
+= Boats Commons =
+This is boats commons
+
+=Types=
+Here are the following types in Boats Commons
+
+
+ * [boats__ship_builder Ship Builder]
+   
+
+ * [boats__ship_designer Ship Designer]
+  
+
+ * [boats__boat_disposition Boat Disposition]
+   
+
+ * [boats__boat_fate Boat Fate ]
+   
+
+ * [boats__warship_armament Warship Armament]
+   
+
+ * [boats__warship_service_period Warship Service Period]
+   
+
+ * [boats__hull_configuration Hull Configuration]
+   
+
+ * [boats__ship_class Ship class]
+   
+
+ * [boats__ship_powerplant_system Ship Powerplant System]
+   
+
+ * [boats__ship_powerplant Ship Powerplant]
+   
+
+ * [boats__engine Engine]
+   
+
+ * [boats__nuclear_powerplant Nuclear Powerplant]
+   
+
+ * [boats__motor Motor]
+ 
+
+ * [boats__engine_fuel Engine Fuel]
+   
+
+ * [boats__ship_type Ship type]
+ 
+
+ * [boats__ship Ship]
+   
+
+ * [boats__means_of_propulsion Means of propulsion]
+   
+
+ * [boats__hull_material Hull material]
+   
+
+ * [boats__ship_ownership Ship ownership]
+   
+
+ * [boats__ship_owner Ship owner]
+   
