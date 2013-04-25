@@ -1,14 +1,14 @@
-# Freebase Commons Schemas
+# Freebase Commons
 
 ## **A**
- *
-* [American Football](american_football)
-* Amusement Parks
-* Architecture
-* Astronomy
-* Automotive
-* Aviation
-* Awards
+  *
+  * [American Football](american_football)
+  * Amusement Parks
+  * Architecture
+  * Astronomy
+  * Automotive
+  * Aviation
+  * Awards
 
 ### **B**
 * Baseball
