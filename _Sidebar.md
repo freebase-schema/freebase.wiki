@@ -1,114 +1,113 @@
 # Freebase Commons
 
 ## **A**
-  *
-  * [American Football](american_football)
-  * Amusement Parks
-  * Architecture
-  * Astronomy
-  * Automotive
-  * Aviation
-  * Awards
+* [American Football](american_football)
+* [Amusement Parks](amusement_parks)
+* [Architecture](architecture)
+* [Astronomy](astronomy)
+* [Automotive](automotive)
+* [Aviation](aviation)
+* [Awards](awards)
 
-### **B**
-* Baseball
-* Basketball
-* Bicycles
-* Biology
-* Boats
-* Books
-* Boxing
-* Broadcast
-* Business
+## **B**
+* [Baseball](baseball)
+* [Basketball](basketball)
+* [Bicycles](bicycles)
+* [Biology](biology)
+* [Boats](boats)
+* [Books](book)
+* [Boxing](boxing)
+* [Broadcast](broadcast)
+* [Business](business)
 
-### C
-* Celebrities
-* Chemistry
-* Comics
-* Computers
-* Conferences and Conventions
-* Cricket
+## **C**
+* [Celebrities](celebrities)
+* [Chemistry](chemistry)
+* [Comics](comic_books)
+* [Computers](computer)
+* [Conferences and Conventions](conferences)
+* [Cricket](cricket)
 
-### D
-* Digicams
+## **D**
+* [Digicams](digicams)
 
-### E
-* Education
-* Engineering
-* Event
-* Exhibitions
+## **E**
+* [Education](education)
+* [Engineering](engineering)
+* [Event](event)
+* [Exhibitions](exhibitions)
 
-### F
-* Fashion Clothing and Textiles
-* Fictional universes
-* Film
-* Food and Drink
+## **F**
+* [Fashion Clothing and Textiles](fashion)
+* [Fictional universes](fictional_universe)
+* [Film](film)
+* [Food and Drink](food)
 
-### G
-* Games
-* Geology
-* Government
+## **G**
+* [Games](games)
+* [Geology](geology)
+* [Government](government)
 
-### H
-* Hobbies and Interests
+## **H**
+* [Hobbies and Interests](interests)
 
-### I
-* Ice Hockey
-* Influence
-* Internet
+## **I**
+* [Ice Hockey](ice_hockey)
+* [Influence](influence)
+* [Internet](internet)
 
-### L
-* Language
-* Law
-* Library
-* Location
+## **L**
+* [Language](language)
+* [Law](law)
+* [Library](library)
+* [Location](location)
 
-### M
-* Martial arts
-* Measurement unit
-* Media
-* Medicine
-* Meteorology
-* Military
-* Music
+## **M**
+* [Martial arts](martial_arts)
+* [Measurement unit](measurement_unit)
+* [Media](media_common)
+* [Medicine](medicine)
+* [Meteorology](meteorology)
+* [Military](military)
+* [Music](music)
 
-### O
-* Olympics
-* Opera
-* Organization
+## **O**
+* [Olympics](olympics)
+* [Opera](opera)
+* [Organization](organization)
 
-### P
-* People
-* Periodicals
-* Physical geography
-* Physics
-* Projects
-* Protected Places
+## **P**
+* [People](people)
+* [Periodicals](periodicals)
+* [Physical geography](geography)
+* [Physics](physics)
+* [Projects](projects)
+* [Protected Places](protected_sites)
 
-### R
-* Radio
-* Rail
-* Religion
-* Royalty and Nobility
+## **R**
+* [Radio](radio)
+* [Rail](rail)
+* [Religion](religion)
+* [Royalty and Nobility](royalty)
 
-### S
-* Skiing
-* Soccer
-* Spaceflight
-* Sports
-* Symbols
+## **S**
+* [Skiing](skiing)
+* [Soccer](soccer)
+* [Spaceflight](spaceflight)
+* [Sports](sports)
+* [Symbols](symbols)
 
-### T
-* TV
-* Tennis
-* Theater
-* Time
-* Transportation
-* Travel
+## **T**
+* [TV](tv)
+* [Tennis](tennis)
+* [Theater](theater)
+* [Time](time)
+* [Transportation](transportation)
+* [Travel](travel)
 
-### V
-* Video Games
-* Visual art
+## **V**
+* [Video Games](cvg)
+* [Visual art](visual_art )
 
-### Z
-* Zoos and Aquariums
+## **Z**
+* [Zoos and Aquariums](zoos)
