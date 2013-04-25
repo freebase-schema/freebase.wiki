@@ -4,7 +4,7 @@ This is american football commons
 ## Types
 Here are the following types in American Football Commons
 
-* [American Football Player](american_football/football_player)
+* [American Football Player](american_football-football_player)
 * Super Bowl?
 * American football head coach?
 * American football team
