@@ -1,7 +1,7 @@
 # Freebase Commons Schemas
 
 ## **A**
-
+ *
 * [American Football](american_football)
 * Amusement Parks
 * Architecture
