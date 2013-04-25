@@ -1,0 +1,156 @@
+= Astronomy commons =
+
+Content for Architecture Commons
+
+== Types ==
+
+ * [astronomy__star Star]
+
+ * [astronomy__constellation Constellation]
+  
+ * [astronomy__planet Planet]
+  
+ * [astronomy__asteroid_spectral_type Asteroid Spectral Type]
+  
+ * [astronomy__spectral_type Spectral Type]
+   
+ * [astronomy__asteroid Asteroid]
+   
+ * [astronomy__astronomer Astronomer]
+  
+ * [astronomy__celestial_object Celestial Object]
+  
+ * [astronomy__star_system Star System]
+  
+ * [astronomy__meteor_shower Meteor Shower]
+  
+ * [astronomy__nebula Nebula]
+  
+ * [astronomy__galaxy Galaxy]
+  
+ * [astronomy__dwarf_planet Dwarf Planet]
+  
+ * [astronomy__comet Comet]
+  
+ * [astronomy__comet_group Comet group]
+  
+ * [astronomy__meteorite Meteorite]
+  
+ * [astronomy__meteorite_classfication Meteorite classfication]
+   
+ * [astronomy__trans_neptunian_object Trans Neptunian Object]
+  
+ * [astronomy__trans_neptunian_region Trans Neptunian region]
+  
+ * [astronomy__moon Moon]
+  
+ * [astronomy__orbital_relationship Orbital Relationship]
+  
+ * [astronomy__orbit_type Orbit Type]
+  
+ * [astronomy__astronomical_discovery_status Astronomical Discovery Status]
+  
+ * [astronomy__astronomical_discovery_technique Astronomical Discovery Technique]
+  
+ * [astronomy__astronomical_observatory Astronomical Observatory]
+  
+ * [astronomy__astronomical_survey_project_Organization Astronomical Survey Project Organization]
+  
+ * [astronomy__astronomical_discovery Astronomical Discovery]
+  
+ * [astronomy__meteorite_source Meteorite Source]
+  
+ * [astronomy__plutoid Plutoid]
+   
+ * [astronomy__asteroid_group Asteroid Group]
+   
+ * [astronomy__asteroid_family Asteroid Family]
+  
+ * [astronomy__supernova Supernova]
+  
+ * [astronomy__scattered_disc_object Scattered Disc Object]
+  
+ * [astronomy__near_earth_object Near-Earth Object]
+  
+ * [astronomy__near_earth_object_classification Near-Earth Object Classification]
+  
+ * [astronomy__meteor_shower_observation Meteor Shower Observation]
+   
+
+ * [astronomy__star_system_body Star system body]
+  
+
+ * [astronomy__celestial_object_category Celestial object category]
+   
+
+ * [astronomy__telescope_type Telescope type]
+   
+
+ * [astronomy__telescope_principle_type Telescope principle type]
+   
+
+ * [astronomy__telescope Telescope]
+   
+
+ * [astronomy__telescope_platform Telescope platform]
+   
+
+ * [astronomy__constellation_bordering_relationship Constellation bordering relationship]
+   
+
+ * [astronomy__asterism Asterism]
+   
+
+ * [astronomy__galactic_group Galactic group]
+   
+
+ * [astronomy__galactic_cluster Galactic cluster]
+  
+
+ * [astronomy__galactic_supercluster Galactic supercluster]
+   
+
+ * [astronomy__galactic_filament Galactic filament]
+   
+
+ * [astronomy__celestial_object_age Celestial object age]
+   
+
+ * [astronomy__apparent_dimension Apparent dimension]
+   
+
+ * [astronomy__apparent_mass Apparent mass]
+   
+
+ * [astronomy__galactic_interaction Galactic interaction]
+   
+
+ * [astronomy__galactic_interaction_type Galactic interaction type]
+   
+
+ * [astronomy__galactic_shape Galactic shape]
+   
+
+ * [astronomy__number_of_stars Number of stars]
+   
+
+ * [astronomy__red_shift Red shift]
+   
+
+ * [astronomy__satellite_galaxy Satellite galaxy]
+  
+
+ * [astronomy__galactic_interaction_status Galactic_interaction_status]
+  
+
+ * [astronomy__type_of_planetographic_feature Type of planetographic feature]
+   
+
+ * [astronomy__extraterrestrial_location Extraterrestrial location]
+   
+
+ * [astronomy__planetographic_coordinate Planetographic Coordinate]
+   
+
+ * [astronomy__celestial_object_with_coordinate_system Celestial object with coordinate system]
+   
