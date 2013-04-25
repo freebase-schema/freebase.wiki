@@ -1,0 +1,53 @@
+= Baseball commons =
+This is baseball commons content
+
+==Types==
+Here are the following types in baseball commons
+
+ * [baseball__baseball_manager Baseball Manager]
+   
+
+ * [baseball__baseball_team Baseball Team]
+  
+
+ * [baseball__baseball_player Baseball Player]
+   
+
+ * [baseball__baseball_division Baseball Division]
+  
+
+ * [baseball__baseball_league Baseball League]
+  
+
+ * [baseball__baseball_position Baseball Position]
+  
+
+ * [baseball__baseball_roster_position Baseball Roster Position]
+  
+
+ * [baseball__baseball_historical_roster_position Baseball Historical Roster Position]
+   
+
+ * [baseball__baseball_historical_managerial_position Baseball Historical Managerial Position]
+   
+
+ * [baseball__current_coaching_tenure Current Coaching Tenure]
+   
+
+ * [baseball__historical_coaching_tenure Historical Coaching Tenure]
+   
+
+ * [baseball__baseball_coach Baseball Coach]
+   
+
+ * [baseball__baseball_coaching_position Baseball Coaching Position]
+   
+
+ * [baseball__baseball_team_stats Baseball Team Stats]
+   
+
+ * [baseball__batting_statistics Batting Statistics]
+ 
+
+ * [baseball__lifetime_batting_statistics Lifetime Batting Statistics]
+   
