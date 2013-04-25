@@ -1,95 +1,113 @@
-## Freebase Commons
-### **A**
-  * [American Football](american_football)
+# Freebase Commons Schemas
+
+## **A**
+* [American Football](american_football)
 * Amusement Parks
 * Architecture
 * Astronomy
 * Automotive
 * Aviation
 * Awards
-    * *B*
-      * [baseball Baseball]
-      * [basketball Basketball]
-      * [bicycles Bicycles]
-      * [biology Biology]
-      * [boats Boats]
-      * [book Books]
-      * [boxing Boxing]
-      * [broadcast Broadcast]
-      * [business Business]
-    * *C*
-      * [celebrities Celebrities]
-      * [chemistry Chemistry]
-      * [comic_books Comics]
-      * [computer Computers]
-      * [conferences Conferences and Conventions]
-      * [cricket Cricket]
-    * *D*
-      * [digicams Digicams]
-    * *E*
-      * [education Education]
-      * [engineering Engineering]
-      * [event Event]
-      * [exhibitions Exhibitions]
-    * *F*
-      * [fashion Fashion Clothing and Textiles]
-      * [fictional_universe Fictional universes]
-      * [film Film]
-      * [food Food and Drink]
-    * *G*
-      * [games Games]
-      * [geology Geology]
-      * [government Government]
-    * *H*
-      * [interests Hobbies and Interests]
-    * *I*
-      * [ice_hockey Ice Hockey]
-      * [influence Influence]
-      * [internet Internet]
-    * *L*
-      * [language Language]
-      * [law Law]
-      * [library Library]
-      * [location Location]
-    * *M*
-      * [martial_arts Martial arts]
-      * [measurement_unit Measurement unit]
-      * [media_common Media]
-      * [medicine Medicine]
-      * [meteorology Meteorology]
-      * [military Military]
-      * [music Music]
-    * *O*
-      * [olympics Olympics]
-      * [opera Opera]
-      * [organization Organization]
-    * *P*
-      * [people People]
-      * [periodicals Periodicals]
-      * [geography Physical geography]
-      * [physics Physics]
-      * [projects Projects]
-      * [protected_sites Protected Places]
-    * *R*
-      * [radio Radio]
-      * [rail Rail]
-      * [religion Religion]
-      * [royalty Royalty and Nobility]
-    * *S*
-      * [skiing Skiing]
-      * [soccer Soccer]
-      * [spaceflight Spaceflight]
-      * [sports Sports]
-      * [symbols Symbols]
-    * *T*
-      * [tv TV]
-      * [tennis Tennis]
-      * [theater Theater]
-      * [time Time]
-      * [transportation Transportation]
-      * [travel Travel]
-    * *V*
-      * [cvg Video Games]
-      * [visual_art Visual art]
-    * *Z*
-      * [zoos Zoos and Aquariums]
+
+### **B**
+* Baseball
+* Basketball
+* Bicycles
+* Biology
+* Boats
+* Books
+* Boxing
+* Broadcast
+* Business
+
+### C
+* Celebrities
+* Chemistry
+* Comics
+* Computers
+* Conferences and Conventions
+* Cricket
+
+### D
+* Digicams
+
+### E
+* Education
+* Engineering
+* Event
+* Exhibitions
+
+### F
+* Fashion Clothing and Textiles
+* Fictional universes
+* Film
+* Food and Drink
+
+### G
+* Games
+* Geology
+* Government
+
+### H
+* Hobbies and Interests
+
+### I
+* Ice Hockey
+* Influence
+* Internet
+
+### L
+* Language
+* Law
+* Library
+* Location
+
+### M
+* Martial arts
+* Measurement unit
+* Media
+* Medicine
+* Meteorology
+* Military
+* Music
+
+### O
+* Olympics
+* Opera
+* Organization
+
+### P
+* People
+* Periodicals
+* Physical geography
+* Physics
+* Projects
+* Protected Places
+
+### R
+* Radio
+* Rail
+* Religion
+* Royalty and Nobility
+
+### S
+* Skiing
+* Soccer
+* Spaceflight
+* Sports
+* Symbols
+
+### T
+* TV
+* Tennis
+* Theater
+* Time
+* Transportation
+* Travel
+
+### V
+* Video Games
+* Visual art
+
+### Z
+* Zoos and Aquariums
