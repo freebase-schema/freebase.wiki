@@ -1,37 +1,35 @@
-= Commons =
-This is  commons
+# Automotive Commons
+This is automotive commons
 
-=Types=
-Here are the following types in Commons
-
- * []
+## Types
+Here are the following types in Automotive Commons
  
-Privately Owned Vehicle	
-Automotive Class	
-Body Style	
-Automobile Company	
-Automotive Designer	
-Driveline	
-Engine	
-Engine Type	
-Exterior Color	
-Automobile generation	
-Automobile Make	
-Manufacturing Plant
-Automobile Model	
-Automobile Model Year	
-Option	
-Option Package	
-Platform	
-Transmission	
-Transmission Classification	
-Interior	
-Warranty	Fuel Delivery Method	
-US Fuel Economy	
-Fuel	
-Trim Level	
- 0/Cargo Bed	
-Truck Trim Level	
-Option/Trim Relationship	
-Manufacturing Plant\Model Relationship	
-Similar automobile models	
+* Privately Owned Vehicle	
+* Automotive Class	
+* Body Style	
+* Automobile Company	
+* Automotive Designer	
+* Driveline	
+* Engine	
+* Engine Type	
+* Exterior Color	
+* Automobile generation	
+* Automobile Make	
+* Manufacturing Plant
+* Automobile Model	
+* Automobile Model Year	
+* Option	
+* Option Package	
+* Platform	
+* Transmission	
+* Transmission Classification	
+* Interior	
+* Warranty	Fuel Delivery Method	
+* US Fuel Economy	
+* Fuel	
+* Trim Level	
+*  0/Cargo Bed	
+* Truck Trim Level	
+* Option/Trim Relationship	
+* Manufacturing Plant\Model Relationship	
+* Similar automobile models	
