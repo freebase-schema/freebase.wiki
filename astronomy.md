@@ -1,26 +1,26 @@
-= Astronomy commons =
+# Astronomy commons
 
 Content for Architecture Commons
 
-== Types ==
+## Types
 
- * [astronomy__star Star]
+ * [Star](astronomy__star)
 
- * [astronomy__constellation Constellation]
+ * [Constellation](astronomy__constellation)
   
- * [astronomy__planet Planet]
+ * [Planet](astronomy__planet)
   
- * [astronomy__asteroid_spectral_type Asteroid Spectral Type]
+ * [Asteroid Spectral Type](astronomy__asteroid_spectral_type)
   
- * [astronomy__spectral_type Spectral Type]
+ * [Spectral Type](astronomy__spectral_type)
    
- * [astronomy__asteroid Asteroid]
+ * [Asteroid](astronomy__asteroid)
    
- * [astronomy__astronomer Astronomer]
+ * [Astronomer](astronomy__astronomer)
   
- * [astronomy__celestial_object Celestial Object]
+ * [Celestial Object](astronomy__celestial_object)
   
- * [astronomy__star_system Star System]
+ * [Star System](astronomy__star_system)
   
  * [astronomy__meteor_shower Meteor Shower]
   
