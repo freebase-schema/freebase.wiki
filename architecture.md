@@ -1,110 +1,75 @@
-= Architecture commons =
+# Architecture commons
 Content for Architecture Commons
 
-==Types==
+## Types
 Here are the following types in architecture commons
 
  * [architecture__skyscraper Skyscraper]
-  
 
  * [architecture__house House]
-  
 
  * [architecture__architect Architect]
- 
 
  * [architecture__structure Structure]
-   
 
  * [architecture__building Building]
-   
 
  * [architecture__architecture_firm Architecture firm]
-   
 
  * [architecture__architectural_contractor Architectural contractor]
-   
 
  * [architecture__architectural_structure_owner Architectural structure owner]
-   
 
  * [architecture__architecture_firm_partner Architecture firm partner]
-   
 
  * [architecture__building_complex Building complex]
-   
 
  * [architecture__tower Tower]
-   
 
  * [architecture__museum Museum]
-  
 
  * [architecture__museum_director Museum director]
+
+ * [architecture__engineer Engineer]
+
+ * [architecture__structural_engineer Structural engineer]
+
+ * [architecture__civil_engineer Civil engineer]
+
+ * [architecture__engineering_firm Engineering firm]
+
+ * [architecture__architectural_style Architectural style]
+
+ * [architecture__unrealized_design Unrealized design]
+
+ * [architecture__building_function Building function]
+
+ * [architecture__destruction_method Destruction method]
+
+ * [architecture__landscape_architect Landscape architect]
    
-
-  * [architecture__engineer Engineer]
+ * [architecture__landscape_project Landscape project]
    
-
-  * [architecture__structural_engineer Structural engineer]
-  
-
-  * [architecture__civil_engineer Civil engineer]
+ * [architecture__ownership Ownership]
    
-
-  * [architecture__engineering_firm Engineering firm]
-  
-
-  * [architecture__architectural_style Architectural style]
+ * [architecture__type_of_museum Type of museum]
    
-
-  * [architecture__unrealized_design Unrealized design]
+ * [architecture__building_occupant Building Occupant]
    
-
-  * [architecture__building_function Building function]
-  
-
-  * [architecture__destruction_method Destruction method]
-  
-
-  * [architecture__landscape_architect Landscape architect]
+ * [architecture__occupancy Occupancy]
    
-
-  * [architecture__landscape_project Landscape project]
-   
-
-  * [architecture__ownership Ownership]
-   
-
-  * [architecture__type_of_museum Type of museum]
-   
-
-  * [architecture__building_occupant Building Occupant]
-   
-
-  * [architecture__occupancy Occupancy]
-   
-
  * [architecture__light_characteristic Light characteristic]
    
-
  * [architecture__tower_shape Tower shape]
    
-
  * [architecture__light_color_range Light color range]
    
-
  * [architecture__light_sequence Light sequence]
    
-
  * [architecture__lighthouse_construction_material Lighthouse construction material]
 
-
  * [architecture__lighthouse Lighthouse]
-   
 
-  * [architecture__light_attributes Light attributes]
-   
+ * [architecture__light_attributes Light attributes]
 
-  * [architecture__venue Venue]
-   
+ * [architecture__venue Venue]
