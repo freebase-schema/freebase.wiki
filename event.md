@@ -1,0 +1,56 @@
+= Event Commons =
+This is event commons
+
+=Types=
+Here are the following types in Event Commons
+ 
+ * [event__disaster Disaster]
+   
+
+ * [event__disaster_type Disaster type]
+   
+
+ * [event__disaster_victim Disaster victim]
+   
+
+ * [event__disaster_survivor Disaster survivor]
+   
+
+ * [event__disaster_affected_structure Disaster-affected structure]
+   
+
+ * [event__event Event]
+  
+
+ * [event__promoted_event Promoted event]
+   
+
+ * [event__event_producer Event producer]
+   
+
+ * [event__produced_event Produced event]
+   
+
+ * [event__event_promoter Event promoter]
+   
+
+ * [event__presented_work Presented work]
+  
+
+ * [event__speech_or_presentation Speech or presentation]
+   
+
+ * [event__type_of_public_presentation Type of public presentation]
+   
+
+ * [event__public_speaker Public speaker]
+   
+
+ * [event__public_speaking_event Public speaking event]
+   
+
+ * [event__speech_topic Speech topic]
+   
+
+ * [event__recurring_event Recurring event]
+   
