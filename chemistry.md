@@ -1,0 +1,39 @@
+= Chemistry Commons =
+This is chemistry commons
+
+=Types=
+Here are the following types in Chemistry Commons
+
+ * [chemistry__chemical_compound Chemical Compound]
+
+ * [chemistry__isotope Isotope]
+
+ * [chemistry__chemical_element Chemical Element]
+
+ * [chemistry__chemical_series Chemical Series]
+
+ * [chemistry__phase_of_matter Phase of Matter]
+
+ * [chemistry__chemical_bond Chemical Bond]
+   
+ * [chemistry__periodic_table_block Periodic table block]
+
+ * [chemistry__isotope_decay Isotope decay]
+
+ * [chemistry__radioactive_decay_mode Radioactive decay mode]
+
+ * [chemistry__element_discoverer Chemical Element Discoverer]
+
+ * [chemistry__particle_spin Particle spin]
+
+ * [chemistry__atomic_mass Atomic mass]
+
+ * [chemistry__electron_affinity Electron affinity]
+
+ * [chemistry__chemical_classification Chemical Classification]
+
+ * [chemistry__molecular_entity Molecular entity]
+
+ * [chemistry__solubility_relationship Solubility relationship]
+
+ * [chemistry__solubility Solubility]
