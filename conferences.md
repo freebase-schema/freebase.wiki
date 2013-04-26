@@ -1,0 +1,21 @@
+= Conferences Commons =
+This is conferences commons
+
+=Types=
+Here are the following types in Conferences Commons
+
+
+ * [conferences__conference Conference event]
+   
+ * [conferences__conference_series Conference series]
+   
+ * [conferences__conference_sponsor Conference sponsor]
+   
+ * [conferences__conference_proceedings Conference proceedings]
+   
+ * [conferences__conference_subject Conference subject]
+   
+ * [conferences__type_of_conference Type of conference]
+
+ * [conferences__conference_venue Conference venue]	
+   
