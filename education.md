@@ -1,0 +1,96 @@
+= Education Commons =
+This is education commons
+
+= Types =
+
+Here are the following types in Education Commons
+
+ * [education__educational_degree Degree]
+   
+
+ * [education__educational_Institution Educational Institution]
+   
+
+ * [education__school_mascot School mascot]
+   
+
+ * [education__school_newspaper School newspaper]
+  
+
+ * [education__school_category School category]
+   
+
+ * [education__fraternity_sorority Fraternity Sorority]
+  
+
+ * [education__fraternity_sorority_type Fraternity sorority type]
+   
+
+ * [education__school School]
+   
+
+ * [education__school_district School district]
+  
+
+ * [education__university College University]
+  
+
+ * [education__education Education]
+   
+
+ * [education__field_of_study Field Of Study]
+   
+
+ * [education__dissertation Dissertation]
+   
+
+ * [education__academic Academic]
+   
+
+ * [education__academic_institution Academic institution]
+  
+
+ * [education__academic_post Academic post]
+   
+
+ * [education__academic_post_title Academic post title]
+   
+
+ * [education__grade_level Grade level]
+   
+
+ * [education__student_teacher_ratio Student teacher ratio]
+   
+
+ * [education__school_magazine School magazine]
+  
+
+ * [education__student_organization Student organization]
+   
+
+ * [education__student_radio_station Student radio station]
+   
+
+ * [education__gender_enrollment Gender enrollment]
+   
+
+ * [education__department Department]
+   
+
+ * [education__university_system University system]
+  
+
+ * [education__honorary_Degree Honorary Degree]
+  
+
+ * [education__honorary_degree_recipient Honorary Degree Recipient]
+   
+
+ * [education__educational_institution_campus Educational Institution Campus]
+   
+
+ * [education__acceptance_rate Acceptance rate]
+   
+
+ * [education__athletics_brand Athletics brand]
+   
