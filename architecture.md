@@ -4,72 +4,72 @@ Content for Architecture Commons
 ## Types
 Here are the following types in architecture commons
 
- * [architecture__skyscraper Skyscraper]
+ * [Skyscraper](architecture-skyscraper)
 
- * [architecture__house House]
+ * [House](architecture-house)
 
- * [architecture__architect Architect]
+ * [Architect](architecture-architect)
 
- * [architecture__structure Structure]
+ * [Structure](architecture-structure)
 
- * [architecture__building Building]
+ * [Building](architecture-building)
 
- * [architecture__architecture_firm Architecture firm]
+ * [Architecture firm](architecture-architecture_firm)
 
- * [architecture__architectural_contractor Architectural contractor]
+ * [Architectural contractor](architecture-architectural_contractor)
 
- * [architecture__architectural_structure_owner Architectural structure owner]
+ * [Architectural structure owner](architecture-architectural_structure_owner)
 
- * [architecture__architecture_firm_partner Architecture firm partner]
+ * [Architecture firm partner](architecture-architecture_firm_partner)
 
- * [architecture__building_complex Building complex]
+ * [Building complex](architecture-building_complex)
 
- * [architecture__tower Tower]
+ * [Tower](architecture-tower)
 
- * [architecture__museum Museum]
+ * [Museum](architecture-museum)
 
- * [architecture__museum_director Museum director]
+ * [Museum director](architecture-museum_director)
 
- * [architecture__engineer Engineer]
+ * [Engineer](architecture-engineer)
 
- * [architecture__structural_engineer Structural engineer]
+ * [Structural engineer](architecture-structural_engineer)
 
- * [architecture__civil_engineer Civil engineer]
+ * [Civil engineer](architecture-civil_engineer)
 
- * [architecture__engineering_firm Engineering firm]
+ * [Engineering firm](architecture-engineering_firm)
 
- * [architecture__architectural_style Architectural style]
+ * [Architectural style](architecture-architectural_style)
 
- * [architecture__unrealized_design Unrealized design]
+ * [Unrealized design](architecture-unrealized_design)
 
- * [architecture__building_function Building function]
+ * [Building function](architecture-building_function)
 
- * [architecture__destruction_method Destruction method]
+ * [Destruction method](architecture-destruction_method)
 
- * [architecture__landscape_architect Landscape architect]
+ * [Landscape architect](architecture-landscape_architect)
    
- * [architecture__landscape_project Landscape project]
+ * [Landscape project](architecture-landscape_project)
    
- * [architecture__ownership Ownership]
+ * [Ownership](architecture-ownership)
    
- * [architecture__type_of_museum Type of museum]
+ * [Type of museum](architecture-type_of_museum)
    
- * [architecture__building_occupant Building Occupant]
+ * [Building Occupant](architecture-building_occupant)
    
- * [architecture__occupancy Occupancy]
+ * [Occupancy](architecture-occupancy)
    
- * [architecture__light_characteristic Light characteristic]
+ * [Light characteristic](architecture-light_characteristic)
    
- * [architecture__tower_shape Tower shape]
+ * [Tower shape](architecture-tower_shape)
    
- * [architecture__light_color_range Light color range]
+ * [Light color range](architecture-light_color_range)
    
- * [architecture__light_sequence Light sequence]
+ * [Light sequence](architecture-light_sequence)
    
- * [architecture__lighthouse_construction_material Lighthouse construction material]
+ * [Lighthouse construction material](architecture-lighthouse_construction_material)
 
- * [architecture__lighthouse Lighthouse]
+ * [Lighthouse](architecture-lighthouse)
 
- * [architecture__light_attributes Light attributes]
+ * [Light attributes](architecture-light_attributes)
 
- * [architecture__venue Venue]
+ * [Venue](architecture-venue)
