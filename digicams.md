@@ -1,0 +1,43 @@
+= Digicams Commons =
+This is digicams commons
+
+=Types=
+Here are the following types in Digicams Commons
+
+
+ * [digicams__digital_camera Digital Camera]
+   
+ * [digicams__camera_format Camera Format]
+   
+ * [digicams__camera_resolution Camera Resolution]
+   
+ * [digicams__camera_image_ratio Camera Image Ratio]
+
+ * [digicams__camera_sensor_size Camera Sensor Size]
+
+ * [digicams__camera_sensor_type Camera Sensor Type]
+   
+ * [digicams__camera_sensor_manufacturer Camera Sensor Manufacturer]
+   
+ * [digicams__camera_iso Camera ISO Capability]
+   
+ * [digicams__camera_digital_zoom_capability Camera Digital Zoom Capability]
+   
+ * [digicams__camera_image_stabilization Camera Image Stabilization]
+   
+ * [digicams__camera_storage_type Camera Storage Type]
+   
+ * [digicams__camera_uncompressed_format Camera Uncompressed Format]
+   
+ * [digicams__camera_compressed_format Camera Compressed Format]
+   
+ * [digicams__camera_viewfinder_type Camera Viewfinder Type]
+    
+ * [digicams__camera_dimensions Camera Dimensions]
+   
+ * [digicams__image_stabilization_type Camera Image Stabilization Type]
+   
+ * [digicams__camera_color_filter_array_type Camera Color Filter Array Type]
+
+ * [digicams__digital_camera_manufacturer Digital Camera Brand]
+   
