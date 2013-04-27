@@ -1,147 +1,143 @@
-#summary Different types in Medicine Commons.
-
-= Medicine Commons =
+# Medicine Commons
 This is medicine commons
 
-=Types=
+## Types
 Here are the following types in Medicine Commons
 
+ * [Artery](medicine-artery)
 
- * [medicine__artery Artery]
+ * [Muscle](medicine-muscle)
    
- * [medicine__muscle Muscle]
+ * [Surgeon](medicine-surgeon)
+  
+ * [Ligament](medicine-ligament)
    
- * [medicine__surgeon Surgeon]
+ * [Disease or medical condition](medicine-disease)
   
- * [medicine__ligament Ligament]
+ * [Brain Structure] (medicine-brain)
    
- * [medicine__disease Disease or medical condition]
+ * [Hospital] (medicine-hospital)
+
+ * [Nerve] (medicine-nerve)
+
+ * [Symptom] (medicine-symptom)
+
+ * [Drug] (medicine-drug)
   
- * [medicine__brain Brain Structure]
+ * [Anatomical structure] (medicine-anatomical_structure)
+  
+ * [Bone] (medicine-bone)
+
+ * [Cranial nerve] (medicinecranial_nerve)
+  
+ * [Vein] (medicine-vein)
+
+ * [Physician] (medicine-physician)
+
+ * [Condition prevention factors] (medicine-condition_prevention_factors)
+
+ * [Medical Treatment] (medicine-medical_treatment)
+
+ * [Contraindication] (medicine-contraindication)
    
- * [medicine__hospital Hospital]
-
- * [medicine__nerve Nerve]
-
- * [medicine__symptom Symptom]
-
- * [medicine__drug Drug]
+ * [Drug class] (medicine-drug_class)
   
- * [medicine__anatomical_structure Anatomical structure]
+ * [Drug brand](medicine-drug_brand)
   
- * [medicine__bone Bone]
-
- * [medicine__cranial_nerve Cranial nerve]
+ * [Drug administration route](medicine-drug_administration_route)
   
- * [medicine__vein Vein]
-
- * [medicine__physician Physician]
-
- * [medicine__condition_prevention_factors Condition prevention factors]
-
- * [medicine__medical_treatment Medical Treatment]
-
- * [medicine__contraindication Contraindication]
+ * [Drug pregnancy category](medicine-drug_pregnancy_category)
+  
+ * [Drug legal status](medicine-drug_legal_status)
+  
+ * [Medical device](medicine-medical_device)
+  
+ * [Medical trial](medicine-medical_trial)
+  
+ * [Medical trial sponsor](medicine-medical_trial_sponsor)
    
- * [medicine__drug_class Drug class]
-  
- * [medicine__drug_brand Drug brand]
-  
- * [medicine__drug_administration_route Drug administration route]
-  
- * [medicine__drug_pregnancy_category Drug pregnancy category]
-  
- * [medicine__drug_legal_status Drug legal status]
-  
- * [medicine__medical_device Medical device]
-  
- * [medicine__medical_trial Medical trial]
-  
- * [medicine__medical_trial_sponsor Medical trial sponsor]
+ * [Medical trial type](medicine-medical_trial_typ)
    
- * [medicine__medical_trial_type Medical trial type]
+ * [Medical trial design](medicine-medical_trial_design)
    
- * [medicine__medical_trial_design Medical trial design]
-   
- * [medicine__medical_trial_phase Medical trial phase]
+ * [Medical trial phase](medicine-medical_trial_phase)
   
- * [medicine__medical_trial_health_authority Medical trial health authority]
+ * [Medical trial health authority](medicine-medical_trial_health_authority)
   
- * [medicine__biofluid Biofluid]
+ * [Biofluid](medicine-biofluid)
   
- * [medicine__medical_specialty Medical specialty]
+ * [Medical specialty](medicine-medical_specialty)
   
- * [medicine__disease_cause Disease cause]
+ * [Disease cause](medicine-disease_cause)
   
- * [medicine__hormone Hormone]
+ * [Hormone](medicine-hormone)
  
- * [medicine__hospital_ownership Hospital Ownership]
+ * [Hospital Ownership](medicine-hospital_ownership)
  
- * [medicine__hospital_ownership_status Hospital Ownership Status]
+ * [Hospital Ownership Status](medicine-hospital_ownership_status)
  
- * [medicine__vaccine Vaccine]
+ * [Vaccine](medicine-vaccine)
    
- * [medicine__vaccine_developer Vaccine Developer]
+ * [Vaccine Developer](medicine-vaccine_developer)
    
- * [medicine__risk_factor Risk Factor]
+ * [Risk Factor](medicine-risk_factor)
    
- * [medicine__disease_stage Disease Stage]
+ * [Disease Stage](medicine-disease_stage)
   
- * [medicine__survival_rate Survival Rate]
+ * [Survival Rate](medicine-survival_rate)
   
- * [medicine__cancer_center Cancer Center]
+ * [Cancer Center](medicine-cancer_center)
    
- * [medicine__cancer_center_constituent Cancer Center Constituent]
+ * [Cancer Center Constituent](medicine-cancer_center_constituent)
    
- * [medicine__cancer_center_type Cancer Center Type]
+ * [Cancer Center Type](medicine-cancer_center_type)
   
- * [medicine__notable_person_with_medical_condition Public figure with medical condition]
+ * [Public figure with medical condition](medicine-notable_person_with_medical_condition)
   
- * [medicine__infectious_disease Infectious Disease]
+ * [Infectious Disease](medicine-infectious_disease)
   
- * [medicine__transmission_route Route of infection transmission]
+ * [Route of infection transmission](medicine-transmission_route)
   
- * [medicine__vector_of_disease Disease vector]
+ * [Disease vector](medicine-vector_of_disease)
   
- * [medicine__type_of_infectious_agent Type of infectious agent]
+ * [Type of infectious agent](medicine-type_of_infectious_agent)
   
- * [medicine__icd_9_cm_classification ICD-9-CM Classification]
+ * [ICD-9-CM Classification](medicine-icd_9_cm_classification)
   
- * [medicine__diagnostic_sign Diagnostic Sign]
+ * [Diagnostic Sign](medicine-diagnostic_sign)
    
- * [medicine__diagnostic_test Diagnostic Test]
+ * [Diagnostic Test](medicine-diagnostic_test)
 
- * [medicine__diagnostic_test_signs Diagnostic Test Sign]
+ * [Diagnostic Test Sign](medicine-diagnostic_test_signs)
   
- * [medicine__drug_formulation Drug formulation]
+ * [Drug formulation](medicine-drug_formulation)
    
- * [medicine__fda_otc_monograph_part FDA OTC drug monograph part]
+ * [FDA OTC drug monograph part](medicine-fda_otc_monograph_part)
 
- * [medicine__drug_mechanism_of_action Drug mechanism of action]
+ * [Drug mechanism of action](medicine-drug_mechanism_of_action)
   
- * [medicine__drug_manufacturer Drug manufacturer]
+ * [Drug manufacturer](medicine-drug_manufacturer)
   
- * [medicine__drug_label_section Drug label section]
+ * [Drug label section](medicine-drug_label_section)
    
- * [medicine__drug_dosage_flavor Drug dosage flavor]
+ * [Drug dosage flavor](medicine-drug_dosage_flavor)
   
- * [medicine__drug_ingredient Drug ingredient]
+ * [Drug ingredient](medicine-drug_ingredient)
   
- * [medicine__manufactured_drug_form Manufactured drug form]
+ * [Manufactured drug form](medicine-manufactured_drug_form)
    
- * [medicine__drug_physiologic_effect Drug physiologic effect]
+ * [Drug physiologic effect](medicine-drug_physiologic_effect)
    
- * [medicine__drug_formulation_category Drug formulation category]
+ * [Drug formulation category](medicine-drug_formulation_category)
   
- * [medicine__drug_form_shape Drug form shape]
+ * [Drug form shape](medicine-drug_form_shape)
   
- * [medicine__drug_strength Drug strength]
+ * [Drug strength](medicine-drug_strength)
   
- * [medicine__drug_therapeutic_equivalence_relationship Drug therapeutic equivalence relationship]
+ * [Drug therapeutic equivalence relationship](medicine-drug_therapeutic_equivalence_relationship)
   
- * [medicine__drug_dosage_form Drug dosage form]
+ * [Drug dosage form](medicine-drug_dosage_form)
   
- * [medicine__compound_drug Compound drug]
+ * [Compound drug](medicine-compound_drug)
    
- * [medicine__drug_regulating_authority Drug regulating authority]
-   
+ * [Drug regulating authority](medicine-drug_regulating_authority)
