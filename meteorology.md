@@ -1,27 +1,26 @@
 #summary Different types in Meteorology Commons.
 
-= Meteorology Commons =
+# Meteorology Commons
 This is meteorology commons
 
-=Types=
+## Types
 Here are the following types in Meteorology Commons
 
+ * [Tropical Cyclone](meteorology-tropical_cyclone)
 
- * [meteorology__tropical_cyclone Tropical Cyclone]
+ * [Tropical cyclone season](meteorology-tropical_cyclone_season)
 
- * [meteorology__tropical_cyclone_season Tropical cyclone season]
-
- * [meteorology__tropical_cyclone_category Tropical cyclone category]
+ * [Tropical cyclone category](meteorology-tropical_cyclone_category)
    
- * [meteorology__cloud Cloud]
+ * [Cloud](meteorology-cloud)
   
- * [meteorology__cloud_classification Cloud classification]
+ * [Cloud classification](meteorology-cloud_classification)
   
- * [meteorology__meteorological_service Meteorological service]
+ * [Meteorological service](meteorology-meteorological_service)
   
- * [meteorology__beaufort_wind_force Beaufort Wind Force]
+ * [Beaufort Wind Force](meteorology-beaufort_wind_force)
   
- * [meteorology__cyclone_affected_area Cyclone-affected area]
+ * [Cyclone-affected area](meteorology-cyclone_affected_area)
    
- * [meteorology__forecast_zone Forecast Zone]
+ * [Forecast Zone](meteorology-forecast_zone)
    
