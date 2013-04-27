@@ -1,24 +1,23 @@
-= Exhibitions Commons =
+# Exhibitions Commons 
 This is exhibitions commons
 
-=Types=
+## Types
 Here are the following types in Exhibitions Commons
 
-
- * [exhibitions__exhibition Exhibition]
+ * [Exhibition](exhibitions-exhibition)
  
- * [exhibitions__type_of_exhibition Type of Exhibition]
+ * [Type of Exhibition](exhibitions-type_of_exhibition)
 
- * [exhibitions__exhibition_subject Exhibition subject]
+ * [Exhibition subject](exhibitions-exhibition_subject)
 
- * [exhibitions__exhibition_run Exhibition run]
+ * [Exhibition run](exhibitions-exhibition_run)
 
- * [exhibitions__exhibition_venue Exhibition venue]
+ * [Exhibition venue](exhibitions-exhibition_venue)
 
- * [exhibitions__exhibition_sponsor Exhibition sponsor]
+ * [Exhibition sponsor](exhibitions-exhibition_sponsor)
 
- * [exhibitions__exhibition_producer Exhibition producer]
+ * [Exhibition producer](exhibitions-exhibition_producer)
 
- * [exhibitions__exhibit Exhibit]
+ * [Exhibit](exhibitions-exhibit)
 
- * [exhibitions__exhibition_curator Exhibition curator]
+ * [Exhibition curator](exhibition-exhibition_curator)
