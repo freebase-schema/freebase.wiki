@@ -1,0 +1,151 @@
+= Food and Drink Commons =
+This is  food and drink commons
+
+=Types=
+Here are the following types in Food and Drink Commons
+
+ * [food__cheese Cheese]	
+   
+ * [food__cheese_texture Cheese texture]	
+  
+ * [food__cheese_certification Cheese certification]	
+
+ * [food__brewery_brand_of_beer Brewery / Brand of beer]	
+   
+ * [food__beer_style Beer style]	
+   
+ * [food__beer Beer]	
+   
+ * [food__tea Tea]	
+   
+ * [food__tea_type Tea type]
+
+ * [food__bottled_water Bottled water]	
+   
+ * [food__beverage_type Beverage type]	
+  
+ * [food__beverage Beverage]	
+   
+ * [food__candy_bar Candy bar]	
+   
+ * [food__candy_bar_manufacturer Candy bar manufacturer]	
+   
+ * [food__cheese_milk_source Cheese milk source]	
+   
+ * [food__beer_style_category Beer Style Category]	
+   
+ * [food__dish Dish]	
+   
+ * [food__type_of_dish Type of dish]	
+  
+ * [food__ingredient Ingredient]	
+   
+ * [food__beer_country_region Beer country / region]	
+   
+ * [food__beer_containment Beer containment]	
+   
+ * [food__beer_container Beer container]	
+   
+ * [dining__restaurant Restaurant]	
+  
+ * [dining__restaurant_chef_association Restaurant-chef association]	
+   
+ * [dining__chef Chef]	
+  
+ * [dining__cuisine Cuisine]	
+   
+ * [distilled_spirits__blended_spirit Blended spirit]	
+   
+ * [distilled_spirits__infused_spirit_style Infused spirit style]	
+   
+ * [distilled_spirits__spirit_bottler Spirit bottler]	
+   
+ * [distilled_spirits__spirit_aging Spirit aging]	
+  
+ * [distilled_spirits__fermentation_base Fermentation base]	
+   
+ * [distilled_spirits__distilled_spirit_type Distilled spirit type]	
+
+ * [distilled_spirits__spirit_blender Spirit product manufacturer]	
+   
+ * [distilled_spirits__spirit_producing_region Spirit-producing region]	
+   
+ * [distilled_spirits__distilled_spirit Distilled spirit]	
+   
+ * [distilled_spirits__distillery Distillery]	
+   
+ * [distilled_spirits__infused_spirit Infused spirit]	
+   
+ * [distilled_spirits__blended_spirit_style Blended spirit style]	
+   
+ * [wine__appellation Appellation]	
+   
+ * [wine__vineyard Vineyard]	
+   
+ * [wine_wine_color Wine color]	
+  
+ * [wine__grape_variety Grape Variety]	
+   
+ * [wine__fruit_source Fruit Source]	
+
+ * [wine__grape_variety_composition Grape Variety Composition]	
+
+ * [wine__wine_producer Wine Producer]	
+
+ * [wine__wine_region Wine Region]	
+   
+ * [wine__wine_type Wine Type]	
+   
+ * [wine__wine Wine]	
+   
+ * [wine__wine_sub_region Wine Sub-region ]	
+   
+ * [food__licensee_tenure Licensee tenure]	
+
+ * [food__drinking_establishment_licensee Drinking establishment licensee]	
+
+ * [food__drinking_establishment Drinking establishment]	
+   
+ * [food__drinking_establishment_type Drinking establishment type]	
+   
+ * [Recipe author Recipe author]	
+   
+
+ * [Diet follower  Diet follower]	
+   
+
+ * [Culinary tool Culinary tool]	
+   
+
+ * [Culinary measure Culinary measure]	
+   
+
+ * [Recipe ingredient Recipe ingredient ]	
+   
+
+ * [Diet Diet]	
+   
+
+ * [Recipe Recipe]	
+   
+
+ * [Recipe collection Food Recipe collection Food]	
+   
+
+ * [Nutrient Nutrient]	
+   
+
+ * [Nutrition Fact Nutrition Fact]	
+   
+
+ * [Culinary Technique Culinary Technique]	
+  
+
+ * [Wine style Wine style]	
+  
+
+ * [Beer production Beer production]	
+   
+
+ * [Dietary restriction Dietary restriction]	
+   
