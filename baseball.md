@@ -1,53 +1,37 @@
-= Baseball commons =
+# Baseball commons
 This is baseball commons content
 
-==Types==
+## Types
 Here are the following types in baseball commons
 
- * [baseball__baseball_manager Baseball Manager]
+ * [Baseball Manager](baseball-baseball_manager)
    
-
- * [baseball__baseball_team Baseball Team]
+ * [Baseball Team](baseball-baseball_team)
   
-
- * [baseball__baseball_player Baseball Player]
+ * [Baseball Player](baseball-baseball_player)
    
-
- * [baseball__baseball_division Baseball Division]
+ * [Baseball Division](baseball-baseball_division)
   
-
- * [baseball__baseball_league Baseball League]
+ * [Baseball League](baseball-baseball_league)
   
-
- * [baseball__baseball_position Baseball Position]
+ * [Baseball Position](baseball-baseball_position)
   
-
- * [baseball__baseball_roster_position Baseball Roster Position]
+ * [Baseball Roster Position](baseball-baseball_roster_position)
   
-
- * [baseball__baseball_historical_roster_position Baseball Historical Roster Position]
+ * [Baseball Historical Roster Position](baseball-baseball_historical_roster_position)
    
-
- * [baseball__baseball_historical_managerial_position Baseball Historical Managerial Position]
+ * [Baseball Historical Managerial Position](baseball-baseball_historical_managerial_position)
    
-
- * [baseball__current_coaching_tenure Current Coaching Tenure]
+ * [Current Coaching Tenure](baseball-current_coaching_tenure)
    
-
- * [baseball__historical_coaching_tenure Historical Coaching Tenure]
+ * [Historical Coaching Tenure](baseball-historical_coaching_tenure)
    
-
- * [baseball__baseball_coach Baseball Coach]
+ * [Baseball Coach](baseball-baseball_coach)
    
-
- * [baseball__baseball_coaching_position Baseball Coaching Position]
+ * [Baseball Coaching Position](baseball-baseball_coaching_position)
    
-
- * [baseball__baseball_team_stats Baseball Team Stats]
+ * [Baseball Team Stats](baseball-baseball_team_stats)
    
-
- * [baseball__batting_statistics Batting Statistics]
+ * [Batting Statistics](baseball-batting_statistics)
  
-
- * [baseball__lifetime_batting_statistics Lifetime Batting Statistics]
-   
+ * [Lifetime Batting Statistics](baseball-lifetime_batting_statistics)
