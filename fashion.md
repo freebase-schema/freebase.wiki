@@ -4,20 +4,20 @@ This is Fashion, Clothing and Textile commons
 ## Types
 Here are the following types in Fashion, Clothing and Textile Commons
 
- * [Clothing size](fashion__clothing_size)
+ * [Clothing size](fashion-clothing_size)
    
- * [Garment](fashion__garment)
+ * [Garment](fashion-garment)
    
- * [Textile](fashion__textile)
+ * [Textile](fashion-textile)
    
- * [Weave](fashion__weave)
+ * [Weave](fashion-weave)
    
- * [Fashion category](fashion__fashion_category)
+ * [Fashion category](fashion-fashion_category)
    
- * [Fashion week](fashion__fashion_week)
+ * [Fashion week](fashion-fashion_week)
    
- * [Fashion designer](fashion__fashion_designer)
+ * [Fashion designer](fashion-fashion_designer)
   
- * [Fashion label](fashion__fashion_label)
+ * [Fashion label](fashion-fashion_label)
    
- * [Designer-label association](fashion__designer_label_association) 
+ * [Designer-label association](fashion-designer_label_association) 
