@@ -1,79 +1,55 @@
-= Aviation Commons =
+## Aviation Commons
 This is aviation commons
 
-=Types=
+## Types
 Here are the following types in Aviation Commons
 
- * [aviation__aircraft_model Aircraft model]
+ * [aviation__aircraft_model Aircraft model]()
    
+ * [aviation__aircraft_type Aircraft type]()
 
- * [aviation__aircraft_type Aircraft type]
+ * [aviation__aircraft_manufacturer Aircraft manufacturer]()
    
-
- * [aviation__aircraft_manufacturer Aircraft manufacturer]
+ * [aviation__airline_alliance Airline alliance]()
    
-
- * [aviation__airline_alliance Airline alliance]
+ * [aviation__airport Airport]()
    
-
- * [aviation__airport Airport]
+ * [aviation__airport_type Airport type]()
    
-
- * [aviation__airport_type Airport type]
+ * [aviation__airport_operator Airport operator]()
    
-
- * [aviation__airport_operator Airport operator]
+ * [aviation__airport_runway Airport runway]()
    
-
- * [aviation__airport_runway Airport runway]
+ * [aviation__airport_runway_surface Airport runway surface]()
+   	
+ * [aviation__cargo_moved_by_year Cargo moved by year]()
    
-
- * [aviation__airport_runway_surface Airport runway surface]
+ * [aviation__aviation_incident Aviation incident]()
    
-	
- * [aviation__cargo_moved_by_year Cargo moved by year]
+ * [aviation__aircraft_accident_type Aircraft accident type]()
    
-
- * [aviation__aviation_incident Aviation incident]
+ * [aviation__iata_airline_designator IATA airline designator]()
    
-
- * [aviation__aircraft_accident_type Aircraft accident type]
+ * [aviation__icao_airline_designator ICAO airline designator]()
    
-
- * [aviation__iata_airline_designator IATA airline designator]
+ * [aviation__aircraft_ownership_count Aircraft Ownership Count]()
    
-
- * [aviation__icao_airline_designator ICAO airline designator]
+ * [aviation__aircraft_owner Aircraft Owner]()
    
-
- * [aviation__aircraft_ownership_count Aircraft Ownership Count]
+ * [aviation__aircraft_line Aircraft Line]()
    
-
- * [aviation__aircraft_owner Aircraft Owner]
+ * [aviation__aircraft_engine_type Aircraft Engine Type]()
    
-
- * [aviation__aircraft_line Aircraft Line]
+ * [aviation__airline_airport_presence Airline Airport Presence]()
    
-
- * [aviation__aircraft_engine_type Aircraft Engine Type]
+ * [aviation__aviation_waypoint Aviation waypoint]()
    
-
- * [aviation__airline_airport_presence Airline Airport Presence]
+ * [aviation__waypoint_type Waypoint type]()
    
-
- * [aviation__aviation_waypoint Aviation waypoint]
+ * [aviation__comparable_aircraft_relationship Comparable Aircraft Relationship]()
+   	
+ * [aviation__aviation_incident_aircraft_relationship Aviation incident/aircraft relationship]()
    
-
- * [aviation__waypoint_type Waypoint type]
+ * [aviation__aircraft Aircraft]()
    
-
- * [aviation__comparable_aircraft_relationship Comparable Aircraft Relationship]
-   
-	
- * [aviation__aviation_incident_aircraft_relationship Aviation incident/aircraft relationship]
-   
-
- * [aviation__aircraft Aircraft]
-   
-
- * [aviation__airport_terminal Airport terminal]
+ * [aviation__airport_terminal Airport terminal]()
