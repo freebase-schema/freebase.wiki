@@ -6,42 +6,42 @@ This is military commons
 ## Types
 Here are the following types in Military Commons
 
- * [military__armed_force Armed Force]()
+ * [Armed Force](military__armed_force)
    
- * [military__military_person Military Person]()
+ * [Military Person](military__military_person)
    
- * [military__military_conflict Military Conflict]()
+ * [Military Conflict](military__military_conflict)
    
- * [military__casualties Casualties]()
+ * [Casualties](military__casualties)
    
- * [military__military_combatant Military Combatant]()
+ * [Military Combatant](military__military_combatant)
    
- * [military__Casualties Type Casualties Type]()
+ * [Casualties Type](military__Casualties Type)
   
- * [military__military_command Military Command]()
+ * [Military Command](military__military_command)
   
- * [military__military_commander Military Commander]()
+ * [Military Commander](military__military_commander)
   
- * [military__force_strength Force Strength]()
+ * [Force Strength](military__force_strength)
   
- * [military__military_resource Military Resource]()
+ * [Military Resource](military__military_resource)
 
- * [military__military_theater Military Theater]()
+ * [Military Theater](military__military_theater)
    
- * [military__military_service Military Service]()
+ * [Military Service](military__military_service)
 
- * [military__rank Military rank]()
+ * [Military rank](military__rank)
 
- * [military__military_combatant_group Military combatant group]()
+ * [Military combatant group](military__military_combatant_group)
 
- * [military__military_posting Military posting]()
+ * [Military posting](military__military_posting)
    
- * [military__military_post Military post]()
+ * [Military post](military__military_post)
 
- * [military__military_post_use Military post use]()
+ * [Military post use](military__military_post_use)
    
- * [military__military_unit Military unit]()
+ * [Military unit](military__military_unit)
 
- * [military__military_unit_size Military unit size designation]()
+ * [Military unit size designation](military__military_unit_size)
    
- * [military__military_unit_place_of_origin Military unit place of origin]()
+ * [Military unit place of origin](military__military_unit_place_of_origin)
