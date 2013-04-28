@@ -1,11 +1,11 @@
-= Commons =
+## Bicycles Commons
 This is Bicycles commons
 
-=Types=
+## Types
 Here are the following types in Bicycles Commons
 
- * [bicycles__bicycle_type Bicycle type]
+ * [Bicycle type](bicycles__bicycle_type)
 
- * [bicycles__bicycle_model Bicycle model]
+ * [Bicycle model](bicycles__bicycle_model)
 
- * [bicycles__bicycle_manufacturer Bicycle manufacturer]
+ * [Bicycle manufacturer](bicycles__bicycle_manufacturer)
