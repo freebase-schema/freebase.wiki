@@ -1,155 +1,105 @@
-= Biology Commons =
+## Biology Commons
 This is biology commons
 
-=Types=
+## Types
 Here are the following types in Biology Commons
 
- * [biology__protein Protein]
+ * [Protein](biology__protein)
   
+ * [Chromosome](biology__chromosome) 
 
- * [biology__chromosome Chromosome]
+ * [Cytogenetic Band](biology__cytogenetic_band)
    
-
- * [biology__cytogenetic_band Cytogenetic Band]
+ * [Gene](biology__gene)
    
-
- * [biology__gene Gene]
+ * [Gene Group](biology__gene_group)
    
-
- * [biology__gene_group Gene Group]
+ * [Gene Group Membership](biology__gene_group_membership)
    
-
- * [biology__gene_group_membership Gene Group Membership]
+ * [Gene Group Membership Evidence](biology__gene_group_membership_evidence)
    
-
- * [biology__gene_group_membership_evidence Gene Group Membership Evidence]
+ * [Gene Ontology Data Source](biology__gene_ontology_data_source)
    
-
- * [biology__gene_ontology_data_source Gene Ontology Data Source]
+ * [Gene Ontology Group](biology__gene_ontology_group)
    
-
- * [biology__gene_ontology_group Gene Ontology Group]
+ * [Gene Ontology Group Membership Evidence](biology__gene_ontology_group_membership_evidence)
    
-
- * [biology__gene_ontology_group_membership_evidence Gene Ontology Group Membership Evidence]
-   
-
- * [biology__gene_ontology_group_membership_evidence_type Gene Ontology Group Membership Evidence Type]
+ * [Gene Ontology Group Membership Evidence Type](biology__gene_ontology_group_membership_evidence_type)
   
-
- * [biology__gene_ontology_group_type Gene Ontology Group Type]
+ * [Gene Ontology Group Type](biology__gene_ontology_group_type )
    
-
- * [biology__genomic_locus Genomic Locus]
+ * [Genomic Locus](biology__genomic_locus)
+        
+  * [Genome](biology__genome)
    
-     
-  * [biology__genome Genome]
-   
-
- * [biology__genome_build Genome Build]
+ * [Genome Build](biology__genome_buil)
  
-
- * [biology__genome_curator Genome Curator]
+ * [Genome Curator](biology__genome_curator)
   
-
- * [biology__organism_classification Organism Classification]
+ * [Organism Classification](biology__organism_classification)
    
-
- * [biology__organism_classification_rank Organism Classification Rank]
+ * [Organism Classification Rank](biology__organism_classification_rank)
    
-
- * [biology__organism Organism]
+ * [Organism](biology__organism)
    
-
- * [biology__deceased_organism Deceased Organism]
+ * [Deceased Organism](biology__deceased_organism)
    
-
- * [biology__amino_acid Amino Acid]
+ * [Amino Acid](biology__amino_acid)
    
-
- * [biology__animal Animal]
+ * [Animal](biology__animal)
    
-
- * [biology__fossil_site Fossil site]
+ * [Fossil site](biology__fossil_site)
    
-
- * [biology__fossil_specimen Fossil specimen]
+ * [Fossil specimen](biology__fossil_specimen)
   
-
- * [biology__domesticated_animal Domesticated animal]
+ * [Domesticated animal](biology__domesticated_animal)
   
-
- * [biology__pedigreed_animal Pedigreed animal]	
+ * [Pedigreed animal](biology__pedigreed_animal)
    
-
- * [biology__animal_breed Animal breed]
+ * [Animal breed](biology__animal_breed)
    
-
- * [biology__breed_origin Breed origin]
+ * [Breed origin](biology__breed_origin)
    
-
- * [biology__breed_registration Breed registration]	
+ * [Breed registration](biology__breed_registration)	
    
-
- * [biology__breed_registry Breed registry]	
+ * [Breed registry](biology__breed_registry)
    
-
- * [biology__owned_animal Owned animal]
+ * [Owned animal](biology__owned_animal)
    
-
- * [biology__animal_owner Animal owner] 
+ * [Animal owner](biology__animal_owner)
    
-
- * [biology__animal_ownership Animal ownership]
+ * [Animal ownership](biology__animal_ownership)
    
-
- * [biology__breed_group Breed group]
+ * [Breed group](biology__breed_group)
    
-
- * [biology__organism_classification_placement Organism Classification Placement]
+ * [Organism Classification Placement](biology__organism_classification_placement)
    
-
- * [biology__taxonomic_authority Taxonomic Authority]
+ * [Taxonomic Authority](biology__taxonomic_authority)
    
-
- * [biology__hybrid_parent_classification Hybrid parent classification]
+ * [Hybrid parent classification](biology__hybrid_parent_classification)
    
-
- * [biology__informal_biological_grouping Informal biological grouping]
+ * [Informal biological grouping](biology__informal_biological_grouping)
    
-
- * [biology__hybrid Hybrid]
+ * [Hybrid](biology__hybrid)
    
-
- * [biology__hybrid_parent_gender Hybrid parent gender]
+ * [Hybrid parent gender](biology__hybrid_parent_gende)
    
-
- * [biology__hybrid_parentage Hybrid parentage]
+ * [Hybrid parentage](biology__hybrid_parentage)
    
-
- * [biology__plant_disease Plant Disease]
+ * [Plant Disease](biology__plant_disease)
    
-
- * [biology__plant_disease_cause Plant Disease Cause]
+ * [Plant Disease Cause](biology__plant_disease_cause)
    
-
- * [biology__plant_disease_triangle Plant Disease Triangle]
+ * [Plant Disease Triangle](biology__plant_disease_triangle)
    
-
- * [biology__plant_disease_conditions Plant Disease Conditions]
+ * [Plant Disease Conditions](biology__plant_disease_conditions)
    
-
- * [biology__plant_disease_host Plant Disease Host]
+ * [Plant Disease Host](biology__plant_disease_host)
    
-
- * [biology__plant_disease_documentation Plant disease documentation]	
+ * [Plant disease documentation](biology__plant_disease_documentation)	
    
-
- * [biology__organism_part Organism part]
+ * [Organism part](biology__organism_part)
    
-
- * [biology__source_organism Source organism]
+ * [Source organism](biology__source_organism)
    
-
- * [biology__taxon_with_sequenced_genome Taxon with Sequenced Genome]
-   
+ * [Taxon with Sequenced Genome](biology__taxon_with_sequenced_genome)
