@@ -3,6 +3,7 @@ This wiki contains documentation for freebase commons schemas. There are current
 
 ## **A**
 * [American Football](american_football)
+* [[american_football|American Football]]
 * [Amusement Parks](amusement_parks)
 * [Architecture](architecture)
 * [Astronomy](astronomy)
