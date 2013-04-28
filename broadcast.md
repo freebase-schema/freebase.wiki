@@ -1,82 +1,55 @@
-#summary Different types in Broadcast Commons.
-
-= Broadcast Commons =
+## Broadcast Commons
 This is broadcast commons
 
-=Types=
+## Types
 Here are the following types in Broadcast Commons
 
- * [broadcast__tv_station TV Station]
+ * [TV Station](broadcast-tv_station)
+
+ * [TV Channel](broadcast-tv_channel)
   
-
- * [broadcast__tv_channel TV Channel]
-   
-
- * [broadcast__tv_station_owner TV station owner]
-   
-
- * [broadcast__tv_signal_type TV signal type]
-   
-
- * [broadcast__radio_station Radio Station]
+ * [TV station owner](broadcast-tv_station_owner)
   
-
- * [broadcast__radio_format Radio format]
-   
-	 
- * [broadcast__radio_station_owner Radio station owner]
-   
-
- * [broadcast__broadcast_station_class Broadcast station class]
+ * [TV signal type](broadcast-tv_signal_type)
   
-
- * [broadcast__callsign_duration Callsign duration]
-   
-
- * [broadcast__affiliation_duration Affiliation duration]
+ * [Radio Station](broadcast-radio_station)
   
-
- * [broadcast__cable_satellite_availability Cable/satellite availability]
-   
-
- * [broadcast__broadcast_advisory Broadcast Advisory]
+ * [Radio format](broadcast-radio_format)
  
-
- * [broadcast__broadcast_artist Broadcast Artist]
-   
-
- * [broadcast__broadcast Broadcast]
-   
-
- * [broadcast__broadcast_content Broadcast Content]
+ * [Radio station owner](broadcast-radio_station_owner)
+  
+ * [Broadcast station class](broadcast-broadcast_station_class)
+  
+ * [Callsign duration](broadcast-callsign_duration)
+  
+ * [Affiliation duration](broadcast-affiliation_duration)
+  
+ * [Cable/satellite availability](broadcast-cable_satellite_availability)
+  
+ * [Broadcast Advisory](broadcast-broadcast_advisory)
  
-				
- * [broadcast__broadcast_distributor Broadcast Distributor]
-   
+ * [Broadcast Artist](broadcast-broadcast_artist)
+ 
+ * [Broadcast](broadcast-broadcast)
 
- * [broadcast__broadcast_genre Broadcast Genre]
-   
+ * [Broadcast Content](broadcast-broadcast_content)
 
- * [broadcast__internet_stream Internet Stream]
-   
-
- * [broadcast__podcast_feed Podcast Feed]
-   
-
- * [broadcast__broadcast_producer Broadcast Producer]
-  
-
- * [broadcast__radio_affiliation_duration Radio affiliation duration]
-   
-	
- * [broadcast__radio_network Radio network]
-  
-
- * [broadcast__am_terrestrial_broadcast_facility AM terrestrial broadcast facility]
-   
-
- * [broadcast__fm_terrestrial_broadcast_facility FM terrestrial broadcast facility]
-   
-
- * [broadcast__tv_terrestrial_broadcast_facility TV terrestrial broadcast facility]
-  
+ * [Broadcast Distributor](broadcast-broadcast_distributor)
+ 
+ * [Broadcast Genre](broadcast-broadcast_genre)
+ 
+ * [Internet Stream](broadcast-internet_stream)
+ 
+ * [Podcast Feed](broadcast-podcast_feed)
+ 
+ * [Broadcast Producer](broadcast-broadcast_producer)
+ 
+ * [Radio affiliation duration](broadcast-radio_affiliation_duration)
+ 	
+ * [Radio network](broadcast-radio_network)
+ 
+ * [AM terrestrial broadcast facility](broadcast-am_terrestrial_broadcast_facility)
+ 
+ * [FM terrestrial broadcast facility](broadcast-fm_terrestrial_broadcast_facility)
+ 
+ * [TV terrestrial broadcast facility](broadcast-tv_terrestrial_broadcast_facility)
