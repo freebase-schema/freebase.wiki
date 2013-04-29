@@ -5,7 +5,7 @@ This is american football commons
 Here are the following types in American Football Commons
 
 * [American Football Player](american_football-football_player)
-* [Super Bowl](american_football-Super Bowl)
+* [[Super Bowl|american_football-superbowl]]
 * [American football head coach](american_football-American football head coach)
 * [American football team](american_football-American football team)
 * [American football division](american_football-American football division)
