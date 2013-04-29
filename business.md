@@ -1,171 +1,116 @@
-#summary Different types in Business Commons.
-
-= Business Commons =
+## Business Commons
 This is business commons
 
-=Types=
+## Types
 Here are the following types in Business Commons
 
- * [business__industry Industry]
+ * [[Industry|business-industry]]
    
-
- * [business__stock_listing Stock listing]
+ * [[Stock listing|business-stock_ticker_symbol]]
    
-
- * [business__employment_tenure Employment tenure]
+ * [[Employment tenure|business-employment_tenure]]
    
-
- * [business__job_title Job title]
+ * [[Job title|business-job_title]]
    
- * [business__open_times Open Times]
+ * [[Open Times|business-open_times]]
   
-
- * [business__employer Employer]
+ * [[Employer|business-employer]]
    
-
- * [business__board_member_title Board Member Title]
+ * [[Board Member Title|business-board_member_title]]
    
-
- * [business__asset Asset]
+ * [[Asset|business-asset]]
   
-
- * [business__asset_owner Asset Owner] 
+ * [[Asset Owner|business-asset_owner]] 
+ 
+ * [[Asset Ownership|business-asset_ownership]]
    
+ * [[Oil Field|business-oil_field]   
 
- * [business__asset_ownership Asset Ownership]
+ * [[Consumer product|business-consumer_product]
    
-
- * [business__oil_field Oil Field]
+ * [[Shopping center|business-shopping_center]
    
-
- * [business__consumer_product Consumer product]
+ * [[Shopping center owner|business-shopping_center_owner]]
    
-
- * [business__shopping_center Shopping center]
+ * [[Exchange rate|finance-exchange_rate]]
    
-
- * [business__shopping_center_owner Shopping center owner]
+ * [[Market Index|finance-market_index]]
    
-
- * [business__exchange_rate Exchange rate]
+ * [[Currency|finance-currency]]
    
-
- * [business__market_index Market Index]
-   
-
- * [business__currency Currency]
-   
-
- * [business__stock_exchange Stock exchange]
+ * [[Stock exchange|finance-stock_exchange]]
   
-
- * [business__venture_investment Venture Investment]
+ * [[Venture Investment|venture_capital-venture_investment]]
    
+ * [[Venture Investor|venture_capital-venture_investor]]
 
- * [business__venture_investor Venture Investor]
+ * [[Investment Round|venture_capital-investment_round]]
    
+ * [[Venture Funded Company|venture_capital-venture_funded_company]]
 
- * [Investment Round Investment Round]
+ * [[Brand|business-brand]]
    
+ * [[Company-brand relationship|business-company_brand_relationship]]
 
- * [Venture Funded Company Venture Funded Company]
+ * [[Company-product-line relationship|business-company_product_line_relationship]]
    
+ * [[Product line|business-product_line]]
 
- * [Brand Brand]
-   
-
- * [Company_brand_relationship Company_brand_relationship]
-   
-
- * [Company-product-line relationship Company-product-line relationship]
-   
-
- * [Product line Product line]
-   
-
- * [Brand colors Brand colors]
+ * [[Brand colors|business-brand_colors]]
   
-
- * [Brand slogan Brand slogan]
+ * [[Brand slogan|business-brand_slogan]]
    
-
- * [Advertising slogan Advertising slogan]
+ * [[Advertising slogan|business-advertising_slogan]]
    
+ * [[Company-product relationship|business-company_product_relationship]]
 
- * [Company-product relationship Company-product relationship]
+ * [[Sponsorship|business-sponsorship]]
+   
+ * [[Sponsor|business-sponsor]]
+   
+ * [[Sponsored Recipient|business-sponsored_recipient]]
+
+ * [[Product theme|business-product_theme]]
+   
+ * [[Product Endorsee|business-product_endorsee]]
+   
+ * [[Product Endorser|business-product_endorser]]
+   
+ * [[Product Endorsement|business-product_endorsement]]
+   
+ * [[Endorsed Product|business-endorsed_product]]
+   
+ * [[Product with ingredients|business-product_with_ingredients]]
+   
+ * [[Product ingredient|business-product_ingredient]]
+   
+ * [[Trade union|business-trade_union]]
+   
+ * [[Customer|business-customer]]
+   
+ * [[Market size|business-market_size]]
+   
+ * [[Competitive Space Competitive Space]]
   
-
- * [Sponsorship Sponsorship]
+ * [[Market share|business-market_share]]
    
-
- * [Sponsor Sponsor]
-   
-
- * [Sponsored Recipient Sponsored Recipient]
-   
-
- * [Product theme Product theme]
-   
-
- * [Product Endorsee Product Endorsee]
-   
-
- * [Product Endorser Product Endorser]
-   
-
- * [Product Endorsement Product Endorsement]
-   
-
- * [Endorsed Product Endorsed Product]
-   
-
- * [Product with ingredients Product with ingredients]
-   
-
- * [Product ingredient Product ingredient]
-   
-
- * [Trade union Trade union]
-   
-
- * [Customer Customer]
-   
-
- * [Market size Market size]	
-   
-
- * [Competitive Space Competitive Space]	
+ * [[Competitive space mediator|business-competitive_space_mediator]]	
   
-
- * [Market share Market share]
+ * [[Business Operation|business-business_operation]]
    
+ * [[Consumer company|business-consumer_company]]
 
- * [Competitive space mediator Competitive space mediator]	
+ * [[Issue|business-issue]]
    
-
- * [Business Operation Business Operation]
-   
-
- * [Consumer company Consumer company]
-   
-
- * [Issue Issue]
-   
-
- * [Shareholder Shareholder]
+ * [[Shareholder|business-shareholder]]
   
-
- * [Issue Type]
+ * [[Issue Type|business-issue_type]]
    
+ * [[Issuer|business-issuer]]
 
- * [Issuer Issuer]
+ * [[Holding|business-holding]]
    
-
- * [Holding Holding]	
-   
-
- * [Product category Product category]
+ * [[Product category|business-product_category]]
   
-
- * [Currency sub-unit Currency sub-unit]
+ * [[Currency sub-unit|business-currency_sub_unit]]
    
