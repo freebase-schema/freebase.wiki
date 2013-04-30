@@ -1,71 +1,49 @@
-#summary Different types in Travel Commons.
-
-= Travel Commons =
+## Travel Commons
 This is travel commons
 
-=Types=
+## Types
 Here are the following types in Travel Commons
 
 
- * [travel__travel_destination Travel destination]
+ * [[Travel destination|travel-travel_destination]]
    
-
- * [travel__tourist_attraction Tourist attraction]
+ * [[Tourist attraction|travel-tourist_attraction]]
    
-
- * [travel__accommodation Accommodation]
+ * [[Accommodation|travel-accommodation]]
    
-
- * [travel__tour_operator Tour operator]
+ * [[Tour operator|travel-tour_operator]]
    
-
- * [travel__accommodation_type Accommodation type]
+ * [[Accommodation type|travel-accommodation_type]]
    
-
- * [travel__accommodation_feature Accommodation feature]
+ * [[Accommodation feature|travel-accommodation_feature]]
    
-
- * [travel__accommodation_price_range Accommodation price range]
+ * [[Accommodation price range|travel-accommodation_price_range]]
    
-
- * [travel__guidebook Guidebook]
+ * [[Guidebook|travel-guidebook]]
    
-
- * [travel__transportation Transportation]
+ * [[Transportation|travel-transportation]]
    
-
- * [travel__transportation_mode Transportation mode]
+ * [[Transportation mode|travel-transportation_mode]]
    
-
- * [travel__transport_operator Transport operator]
+ * [[Transport operator|travel-transport_operator]]
    
-
- * [travel__transport_terminus Transport terminus]
+ * [[Transport terminus|travel-transport_terminus]]
    
-
- * [travel__travel_destination_monthly_climate Travel destination monthly climate]
+ * [[Travel destination monthly climate|travel-travel_destination_monthly_climate]]
   
-
- * [travel__guidebook_series Guidebook series]
+ * [[Guidebook series|travel-guidebook_series]]
    
-
- * [travel__hotel_guest_visit Hotel Guest Visit]
+ * [[Hotel Guest Visit|travel-hotel_guest_visit]]
    
-
- * [travel__hotel_grade Hotel Grade]
+ * [[Hotel Grade|travel-hotel_grade]]
    
-
- * [travel__hotel_brand Hotel Brand]
+ * [[Hotel Brand|travel-hotel_brand]]
    
-
- * [travel__hotel Hotel]
+ * [[Hotel|travel-hotel]]
    
-
- * [travel__hotel_operator Hotel Operator]
+ * [[Hotel Operator|travel-hotel_operator]]
    
-
- * [travel__hotel_brand_owner Hotel Brand Owner]
+ * [[Hotel Brand Owner|travel-hotel_brand_owner]]
    
-
- * [travel__hotel_grading_authority Hotel Grading Authority]
+ * [[Hotel Grading Authority|travel-hotel_grading_authority]]
    
