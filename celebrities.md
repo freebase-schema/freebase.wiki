@@ -1,37 +1,33 @@
-#summary Different types in Celebrities Commons.
-
-= Celebrities Commons =
+## Celebrities Commons
 This is celebrities commons
 
-=Types=
+## Types
 Here are the following types in Celebrities Commons
 
-
- * [celebrities__reason_for_arrest Criminal offense]
+ * [[Criminal offense|celebrities-reason_for_arrest]]
    
- * [celebrities__supercouple Supercouple]
+ * [[Supercouple|celebrities-supercouple]]
    
- * [celebrities__abused_substance Abused substance]
+ * [[Abused substance|celebrities-abused_substance]]
    
- * [celebrities__sexual_orientation Sexual orientation]
+ * [[Sexual orientation|celebrities-sexual_orientation]]
    
- * [celebrities__friendship Friendship]
+ * [[Friendship|celebrities-friendship]]
    
- * [celebrities__sexual_orientation_phase Sexual orientation phase]
+ * [[Sexual orientation phase|celebrities-sexual_orientation_phase]]
    
- * [celebrities__romantic_relationship_type Romantic relationship type]
+ * [[Romantic relationship type|celebrities-romantic_relationship_type]]
    
- * [celebrities__romantic_relationship Romantic relationship]
+ * [[Romantic relationship|celebrities-romantic_relationship]]
    
- * [celebrities__rehab Rehab]
+ * [[Rehab|celebrities-rehab]]
    
- * [celebrities__rivalry Rivalry]
+ * [[Rivalry|celebrities-rivalry]]
    
- * [celebrities__substance_abuse_problem Substance abuse problem]
+ * [[Substance abuse problem|celebrities-substance_abuse_problem]]
    
- * [celebrities__celebrity Celebrity]
+ * [[Celebrity|celebrities-celebrity]]
    
- * [celebrities__rehab_facility Rehab facility]
+ * [[Rehab facility|celebrities-rehab_facility]]
    
- * [celebrities__legal_entanglement Legal entanglement]
- 
+ * [[Legal entanglement|celebrities-legal_entanglement]]
