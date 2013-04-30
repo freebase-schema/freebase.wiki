@@ -1,77 +1,53 @@
-= Comics Commons =
+## Comics Commons
 This is comics commons
 
-=Types=
+## Types
 Here are the following types in Comics Commons
 
- * [Comic_Book_Character Comic Book Character]
-   
+ * [[Comic Book Character|comic_books-comic_book_character]]
 
- * [Comic_Book_Colorist Comic Book Colorist]
-   
+ * [[Comic Book Colorist|comic_books-comic_book_colorist]]
 
- * [Comic_Book_Editor Comic Book Editor]
-  
+ * [[Comic Book Editor|comic_books-comic_book_editor]]
 
- * [Comic_Book_Fictional_Universe Comic Book Fictional Universe]
-   
+ * [[Comic Book Fictional Universe|comic_books-comic_book_fictional_universe]]
 
- * [Comic_Book_Genre Comic Book Genre]
-   
+ * [[Comic Book Genre|comic_books-comic_book_genre]]
 
- * [Comic_Book_Inker Comic Book Inker]
-   
+ * [[Comic Book Inker|comic_books-comic_book_inker]]
 
- * [Comic_Book_Issue Comic Book Issue]
-  
+ * [[Comic Book Issue|comic_books-comic_book_issue]]
 
- * [Comic_Book_Letterer Comic Book Letterer]
+ * [[Comic Book Letterer|comic_books-comic_book_letterer]]
 
+ * [[Comic Book Penciler|comic_books-comic_book_penciler]]
 
- * [Comic_Book_Penciler Comic Book Penciler]
-   
+ * [[Comic Book Publisher|comic_books-comic_book_publisher]]
 
- * [Comic_Book_Publisher Comic Book Publisher]
-   
+ * [[Comic Book Series|comic_books-comic_book_series]]
 
- * [Comic_Book_Series Comic Book Series]
-   
+ * [[Comic Book Story|comic_books-comic_book_story]]
 
- * [Comic_Book_Story Comic Book Story]
-   
+ * [[Comic Book Story Arc|comic_books-comic_book_story_arc]]
 
- * [Comic_Book_Story_Arc Comic Book Story Arc]
-   
+ * [[Comic Book Writer|comic_books-comic_book_writer]]
 
- * [Comic_Book_Writer Comic Book Writer]
-   
+ * [[Comic Story Printing|comic_books-comic_story_printing]
 
- * [Comic_Story_Printing Comic Story Printing]
-  
+ * [[Comic Book Creator|comic_books-comic_book_creator]]
 
- * [Comic_Book_Creator Comic Book Creator]
+ * [[Comic Strip|comic_books-comic_strip]]
 
-
- * [Comic_Strip Comic Strip]
-   
-
- * [Comic_Strip_Syndicate_Duration Comic Strip Syndicate Duration]
-   
+ * [[Comic Strip Syndicate Duration|comic_books-comic_strip_syndicate_duration]]
 			
- * [Comic_Strip_Syndicate Comic Strip Syndicate]
-   
+ * [[Comic Strip Syndicate|comic_books-comic_strip_syndicate]]
 
- * [Comic_Strip_Creator Comic Strip Creator]
-   
+ * [[Comic Strip Creator|comic_books-comic_strip_creator]]
 
- * [Comic_Strip_Creator_Duration Comic Strip Creator Duration]
-   
+ * [[Comic Strip Creator Duration|comic_books-comic_strip_creator_duration]]
 
- * [Comic_Strip_Creator_Role Comic Strip Creator Role]
-  
+ * [[Comic Strip Creator Role|comic_books-comic_strip_creator_role]]
 
- * [Comic_Strip_Character Comic Strip Character]
-  
+ * [[Comic Strip Character|comic_books-comic_strip_character]]
 
- * [Comic_Strip_Genre Comic Strip Genre]
-   
+ * [[Comic Strip Genre|comic_books-comic_strip_genre]]
