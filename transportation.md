@@ -1,36 +1,33 @@
-#summary Different types in Transportation Commons.
-
-= Transportation Commons =
+## Transportation Commons
 This is transportation commons
 
-=Types=
+## Types
 Here are the following types in Transportation Commons
 
- * [transportation__road Road]
+ * [[Road|transportation__road]]
    
- * [transportation__road_junction Road junction]
+ * [[Road junction|transportation__road_junction]]
    
- * [transportation__road_orientation Road orientation]
+ * [[Road orientation|transportation__road_orientation]]
    
- * [transportation__highway_system Highway system]
+ * [[Highway system|transportation__highway_system]]
    
- * [transportation__road_starting_point Road End]
+ * [[Road End|transportation__road_starting_point]]
    
- * [transportation__bridge Bridge]
+ * [[Bridge|transportation__bridge]]
  
- * [transportation__bridge_type Bridge Type]
+ * [[Bridge Type|transportation__bridge_type]]
  
- * [metropolitan_transit__transit_agency Mass Transportation System Operator]
+ * [[Mass Transportation System Operator|metropolitan_transit__transit_agency]]
  
- * [metropolitan_transit__transit_line Transit Line]
+ * [[Transit Line|metropolitan_transit__transit_line]]
  
- * [metropolitan_transit__mass_transportation_system Mass Transportation System]
+ * [[Mass Transportation System|metropolitan_transit__mass_transportation_system]]
  
- * [metropolitan_transit__transit_vehicle_Type Transit Vehicle Type]
+ * [[Transit Vehicle Type|metropolitan_transit__transit_vehicle_Type]]
  
- * [metropolitan_transit__transit_stop Transit Stop]
+ * [[Transit Stop|metropolitan_transit__transit_stop]]
    
- * [metropolitan_transit__transit_service_type Transit Service Type]
+ * [[Transit Service Type|metropolitan_transit__transit_service_type]]
 
- * [transportation__transit_system_length Transit System Length]
-   
+ * [[Transit System Length|transportation__transit_system_length]]
