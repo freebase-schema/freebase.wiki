@@ -1,39 +1,39 @@
-= Chemistry Commons =
+## Chemistry Commons
 This is chemistry commons
 
-=Types=
+## Types
 Here are the following types in Chemistry Commons
 
- * [chemistry__chemical_compound Chemical Compound]
+ * [[Chemical Compound|chemistry-chemical_compound]]
 
- * [chemistry__isotope Isotope]
+ * [[Isotope|chemistry-isotope]]
 
- * [chemistry__chemical_element Chemical Element]
+ * [[Chemical Element|chemistry-chemical_element]]
 
- * [chemistry__chemical_series Chemical Series]
+ * [[Chemical Series|chemistry-chemical_series]]
 
- * [chemistry__phase_of_matter Phase of Matter]
+ * [[Phase of Matter|chemistry-phase_of_matter]]
 
- * [chemistry__chemical_bond Chemical Bond]
+ * [[Chemical Bond|chemistry-chemical_bond]]
    
- * [chemistry__periodic_table_block Periodic table block]
+ * [[Periodic table block|chemistry-periodic_table_block]]
 
- * [chemistry__isotope_decay Isotope decay]
+ * [[Isotope decay|chemistry-isotope_decay ]]
 
- * [chemistry__radioactive_decay_mode Radioactive decay mode]
+ * [[Radioactive decay mode|chemistry-radioactive_decay_mode]]
 
- * [chemistry__element_discoverer Chemical Element Discoverer]
+ * [[Chemical Element Discoverer|chemistry-element_discoverer]]
 
- * [chemistry__particle_spin Particle spin]
+ * [[Particle spin|chemistry-particle_spin]]
 
- * [chemistry__atomic_mass Atomic mass]
+ * [[Atomic mass|chemistry-atomic_mass]]
 
- * [chemistry__electron_affinity Electron affinity]
+ * [[Electron affinity|chemistry-electron_affinity]]
 
- * [chemistry__chemical_classification Chemical Classification]
+ * [[Chemical Classification|chemistry-chemical_classification]]
 
- * [chemistry__molecular_entity Molecular entity]
+ * [[Molecular entity|chemistry-molecular_entity]]
 
- * [chemistry__solubility_relationship Solubility relationship]
+ * [[Solubility relationship|chemistry-solubility_relationship]]
 
- * [chemistry__solubility Solubility]
+ * [[Solubility|chemistry-solubility]]
