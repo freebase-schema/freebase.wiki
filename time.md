@@ -1,40 +1,27 @@
-#summary Different types in Time Commons.
-
-= Time Commons =
+## Time Commons
 This is time commons
 
-=Types=
+## Types
 Here are the following types in Time Commons
 
- * [time__month Month]
+ * [[Month| time-month]]
    
-
- * [time__day_of_year Day Of Year]
+ * [[Day Of Year| time-day_of_year]]
    
-
- * [time__holiday Holiday]
+ * [[Holiday| time-holiday]]
    
-
- * [time__holiday_category Holiday Category]	
+ * [[Holiday Category| time-holiday_category]]	
    
-
- * [time__calendar Calendar System]
+ * [[Calendar System| time-calendar]]
    
-
- * [time__holiday_period Holiday Period]
+ * [[Holiday Period| time-holiday_period]]
   
-
- * [time__day_of_week Day Of Week]
+ * [[Day Of Week| time-day_of_week]]
    
-
- * [time__commemorative_event Commemorative event]	
+ * [[Commemorative event| time-commemorative_event]]	
    
-
- * [time__time_zone Time Zone]
+ * [[Time Zone| time-time_zone]]
    
-
- * [time__geologic_time_period Geologic time period]
+ * [[Geologic time period| time-geologic_time_period]]
    
-
- * [time__geologic_time_period_uncertainty Geologic time period uncertainty]
-   
+ * [[Geologic time period uncertainty| time-geologic_time_period_uncertainty]] 
