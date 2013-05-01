@@ -1,57 +1,55 @@
-#summary Different types in Soccer Commons.
-
-= Soccer Commons =
+## Soccer Commons
 This is soccer commons
 
-=Types=
+## Types
 Here are the following types in Soccer Commons
 
 
- * [soccer__football_world_cup Football world cup]
+ * [[Football world cup|soccer-football_world_cup]]
    
- * [soccer__football_player Football player]
+ * [[Football player|soccer-football_player]]
    
- * [soccer__football_team Football team]
+ * [[Football team|soccer-football_team]]
    
- * [soccer__football_team_manager Football team manager]
+ * [[Football team manager|soccer-football_team_manager]]
    
- * [soccer__football_organization Football Organization]
+ * [[Football Organization|soccer-football_organization]]
    
- * [soccer__football_league Football League]
+ * [[Football League|soccer-football_league]]
    
- * [soccer__football_award Football Competition]
+ * [[Football Competition|soccer-football_award]]
    
- * [soccer__football_position Football Position]	
+ * [[Football Position|soccer-football_position]]	
   
- * [soccer__football_roster_position Football Roster Position]
+ * [[Football Roster Position|soccer-football_roster_position]]
    
- * [soccer__football_match Football Match]
+ * [[Football Match|soccer-football_match]]
    
- * [soccer__football_goal Football Goal]
+ * [[Football Goal|soccer-football_goal]]
    
- * [soccer__football_player_match_participation Football Player Match Participation]
+ * [[Football Player Match Participation|soccer-football_player_match_participation]]
    
- * [soccer__football_disciplinary_action Football Disciplinary Action]	
+ * [[Football Disciplinary Action|soccer-football_disciplinary_action]]	
    
- * [soccer__football_disciplinary_punishment Football Disciplinary Punishment]	
+ * [[Football Disciplinary Punishment|soccer-football_disciplinary_punishment]]	
    
- * [soccer__football_pitch Football Pitch]
+ * [[Football Pitch|soccer-football_pitch]]
    
- * [soccer__football_team_management_tenure Football Team Management Tenure]	
+ * [[Football Team Management Tenure|soccer-football_team_management_tenure]]	
    
- * [soccer__football_team_manager_match_participation Football Team Manager Match Participation]	
+ * [[Football Team Manager Match Participation|soccer-football_team_manager_match_participation]]	
    
- * [soccer__football_referee Football Referee]
+ * [[Football Referee|soccer-football_referee]]
    
- * [soccer__football_player_substitution Football Player Substitution]
+ * [[Football Player Substitution|soccer-football_player_substitution]]
    
- * [soccer__football_player_transfer Football Player Transfer]
+ * [[Football Player Transfer|soccer-football_player_transfer]]
    
- * [soccer__football_player_loan Football Player Loan]
+ * [[Football Player Loan|soccer-football_player_loan]]
    
- * [soccer__football_league_participation Football League Participation]
+ * [[Football League Participation|soccer-football_league_participation]]
    
- * [soccer__football_league_season Football League Season]	
+ * [[Football League Season|soccer-football_league_season]]	
    
- * [soccer__football_league_system Football League System]
+ * [[Football League System|soccer-football_league_system]]
    
