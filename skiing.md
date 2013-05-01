@@ -1,25 +1,19 @@
-#summary One-sentence summary of this page.
+ ## Skiing Commons
+This is skiing commons
 
-= Introduction =
+## Types
+Here are the following types in Skiing Commons
 
-Add your content here.
 
-
-= Details =
-
-Add your content here.  Format your content with:
-  * Text in *bold* or _italic_
-  * Headings, paragraphs, and lists
-  * Automatic links to other wiki pages
-[Ski Run Ski Run]	
-[Ski Lift Ski Lift]	
-[Ski Area Ski Area]	
-[Ski Area Ownership Ski Area Ownership]	
-[Yearly Snowfall Yearly Snowfall]	
-[Ski Area Owner Ski Area Owner]	
-[Lift tenure Lift tenure]	
-[Lift type Lift type]	
-[Ski Lift Manufacturer Ski Lift Manufacturer]
-[Run rating Run rating]
-[Run rating symbol Run rating symbol]	
-[Ski Lodge Ski Lodge]
+ *[[Ski Run|skiing-ski_run ]]
+ *[[Ski Lift|skiing-ski_lift ]]
+ *[[Ski Area|skiing-ski_area ]]
+ *[[Ski Area Ownership|skiing-ski_area_ownership]]
+ *[[Yearly Snowfall|skiing-yearly_snowfall]]
+ *[[Ski Area Owner|skiing-ski_area_owner]]
+ *[[Lift tenure|skiing-lift_tenure ]]
+ *[[Lift type|skiing-lift_type ]]
+ *[[Ski Lift Manufacturer|skiing-ski_lift_manufacturer ]]
+ *[[Run rating|skiing-run_rating ]]
+ *[[Run rating symbol|skiing-run_rating_symbol ]]	
+ *[[Ski Lodge|skiing-ski_lodge ]]
