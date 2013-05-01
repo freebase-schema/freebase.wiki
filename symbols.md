@@ -36,11 +36,11 @@ Here are the following types in symbol Commons
 
  *[[Heraldic Tincture|symbols-heraldic_tincture]]
 
- *[[Heraldic Ordinaire Tincture|symbols-heraldic_ordinaire_tincture ]]
+ *[[Heraldic Ordinaire Tincture|symbols-heraldic_ordinaire_color ]]
 
- *[[Heraldic Charge|symbols-heraldic_charge]]
+ *[[Heraldic Charge Tincture|symbols-heraldic_charge_color]]
 
- *[[Heraldic Variation of the Field Tincture|symbols-heraldic_variation_of_the_field_tincture]]
+ *[[Heraldic Variation of the Field Tincture|symbols-heraldic_variation_of_the_field_color]]
 
  *[[Namesake|symbols-namesake]]
 
