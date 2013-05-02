@@ -1,7 +1,7 @@
-= Cricket Commons =
+## Cricket Commons
 This is cricket commons 
 
-=Types=
+## Types
 Here are the following types in Cricket Commons
 
  * [[Dismissal Type|cricket-dismissal_type]]
