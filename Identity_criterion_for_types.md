@@ -8,7 +8,7 @@ We intend for these descriptions of identity to be improving over time, based on
 
 
 | S No.        | Type           | Link to Identity Criteria  |
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:|:-----:|
 | 1.      | /location/location | Location identity criteria |
 | 2. | /people/person     |  Person identity criteria   |
 | 3. |  /film/film    |   Film identity criteria  |
@@ -22,39 +22,39 @@ We intend for these descriptions of identity to be improving over time, based on
 | 11. |   /film/writer   |  Film Writer identity criteria  |
 | 12. |  /location/country    |  Country identity criteria   |
 | 13. |  /sports/pro_athlete    |  Athlete identity criteria  |
-| 14. | /music/producer |   |
-| 15. | /architecture/structure |   |
-| 16. | |   |
-| 17. | |   |
-| 18. | |   |
-| 19. | |   |
-| 20. | |   |
-| 21. | |   |
-| 22. | |   |
-| 23. | |   |
-| 24. | |   |
-| 25. | |   |
-| 26. | |   |
-| 27.  | |   |
-| 28. | |   |
-| 29. | |   |
-| 30. | |   |
-| 31. | |   |
-| 32. | |   |
-| 33. | |   |
-| 34. | |   |
-| 35. | |   |
-| 36. | |   |
-| 37. | |   |
-| 38. | |   |
-| 39. | |   |
-| 40. | |   |
-| 41. | |   |
-| 42. | |   |
-| 43. | |   |
-| 44. | |   |
-| 45. | |   |
-| 46. | |   |
-| 47. | |   |
+| 14. | /music/producer | Record Producer identity criteria  |
+| 15. | /architecture/structure | Architecture Structure identity criteria  |
+| 16. | /music/composer| Composer identity criteria  |
+| 17. | /architecture/building | Building identity criteria  |
+| 18. | /music/composition | Composition identity criteria  |
+| 19. | /music/lyricist | Lyricist identity criteria  |
+| 20. | /travel/tourist_attraction | Tourist Attraction identity criteria  |
+| 21. | /architecture/museum | Museum identity criteria  |
+| 22. | /geography/geographical_feature | Geographical Feature identity criteria  |
+| 23. | /tv/tv_program | In Progress  |
+| 24. | /chemistry/chemical_compound | In Progress  |
+| 25. | /music/album | In Progress  |
+| 26. | /government/politician | In Progress  |
+| 27. | /american_football/football_team | American Football Team identity criteria  |
+| 28. | /soccer/football_team | In Progress  |
+| 29. | /american_football/football_player | American Football Player identity criteria  |
+| 30. | /visual_art/visual_artist | In Progress  |
+| 31. | /soccer/football_player | In Progress  |
+| 32. | /geography/body_of_water | In Progress  |
+| 33. | /olympics/olympic_athlete | In Progress  |
+| 34. | /amusement_parks/park |  In Progress |
+| 35. | /biology/animal_breed | In Progress  |
+| 36. | /theater/theater_actor | In Progress  |
+| 37. | /film/film_series| In Progress  |
+| 38. | /music/musical_group | In Progress  |
+| 39. | /music/artist| In Progress  |
+| 40. | /music/group_member| In Progress  |
+| 41. | /biology/organism_classification | In Progress  |
+| 42. | /education/university|  In Progress |
+| 43. | /education/school| In Progress  |
+| 44. | /location/us_state|  In Progress |
+| 45. | /geography/island| In Progress  |
+| 46. | /location/us_county|  In Progress |
+| 47. | /music/musical_release|  In Progress |
 | 48. | |   |
 | 49. | |   |
