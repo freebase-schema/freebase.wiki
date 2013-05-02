@@ -1,101 +1,67 @@
-#summary Different types in Video Games Commons.
-
-= Video Games Commons =
+## Video Games Commons
 This is  video games commons
 
-=Types=
+## Types
 Here are the following types in Video Games Commons
 
+ * [[Video Game|cvg__computer_video_game]]
 
- * [cvg__computer_video_game Video Game]	
+ * [[Video Game Genre|cvg__cvg_genre]]
+
+ * [[Video Game Platform|cvg__cvg_platform]]
+
+ * [[Video Game Designer|cvg__cvg_designer]]
+
+ * [[Video Game Publisher|cvg__cvg_publisher]]	
    
+ * [[Video Game Developer|cvg__cvg_developer]]
+ 
+ * [[Video Game Character|cvg__cvg_character]]	
+ 
+ * [[Video Game Performance|cvg__game_performance]]	
+ 
+ * [[Video Game Actor|cvg__game_voice_actor]]
+ 
+ * [[Video Game Series|cvg__game_series]]
+ 
+ * [[Video Game Version|cvg__game_version]]
+ 
+ * [[Video Game Region|cvg__computer_game_region]]
+ 
+ * [[Video Game Performance Type|cvg__computer_game_performance_type]]
+ 
+ * [[Video Game Engine|cvg__computer_game_engine]]
+ 
+ * [[Video Game Engine Developer|cvg__computer_game_engine_developer]]
+ 
+ * [[Gameplay Mode|cvg__gameplay_mode]]
+ 
+ * [[Video Game Mod|cvg__computer_game_mod]]	
 
- * [cvg__cvg_genre Video Game Genre]	
-   
+ * [[Musical Game|cvg__musical_game]]
 
- * [cvg__cvg_platform Video Game Platform]	
-   
+ * [[Musical Game Song|cvg__musical_game_song]]	
 
- * [cvg__cvg_designer Video Game Designer]	
-   
+ * [[Input Method|cvg__input_method]]
 
- * [cvg__cvg_publisher Video Game Publisher]	
-   
+ * [[Video Game Expansion|cvg__computer_game_expansion]]
 
- * [cvg__cvg_developer Video Game Developer]
-   
+ * [[Video Game Engine Family|cvg__computer_game_engine_family]]
 
- * [cvg__cvg_character Video Game Character]	
-  
+ * [[Video Game Compilation|cvg__computer_game_compilation]]
 
- * [cvg__game_performance Video Game Performance]	
-   
+ * [[Video Game Subject|cvg__computer_game_subject]]
 
- * [cvg__game_voice_actor Video Game Actor]
-   
+ * [[Musical game/song relationship|cvg__musical_game_song_relationship]]	
 
- * [cvg__game_series Video Game Series]
-   
+ * [[Video Game Distribution System|cvg__computer_game_distribution_system]]
 
- * [cvg__game_version Video Game Version]
-   
+ * [[Video Game Content Descriptor|cvg__computer_game_content_descriptor]]
 
- * [cvg__computer_game_region Video Game Region]
-   
+ * [[Video Game Rating System|cvg__Video_Game_Rating_System]]
 
- * [cvg__computer_game_performance_type Video Game Performance Type]
-   
+ * [[Video Game Evaluation|cvg__computer_game_evaluation]]
 
- * [cvg__computer_game_engine Video Game Engine]
-   
+ * [[Video Game Rating|cvg__computer_game_rating]]
 
- * [cvg__computer_game_engine_developer Video Game Engine Developer]
-  
-
- * [cvg__gameplay_mode Gameplay Mode]
-   
-
- * [cvg__computer_game_mod Video Game Mod]	
-   
-
- * [cvg__musical_game Musical Game]
-   
-
- * [cvg__musical_game_song Musical Game Song]	
-   
-
- * [cvg__input_method Input Method]
-  
-
- * [cvg__computer_game_expansion Video Game Expansion]
-   
-
- * [cvg__computer_game_engine_family Video Game Engine Family]
-   
-
- * [cvg__computer_game_compilation Video Game Compilation]
-   
-
- * [cvg__computer_game_subject Video Game Subject]
-   
-
- * [cvg__musical_game_song_relationship Musical game/song relationship]	
-   
-
- * [cvg__computer_game_distribution_system Video Game Distribution System]
-   
-
- * [cvg__computer_game_content_descriptor Video Game Content Descriptor]
-   
-
- * [cvg__Video_Game_Rating_System Video Game Rating System]	
-   
-
- * [cvg__computer_game_evaluation Video Game Evaluation]	
-
-
- * [cvg__computer_game_rating Video Game Rating]	
-   
-
- * [cvg__video_game_soundtrack Video game soundtrack]	
-   
+ * [[Video game soundtrack|cvg__video_game_soundtrack]]
