@@ -4,68 +4,68 @@ This is cricket commons
 =Types=
 Here are the following types in Cricket Commons
 
- * [cricket__dismissal_type Dismissal Type]
+ * [[Dismissal Type|cricket-dismissal_type]]
   
- * [cricket__cricket_stadium Cricket Stadium]  
+ * [[Cricket Stadium|cricket-cricket_stadium]]  
 
- * [cricket__cricket_league Cricket League]   
+ * [[Cricket League|cricket-cricket_league]]
 
- * [cricket__cricket_delivery_type Cricket Delivery Type]
+ * [[Cricket Delivery Type|cricket-cricket_delivery_type]]
 
- * [cricket__cricket_bowling_technique Cricket Bowling Technique]
+ * [[Cricket Bowling Technique|cricket-cricket_bowling_technique]]
 
- * [cricket__cricket_batting_stroke Cricket Batting Stroke]
+ * [[Cricket Batting Stroke|cricket-cricket_batting_stroke]]
 
- * [cricket__cricket_administrative_body Cricket Administrative Body]  
+ * [[Cricket Administrative Body|cricket-cricket_administrative_body]]
 
- * [cricket__cricket_bowler Cricket Bowler]
+ * [[Cricket Bowler|cricket-cricket_bowler]]
   
- * [cricket__cricket_bowler_stats Cricket Bowler Stats]
+ * [[Cricket Bowler Stats|cricket-cricket_bowler_stats]]
    
- * [cricket__cricket_bowling_pace Cricket Bowling Pace]
+ * [[Cricket Bowling Pace|cricket-cricket_bowling_pace]]
    
- * [cricket__cricket_coach Cricket Coach]
+ * [[Cricket Coach|cricket-cricket_coach]]
    
- * [cricket__cricket_match Cricket Match]
+ * [[Cricket Match|cricket-cricket_match]]
 
- * [cricket__cricket_match_type Cricket Match Type]
+ * [[Cricket Match Type|cricket-cricket_match_type]]
 
- * [cricket__cricket_player_stats Cricket Player Stats]
+ * [[Cricket Player Stats|cricket-cricket_player_stats]]
 
- * [cricket__cricket_roster Cricket Roster]
+ * [[Cricket Roster|cricket-cricket_roster]]
    
- * [cricket__cricket_roster_batting Cricket Roster Batting]
+ * [[Cricket Roster Batting|cricket-cricket_roster_batting]]
    
- * [cricket__cricket_roster_bowling Cricket Roster Bowling]
+ * [[Cricket Roster Bowling|cricket-cricket_roster_bowling]]
 
- * [cricket__cricket_roster_extras Cricket Roster Extras]
+ * [[Cricket Roster Extras|cricket-cricket_roster_extras]]
    
- * [cricket__cricket_roster_keeping Cricket Roster Keeping]
+ * [[Cricket Roster Keeping|cricket-cricket_roster_keeping]]
    
- * [cricket__cricket_series Cricket Series]
+ * [[Cricket Series|cricket-cricket_series]]
    
- * [cricket__cricket_series_event Cricket Series Event]
+ * [[Cricket Series Event|cricket-cricket_series_event]]
 
- * [cricket__cricket_team Cricket Team]
+ * [[Cricket Team|cricket-cricket_team]]
 
- * [cricket__cricket_team_stats Cricket Team Stats]
+ * [[Cricket Team Stats|cricket-cricket_team_stats]]
 
- * [cricket__cricket_tournament Cricket Tournament]
+ * [[Cricket Tournament|cricket-cricket_tournament]]
 
- * [cricket__cricket_tournament_event Cricket Tournament Event]
+ * [[Cricket Tournament Event|cricket-cricket_tournament_event]]
 
- * [cricket__cricket_umpire Cricket Umpire]
+ * [[Cricket Umpire|cricket-cricket_umpire]]
 
- * [cricket__cricket_umpire_panel Cricket Umpire Panel]
+ * [[Cricket Umpire Panel|cricket-cricket_umpire_panel]]
 
- * [cricket__fall_of_wicket Fall Of Wicket]
+ * [[Fall Of Wicket|cricket-fall_of_wicket]]
 
- * [cricket__cricket_umpire_panel_membership Cricket Umpire Panel Membership]
+ * [[Cricket Umpire Panel Membership|cricket-cricket_umpire_panel_membership]]
 
- * [cricket__cricket_player_debut Cricket Player Debut]
+ * [[Cricket Player Debut|cricket-cricket_player_debut]]
 
- * [cricket__team_inning_batting_stats Team Inning Batting Stats]
+ * [[Team Inning Batting Stats|cricket-team_inning_batting_stat]]
 
- * [cricket__cricket_coach_tenure Cricket Coach Tenure]
+ * [[Cricket Coach Tenure|cricket-cricket_coach_tenure]]
 
- * [cricket__cricket_player Cricket Player]
+ * [[Cricket Player|cricket-cricket_player]]
