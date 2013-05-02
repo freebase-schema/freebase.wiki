@@ -1,43 +1,42 @@
-= Digicams Commons =
+## Digicams Commons
 This is digicams commons
 
-=Types=
+## Types
 Here are the following types in Digicams Commons
 
+ * [[Digital Camera|digicams-digital_camera]]
+   
+ * [[Camera Format|digicams-camera_format]]
+   
+ * [[Camera Resolution|digicams-camera_resolution]]
+   
+ * [[Camera Image Ratio|digicams-camera_image_ratio]]
 
- * [digicams__digital_camera Digital Camera]
-   
- * [digicams__camera_format Camera Format]
-   
- * [digicams__camera_resolution Camera Resolution]
-   
- * [digicams__camera_image_ratio Camera Image Ratio]
+ * [[Camera Sensor Size|digicams-camera_sensor_size]]
 
- * [digicams__camera_sensor_size Camera Sensor Size]
-
- * [digicams__camera_sensor_type Camera Sensor Type]
+ * [[Camera Sensor Type|digicams-camera_sensor_type]]
    
- * [digicams__camera_sensor_manufacturer Camera Sensor Manufacturer]
+ * [[Camera Sensor Manufacturer|digicams-camera_sensor_manufacturer]]
    
- * [digicams__camera_iso Camera ISO Capability]
+ * [[Camera ISO Capability|digicams-camera_iso]]
    
- * [digicams__camera_digital_zoom_capability Camera Digital Zoom Capability]
+ * [[Camera Digital Zoom Capability|digicams-camera_digital_zoom_capability]]
    
- * [digicams__camera_image_stabilization Camera Image Stabilization]
+ * [[Camera Image Stabilization|digicams-camera_image_stabilization]]
    
- * [digicams__camera_storage_type Camera Storage Type]
+ * [[Camera Storage Type|digicams-camera_storage_type]]
    
- * [digicams__camera_uncompressed_format Camera Uncompressed Format]
+ * [[Camera Uncompressed Format|digicams-camera_uncompressed_format]]
    
- * [digicams__camera_compressed_format Camera Compressed Format]
+ * [[Camera Compressed Format|digicams-camera_compressed_format]]
    
- * [digicams__camera_viewfinder_type Camera Viewfinder Type]
+ * [[Camera Viewfinder Type|digicams-camera_viewfinder_type]]
     
- * [digicams__camera_dimensions Camera Dimensions]
+ * [[Camera Dimensions|digicams-camera_dimensions]]
    
- * [digicams__image_stabilization_type Camera Image Stabilization Type]
+ * [[Camera Image Stabilization Type|digicams-image_stabilization_type]]
    
- * [digicams__camera_color_filter_array_type Camera Color Filter Array Type]
+ * [[Camera Color Filter Array Type|digicams-camera_color_filter_array_type]]
 
- * [digicams__digital_camera_manufacturer Digital Camera Brand]
+ * [[Digital Camera Brand|digicams-digital_camera_manufacturer]]
    
