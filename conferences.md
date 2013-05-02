@@ -1,7 +1,7 @@
-= Conferences Commons =
+## Conferences Commons
 This is conferences commons
 
-=Types=
+## Types
 Here are the following types in Conferences Commons
 
 
