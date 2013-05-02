@@ -5,17 +5,16 @@ This is conferences commons
 Here are the following types in Conferences Commons
 
 
- * [conferences__conference Conference event]
+ * [[Conference event|conferences__conference]]
    
- * [conferences__conference_series Conference series]
+ * [[Conference series|conferences__conference_series]]
    
- * [conferences__conference_sponsor Conference sponsor]
+ * [[Conference sponsor|conferences__conference_sponsor]]
    
- * [conferences__conference_proceedings Conference proceedings]
+ * [[Conference proceedings|conferences__conference_proceedings]]
    
- * [conferences__conference_subject Conference subject]
+ * [[Conference subject|conferences__conference_subject]]
    
- * [conferences__type_of_conference Type of conference]
+ * [[Type of conference|conferences__type_of_conference]]
 
- * [conferences__conference_venue Conference venue]	
-   
+ * [[Conference venue|conferences__conference_venue]]
