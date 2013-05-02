@@ -1,12 +1,10 @@
-#summary Different types in Commons.
+## Physics Commons
+This is physics commons
 
-= Commons =
-This is  commons
+## Types
+Here are the following types in Physics Commons
 
-=Types=
-Here are the following types in Commons
-
- *[Subatomic particle family	 Subatomic particle family	]
+ *[Subatomic particle family Subatomic particle family	]
  *[Hadron]	
  *[Subatomic particle composition]	
  *[Subatomic particle Subatomic particle]	
