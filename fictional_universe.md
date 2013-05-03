@@ -1,114 +1,77 @@
-#summary Different types in Fictional Universes Commons.
-
-= Fictional Universes Commons =
+## Fictional Universes Commons 
 This is Fictional Universes commons
 
-=Types=
+## Types
 Here are the following types in Fictional Universes Commons
 
- * [fictional_universe__character_gender Character Gender]
-   
+ * [[Character Gender|fictional_universe-character_gender]]
 
- * [fictional_universe__character_Species Character Species]
-   
+ * [[Character Species|fictional_universe-character_Species]]
 
- * [fictional_universe__character_occupation Character Occupation]
-   
+ * [[Character Occupation|fictional_universe-character_occupation]]
 
- * [fictional_universe__character_powers Character Power]
-   
+ * [[Character Power|fictional_universe-character_powers]]
 
- * [fictional_universe__character_rank Character Rank]
-   
+ * [[Character Rank|fictional_universe-character_rank]]
 
- * [fictional_universe__fictional_organization Organization in fiction]
-   
+ * [[Organization in fiction|fictional_universe-fictional_organization]]
 
- * [fictional_universe__fictional_Organization_Type Fictional Organization Type]
-   
+ * [[Fictional Organization Type|fictional_universe-fictional_Organization_Type]]
 
- * [fictional_universe__Marriage_of_Fictional_Characters Marriage (of Fictional Characters)]
-   
+ * [[Marriage (of Fictional Characters)|fictional_universe-Marriage_of_Fictional_Characters]]
 
- * [fictional_universe__sibling_relationship_of_fictional_characters Sibling Relationship (of Fictional Characters)]
+ * [[Sibling Relationship (of Fictional Characters)|fictional_universe-sibling_relationship_of_fictional_characters]]
   
+ * [[Work of Fiction|fictional_universe-work_of_fiction]]
 
- * [fictional_universe__work_of_fiction Work of Fiction]
+ * [[Person Or Being In Fiction|fictional_universe-person_in_fiction]]
+
+ * [[Fictional Character|fictional_universe-fictional_character]]
+
+ * [[Fictional Setting|fictional_universe-fictional_setting]]
+
+ * [[Fictional Universe|fictional_universe-fictional_universe]]
+
+ * [[Fictional Character Creator|fictional_universe-fictional_character_creator]]
+
+ * [[Language in fiction|fictional_universe-fictional_language]]
+
+ * [[Fictional Object|fictional_universe-fictional_object]]
+
+ * [[Material in fiction|fictional_universe-fictional_substance]]
+
+ * [[Employer in fiction|fictional_universe-fictional_employer]]
+
+ * [[Fictional employment tenure|fictional_universe-fictional_employment_tenure]]
+
+ * [[Fictional job title|fictional_universe-fictional_job_title]]
+
+ * [[Fictional Creature|fictional_universe-fictional_creature]]
+
+ * [[Fictional Plant|fictional_universe-fictional_plant]]
+
+ * [[Romantic involvement|fictional_universe-romantic_involvement]]
+
+ * [[Fictional universe creator|fictional_universe-fictional_universe_creator]]
+
+ * [[Ethnicity in fiction|fictional_universe-ethnicity_in_fiction]]
    
+ * [[School in fiction|fictional_universe-school_in_fiction]]
 
- * [fictional_universe__person_in_fiction Person Or Being In Fiction]
+ * [[Medical condition in fiction|fictional_universe-medical_condition_in_fiction]]
+
+ * [[Type of fictional setting|fictional_universe-type_of_fictional_setting]]
   
-
- * [fictional_universe__fictional_character Fictional Character]
+ * [[Fictional Organization Founder|fictional_universe-fictional_organization_founder]]
   
-
- * [fictional_universe__fictional_setting Fictional Setting]
+ * [[Fictional Object Destroyer|fictional_universe-fictional_object_destroyer]]
    
+ * [[Fictional Object Destruction Method|fictional_universe-fictional_object_destruction_method]]
 
- * [fictional_universe__fictional_universe Fictional Universe]
-   
+ * [[Event in fiction|fictional_universe-event_in_fiction]]
 
- * [fictional_universe__fictional_character_creator Fictional Character Creator]
-   
-
- * [fictional_universe__fictional_language Language in fiction]
-   
-
- * [fictional_universe__fictional_object Fictional Object]
+ * [[Calendar System Directionality|fictional_universe-calendar_system_directionality]]
   
-
- * [fictional_universe__fictional_substance Material in fiction]
+ * [[Fictional Calendar System|fictional_universe-fictional_calendar_system]]
    
-
- * [fictional_universe__fictional_employer Employer in fiction]
-   
-
- * [fictional_universe__fictional_employment_tenure Fictional employment tenure]
-   
-
- * [fictional_universe__fictional_job_title Fictional job title]
-   
-
- * [fictional_universe__fictional_creature Fictional Creature]
-   
-
- * [fictional_universe__fictional_plant Fictional Plant]
- 
-
- * [fictional_universe__romantic_involvement Romantic involvement]
-   
-
- * [fictional_universe__fictional_universe_creator Fictional universe creator]
-   
-
- * [fictional_universe__ethnicity_in_fiction Ethnicity in fiction]
-   
-
- * [fictional_universe__school_in_fiction School in fiction]
-  
-
- * [fictional_universe__medical_condition_in_fiction Medical condition in fiction]
-   
-
- * [fictional_universe__type_of_fictional_setting Type of fictional setting]
-  
-
- * [fictional_universe__fictional_organization_founder Fictional Organization Founder]
-  
-
- * [fictional_universe__fictional_object_destroyer Fictional Object Destroyer]
-   
-
- * [fictional_universe__fictional_object_destruction_method Fictional Object Destruction Method]
-   
-
- * [fictional_universe__event_in_fiction Event in fiction]
-  
-
- * [fictional_universe__calendar_system_directionality Calendar System Directionality]
-  
-
- * [fictional_universe__fictional_calendar_system Fictional Calendar System]
-   
- * [fictional_universe__fictional_date_time Fictional Date/Time]
-   
+ * [[Fictional Date/Time|fictional_universe-fictional_date_time]]
