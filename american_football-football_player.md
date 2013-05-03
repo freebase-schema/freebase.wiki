@@ -1,6 +1,6 @@
-american_football-football_player
+## american_football/football_player
 
-# Type Definition
+##  Type Definition
 An American football player is an individual who participates in games of American football. The type includes professional and amateur football players, as well as international American football players.
 
 ### Persons who are an American Football Player
@@ -12,7 +12,7 @@ An American football player is an individual who participates in games of Americ
   * Use the Football player type for these.
  * Rugby players (e.g. Ignacio Corleto, Mat Rogers, Chris Paterson)
   * Use the Rugby player type for these.
- * Other kinds of footballers we don't currently have types for such as Canadian football players, Australian rules football players and Gaelic football players (e.g. Greg Battle, Jonathan Brown, Sean Purcell)0
+ * Other kinds of footballers we don't currently have types for such as Canadian football players, Australian rules football players and Gaelic football players (e.g. Greg Battle, Jonathan Brown, Sean Purcell)
   * Use the Athlete type for these
 
 #  Identity Criterion
