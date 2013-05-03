@@ -37,7 +37,7 @@ We intend for these descriptions of identity to be improving over time, based on
 | 26. | /government/politician | In Progress  |
 | 27. | /american_football/football_team | American Football Team identity criteria  |
 | 28. | /soccer/football_team | In Progress  |
-| 29. | /american_football/football_player | American Football Player identity criteria  |
+| 29. | /american_football/football_player | [[American Football Player identity criteria|american_football-football_player-id_criteria]]  |
 | 30. | /visual_art/visual_artist | In Progress  |
 | 31. | /soccer/football_player | In Progress  |
 | 32. | /geography/body_of_water | In Progress  |
