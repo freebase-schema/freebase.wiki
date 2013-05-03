@@ -15,5 +15,5 @@ An American football player is an individual who participates in games of Americ
  * Other kinds of footballers we don't currently have types for such as Canadian football players, Australian rules football players and Gaelic football players (e.g. Greg Battle, Jonathan Brown, Sean Purcell)
   * Use the Athlete type for these
 
-#  Identity Criterion
+##  Identity Criterion
  * [[American Football Player Identity Criteria|american_football-football_player-id_criteria]]
