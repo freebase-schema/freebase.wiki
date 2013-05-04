@@ -1,62 +1,59 @@
-#summary Different types in Periodicals Commons.
-
-= Periodicals Commons =
+## Periodicals Commons 
 This is Periodicals commons
 
-=Types=
+##Types
 Here are the following types in Periodicals Commons
 
- * [book__newspaper_owner Newspaper Owner]
+ * [[Newspaper Owner|book-newspaper_owner]]
    
- * [book__serial_installment Serial Installment]
+ * [[Serial Installment|book-serial_installment]]
    
- * [book__magazine Magazine]
+ * [[Magazine|book-magazine]]
    
- * [book__journal Journal]
+ * [[Journal|book-journal]]
    
- * [book__periodical_publisher_period Periodical Publisher Period]
+ * [[Periodical Publisher Period|book-periodical_publisher_period]]
    
- * [book__periodical_editor Periodical editor]
+ * [[Periodical editor|book-periodical_editor]]
   
- * [book__editor_title Editor title]
+ * [[Editor title|book-editor_title]]
   
- * [book__newspaper_circulation Newspaper circulation]
+ * [[Newspaper circulation|book-newspaper_circulation]]
   
- * [book__newspaper_edition_type Newspaper edition type]
+ * [[Newspaper edition type|book-newspaper_edition_type]]
    
- * [book__journal_publication Journal publication]
+ * [[Journal publication|book-journal_publication]]
    
- * [book__magazine_Issue Magazine Issue]
+ * [[Magazine Issue|book-magazine_Issue]]
    
- * [book__newspaper_Issue Newspaper Issue]
+ * [[Newspaper Issue|book-newspaper_Issue]]
    
- * [book__serialized_work Serialized Work]
+ * [[Serialized Work|book-serialized_work]]
    	
- * [book__periodical Periodical]
+ * [[Periodical|book-periodical]]
    		
- * [book__periodical_publication_date Periodical Publication Date]
+ * [[Periodical Publication Date|book-periodical_publication_date]]
    
- * [book__editorial_tenure Editorial tenure]
+ * [[Editorial tenure|book-editorial_tenure]]
    
- * [book__periodical_publisher Periodical Publisher]
+ * [[Periodical Publisher|book-periodical_publisher]]
    
- * [book__journal_article Journal article]
+ * [[Journal article|book-journal_article]]
    
- * [book__place_of_publication_period Place of Publication Period]
+ * [[Place of Publication Period|book-place_of_publication_period]]
 
- * [book__periodical_frequency Periodical Frequency]
+ * [[Periodical Frequency|book-periodical_frequency]]
    
- * [book__periodical_format_period Periodical Format Period]
+ * [[Periodical Format Period|book-periodical_format_period]]
    
- * [book__periodical_format Periodical Format]
+ * [[Periodical Format|book-periodical_format]]
    
- * [book__magazine_genre Magazine genre]
+ * [[Magazine genre|book-magazine_genre]]
    
- * [book__newspaper Newspaper]
+ * [[Newspaper|book-newspaper]]
    
- * [book__newspaper_price Newspaper price]
+ * [[Newspaper price|book-newspaper_price]]
    
- * [book__periodical_subject Periodical Subject]
+ * [[Periodical Subject|book-periodical_subject]]
    
- * [periodicals__newspaper_circulation_area Newspaper circulation area]
-   
+ * [[Newspaper circulation area|periodicals-newspaper_circulation_area]]
