@@ -16,42 +16,42 @@ Here are the following types in Awards Commons
    
  * [[Award Winner|award-award_winner]]
    
- * [[Award-Winning Work|award-Award-Winning Work]]
+ * [[Award-Winning Work|award-award_winning_work]]
    
  * [[Award category|award-award_category]]
 	
- * [[Award Judge|award-Award Judge]]
+ * [[Award Judge|award-award_judge]]
 
- * [[Award Judging Term|award-Award Judging Term]]
+ * [[Award Judging Term|award-award_judging_term]]
 
- * [[Award|award-Award]]
+ * [[Award|award-award]]
 
- * [[Award discipline|award-Award discipline]]
+ * [[Award discipline|award-award_discipline]]
 
- * [[Hall of fame|award-Hall of fame]]
+ * [[Hall of fame|award-hall_of_fame]]
 
- * [[Hall of fame discipline|award-Hall of fame discipline]]
+ * [[Hall of fame discipline|award-hall_of_fame_discipline]]
 
- * [[Hall of fame induction|award-Hall of fame induction]]
+ * [[Hall of fame induction|award-hall_of_fame_induction]]
 
- * [[Hall of fame inductee|award-Hall of fame inductee]]
+ * [[Hall of fame inductee|award-hall_of_fame_inductee]]
 
- * [[Hall of fame induction category|award-Hall of fame induction category]]
+ * [[Hall of fame induction category|award-hall_of_fame_induction_category]]
 
- * [[Ranked list|award-Ranked list]]
+ * [[Ranked list|award-ranked_list]]
 
- * [[Ranked list compiler|award-Ranked list compiler]]
+ * [[Ranked list compiler|award-ranked_list_compiler]]
 
- * [[Ranking|award-Ranking]]
+ * [[Ranking|award-ranking]]
 
- * [[Ranked item|award-Ranked item]]
+ * [[Ranked item|award-ranked_item]]
 
- * [[Competition|award-Competition]]
+ * [[Competition|award-competition]]
 
- * [[Competitor|award-Competitor]]
+ * [[Competitor|award-competitor]]
 
- * [[Competition type|award-Competition type]]
+ * [[Competition type|award-competition_type]]
 
- * [[Recurring competition|award-Recurring competition]]
+ * [[Recurring competition|award-recurring_competition]]
 
- * [[Long list nomination|award-Long list nomination]]
+ * [[Long list nomination|award-long_list_nomination]]
