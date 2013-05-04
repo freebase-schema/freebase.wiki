@@ -1,107 +1,105 @@
-#summary Different types in Sports Commons.
-
-= Sports Commons =
+##Sports Commons
 This is sports commons
 
-=Types=
+##Types
 Here are the following types in Sports Commons
 
- * [sports__sports_team Sports Team]
+ * [[Sports Team|sports-sports_team]]
 
- * [sports__sports_facility Sports Facility]
+ * [[Sports Facility|sports-sports_facility]]
 
- * [sports__sports_team_owner Sports Team Owner]
+ * [[Sports Team Owner|sports-sports_team_owner]]
 
- * [sports__sport Sport]
+ * [[Sport|sports-sport]]
 
- * [sports__sports_league Sports Association]
+ * [[Sports Association|sports-sports_league]]
 
- * [sports__sports_championship_event Sports League Championship Event]
+ * [[Sports League Championship Event|sports-sports_championship_event]]
 
- * [sports__sports_league_season Sports League Season]
+ * [[Sports League Season|sports-sports_league_season]]
 
- * [sports__sports_award_winner Sports League Award Winner]
+ * [[Sports League Award Winner|sports-sports_award_winner]]
 
- * [sports__sports_award_type Sports League Award Type]
+ * [[Sports League Award Type|sports-sports_award_type]]
 
- * [sports__sports_award Sports League Award]
+ * [[Sports League Award|sports-sports_award]]
 
- * [sports__sports_championship Sports League Championship]
+ * [[Sports League Championship|sports-sports_championship]]
 
- * [sports__handedness Handedness]
+ * [[Handedness|sports-handedness]]
 
- * [sports__pro_athlete Athlete]
+ * [[Athlete|sports-pro_athlete]]
 
- * [sports__sports_league_draft Sports League Draft]
+ * [[Sports League Draft|sports-sports_league_draft]]
 
- * [sports__sports_league_draft_pick Sports League Draft Pick]
+ * [[Sports League Draft Pick|sports-sports_league_draft_pick]]
 
- * [sports__golfer Golfer]
+ * [[Golfer|sports-golfer]]
 
- * [sports__mascot Mascot]
+ * [[Mascot|sports-mascot]]
 
- * [sports__australian_rules_footballer Australian Rules Footballer]
+ * [[Australian Rules Footballer|sports-australian_rules_footballer]]
 
- * [sports__cyclist Cyclist]
+ * [[Cyclist|sports-cyclist]]
 
- * [Triathlon Triathlon]
+ * [[Triathlon|Triathlon]]
 
- * [sports__sports_equipment Sports Equipment]
+ * [[Sports Equipment|sports-sports_equipment]]
 
- * [sports__school_sports_team School sports team]
+ * [[School sports team|sports-school_sports_team]]
 
- * [sports__professional_sports_team Professional Sports Team]
+ * [[Professional Sports Team|sports-professional_sports_team]]
 
- * [sports__defunct_sports_team Defunct Sports Team]
+ * [[Defunct Sports Team|sports-defunct_sports_team]]
 
- * [sports__sports_team_location Sports Team Location]
+ * [[Sports Team Location|sports-sports_team_location]]
 
- * [sports__sports_official_tenure Sports official tenure]
+ * [[Sports official tenure|sports-sports_official_tenure]]
 
- * [sports__sports_official Sports official]
+ * [[Sports official|sports-sports_official]]
 
- * [sports__sports_team_season_record Sports Team Season Record]
+ * [[Sports Team Season Record|sports-sports_team_season_record]]
 
- * [sports__tournament_event Tournament event]
+ * [[Tournament event|sports-tournament_event]]
 
- * [sports__sport_medal Sport Medal]
+ * [[Sport Medal|sports-sport_medal]]
 
- * [sports__multi_event_tournament Multi-event tournament]
+ * [[Multi-event tournament|sports-multi_event_tournament]]
 
- * [sports__sport_country Sport Country]
+ * [[Sport Country|sports-sport_country]]
 
- * [sports__tournament_event_competitor Tournament event competitor]
+ * [[Tournament event competitor|sports-tournament_event_competitor]]
 
- * [sports__competitor_competition_relationship Competitor/competition relationship]
+ * [[Competitor/competition relationship|sports-competitor_competition_relationship]]
 
- * [sports__competitor_country_relationship Competitor/country relationship]
+ * [[Competitor/country relationship|sports-competitor_country_relationship]]
 
- * [sports__tournament_team Tournament Team]
+ * [[Tournament Team|sports-tournament_team]]
 
- * [sports__Tournament event competition Tournament event competition]
+ * [[Tournament event competition|sports-Tournament_event_competition]]
 
- * [sports__sports league participation Sports league participation]
+ * [[Sports league participation|sports-sports league participation]]
 
- * [sports__sports_played Sports played]
+ * [[Sports played|sports-sports_played]]
 
- * [sports__drafted_athlete Drafted athlete]
+ * [[Drafted athlete|sports-drafted_athlete]]
 
- * [sports__golf_club_access Golf Facility Access]
+ * [[Golf Facility Access|sports-golf_club_access]]
 
- * [sports__golf_course Golf Course]
+ * [[Golf Course|sports-golf_course]]
 
- * [sports__golf_course_designer Golf Course Architect]
+ * [[Golf Course Architect|sports-golf_course_designer]]
 
- * [sports__golf_facility Golf Facility]
+ * [[Golf Facility|sports-golf_facility]]
 
- * [sports__fight_song Fight song]
+ * [[Fight song|sports-fight_song]]
 
- * [sports__sports_team_roster Sports team roster]
+ * [[Sports team roster|sports-sports_team_roster]]
 
- * [sports__sports_position Sports position]
+ * [[Sports position|sports-sports_position]]
 
- * [sports__sports_team_coach Sports team coach]
+ * [[Sports team coach|sports-sports_team_coach]]
 
- * [sports__sports_team_coach_tenure Sports team coach tenure]
+ * [[Sports team coach tenure|sports-sports_team_coach_tenure]]
 
- * [sports__coaching position Coaching position]
+ * [[Coaching position|sports-coaching_position]]
