@@ -1,20 +1,17 @@
-#summary One-sentence summary of this page.
+##Project Commons
+This is project commons
 
-= Introduction =
+##Types
+Here are the following types in Project Commons
 
-Add your content here.
+ * [[Name Created on by	Instances|projects-name_created_on_by_instances]]
 
+ * [[Project participant|projects-project_participant]]
 
-= Details =
+ * [[Project role|projects-project_role]]
 
-Add your content here.  Format your content with:
-  * Text in *bold* or _italic_
-  * Headings, paragraphs, and lists
-  * Automatic links to other wiki pages
+ * [[Project focus|projects-project_focus]]
 
-Name	Created on	by	Instances
-Project participant	
-Project role	
-Project focus	
-Project	
-Project participation	
+ * [[Project |projects-project]]
+
+ * [[Project participation|projects-project_participation]]
