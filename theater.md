@@ -1,75 +1,50 @@
-#summary Different types in Theater Commons.
-
-= Theater Commons =
+## Theater Commons
 This is  theater commons
 
-=Types=
+## Types
 Here are the following types in Theater Commons
 
 
-
- * [theater__play Play]
+ * [[Play|theater-play]]
    
-
- * [theater__theatrical_composer Theatrical Composer]
+ * [[Theatrical Composer|theater-theatrical_composer]]
    
-
- * [theater__theatrical_lyricist Theatrical Lyricist]
+ * [[Theatrical Lyricist|theater-theatrical_lyricist]]
    
-
- * [theater__theatrical_orchestrator Theatrical Orchestrator]
+ * [[Theatrical Orchestrator|theater-theatrical_orchestrator]]
    
-
- * [theater__theater_production Theater Production]
+ * [[Theater Production|theater-theater_production]]
    
-
- * [theater__theater_company Theater Company]
+ * [[Theater Company|theater-theater_company]]
    
-
- * [theater__theater_producer Theater Producer]
+ * [[Theater Producer|theater-theater_producer]]
    
-
- * [theater__theater_director Theater Director]
+ * [[Theater Director|theater-theater_director]]
    
-
- * [theater__theater_choreographer Theater Choreographer]
+ * [[Theater Choreographer|theater-theater_choreographer]]
    
-
- * [theater__musical_director Musical Director]
+ * [[Musical Director|theater-musical_director]]
    
-
- * [theater__theater_designer_gig Theater Designer Gig]
+ * [[Theater Designer Gig|theater-theater_designer_gig]]
    
-
- * [theater__theater_designer Theater Designer]
+ * [[Theater Designer|theater-theater_designer]]
    
-
- * [theater__theater_production_staff_gig Theater Production Staff Gig]
+ * [[Theater Production Staff Gig|theater-theater_production_staff_gig]]
    
-
- * [theater__theater_production_staffmember Theater Production Staffmember]
+ * [[Theater Production Staffmember|theater-theater_production_staffmember]]
    
-
- * [theater__theater_designer_role Theater Designer Role]
+ * [[Theater Designer Role|theater-theater_designer_role]]
    
-
- * [theater__theater_production_staff_role Theater Production Staff Role]
+ * [[Theater Production Staff Role|theater-theater_production_staff_role]]
    
-
- * [theater__theater_actor Theater Actor]
+ * [[Theater Actor|theater-theater_actor]]
    
-
- * [theater__theater_role Theater Role]
+ * [[Theater Role|theater-theater_role]]
    
-
- * [theater__theater_character Theater Character]
+ * [[Theater Character|theater-theater_character]]
    
-
- * [theater__theater Theater]
+ * [[Theater|theater-theater]]
    
-
- * [theater__theater_genre Theater Genre]
+ * [[Theater Genre|theater-theater_genre]]
    
-
- * [theater__musical_soundtrack Musical Soundtrack]
-   
+ * [[Musical Soundtrack|theater-musical_soundtrack]]
