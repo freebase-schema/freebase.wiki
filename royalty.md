@@ -1,72 +1,35 @@
-#summary Different types in Rail Commons.
+## Royalty and nobility Commons
+This is royalty and nobility commons
 
-= Rail Commons =
-This is rail commons
+## Types
+Here are the following types in royalty and nobility Commons
 
-=Types=
-Here are the following types in Rail Commons
-
-
- * [rail__rail_gauge Rail gauge]
-   
-
- * [rail__railway Railway]
-   
-
- * [rail__rail_network Rail network]
-   
-
- * [rail__railway_type Railway type]
-   
-
- * [rail__railway_terminus Railway terminus]
-   
-
- * [rail__railway_gauge_relationship Railway-gauge relationship]
-   
-
- * [rail__railway_operator_relationship Railway-operator relationship]
-   
-
- * [rail__railway_operator Railway operator]
-   
-
- * [rail__railway_type_relationship Railway-type relationship]
-   
-
- * [rail__locomotive Locomotive]
-   
-
- * [rail__locomotive_class Locomotive class]
-   
-
- * [rail__locomotive_builder Locomotive builder]
-   
-
- * [rail__locomotive_ownership Locomotive ownership]
-  
-
- * [rail__locomotive_owner Locomotive owner]
-
- * [rail__locomotive_class_operator_relationship Locomotive class/operator relationship]
-   
-
- * [rail__steam_locomotive_wheel_configuration Steam locomotive wheel configuration]
-
- * [rail__rolling_stock_tenure Rolling stock tenure]
-   
-
- * [rail__steam_locomotive_class Steam locomotive class]
-   
-
- * [rail__steam_locomotive_fuel_type Steam locomotive fuel type]
-   
-
- * [rail__diesel_locomotive_class Diesel locomotive class]
-   
-
- * [rail__electric_locomotive_class Electric locomotive class]
-   
-
- * [rail__electric_system Electric system]
-   
+  * [[Royal line|royalty-royal_line]]
+  * [[Monarch|royalty-monarch]]
+  * [[Kingdom|royalty-kingdom]]
+  * [[Coronation|royalty-coronation]]
+  * [[Noble title|royalty-noble_title]]
+  * [[Noble person|royalty-noble_person]]
+  * [[Noble rank|royalty-noble_rank]]
+  * [[Noble rank gender equivalence|royalty-noble_rank_gender_equivalence]]
+  * [[Noble title tenure|royalty-noble_title_tenure]]
+  * [[Noble title gender equivalency|royalty-noble_title_gender_equivalency]]
+  * [[System of nobility|royalty-system_of_nobility]]
+  * [[Precedence|royalty-precedence]]
+  * [[System-Rank relationship|royalty-system_rank_relationship]]
+  * [[System-Title relationship|royalty-system_title_relationship]]
+  * [[Chivalric Order Member|royalty-chivalric_order_member]]
+  * [[Chivalric Title|royalty-chivalric_title]]
+  * [[Chivalric Rank|royalty-chivalric_rank]]
+  * [[Chivalric Order Relationship|royalty-chivalric_order_relationship]]
+  * [[Order of Chivalry Category|royalty-order_of_chivalry_category]]
+  * [[Chivalric Office|royalty-chivalric_office]]
+  * [[Order of Chivalry|royalty-order_of_chivalry]]
+  * [[Chivalric Order Membership|royalty-chivalric_order_membership]]
+  * [[Chivalric Title Gender Equivalence|royalty-chivalric_title_gender_equivalence]]
+  * [[Chivalric Order Officer Tenure|royalty-chivalric_order_officer_tenure]]
+  * [[Chivalric Rank Gender Equivalence|royalty-chivalric_rank_gender_equivalence]]
+  * [[Chivalric Order Officer|royalty-chivalric_order_officer]]
+  * [[Chivalric Rank Precedence|royalty-chivalric_rank_precedence]]
+  * [[Chivalric Order Founder|royalty-chivalric_order_founder]]
+  * [[System-Order relationship|royalty-system-order_relationship]]
