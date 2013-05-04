@@ -5,26 +5,26 @@ This is skiing commons
 Here are the following types in Skiing Commons
 
 
- *[[Ski Run|skiing-ski_run]]
+ * [[Ski Run|skiing-ski_run]]
 
- *[[Ski Lift|skiing-ski_lift]]
+ * [[Ski Lift|skiing-ski_lift]]
 
- *[[Ski Area|skiing-ski_area]]
+ * [[Ski Area|skiing-ski_area]]
 
- *[[Ski Area Ownership|skiing-ski_area_ownership]]
+ * [[Ski Area Ownership|skiing-ski_area_ownership]]
 
- *[[Yearly Snowfall|skiing-yearly_snowfall]]
+ * [[Yearly Snowfall|skiing-yearly_snowfall]]
 
- *[[Ski Area Owner|skiing-ski_area_owner]]
+ * [[Ski Area Owner|skiing-ski_area_owner]]
 
- *[[Lift tenure|skiing-lift_tenure ]]
+ * [[Lift tenure|skiing-lift_tenure ]]
 
- *[[Lift type|skiing-lift_type ]]
+ * [[Lift type|skiing-lift_type ]]
 
- *[[Ski Lift Manufacturer|skiing-ski_lift_manufacturer ]]
+ * [[Ski Lift Manufacturer|skiing-ski_lift_manufacturer ]]
 
- *[[Run rating|skiing-run_rating ]]
+ * [[Run rating|skiing-run_rating ]]
 
- *[[Run rating symbol|skiing-run_rating_symbol ]]
+ * [[Run rating symbol|skiing-run_rating_symbol ]]
 	
- *[[Ski Lodge|skiing-ski_lodge ]]
+ * [[Ski Lodge|skiing-ski_lodge ]]
