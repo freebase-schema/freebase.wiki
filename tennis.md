@@ -1,28 +1,19 @@
-#summary Different types in Tennis Commons.
-
-= Tennis Commons =
+## Tennis Commons
 This is  tennis commons
 
-=Types=
+## Types
 Here are the following types in Tennis Commons
 
- * [tennis__tennis_player Tennis Player]
+ * [[Tennis Player|tennis-tennis_player]]
    
-
- * [theater__tennis_match Tennis Match]
+ * [[Tennis Match|theater-tennis_match]]
    
-
- * [theater__tennis_match_type Tennis Match Type]
+ * [[Tennis Match Type|theater-tennis_match_type]]
    
-
- * [theater__tennis_tournament_championship Tennis Tournament Championship]
+ * [[Tennis Tournament Championship|theater-tennis_tournament_championship]]
    
-
- * [theater__tennis_tournament_champion Tennis Tournament Champion]
+ * [[Tennis Tournament Champion|theater-tennis_tournament_champion]]
    
-
- * [theater__tennis_tournament Tennis Tournament]
+ * [[Tennis Tournament|theater-tennis_tournament]]
    
-
- * [theater__tennis_grip_style Tennis Grip Style]
-   
+ * [[Tennis Grip Style|theater-tennis_grip_style]] 
