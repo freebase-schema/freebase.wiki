@@ -1,92 +1,62 @@
-#summary Different types in People Commons.
+## People Commons
+This is people commons
 
-= Types =
+## Types
 
 Here are the following types in People Commons
 
- * [people__cause_of_death Cause of Death]
-   
+ * [[Cause of Death|people-cause_of_death]]
 
- * [people__gender Gender]
-   
+ * [[Gender|people-gender]]
 
- * [people__person Person]
-   
+ * [[Person|people-person]]
 
- * [people__marriage Marriage]
-   
+ * [[Marriage|people-marriage]]
 
- * [people__sibling_relationship Sibling_Relationship Sibling Relationship]
-   
+ * [[Sibling_Relationship Sibling Relationship|people-sibling_relationship]]
 
- * [people__deceased_person Deceased Person]
-   
+ * [[Deceased Person|people-deceased_person]]
 
- * [people__profession Profession]
-   
+ * [[Profession|people-profession]]
 
- * [people__family_name Family name]
-   
+ * [[Family name|people-family_name]]
 
- * [people__family Family]
-   
+ * [[Family|people-family]]
 
- * [people__marriage_union_type Marriage/union type]
-   
+ * [[Marriage/union type|people-marriage_union_type]]
 
- * [people__wedding_venue Wedding venue]
-   
+ * [[Wedding venue|people-wedding_venue]]
 
- * [people__place_lived Place lived]
+ * [[Place lived|people-place_lived]]
    
+ * [[Ethnicity|people-ethnicity]]
 
- * [people__ethnicity Ethnicity]
-   
-
- * [people__american_indian_group American Indian group]
-   
+ * [[American Indian group|people-american_indian_group]]
 	
- * [people__canadian_aboriginal_group Canadian aboriginal group]
-   
+ * [[Canadian aboriginal group|people-canadian_aboriginal_group]]
 
- * [people__chinese_ethnic_group Chinese ethnic group]
-   
+ * [[Chinese ethnic group|people-chinese_ethnic_group]]
 
- * [people__place_of_interment Place of interment]
-   
+ * [[Place of interment|people-place_of_interment]]
 
- * [people__family_member Family member]
-   
+ * [[Family member|people-family_member]]
 
- * [people__measured_person Measured person]
-   
+ * [[Measured person|people-measured_person]]
 
- * [people__human_measurement Human measurement]
-   
+ * [[Human measurement|people-human_measurement]]
 
- * [people__measured_body_part Measured body part]
-   
+ * [[Measured body part|people-measured_body_part]]
 
- * [people__professional_field Professional field]
-   
+ * [[Professional field|people-professional_field]]
 
- * [people__appointment Appointment]
-   
+ * [[Appointment|people-appointment]]
 
- * [people__appointment_nominee Appointment Nominee]
-   
+ * [[Appointment Nominee|people-appointment_nominee]]
 
- * [people__appointed_role Appointed Role]
-   
+ * [[Appointed Role|people-appointed_role]]
 
- * [people__appointee Appointee]
-   
+ * [[Appointee|people-appointee]]
 
- * [people__appointment_nomination Appointment Nomination]
-   
+ * [[Appointment Nomination|people-appointment_nomination]]
 
- * [people__appointer Appointer]
-   
-
-
-	
+ * [[Appointer|people-appointer]]
