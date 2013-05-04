@@ -1,17 +1,13 @@
-#summary One-sentence summary of this page.
+##Radio Commons
+This is radio commons
 
-= Introduction =
+##Types
+Here are the following types in Radio Commons
 
-Add your content here.
+ * [[Radio program|radio-radio_program]]
 
+ * [[Radio program episode|radio-radio_program_episode]]
 
-= Details =
+ * [[Radio subject|radio-radio_subject]]
 
-Add your content here.  Format your content with:
-  * Text in *bold* or _italic_
-  * Headings, paragraphs, and lists
-  * Automatic links to other wiki pages
-Radio program	
-Radio program episode	
-Radio subject	
-Radio episode segment	
+ * [[Radio episode segment|radio-radio_episode_segment]]
