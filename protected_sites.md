@@ -1,29 +1,24 @@
-#summary Different types in Protected Places Commons.
-
-= Protected Places Commons =
+## Protected Places Commons
 This is protected places commons
 
-=Types=
+## Types
 Here are the following types in Protected Places Commons
 
-
- * [protected_sites__natural_or_cultural_Site_Listing Natural or Cultural Site Listing]
+ * [[Natural or Cultural Site Listing|protected_sites-natural_or_cultural_site_listing]]
  
- * [protected_sites__natural_or_Cultural_Site_Designation Natural or Cultural Site Designation]
+ * [[Natural or Cultural Site Designation|protected_sites-natural_or_cultural_site_designation]]
  
- * [protected_sites__natural_or_cultural_preservation_agency Natural or Cultural Preservation Agency]
+ * [[Natural or Cultural Preservation Agency|protected_sites-natural_or_cultural_preservation_agency]]
  
- * [protected_sites__site_listing_category Site Listing Category]
+ * [[Site Listing Category|protected_sites-site_listing_category]]
  
- * [protected_sites__iucn_category IUCN Category]
+ * [[IUCN Category|protected_sites-iucn_category]]
  
- * [protected_sites__governing_body_of_protected_sites Governing Body of Protected Sites]
+ * [[Governing Body of Protected Sites|protected_sites-governing_body_of_protected_sites]]
  
- * [protected_sites__park_system Park System]
+ * [[Park System|protected_sites-park_system]]
    
-
- * [protected_sites__listed_site Listed Site]
+ * [[Listed Site|protected_sites-listed_site]]
    
-
- * [protected_sites__protected_site Protected Site]
+ * [[Protected Site|protected_sites-protected_site]]
    
