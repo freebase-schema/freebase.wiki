@@ -1,62 +1,41 @@
-#summary Different types in Opera Commons.
-
-=Opera Commons =
+## Opera Commons
 This is opera commons
 
-=Types=
+## Types
 Here are the following types in Opera Commons
 
- 
- * [opera__opera_production Opera Production]
-   
+ * [[Opera Production|opera-opera_production]]
 
- * [opera__opera_company Opera Company]
-   
+ * [[Opera Company|opera-opera_company]]
 
- * [opera__opera_producer Opera Producer]
-   
+ * [[Opera Producer|opera-opera_producer]]
 
- * [opera__opera_director Opera Director]
-   
+ * [[Opera Director|opera-opera_director]]
 
- * [opera__opera_designer Opera Designer]
-  
+ * [[Opera Designer|opera-opera_designer]]
 
- * [opera__opera_production Opera Production]
-   
+ * [[Opera Production|opera-opera_production]]
 
- * [opera__opera_production Opera Production]
-  
+ * [[Opera Production|opera-opera_production]]
 
- * [opera__opera_designer Opera Designer]
-   
+ * [[Opera Designer|opera-opera_designer]]
 
- * [opera__opera_production Opera Production]
-  
+ * [[Opera Production|opera-opera_production]]
 
- * [opera__opera_role Opera Role]
-   
+ * [[Opera Role|opera-opera_role]]
 
- * [opera__opera_character Opera Character]
-  
+ * [[Opera Character|opera-opera_character]]
 
- * [opera__opera_house Opera House]
-  
+ * [[Opera House|opera-opera_house]]
 
- * [opera__opera_genre Opera Genre]
-   
+ * [[Opera Genre|opera-opera_genre]]
 
- * [opera__opera_recording Opera Recording]
-   
+ * [[Opera Recording|opera-opera_recording]]
 
- * [opera__opera Opera]
-  
+ * [[Opera|opera-opera]]
 
- * [opera__opera_character_voice Opera character voice]
-   
+ * [[Opera character voice|opera-opera_character_voice]]
 
- * [opera__opera_libretto Opera Libretto]
-   
+ * [[Opera Libretto|opera-opera_libretto]]
 
- * [opera__librettist Librettist]
-   
+ * [[Librettist|opera-librettist]]
