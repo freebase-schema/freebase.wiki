@@ -1,48 +1,48 @@
-\#summary One-sentence summary of this page.
+## Olympics Commons
+This is olympics commons
 
-= Introduction =
+## Types
+Here are the following types in Olympics Commons
 
-Add your content here.
 
+ * [[Olympic athlete|olympics-Olympic athlete]]
 
-= Details =
+ * [[Olympic athlete affiliation|olympics-Olympic athlete affiliation]]
 
-Add your content here.  Format your content with:
-  * Text in *bold* or _italic_
-  * Headings, paragraphs, and lists
-  * Automatic links to other wiki pages
-Organization	
-Organization member	
-Organization founder	
-Organization governorship	
-Organization scope	
-Club
-Club interest	
-Organization membership	
-Nonprofit organization	
-Non-profit registration	
-Non-profit designation	
-Organization sector	
-Organization committee	
-Organization committee membership		 
-Organization committee title	
-Organization type	
-Organization merger	
-Organization spin-off	
-Membership organization	
-Endowed Organization	
-Organization Relationship	
-Organization name change	
-Organization Location	
-Organization legal structure	
-Defunct Organization	
-Organization termination type	
-Organization advisor	
-Organization leader	
-Acquisition	
-Leadership Role	
-Organization leadership	
-Organization partnership	
-Australian organization	
-Contact category	
-Email contact	
+ * [[Olympic event competition|olympics-Olympic event competition]]
+
+ * [[Olympic event|olympics-Olympic event]]
+
+ * [[Olympic games|olympics-Olympic games]]
+
+ * [[Olympic host city|olympics-Olympic host city]]
+
+ * [[Olympic mascot|olympics-Olympic mascot]]
+
+ * [[Olympic medal|olympics-Olympic medal]]
+
+ * [[Olympic athlete/competition relationship|olympics-Olympic athlete/competition relationship]]
+
+ * [[Olympic participating country|olympics-Olympic participating country]]
+
+ * [[Olympic discipline|olympics-Olympic discipline]]
+
+ * [[Olympic venue|olympics-Olympic venue]]
+
+ * [[Olympic demonstration competition|olympics-Olympic demonstration competition]]
+
+ * [[Demonstration event/athlete relationship|olympics-Demonstration event/athlete relationship]]
+
+ * [[Olympic athlete/demonstration competition relationship|olympics-Olympic athlete/demonstration competition relationship]]
+
+ * [[Olympic medal (demonstration)|olympics-Olympic medal (demonstration)]]
+
+ * [[Olympic bidding city|olympics-Olympic bidding city]]
+
+ * [[Olympic city bid|olympics-Olympic city bid]]
+
+ * [[Olympic Torchbearer|olympics-Olympic Torchbearer]]
+
+ * [[Olympic torch relay location|olympics-Olympic torch relay location]]
+
+ * [[Olympic Torch Relay|olympics-Olympic Torch Relay]]
