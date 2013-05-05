@@ -5,44 +5,44 @@ This is olympics commons
 Here are the following types in Olympics Commons
 
 
- * [[Olympic athlete|olympics-Olympic athlete]]
+ * [[Olympic athlete|olympics-olympic_athlete]]
 
- * [[Olympic athlete affiliation|olympics-Olympic athlete affiliation]]
+ * [[Olympic athlete affiliation|olympics-olympic_athlete_affiliation]]
 
- * [[Olympic event competition|olympics-Olympic event competition]]
+ * [[Olympic event competition|olympics-olympic_event_competition]]
 
- * [[Olympic event|olympics-Olympic event]]
+ * [[Olympic event|olympics-olympic_event]]
 
- * [[Olympic games|olympics-Olympic games]]
+ * [[Olympic games|olympics-olympic_games]]
 
- * [[Olympic host city|olympics-Olympic host city]]
+ * [[Olympic host city|olympics-olympic_host_city]]
 
- * [[Olympic mascot|olympics-Olympic mascot]]
+ * [[Olympic mascot|olympics-olympic_mascot]]
 
- * [[Olympic medal|olympics-Olympic medal]]
+ * [[Olympic medal|olympics-olympic_medal]]
 
- * [[Olympic athlete/competition relationship|olympics-Olympic athlete/competition relationship]]
+ * [[Olympic athlete/competition relationship|olympics-olympic_medal_honor]]
 
- * [[Olympic participating country|olympics-Olympic participating country]]
+ * [[Olympic participating country|olympics-olympic_participating_country]]
 
- * [[Olympic discipline|olympics-Olympic discipline]]
+ * [[Olympic discipline|olympics-olympic_sport]]
 
- * [[Olympic venue|olympics-Olympic venue]]
+ * [[Olympic venue|olympics-olympic_venue]]
 
- * [[Olympic demonstration competition|olympics-Olympic demonstration competition]]
+ * [[Olympic demonstration competition|olympics-olympic_demonstration_competition]]
 
- * [[Demonstration event/athlete relationship|olympics-Demonstration event/athlete relationship]]
+ * [[Demonstration event/athlete relationship|olympics-demonstration_event_athlete_relationship]]
 
- * [[Olympic athlete/demonstration competition relationship|olympics-Olympic athlete/demonstration competition relationship]]
+ * [[Olympic athlete/demonstration competition relationship|olympics-olympic_demonstration_medal_honor]]
 
- * [[Olympic medal (demonstration)|olympics-Olympic medal (demonstration)]]
+ * [[Olympic medal (demonstration)|olympics-olympic_medal_demonstration]]
 
- * [[Olympic bidding city|olympics-Olympic bidding city]]
+ * [[Olympic bidding city|olympics-olympic_bidding_city]]
 
- * [[Olympic city bid|olympics-Olympic city bid]]
+ * [[Olympic city bid|olympics-olympic_city_bid]]
 
- * [[Olympic Torchbearer|olympics-Olympic Torchbearer]]
+ * [[Olympic Torchbearer|olympics-olympic_torchbearer]]
 
- * [[Olympic torch relay location|olympics-Olympic torch relay location]]
+ * [[Olympic torch relay location|olympics-olympic_torch_relay_location]]
 
- * [[Olympic Torch Relay|olympics-Olympic Torch Relay]]
+ * [[Olympic Torch Relay|olympics-olympic_torch_relay]]
