@@ -1,52 +1,49 @@
-#summary Different types in Religion Commons.
-
-= Religion Commons =
+## Religion Commons
 This is  religion commons
 
-=Types=
+## Types
 Here are the following types in Religion Commons
 
-
- * [religion__religion Religion]
+ * [[Religion|religion-religion]]
    
- * [religion__founding_figure Founding Figure]
+ * [[Founding Figure|religion-founding_figure]]
   
- * [religion__religious_text Religious Text]
+ * [[Religious Text|religion-religious_text]]
   
- * [religion__belief Belief]
+ * [[Belief|religion-belief]]
 
- * [religion__religious_practice Religious Practice]
+ * [[Religious Practice|religion-religious_practice]]
 
- * [religion__deity Deity]
+ * [[Deity|religion-deity]]
 
- * [religion__religious_organization Religious Organization]
+ * [[Religious Organization|religion-religious_organization]]
 
- * [religion__religious_organization_leadership Religious Organization Leadership]
+ * [[Religious Organization Leadership|religion-religious_organization_leadership]]
 
- * [religion__religious_leader Religious Leader]
+ * [[Religious Leader|religion-religious_leader]]
 
- * [religion__religious_leadership_role Religious Leadership Role]
+ * [[Religious Leadership Role|religion-religious_leadership_role]]
 
- * [religion__congregation Congregation]
+ * [[Congregation|religion-congregation]]
 
- * [religion__adherents Adherents]
+ * [[Adherents|religion-adherents]]
 
- * [religion__place_of_worship Place of worship]
+ * [[Place of worship|religion-place_of_worship]]
 
- * [religion__type_of_place_of_worship Type of place of worship]
+ * [[Type of place of worship|religion-type_of_place_of_worship]]
 
- * [religion__place_of_worship_historical_use Place of worship historical use]
+ * [[Place of worship historical use|religion-place_of_worship_historical_use]]
 
- * [religion__prayer Prayer]
+ * [[Prayer|religion-prayer]]
    
- * [religion__religious_order Religious order]
+ * [[Religious order|religion-religious_order]]
 
- * [religion__monastery Monastery]
+ * [[Monastery|religion-monastery]]
 
- * [religion__religious_jurisdiction_class Religious Jurisdiction Category]
+ * [[Religious Jurisdiction Category|religion-religious_jurisdiction_class]]
 
- * [religion__religious_leadership_jurisdiction_appointment Religious Title Jurisdiction]
+ * [[Religious Title Jurisdiction|religion-religious_leadership_jurisdiction_appointment]]
 
- * [religion__religious_leadership_jurisdiction Religious Jurisdiction]
+ * [[Religious Jurisdiction|religion-religious_leadership_jurisdiction]]
 
- * [Religious_Leadership_Title Religious Leadership Title]   
+ * [[Religious Leadership Title|religion-religious_leadership_title]]
