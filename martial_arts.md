@@ -1,19 +1,17 @@
-#summary Different types in Martial Arts Commons.
-
-= Martial Arts Commons =
+## Martial Arts Commons
 This is martial arts commons
 
-=Types=
+## Types
 Here are the following types in Martial Arts Commons
 
- * [martial_arts__martial_art Martial Art]
+ * [[Martial Art|martial_arts-martial_art]]
 
- * [martial_arts__martial_art_category Martial Art Category]
+ * [[Martial Art Category|martial_arts-martial_art_category]]
    
- * [martial_arts__martial_artist Martial Artist]
+ * [[Martial Artist|martial_arts-martial_artist]]
    
- * [martial_arts__martial_arts_organization Martial Arts Organization]
+ * [[Martial Arts Organization|martial_arts-martial_arts_organization]]
    
- * [martial_arts__martial_arts_certification Martial Arts Certification]
+ * [[Martial Arts Certification|martial_arts-martial_arts_certification]]
   
- * [martial_arts__martial_arts_qualification Martial Arts Qualification]
+ * [[Martial Arts Qualification|martial_arts-martial_arts_qualification]]
