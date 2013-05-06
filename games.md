@@ -1,36 +1,33 @@
-#summary Different types in Games Commons.
-
-= Games Commons =
+##Games Commons
 This is  games commons
 
-=Types=
+##Types
 Here are the following types in games Commons
 
- * [games__game_publisher Game publisher]
+ * [[Game publisher|games-game_publisher]]
    
- * [games__game Game]
+ * [[Game|games-game]]
 
- * [games__game_genre Game genre]
+ * [[Game genre|games-game_genre]]
    
- * [games__game_designer Game designer]
+ * [[Game designer|games-game_designer]]
    
- * [games__playing_card_game Playing card game]
+ * [[Playing card game|games-playing_card_game]]
    
- * [games__playing_card_deck_type Playing card deck type]
+ * [[Playing card deck type|games-playing_card_deck_type]]
    
- * [games__playing_card_game_play_direction Playing card game play direction]
+ * [[Playing card game play direction|games-playing_card_game_play_direction]]
    
- * [games__chess_game_participation Chess Game Participation]
+ * [[Chess Game Participation|games-chess_game_participation]]
    
- * [games__chess_color Chess Color]
+ * [[Chess Color|games-chess_color]]
   
- * [games__chess_game Chess Game]
+ * [[Chess Game|games-chess_game]]
    
- * [games__chess_game_outcome Chess Game Outcome]
+ * [[Chess Game Outcome|games-chess_game_outcome]]
    
- * [games__chess_player Chess Player]
+ * [[Chess Player|games-chess_player]]
    
- * [games__chess_move Chess Move]
+ * [[Chess Move|games-chess_move]]
    
- * [games__game_expansion Game expansion]
-   
+ * [[Game expansion|games-game_expansion]]   
