@@ -1,94 +1,91 @@
-#summary Different types in Government Commons.
-
-= Government Commons =
+## Government Commons
 This is government commons
 
-=Types=
+## Types
 Here are the following types in Government Commons
 
- * [government__legislative_committee Legislative committee]
+ * [[Legislative committee|government-legislative_committee]]
   
- * [government__us_president US President]
+ * [[US President|government-us_president]]
   
- * [government__political_party Political party]
+ * [[Political party|government-political_party]]
   
- * [government__us_vice_president US Vice President]
+ * [[US Vice President|government-us_vice_president]]
   
- * [government__government Government]
+ * [[Government|government-government]]
   
- * [government__government_agency Government Agency]
+ * [[Government Agency|government-government_agency]]
   
- * [government__form_of_government Form of Government]
+ * [[Form of Government|government-form_of_government]]
   
- * [government__government_position_held Government Position Held]
+ * [[Government Position Held|government-government_position_held]]
   
- * [government__political_appointer Political Appointer]
+ * [[Political Appointer|government-political_appointer]]
   
- * [government__political_party_tenure Political Party Tenure]
+ * [[Political Party Tenure|government-political_party_tenure]]
   
- * [government__politician Politician]
+ * [[Politician|government-politician]]
   
- * [government__governmental_jurisdiction Governmental Jurisdiction]
+ * [[Governmental Jurisdiction|government-governmental_jurisdiction]]
   
- * [government__governmental_body Governmental Body]
+ * [[Governmental Body|government-governmental_body]]
   
- * [government__government_office_or_title Government Office or Title]
+ * [[Government Office or Title|government-government_office_or_title]]
   
- * [government__political_district Political District]
+ * [[Political District|government-political_district]]
   
- * [government__election Election contest]
+ * [[Election contest|government-election]]
   
- * [government__election_campaign Election campaign]
+ * [[Election campaign|government-election_campaign]]
   
- * [government__primary_election Primary election]
+ * [[Primary election|government-primary_election]]
   
- * [government__legislative_session Legislative session]
+ * [[Legislative session|government-legislative_session]]
   
- * [government__legislative_committee_membership Legislative committee membership]
+ * [[Legislative committee membership|government-legislative_committee_membership]]
   
- * [government__legislative_committee_title Legislative committee title]
+ * [[Legislative committee title|government-legislative_committee_title]]
   
- * [government__national_anthem National Anthem]
+ * [[National Anthem|government-national_anthem]]
   
- * [government__national_anthem_of_a_country National anthem of a country]
+ * [[National anthem of a country|government-national_anthem_of_a_country]]
   
- * [government__us_vice_presidential_campaign US Vice Presidential campaign]
+ * [[US Vice Presidential campaign|government-us_vice_presidential_campaign]]
 
- * [government__us_presidential_campaign US Presidential campaign]
+ * [[US Presidential campaign|government-us_presidential_campaign]]
 
- * [government__general_election General election]
+ * [[General election|government-general_election]]
 
- * [government__legislative_election_results Legislative election results]
+ * [[Legislative election results|government-legislative_election_results]]
    
- * [government__canadian_mp Canadian Member of Parliament]
+ * [[Canadian Member of Parliament|government-canadian_mp]]
    
- * [government__australian_mp Australian Member of Parliament]
+ * [[Australian Member of Parliament|government-australian_mp]]
    
- * [government__political_ideology Political ideology]
+ * [[Political ideology|government-political_ideology]]
    	
- * [government__u_s_congressperson U.S. Congressperson]
+ * [[U.S. Congressperson|government-u_s_congressperson]]
    
- * [government__parliamentary_election Parliamentary election]
+ * [[Parliamentary election|government-parliamentary_election]]
    
- * [government__indirect_election Indirect election]
+ * [[Indirect election|government-indirect_election]]
    
- * [government__electoral_college Electoral college]
+ * [[Electoral college|government-electoral_college]]
    
- * [government__electoral_college_elected_office Electoral college elected office]
+ * [[Electoral college elected office|government-electoral_college_elected_office]]
    
- * [government__government_office_category Government office category]
+ * [[Government office category|government-government_office_category]]
    
- * [government__election_poll_score Election poll score]
+ * [[Election poll score|government-election_poll_score]]
    
- * [government__polling_authority Polling authority]
+ * [[Polling authority|government-polling_authority]]
    
- * [government__poll_respondent_category Poll respondent category]
+ * [[Poll respondent category|government-poll_respondent_category]]
   
- * [government__polled_entity Polled entity]
+ * [[Polled entity|government-polled_entity]]
    
- * [government__election_with_polls Election with polls]
+ * [[Election with polls|government-election_with_polls]]
   
- * [government__election_poll Election poll]
+ * [[Election poll|government-election_poll]]
    
- * [government__polled_area Polled area]
-   
+ * [[Polled area|government-polled_area]]
