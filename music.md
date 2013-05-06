@@ -1,139 +1,136 @@
-#summary Different types in Music Commons.
-
-= Music Commons =
+## Music Commons
 This is music commons
 
-=Types=
+## Types
 Here are the following types in Music Commons
 
 
- * [music__group_membership Musical Group Membership]	
+ * [[Musical Group Membership|music-group_membership]]
    
- * [music__recording_contribution Musical Contribution]	
+ * [[Musical Contribution|music-recording_contribution]]
    
- * [music__recording Musical Recording]
+ * [[Musical Recording|music-recording]]
 
- * [music__album Musical Album]
+ * [[Musical Album|music-album]]
 
- * [music__album_release_type Musical Album Type]
+ * [[Musical Album Type|music-album_release_type]]
 
- * [music__artist Musical Artist]
+ * [[Musical Artist|music-artist]]
 
- * [music__genre Musical genre]
+ * [[Musical genre|music-genre]]
 
- * [music__group_member Musician]
+ * [[Musician|music-group_member]]
 
- * [music__instrument Musical instrument]
+ * [[Musical instrument|music-instrument]]
 
- * [music__performance_role Musical Performance Role]
+ * [[Musical Performance Role|music-performance_role]]
 
- * [music__record_label Record label]
+ * [[Record label|music-record_label]]
 
- * [music__voice Musical voice]
+ * [[Musical voice|music-voice]]
 
- * [music__conductor Conductor]
+ * [[Conductor|music-conductor]]
 
- * [music__guitar Guitar]
+ * [[Guitar|music-guitar]]
 
- * [music__musical_instrument_company Musical instrument company]
+ * [[Musical instrument company|music-musical_instrument_company]]
 
- * [music__drummer Drummer]
+ * [[Drummer|music-drummer]]
 
- * [music__musical_scale Musical scale]
+ * [[Musical scale|music-musical_scale]]
 
- * [music__producer Record Producer]
+ * [[Record Producer|music-producer]]
 
- * [music__opera_singer Opera singer]
+ * [[Opera singer|music-opera_singer]]
 
- * [music__festival Music Festival]
+ * [[Music Festival|music-festival]]
 
- * [music__concert_tour Concert tour]
+ * [[Concert tour|music-concert_tour]]
 
- * [music__synthesizer Synthesizer]
+ * [[Synthesizer|music-synthesizer]]
 
- * [music__bassist Bassist]
+ * [[Bassist|music-bassist]]
 
- * [music__soundtrack Soundtrack]
+ * [[Soundtrack|music-soundtrack]]
 
- * [music__composer Composer]
+ * [[Composer|music-composer]]
 
- * [music__musical_chord Musical chord]
+ * [[Musical chord|music-musical_chord]]
 
- * [music__orchestra Orchestra]
+ * [[Orchestra|music-orchestra]]
 
- * [music__guitarist Guitarist]
+ * [[Guitarist|music-guitarist]]
 
- * [music__songwriter Songwriter]
+ * [[Songwriter|music-songwriter]]
 
- * [music__release Musical Release]
+ * [[Musical Release|music-release]]
 
- * [music__composition Composition]
+ * [[Composition|music-composition]]
 
- * [music__arrangement Arrangement]
+ * [[Arrangement|music-arrangement]]
 
- * [music__lyricist Lyricist]
+ * [[Lyricist|music-lyricist]]
 
- * [music__musical_group Musical Group]
+ * [[Musical Group|music-musical_group]]
 
- * [music__multipart_release Multi-Part Musical Release]
+ * [[Multi-Part Musical Release|music-multipart_release]]
    
- * [music__release_component Musical Release Component]	
+ * [[Musical Release Component|music-release_component]]
 
- * [music__engineer Recording Engineer]
+ * [[Recording Engineer|music-engineer]]
  
- * [music__track_contribution Track Contribution]
+ * [[Track Contribution|music-track_contribution]]
 
- * [music__media_format Media Format]
+ * [[Media Format|music-media_format]]
 
- * [music__conducted_ensemble Conducted Ensemble]	
+ * [[Conducted Ensemble|music-conducted_ensemble]]
 
- * [music__conducting_tenure Conducting Tenure]	
+ * [[Conducting Tenure|music-conducting_tenure]]
 
- * [music__compositional_form Composition type]
+ * [[Composition type|music-compositional_form]]
 
- * [music__performance_venue Concert Performance Venue]
+ * [[Concert Performance Venue|music-performance_venue]]
 
- * [music__concert_film Concert Film]
+ * [[Concert Film|music-concert_film]]
 
- * [music__concert_performance Concert Performance]
+ * [[Concert Performance|music-concert_performance]]
 
- * [music__tour_manager Tour Manager]
+ * [[Tour Manager|music-tour_manager]]
 
- * [music__concert_performance_role Concert Performance Role]
+ * [[Concert Performance Role|music-concert_performance_role]]
 
- * [music__concert Concert]
+ * [[Concert|music-concert]]
 
- * [music__concert_set_list Concert Set List]
+ * [[Concert Set List|music-concert_set_list]]
 
- * [music__live_album Live Album]
+ * [[Live Album|music-live_album]]
 
- * [music__single Canonical Version]
+ * [[Canonical Version|music-single]]
 
- * [music__music_video_gig Music video gig]
+ * [[Music video gig|music-music_video_gig]]
 
- * [music__music_video_crewmember Music video crewmember]
+ * [[Music video crewmember|music-music_video_crewmember]]
 
- * [music__music_video_character Music video character]
+ * [[Music video character|music-music_video_character]]
 
- * [music__music_video_subject Music video subject] 
+ * [[Music video subject|music-music_video_subject]]
 
- * [music__music_video_choreographer Music video choreographer]
+ * [[Music video choreographer|music-music_video_choreographer]]
    
- * [music__music_video_genre Music video genre]
+ * [[Music video genre|music-music_video_genre]]
    
- * [music__special_music_video_performance_type Special music video performance type]		 
+ * [[Special music video performance type|music-special_music_video_performance_type]]
    
- * [music__music_video Music video]
+ * [[Music video|music-music_video]]
    
- * [music__music_video_job Music video job]
+ * [[Music video job|music-music_video_job]]
    
- * [music__music_video_director Music video director]
+ * [[Music video director|music-music_video_director]]
    
- * [music__music_video_performance Music video performance]
+ * [[Music video performance|music-music_video_performance]]
    
- * [music__music_video_performer Music video performer]
+ * [[Music video performer|music-music_video_performer]]
    
- * [music__release_track Release track]
+ * [[Release track|music-release_track]]
    
- * [music__musical_tribute_act Musical tribute act]
-   
+ * [[Musical tribute act|music-musical_tribute_act]]   
