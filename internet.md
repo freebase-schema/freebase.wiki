@@ -1,38 +1,35 @@
-#summary Different types in Internet Commons.
-
-= Internet Commons =
+##Internet Commons
 This is internet commons
 
-=Types=
+##Types
 Here are the following types in Internet Commons
 
+ * [[Website|internet-website]]
 
- * [internet__website Website]   
+ * [[Blog|internet-blog]]
 
- * [internet__blog Blog]   
+ * [[Blogger|internet-blogger]]
 
- * [internet__blogger Blogger]   
-
- * [internet__website_category Website Category]
+ * [[Website Category|internet-website_category]]
    
- * [internet__api API]
+ * [[API|internet-api]]
    
- * [internet__protocol Protocol]
+ * [[Protocol|internet-protocol]]
    
- * [internet__website_status Website Status]
+ * [[Website Status|internet-website_status]]
   
- * [internet__top_level_domain Top Level Domain]
+ * [[Top Level Domain|internet-top_level_domain]]
    
- * [internet__top_level_domain_sponsor Top Level Domain Sponsor]
+ * [[Top Level Domain Sponsor|internet-top_level_domain_sponsor]]
    
- * [internet__top_level_domain_status Top Level Domain Status]
+ * [[Top Level Domain Status|internet-top_level_domain_status]]
    
- * [internet__top_level_domain_registry Top Level Domain Registry]
+ * [[Top Level Domain Registry|internet-top_level_domain_registry]]
    
- * [internet__top_level_domain_type Top Level Domain Type]
+ * [[Top Level Domain Type|internet-top_level_domain_type]]
   
- * [internet__website_owner Website Owner]
+ * [[Website Owner|internet-website_owner]]
   
- * [internet__social_network_user Social network user]	
+ * [[Social network user|internet-social_network_user]]
    
- * [internet__website_ownership Website ownership]   
+ * [[Website ownership|internet-website_ownership]]
