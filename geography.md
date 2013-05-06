@@ -1,92 +1,48 @@
-#summary Different types in People Commons.
+## Physical Geography Commons
+This is physical geography commons
 
-= Types =
-
-Here are the following types in People Commons
-
- * [people__cause_of_death Cause of Death]
-   
-
- * [people__gender Gender]
-   
-
- * [people__person Person]
-   
-
- * [people__marriage Marriage]
-   
-
- * [people__sibling_relationship Sibling_Relationship Sibling Relationship]
-   
-
- * [people__deceased_person Deceased Person]
-   
-
- * [people__profession Profession]
-   
-
- * [people__family_name Family name]
-   
-
- * [people__family Family]
-   
-
- * [people__marriage_union_type Marriage/union type]
-   
-
- * [people__wedding_venue Wedding venue]
-   
-
- * [people__place_lived Place lived]
-   
-
- * [people__ethnicity Ethnicity]
-   
-
- * [people__american_indian_group American Indian group]
-   
-	
- * [people__canadian_aboriginal_group Canadian aboriginal group]
-   
-
- * [people__chinese_ethnic_group Chinese ethnic group]
-   
-
- * [people__place_of_interment Place of interment]
-   
-
- * [people__family_member Family member]
-   
-
- * [people__measured_person Measured person]
-   
-
- * [people__human_measurement Human measurement]
-   
-
- * [people__measured_body_part Measured body part]
-   
-
- * [people__professional_field Professional field]
-   
-
- * [people__appointment Appointment]
-   
-
- * [people__appointment_nominee Appointment Nominee]
-   
-
- * [people__appointed_role Appointed Role]
-   
-
- * [people__appointee Appointee]
-   
-
- * [people__appointment_nomination Appointment Nomination]
-   
-
- * [people__appointer Appointer]
-   
+## Types
+Here are the following types in Physical Geography Commons
 
 
-	
+ * [[Mountain|geography-mountain]]
+
+ * [[Mountain range|geography-mountain_range]]
+
+ * [[Mountain type|geography-mountain_type]]
+
+ * [[Mountain age|geography-mountain_age]]
+
+ * [[Mountaineer|geography-mountaineer]]
+
+ * [[Waterfall|geography-waterfall]]
+
+ * [[Waterfall type|geography-waterfall_type]]
+
+ * [[Glacier|geography-glacier]]
+
+ * [[Glacier type|geography-glacier_type]]
+
+ * [[Glacier terminus|geography-glacier_terminus]]
+
+ * [[Glacier status|geography-glacier_status]]
+
+ * [[Mountain pass|geography-mountain_pass]]
+
+ * [[River|geography-tiver]]
+
+ * [[Lake|geography-lake]]
+
+ * [[Lake type|geography-lake_type]]
+
+ * [[Island|geography-island]]
+
+ * [[Island Group|geography-island_group]]
+
+ * [[Body Of Water|geography-body_of_water]]
+
+ * [[Geographical Feature|geography-geographical_feature]]
+
+ * [[Mountain Listing|geography-mountain_listing]]
+
+ * [[Geographical feature category|geography-geographical_feature_category]]
