@@ -1,12 +1,10 @@
-#summary Different types in Geology Commons.
-
-= Geology Commons =
+##Geology Commons
 This is geology commons
 
-=Types=
+##Types
 Here are the following types in Geology Commons
 
- * [geology__rock_type Rock type]
+ * [[Rock type|geology-rock_type]]
    
- * [geology__geological_formation Geological formation]
+ * [[Geological formation|geology-geological_formation]]
    
