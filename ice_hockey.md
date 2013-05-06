@@ -1,32 +1,21 @@
-#summary Different types in Ice Hockey Commons.
-
-= Ice Hockey Commons =
+##Ice Hockey Commons
 This is ice hockey commons
 
-=Types=
+##Types
 Here are the following types in Ice Hockey Commons
 
-
- * [ice_hockey__hockey_team Ice hockey team]
+ * [[Ice hockey team|ice_hockey-hockey_team]]
    
-
- * [ice_hockey__hockey_player Ice hockey player]
+ * [[Ice hockey player|ice_hockey-hockey_player]]
    
-
- * [ice_hockey__hockey_division Ice hockey division]
+ * [[Ice hockey division|ice_hockey-hockey_division]]
    
-
- * [ice_hockey__hockey_conference Ice hockey conference]
+ * [[Ice hockey conference|ice_hockey-hockey_conference]]
    
-
- * [ice_hockey__hockey_coach Ice hockey coach]
+ * [[Ice hockey coach|ice_hockey-hockey_coach]]
    
-
- * [ice_hockey__hockey_position Ice hockey position]
+ * [[Ice hockey position|ice_hockey-hockey_position]]
    
-
- * [ice_hockey__hockey_roster_position Ice hockey roster position]
+ * [[Ice hockey roster position|ice_hockey-hockey_roster_position]]
    
-
- * [ice_hockey__hockey_previous_roster_position Ice hockey previous roster position]
-   
+ * [[Ice hockey previous roster position|ice_hockey-hockey_previous_roster_position]]
