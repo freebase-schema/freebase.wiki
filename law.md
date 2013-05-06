@@ -1,83 +1,55 @@
-#summary Different types in Law Commons.
-
-= Law Commons =
+## Law Commons
 This is law commons
 
-=Types=
+## Types
 Here are the following types in Law Commons
 
-
- * [law__patent Patent]
+ * [[Patent|law-patent]]
    
-
- * [law__us_patent_category US Patent Category]
+ * [[US Patent Category|law-us_patent_category]]
    
-
- * [law__international_patent_category International Patent Category]
+ * [[International Patent Category|law-international_patent_category]]
    
-
- * [law__invention Invention]
+ * [[Invention|law-invention]]
    
-
- * [law__inventor Inventor]
+ * [[Inventor|law-inventor]]
    
-
- * [law__us_patent_type US Patent Type]
+ * [[US Patent Type|law-us_patent_type]]
    
-
- * [law__patent_assignee Patent Assignee]
+ * [[Patent Assignee|law-patent_assignee]]
   
-
- * [law__constitutional_Convention Constitutional Convention]
+ * [[Constitutional Convention|law-constitutional_Convention]]
    
-
- * [law__constitutional_amendment Constitutional Amendment]
+ * [[Constitutional Amendment|law-constitutional_amendment]]
    
-
- * [law__constitution Constitution]
+ * [[Constitution|law-constitution]]
    
-
- * [law__patent_office Patent office]
+ * [[Patent office|law-patent_office]]
    
-
- * [law__constitutional_convention_delegate Constitutional Convention Delegate]
+ * [[Constitutional Convention Delegate|law-constitutional_convention_delegate]]
    
-
- * [law__constitutional_amendment_proposer Constitutional Amendment Proposer]
+ * [[Constitutional Amendment Proposer|law-constitutional_amendment_proposer]]
    
-
- * [law__legal_case Legal case] 
+ * [[Legal case|law-legal_case]]
    
-
- * [law__courthouse Courthouse]
+ * [[Courthouse|law-courthouse]]
    
-
- * [law__judicial_title Judicial title]
+ * [[Judicial title|law-judicial_title]]
    
-
- * [law__court_jurisdiction_area Court jurisdiction area]
+ * [[Court jurisdiction area|law_court_jurisdiction_area]]
    
-
- * [law__legal_subject Legal subject]
+ * [[Legal subject|law-legal_subject]]
   
-
- * [law__court Court]
+ * [[Court|law-court]]
    
-
- * [law__judge Judge]
+ * [[Judge|law-judge]]
    
-
- * [law__court_courthouse_relationship Court  courthouse relationship]
+ * [[Court courthouse relationship|law-court_courthouse_relationship]]
    
-
- * [law__litigant Litigant]
+ * [[Litigant|law-litigant]]
    
-
- * [law__legal_party_role Litigation role]
+ * [[Litigation role|law-legal_party_role]]
    
-
- * [law__legal_case_party_relationship Legal case/party relationship]
+ * [[Legal case/party relationship|law-legal_case_party_relationship]]
    
-
- * [law__judicial_tenure Judicial tenure]
-   
+ * [[Judicial tenure|law-judicial_tenure]]
