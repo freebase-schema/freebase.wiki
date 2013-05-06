@@ -1,11 +1,9 @@
-#summary Different types in Library Commons.
-
-= Library Commons =
+##Library Commons
 This is library commons
 
-=Types=
+##Types
 Here are the following types in Library Commons
 
- * [library__public_library Public Library]
+ * [[Public Library|library-public_library]]
 
- * [library__public_library_system Public Library System]
+ * [[Public Library System|library-public_library_system]]
