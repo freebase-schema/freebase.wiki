@@ -5,98 +5,98 @@ This is film commons
 Here are the following types in Film Commons
 
 
- * [[Film|film__film]]
+ * [[Film|film-film]]
    
- * [[Film rating|film__content_rating]]
+ * [[Film rating|film-content_rating]]
    
- * [[Film director|film__director]]
+ * [[Film director|film-director]]
    
- * [[Film producer|film__producer]]
+ * [[Film producer|film-producer]]
    
- * [[Film writer|film__writer]]
+ * [[Film writer|film-writer]]
    
- * [[Film cinematographer|film__cinematographer]]
+ * [[Film cinematographer|film-cinematographer]]
    
- * [[Film editor|film__editor]]
+ * [[Film editor|film-editor]]
    
- * [[Film music contributor|film__music_contributor]]
+ * [[Film music contributor|film-music_contributor]]
    
- * [[Film actor|film__actor]]
+ * [[Film actor|film-actor]]
    
- * [[Film rating system|film__content_rating_system]]
+ * [[Film rating system|film-content_rating_system]]
   
- * [[Film cut|film__film_cut]]
+ * [[Film cut|film-film_cut]]
    
- * [[Film collection|film__film_collection]]
+ * [[Film collection|film-film_collection]]
    
- * [[Film theorist|film__film_theorist]]
+ * [[Film theorist|film-film_theorist]]
    
- * [[Film festival|]]
+ * [[Film festival|film-film_festival]]
    
- * [[Film company|film__film_company]]
+ * [[Film company|film-film_company]]
    
- * [[Film job|film__film_job]]
+ * [[Film job|film-film_job]]
   
- * [[Film critic|film__film_critic]]
+ * [[Film critic|film-film_critic]]
 
- * [[Film series|film__film_series]]
+ * [[Film series|film-film_series]]
 
- * [[Film format|film__film_format]]
+ * [[Film format|film-film_format]]
 
- * [[Film genre|film__film_genre]]
+ * [[Film genre|film-film_genre]]
 
- * [[Filming location|film__film_location]]
+ * [[Filming location|film-film_location]]
 
- * [[Film story contributor|film__film_story_contributor]]
+ * [[Film story contributor|film-film_story_contributor]]
 
- * [[Film subject|film__film_subject]]
+ * [[Film subject|film-film_subject]]
 
- * [[Film character|film__film_character]]
+ * [[Film character|film-film_character]]
 
- * [[Special film performance type|film__special_film_performance_type]]
+ * [[Special film performance type|film-special_film_performance_type]]
 
- * [[Personal film appearance|film__personal_film_appearance]]
+ * [[Personal film appearance|film-personal_film_appearance]]
 
- * [[Film crew gig|film_crew_gig]]
+ * [[Film crew gig|film-film_crew_gig]]
 
- * [[Film distributor|film__film_distributor]]
+ * [[Film distributor|film-film_distributor]]
 
- * [[Film-Film company relationship|film__film_film_company_relationship]]
+ * [[Film-Film company relationship|film-film_film_company_relationship]]
 
- * [[Film-Film distributor relationship|film__film_film_distributor_relationship]]
+ * [[Film-Film distributor relationship|film-film_film_distributor_relationship]]
 
- * [[Production company|film__production_company]]
+ * [[Production company|film-production_company]]
 
- * [[Film distribution medium|film__film_distribution_medium]]
+ * [[Film distribution medium|film-film_distribution_medium]]
 
- * [[Film company role or service|film__film_company_role_or_service]]
+ * [[Film company role or service|film-film_company_role_or_service]]
 
- * [[Film regional release date|film__film_regional_release_date]]
+ * [[Film regional release date|film-film_regional_release_date]]
 
- * [[Film screening venue|film__film_screening_venue]]
+ * [[Film screening venue|film-film_screening_venue]]
 
- * [[Film festival event|film__film_festival_event]]
+ * [[Film festival event|film-film_festival_event]]
 
- * [[Film festival sponsorship|film__film_festival_sponsorship]]
+ * [[Film festival sponsorship|film-film_festival_sponsorship]]
 
- * [[Film festival sponsor|film__film_festival_sponsor]]
+ * [[Film festival sponsor|film-film_festival_sponsor]]
 
- * [[Film festival focus|film__film_festival_focus]]
+ * [[Film festival focus|film-film_festival_focus]]
 
- * [[Film featured song|film__film_featured_song]]
+ * [[Film featured song|film-film_featured_song]]
 
- * [[Film casting director|film__film_casting_director]]
+ * [[Film casting director|film-film_casting_director]]
 
- * [[Film production designer|film__film_production_designer]]
+ * [[Film production designer|film-film_production_designer]]
 
- * [[Film art director|film__film_art_director]]
+ * [[Film art director|film-film_art_director]]
 
- * [[Film set decorator|film__film_set_designer]]
+ * [[Film set decorator|film-film_set_designer]]
 
- * [[Person or entity appearing in film|film__person_or_entity_appearing_in_film]]
+ * [[Person or entity appearing in film|film-person_or_entity_appearing_in_film]]
 
- * [[Film song relationship|film__film_song_relationship]]
+ * [[Film song relationship|film-film_song_relationship]]
 
- * [[Film song performer|film__film_song_performer]]
+ * [[Film song performer|film-film_song_performer]]
 
- * [[Film song|film__film_song]]
+ * [[Film song|film-film_song]]
