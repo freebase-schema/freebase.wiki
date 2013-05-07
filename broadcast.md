@@ -4,52 +4,52 @@ This is broadcast commons
 ## Types
 Here are the following types in Broadcast Commons
 
- * [TV Station](broadcast-tv_station)
+ * [[TV Station|broadcast-tv_station]]
 
- * [TV Channel](broadcast-tv_channel)
+ * [[TV Channel|broadcast-tv_channel]]
   
- * [TV station owner](broadcast-tv_station_owner)
+ * [[TV station owner|broadcast-tv_station_owner]]
   
- * [TV signal type](broadcast-tv_signal_type)
+ * [[TV signal type|broadcast-tv_signal_type]]
   
- * [Radio Station](broadcast-radio_station)
+ * [[Radio Station|broadcast-radio_station]]
   
- * [Radio format](broadcast-radio_format)
+ * [[Radio format|broadcast-radio_format]]
  
- * [Radio station owner](broadcast-radio_station_owner)
+ * [[Radio station owner|broadcast-radio_station_owner]]
   
- * [Broadcast station class](broadcast-broadcast_station_class)
+ * [[Broadcast station class|broadcast-broadcast_station_class]]
   
- * [Callsign duration](broadcast-callsign_duration)
+ * [[Callsign duration|broadcast-callsign_duration]]
   
- * [Affiliation duration](broadcast-affiliation_duration)
+ * [[Affiliation duration|broadcast-affiliation_duration]]
   
- * [Cable/satellite availability](broadcast-cable_satellite_availability)
+ * [[Cable/satellite availability|broadcast-cable_satellite_availability]]
   
- * [Broadcast Advisory](broadcast-broadcast_advisory)
+ * [[Broadcast Advisory|broadcast-broadcast_advisory]]
  
- * [Broadcast Artist](broadcast-broadcast_artist)
+ * [[Broadcast Artist|broadcast-broadcast_artist]]
  
- * [Broadcast](broadcast-broadcast)
+ * [[Broadcast|broadcast-broadcast]]
 
- * [Broadcast Content](broadcast-broadcast_content)
+ * [[Broadcast Content|broadcast-broadcast_content]]
 
- * [Broadcast Distributor](broadcast-broadcast_distributor)
+ * [[Broadcast Distributor|broadcast-broadcast_distributor]]
  
- * [Broadcast Genre](broadcast-broadcast_genre)
+ * [[Broadcast Genre|broadcast-broadcast_genre]]
  
- * [Internet Stream](broadcast-internet_stream)
+ * [[Internet Stream|broadcast-internet_stream]]
  
- * [Podcast Feed](broadcast-podcast_feed)
+ * [[Podcast Feed|broadcast-podcast_feed]]
  
- * [Broadcast Producer](broadcast-broadcast_producer)
+ * [[Broadcast Producer|broadcast-broadcast_producer]]
  
- * [Radio affiliation duration](broadcast-radio_affiliation_duration)
+ * [[Radio affiliation duration|broadcast-radio_affiliation_duration]]
  	
- * [Radio network](broadcast-radio_network)
+ * [[Radio network|broadcast-radio_network]]
  
- * [AM terrestrial broadcast facility](broadcast-am_terrestrial_broadcast_facility)
+ * [[AM terrestrial broadcast facility|broadcast-am_terrestrial_broadcast_facility]]
  
- * [FM terrestrial broadcast facility](broadcast-fm_terrestrial_broadcast_facility)
+ * [[FM terrestrial broadcast facility|broadcast-fm_terrestrial_broadcast_facility]]
  
- * [TV terrestrial broadcast facility](broadcast-tv_terrestrial_broadcast_facility)
+ * [[TV terrestrial broadcast facility|broadcast-tv_terrestrial_broadcast_facility]]
