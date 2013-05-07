@@ -1,56 +1,39 @@
-= Event Commons =
+## Event Commons
 This is event commons
 
-=Types=
+## Types
 Here are the following types in Event Commons
  
- * [event__disaster Disaster]
+ * [[Disaster|event-disaster]]
+
+ * [[Disaster type|event-disaster_type]]
+
+ * [[Disaster victim|event-disaster_victim]]
    
+ * [[Disaster survivor|event-disaster_survivor]]
 
- * [event__disaster_type Disaster type]
-   
+ * [[Disaster-affected structure|event-disaster_affected_structure]]
 
- * [event__disaster_victim Disaster victim]
-   
+ * [[Event|event-event]]
 
- * [event__disaster_survivor Disaster survivor]
-   
+ * [[Promoted event|event-promoted_event]]
 
- * [event__disaster_affected_structure Disaster-affected structure]
-   
+ * [[Event producer|event-event_producer]]
 
- * [event__event Event]
-  
+ * [[Produced event|event-produced_event]]
 
- * [event__promoted_event Promoted event]
-   
+ * [[Event promoter|event-event_promoter]]
 
- * [event__event_producer Event producer]
-   
+ * [[Presented work|event-presented_work]]
 
- * [event__produced_event Produced event]
-   
+ * [[Speech or presentation|event-speech_or_presentation]]
 
- * [event__event_promoter Event promoter]
-   
+ * [[Type of public presentation|event-type_of_public_presentation]]
 
- * [event__presented_work Presented work]
-  
+ * [[Public speaker|event-public_speaker]]
 
- * [event__speech_or_presentation Speech or presentation]
-   
+ * [[Public speaking event|event-public_speaking_event]]
 
- * [event__type_of_public_presentation Type of public presentation]
-   
+ * [[Speech topic|event-speech_topic]]
 
- * [event__public_speaker Public speaker]
-   
-
- * [event__public_speaking_event Public speaking event]
-   
-
- * [event__speech_topic Speech topic]
-   
-
- * [event__recurring_event Recurring event]
-   
+ * [[Recurring event|event-recurring_event]]
