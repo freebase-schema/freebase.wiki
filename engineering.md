@@ -1,54 +1,53 @@
-= Engineering Commons =
+## Engineering Commons
 This is engineering commons
 
-=Types=
+## Types
 Here are the following types in Engineering Commons
 
- * [engineering__electric_current_type Electric current type]	
+ * [[Electric current type|engineering-electric_current_type]]
    
- * [engineering__material Material]
+ * [[Material|engineering-material]]
    
- * [engineering__signal_modulation_mode Signal Modulation Mode]	
+ * [[Signal Modulation Mode|engineering-signal_modulation_mode]]
    
- * [engineering__channel_access_method Channel access method]
+ * [[Channel access method|engineering-channel_access_method]]
   
- * [engineering__valvetrain_configuration Valvetrain configuration]
+ * [[Valvetrain configuration|engineering-valvetrain_configuration]]
    
- * [engineering__power_plug_standard_type Power plug standard type]
+ * [[Power plug standard type|engineering-power_plug_standard_type]]
    
- * [engineering__piston_configuration Piston configuration]
+ * [[Piston configuration|engineering-piston_configuration]]
 
- * [engineering__piston_engine Piston engine]
+ * [[Piston engine|engineering-piston_engine]]
    
- * [engineering__power_plug_standard Power plug standard]
+ * [[Power plug standard|engineering-power_plug_standard]]
   
- * [engineering__battery_size_cell_variation Battery size cell variation]
+ * [[Battery size cell variation|engineering-battery_size_cell_variation]]
    
- * [engineering__battery_size Battery size]
+ * [[Battery size|engineering-battery_size]]
    
- * [engineering__battery Battery]
+ * [[Battery|engineering-battery]]
    
- * [engineering__engine_cooling_method Engine cooling method]
+ * [[Engine cooling method|engineering-engine_cooling_method]]
 
- * [engineering__engine Engine]
+ * [[Engine|engineering-engine]]
 
- * [engineering__engine_designer Engine designer]
+ * [[Engine designer|engineering-engine_designer]]
 
- * [engineering__fuel_delivery_method Fuel delivery method]
+ * [[Fuel delivery method|engineering-fuel_delivery_method]]
 
- * [engineering__engine_category Engine category]
+ * [[Engine category|engineering-engine_category]]
 
- * [engineering__location_with_mains_power Location with mains power]	
+ * [[Location with mains power|engineering-location_with_mains_power]]
    
- * [engineering__battery_cell_type Battery cell type]	
+ * [[Battery cell type|engineering-battery_cell_type]]
    
- * [engineering__reaction_engine Reaction engine]
+ * [[Reaction engine|engineering-reaction_engine]]
    
- * [engineering__engine_energy_source Engine energy source]
+ * [[Engine energy source|engineering-engine_energy_source]]
    
- * [engineering__material_composition Material Composition]
+ * [[Material Composition|engineering-material_composition]]
    
- * [engineering__battery_shape_format Battery shape format]
+ * [[Battery shape format|engineering-battery_shape_format]]
    
- * [engineering__mains_power Mains power]
-   
+ * [[Mains power|engineering-mains_power]]
