@@ -4,42 +4,42 @@ This is boats commons
 ## Types
 Here are the following types in Boats Commons
 
- * [Ship Builder](boats-ship_builder)
+ * [[Ship Builder|boats-ship_builder]]
 
- * [Ship Designer](boats-ship_designer)
+ * [[Ship Designer|boats-ship_designer]]
 
- * [Boat Disposition](boats-boat_disposition)
+ * [[Boat Disposition|boats-boat_disposition]]
 
- * [Boat Fate ](boats-boat_fate)
+ * [[Boat Fate |boats-boat_fate]]
 
- * [Warship Armament](boats-warship_armament)
+ * [[Warship Armament|boats-warship_armament]]
 
- * [Warship Service Period](boats-warship_service_period)
+ * [[Warship Service Period|boats-warship_service_period]]
 
- * [Hull Configuration](boats-hull_configuration)
+ * [[Hull Configuration|boats-hull_configuration]]
 
- * [Ship class](boats-ship_class)
+ * [[Ship class|boats-ship_class]]
 
- * [Ship Powerplant System](boats-ship_powerplant_system)
+ * [[Ship Powerplant System|boats-ship_powerplant_system]]
 
- * [Ship Powerplant](boats-ship_powerplant)
+ * [[Ship Powerplant|boats-ship_powerplant]]
 
- * [Engine](boats-engine)
+ * [[Engine|boats-engine]]
 
- * [Nuclear Powerplant](boats-nuclear_powerplant)
+ * [[Nuclear Powerplant|boats-nuclear_powerplant]]
 
- * [Motor](boats-motor)
+ * [[Motor|boats-motor]]
 
- * [Engine Fuel](boats-engine_fuel)
+ * [[Engine Fuel|boats-engine_fuel]]
 
- * [Ship type](boats-ship_type)
+ * [[Ship type|boats-ship_type]]
 
- * [Ship](boats-ship)
+ * [[Ship|boats-ship]]
 
- * [Means of propulsion](boats-means_of_propulsion)
+ * [[Means of propulsion|boats-means_of_propulsion]]
 
- * [Hull material](boats-hull_material)
+ * [[Hull material|boats-hull_material]]
 
- * [Ship ownership](boats-ship_ownership)
+ * [[Ship ownership|boats-ship_ownership]]
 
- * [Ship owner](boats-ship_owner)
+ * [[Ship owner|boats-ship_owner]]
