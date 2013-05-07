@@ -8,7 +8,7 @@ This wiki contains documentation for freebase commons schemas. There are current
 * [[Astronomy|astronomy]]
 * [[Automotive|automotive]]
 * [[Aviation|aviation]]
-* [[Awards|awards]]
+* [[Awards|award]]
 
 ## **B**
 * [[Baseball|baseball]]
