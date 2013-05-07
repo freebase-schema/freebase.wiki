@@ -1,96 +1,65 @@
-= Education Commons =
+## Education Commons
 This is education commons
 
-= Types =
-
+## Types
 Here are the following types in Education Commons
 
- * [education__educational_degree Degree]
+ * [[Degree|education-educational_degree]]
    
-
- * [education__educational_Institution Educational Institution]
+ * [[Educational Institution|education-educational_Institution]]
    
-
- * [education__school_mascot School mascot]
+ * [[School mascot|education-school_mascot]]
    
-
- * [education__school_newspaper School newspaper]
+ * [[School newspaper|education-school_newspaper]]
   
-
- * [education__school_category School category]
+ * [[School category|education-school_category]]
    
-
- * [education__fraternity_sorority Fraternity Sorority]
+ * [[Fraternity Sorority|education-fraternity_sorority]]
   
-
- * [education__fraternity_sorority_type Fraternity sorority type]
+ * [[Fraternity sorority type|education-fraternity_sorority_type]]
    
-
- * [education__school School]
+ * [[School|education-school]]
    
-
- * [education__school_district School district]
+ * [[School district|education-school_district]]
   
-
- * [education__university College University]
+ * [[College University|education-university]]
   
-
- * [education__education Education]
+ * [[Education|education-education]]
    
+ * [[Field Of Study|education-field_of_study]]
 
- * [education__field_of_study Field Of Study]
+ * [[Dissertation|education-dissertation]]
    
-
- * [education__dissertation Dissertation]
+ * [[Academic|education-academic]]
    
+ * [[Academic institution|education-academic_institution]]
 
- * [education__academic Academic]
+ * [[Academic post|education-academic_post]]
    
-
- * [education__academic_institution Academic institution]
+ * [[Academic post title|education-academic_post_title]]
+   
+ * [[Grade level|education-grade_level]]
+   
+ * [[Student teacher ratio|education-student_teacher_ratio]]
+   
+ * [[School magazine|education-school_magazine]]
   
-
- * [education__academic_post Academic post]
+ * [[Student organization|education-student_organization]]
    
-
- * [education__academic_post_title Academic post title]
+ * [[Student radio station|education-student_radio_station]]
    
-
- * [education__grade_level Grade level]
+ * [[Gender enrollment|education-gender_enrollment]]
    
-
- * [education__student_teacher_ratio Student teacher ratio]
-   
-
- * [education__school_magazine School magazine]
+ * [[Department|education-department]]
   
-
- * [education__student_organization Student organization]
-   
-
- * [education__student_radio_station Student radio station]
-   
-
- * [education__gender_enrollment Gender enrollment]
-   
-
- * [education__department Department]
-   
-
- * [education__university_system University system]
+ * [[University system|education-university_system]]
   
-
- * [education__honorary_Degree Honorary Degree]
+ * [[Honorary Degree|education-honorary_Degree]]
   
-
- * [education__honorary_degree_recipient Honorary Degree Recipient]
+ * [[Honorary Degree Recipient|education-honorary_degree_recipient]]
    
-
- * [education__educational_institution_campus Educational Institution Campus]
+ * [[Educational Institution Campus|education-educational_institution_campus]]
    
-
- * [education__acceptance_rate Acceptance rate]
+ * [[Acceptance rate|education-acceptance_rate]]
    
-
- * [education__athletics_brand Athletics brand]
-   
+ * [[Athletics brand|education-athletics_brand]]
