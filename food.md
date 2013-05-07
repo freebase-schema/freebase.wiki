@@ -32,7 +32,7 @@ Here are the following types in Food and Drink Commons
    
  * [[Cheese milk source|food-cheese_milk_source]]
    
- * [[Beer Style Category|food-Beer Style Category]]	
+ * [[Beer Style Category|food-beer_style_category]]	
    
  * [[Dish|food-dish]]
    
