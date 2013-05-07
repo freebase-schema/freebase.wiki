@@ -4,134 +4,134 @@ This is  food and drink commons
 ## Types
 Here are the following types in Food and Drink Commons
 
- * [Cheese](food__cheese)
+ * [[Cheese|food-cheese]]
    
- * [Cheese texture](food__cheese_texture)
+ * [[Cheese texture|food-cheese_texture]]
   
- * [Cheese certification](food__cheese_certification)
+ * [[Cheese certification|food-cheese_certification]]
 
- * [Brewery / Brand of beer](food__brewery_brand_of_beer)
+ * [[Brewery / Brand of beer|food-brewery_brand_of_beer]]
    
- * [Beer style](food__beer_style)
+ * [[Beer style|food-beer_style]]
    
- * [Beer](food__beer)
+ * [[Beer|food-beer]]
    
- * [Tea](food__tea)
+ * [[Tea|food-tea]]
    
- * [Tea type](food__tea_type)
+ * [[Tea type|food-tea_type]]
 
- * [Bottled water](food__bottled_water)
+ * [[Bottled water|food-bottled_water]]
    
- * [Beverage type](food__beverage_type)
+ * [[Beverage type|food-beverage_type]]
   
- * [Beverage](food__beverage)
+ * [[Beverage|food-beverage]]
    
- * [Candy bar](food__candy_bar)	
+ * [[Candy bar|food-candy_bar]]	
    
- * [Candy bar manufacturer](food__candy_bar_manufacturer)
+ * [[Candy bar manufacturer|food-candy_bar_manufacturer]]
    
- * [Cheese milk source](food__cheese_milk_source)
+ * [[Cheese milk source|food-cheese_milk_source]]
    
- * [Beer Style Category]()	
+ * [[Beer Style Category|food-Beer Style Category]]	
    
- * [Dish](food__dish)
+ * [[Dish|food-dish]]
    
- * [Type of dish](food__type_of_dish)
+ * [[Type of dish|food-type_of_dish]]
   
- * [Ingredient](food__ingredient)
+ * [[Ingredient|food-ingredient]]
    
- * [Beer country / region](food__beer_country_region)
+ * [[Beer country / region|food-beer_country_region]]
    
- * [Beer containment](food__beer_containment)
+ * [[Beer containment|food-beer_containment]]
    
- * [Beer container](food__beer_container)
+ * [[Beer container|food-beer_container]]
    
- * [Restaurant](dining__restaurant)
+ * [[Restaurant|dining-restaurant]]
   
- * [Restaurant-chef association](dining__restaurant_chef_association)
+ * [[Restaurant-chef association|dining-restaurant_chef_association]]
    
- * [Chef](dining__chef)
+ * [[Chef|dining-chef]]
   
- * [Cuisine](dining__cuisine)
+ * [[Cuisine|dining-cuisine]]
    
- * [Blended spirit](distilled_spirits__blended_spirit)
+ * [[Blended spirit|distilled_spirits-blended_spirit]]
    
- * [Infused spirit style](distilled_spirits__infused_spirit_style)
+ * [[Infused spirit style|distilled_spirits-infused_spirit_style]]
    
- * [Spirit bottler](distilled_spirits__spirit_bottler)
+ * [[Spirit bottler|distilled_spirits-spirit_bottler]]
    
- * [Spirit aging](distilled_spirits__spirit_aging)
+ * [[Spirit aging|distilled_spirits-spirit_aging]]
   
- * [Fermentation base](distilled_spirits__fermentation_base)
+ * [[Fermentation base|distilled_spirits-fermentation_base]]
    
- * [Distilled spirit type](distilled_spirits__distilled_spirit_type)
+ * [[Distilled spirit type|distilled_spirits-distilled_spirit_type]]
 
- * [Spirit product manufacturer](distilled_spirits__spirit_blender)	
+ * [[Spirit product manufacturer|distilled_spirits-spirit_blender]]
    
- * [Spirit-producing region](distilled_spirits__spirit_producing_region)
+ * [[Spirit-producing region|distilled_spirits-spirit_producing_region]]
    
- * [Distilled spirit](distilled_spirits__distilled_spirit)
+ * [[Distilled spirit|distilled_spirits-distilled_spirit]]
    
- * [Distillery](distilled_spirits__distillery)
+ * [[Distillery|distilled_spirits-distillery]]
    
- * [Infused spirit](distilled_spirits__infused_spirit)
+ * [[Infused spirit|distilled_spirits-infused_spirit]]
    
- * [Blended spirit style](distilled_spirits__blended_spirit_style)
+ * [[Blended spirit style|distilled_spirits-blended_spirit_style]]
    
- * [Appellation](wine__appellation)
+ * [[Appellation|wine-appellation]]
    
- * [Vineyard](wine__vineyard)
+ * [[Vineyard|wine-vineyard]]
    
- * [Wine color](wine_wine_color)	
+ * [[Wine color|wine-wine_color]]
   
- * [Grape Variety](wine__grape_variety)
+ * [[Grape Variety|wine-grape_variety]]
    
- * [Fruit Source](wine__fruit_source)
+ * [[Fruit Source|wine-fruit_source]]
 
- * [Grape Variety Composition](wine__grape_variety_composition)
+ * [[Grape Variety Composition|wine_grape_variety_composition]]
 
- * [Wine Producer](wine__wine_producer)
+ * [[Wine Producer|wine-wine_producer]]
 
- * [Wine Region](wine__wine_region)
+ * [[Wine Region|wine-wine_region]]
    
- * [Wine Type](wine__wine_type)
+ * [[Wine Type|wine-wine_type]]
    
- * [Wine](wine__wine)
+ * [[Wine|wine-wine]]
    
- * [Wine Sub-region](wine__wine_sub_region)
+ * [[Wine Sub-region|wine-wine_sub_region]]
    
- * [Licensee tenure](licensee_tenure)	
+ * [[Licensee tenure|licensee_tenure]]
 
- * [Drinking establishment licensee](food__drinking_establishment_licensee)
+ * [[Drinking establishment licensee|food__drinking_establishment_licensee]]
 
- * [Drinking establishment](food__drinking_establishment)
+ * [[Drinking establishment|food__drinking_establishment]]
    
- * [Drinking establishment type](food__drinking_establishment_type)
+ * [[Drinking establishment type|food__drinking_establishment_type]]
    
- * [Recipe author](Recipe_author)
+ * [[Recipe author|Recipe_author]]
    
- * [Diet follower](Diet_follower)
+ * [[Diet follower|Diet_follower]]
    
- * [Culinary tool](Culinary_tool)
+ * [[Culinary tool|Culinary_tool]]
   
- * [Culinary measure](Culinary_measure)
+ * [[Culinary measure|Culinary_measure]]
 
- * [Recipe ingredient](Recipe_ingredient)
+ * [[Recipe ingredient|Recipe_ingredient]]
 
- * [Diet](Diet)
+ * [[Diet|Diet]]
 
- * [Recipe](Recipe)
+ * [[Recipe|Recipe]]
 
- * [Recipe collection Food](Recipe_collection_Food)
+ * [[Recipe collection Food|Recipe_collection_Food]]
 
- * [Nutrient](Nutrient)
+ * [[Nutrient|food-nutrient]]
 
- * [Nutrition Fact](Nutrition_Fact)
+ * [[Nutrition Fact|food-nutrition_fact]]
 
- * [Culinary Technique](Culinary_Technique)
+ * [[Culinary Technique|food-culinary_technique]]
 
- * [Wine style](Wine_style)
+ * [[Wine style|food-wine_style]]
 
- * [Beer production](Beer_production)
+ * [[Beer production|food-beer_production]]
 
- * [Dietary restriction](Dietary_restriction)
+ * [[Dietary restriction|food-dietary_restriction]]
