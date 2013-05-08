@@ -1,4 +1,4 @@
-##Building (architecture/building)
+##Building (/architecture/building)
 
 ## Type Definition
 
