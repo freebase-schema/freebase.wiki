@@ -4,72 +4,72 @@ Content for Architecture Commons
 ## Types
 Here are the following types in architecture commons
 
- * [Skyscraper](architecture-skyscraper)
+ * [[Skyscraper|architecture-skyscraper]]
 
- * [House](architecture-house)
+ * [[House|architecture-house]]
 
- * [Architect](architecture-architect)
+ * [[Architect|architecture-architect]]
 
- * [Structure](architecture-structure)
+ * [[Structure|architecture-structure]]
 
- * [Building](architecture-building)
+ * [[Building|architecture-building]]
 
- * [Architecture firm](architecture-architecture_firm)
+ * [[Architecture firm|architecture-architecture_firm]]
 
- * [Architectural contractor](architecture-architectural_contractor)
+ * [[Architectural contractor|architecture-architectural_contractor]]
 
- * [Architectural structure owner](architecture-architectural_structure_owner)
+ * [[Architectural structure owner|architecture-architectural_structure_owner]]
 
- * [Architecture firm partner](architecture-architecture_firm_partner)
+ * [[Architecture firm partner|architecture-architecture_firm_partner]]
 
- * [Building complex](architecture-building_complex)
+ * [[Building complex|architecture-building_complex]]
 
- * [Tower](architecture-tower)
+ * [[Tower|architecture-tower]]
 
- * [Museum](architecture-museum)
+ * [[Museum|architecture-museum]]
 
- * [Museum director](architecture-museum_director)
+ * [[Museum director|architecture-museum_director]]
 
- * [Engineer](architecture-engineer)
+ * [[Engineer|architecture-engineer]]
 
- * [Structural engineer](architecture-structural_engineer)
+ * [[Structural engineer|architecture-structural_engineer]]
 
- * [Civil engineer](architecture-civil_engineer)
+ * [[Civil engineer|architecture-civil_engineer]]
 
- * [Engineering firm](architecture-engineering_firm)
+ * [[Engineering firm|architecture-engineering_firm]]
 
- * [Architectural style](architecture-architectural_style)
+ * [[Architectural style|architecture-architectural_style]]
 
- * [Unrealized design](architecture-unrealized_design)
+ * [[Unrealized design|architecture-unrealized_design]]
 
- * [Building function](architecture-building_function)
+ * [[Building function|architecture-building_function]]
 
- * [Destruction method](architecture-destruction_method)
+ * [[Destruction method|architecture-destruction_method]]
 
- * [Landscape architect](architecture-landscape_architect)
+ * [[Landscape architect|architecture-landscape_architect]]
    
- * [Landscape project](architecture-landscape_project)
+ * [[Landscape project|architecture-landscape_project]]
    
- * [Ownership](architecture-ownership)
+ * [[Ownership|architecture-ownership]]
    
- * [Type of museum](architecture-type_of_museum)
+ * [[Type of museum|architecture-type_of_museum]]
    
- * [Building Occupant](architecture-building_occupant)
+ * [[Building Occupant|architecture-building_occupant]]
    
- * [Occupancy](architecture-occupancy)
+ * [[Occupancy|architecture-occupancy]]
    
- * [Light characteristic](architecture-light_characteristic)
+ * [[Light characteristic|architecture-light_characteristic]]
    
- * [Tower shape](architecture-tower_shape)
+ * [[Tower shape|architecture-tower_shape]]
    
- * [Light color range](architecture-light_color_range)
+ * [[Light color range|architecture-light_color_range]]
    
- * [Light sequence](architecture-light_sequence)
+ * [[Light sequence|architecture-light_sequence]]
    
- * [Lighthouse construction material](architecture-lighthouse_construction_material)
+ * [[Lighthouse construction material|architecture-lighthouse_construction_material]]
 
- * [Lighthouse](architecture-lighthouse)
+ * [[Lighthouse|architecture-lighthouse]]
 
- * [Light attributes](architecture-light_attributes)
+ * [[Light attributes|architecture-light_attributes]]
 
- * [Venue](architecture-venue)
+ * [[Venue|architecture-venue]]
