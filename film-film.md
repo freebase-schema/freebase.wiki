@@ -43,7 +43,7 @@ Film is a release of a visual narrative composed of a series of moving images th
 * Music Videos and Music Video Compilations may resemble films in having actors, dialogue, plot but are almost always specific promotional video(s) for a specific song(s) or set of songs if a medley (e.g.: [[Thriller|http://www.freebase.com/view/en/thriller_1983]], [[Girls Just Want To Have Fun|http://www.freebase.com/view/en/girls_just_want_to_have_fun]], [[November Rain|http://www.freebase.com/view/en/november_rain]], Depeche Mode's 1988 compilation of videos called [[Strange|http://www.freebase.com/view/en/strange_1988]]).
  * As of this time we have no commons type for music videos.
 
-* Film series are a series of closely related films (e.g.: [[Looney Tunes|http://www.freebase.com/view/en/looney_tunes]], [[Three Colors|http://www.freebase.com/view/en/three_colors]], [http://www.freebase.com/view/en/otoko_wa_tsurai_yo Otoko wa Tsurai yo],and [[James Bond film series|http://www.freebase.com/view/en/james_bond_film_series]]).
+* Film series are a series of closely related films (e.g.: [[Looney Tunes|http://www.freebase.com/view/en/looney_tunes]], [[Three Colors|http://www.freebase.com/view/en/three_colors]], [[Otoko wa Tsurai yo|http://www.freebase.com/view/en/otoko_wa_tsurai_yo]], and [[James Bond film series|http://www.freebase.com/view/en/james_bond_film_series]]).
  * Type as [[Film Series|http://www.freebase.com/type/schema/film/film_series]].
 
 * Film trailers are considered promotional material, thus are an advertisement. They may appear to be very film-like, but we classify them as an ad (promo) for the film.
