@@ -26,3 +26,6 @@ A film director is the person or persons credited with directing the cast and cr
   *  Type as [[Film Crewmember|http://www.freebase.com/view/film/film_crewmember]]
  * A person who directs non-film television program episodes or segments(e.g.: [[Arlene Sanford|http://www.freebase.com/view/en/arlene_sanford]])
   * Type as a [[TV Director|http://www.freebase.com/view/tv/tv_director]]
+
+### Identity Criterion
+ * [[Film Director Identity Criteria|film-director-id_criteria]]
