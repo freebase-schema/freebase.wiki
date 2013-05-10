@@ -1,4 +1,4 @@
-### Film Director (/film/film_director)
+### Film Director (/film/director)
 
 ### Type Definition
 A film director is the person or persons credited with directing the cast and crew in the making of a film and whose vision guides the creative side of the production.
