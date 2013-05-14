@@ -7,7 +7,7 @@
 * [[Astronomy|astronomy]]
 * [[Automotive|automotive]]
 * [[Aviation|aviation]]
-* [[Awards|awards]]
+* [[Awards|award]]
 
 ## **B**
 * [[Baseball|baseball]]
