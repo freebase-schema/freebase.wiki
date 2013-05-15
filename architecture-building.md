@@ -16,8 +16,8 @@ A building is a man-made structure designed for shelter or for continuous or per
 
 ### Things That Are NOT Buildings
 * nonbuilding structures such as bridges, tunnels and dams (e.g. [[Brooklyn Bridge|http://www.freebase.com/view/en/brooklyn_bridge]], [[Channel Tunnel|http://www.freebase.com/view/en/channel_tunnel]])
-** Use the [[structure|http://www.freebase.com/view/architecture/structure]] type for these.
+ * Use the [[structure|http://www.freebase.com/view/architecture/structure]] type for these.
 * building complexes or groups of buildings (e.g. [[World Financial Center|http://www.freebase.com/view/en/world_financial_center]], [[Marina City|http://www.freebase.com/view/en/marina_city]])
-** Use the [[building complex|http://www.freebase.com/view/architecture/building_complex]] type for these.
+ * Use the [[building complex|http://www.freebase.com/view/architecture/building_complex]] type for these.
 * anything that is mobile such as circus tents
 * small structures such as doghouses
