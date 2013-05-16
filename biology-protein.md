@@ -9,7 +9,7 @@ Proteins are any complex organic compounds that consist of one or more chains of
  * Cytoskeletal proteins (e.g. [[Keratin 4|http://www.freebase.com/view/en/keratin_4]], [[Myo1b|http://www.freebase.com/view/en/myo1b]])
  * Extracellular matrix proteins (e.g [[Vinculin|http://www.freebase.com/view/en/vinculin]])
 
-*Globular proteins:
+* Globular proteins:
  * Plasma proteins (e.g. [[Human serum albumin|http://www.freebase.com/view/en/human_serum_albumin]], [[Clusterin|http://www.freebase.com/view/en/clusterin]])
  * Hemoproteins (e.g. [[Cytochrome|http://www.freebase.com/view/en/cytochrome]], [[Hemoglobin|http://www.freebase.com/view/en/hemoglobin]])
  * Cell adhesion proteins (e.g. [[Laminin|http://www.freebase.com/view/en/laminin]], [[CDH1|http://www.freebase.com/view/en/cdh1]])
