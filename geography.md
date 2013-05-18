@@ -29,7 +29,7 @@ Here are the following types in Physical Geography Commons
 
  * [[Mountain pass|geography-mountain_pass]]
 
- * [[River|geography-tiver]]
+ * [[River|geography-river]]
 
  * [[Lake|geography-lake]]
 
