@@ -14,7 +14,7 @@ Here are the following types in Military Commons
    
  * [[Military Combatant|military-military_combatant]]
    
- * [[Casualties Type|military-Casualties Type]]
+ * [[Casualties Type|military-casualties_type]]
   
  * [[Military Command|military-military_command]]
   
@@ -34,11 +34,11 @@ Here are the following types in Military Commons
 
  * [[Military posting|military-military_posting]]
    
- * [[Military post|military-military_post
+ * [[Military post|military-military_post]]
 
  * [[Military post use|military-military_post_use]]
    
- * [[Military unit|military-military_unit]
+ * [[Military unit|military-military_unit]]
 
  * [[Military unit size designation|military-military_unit_size]]
    
