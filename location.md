@@ -4,109 +4,109 @@ This is  location commons
 ## Types
 Here are the following types in Location Commons
 
- * [[location__citytown City/Town/Village|]]
+ * [[City/Town/Village|location__citytown]]
    
- * [[location__continent Continent|]]
+ * [[Continent|location__continent]]
    
- * [[location__country Country|]]
+ * [[Country|location__country]]
    
- * [[location__geocode Geocode|]]
+ * [[Geocode|location__geocode]]
    
- * [[location__location Location|]]
+ * [[Location|location__location]]
    
- * [[location__neighborhood Neighborhood|]]
+ * [[Neighborhood|location__neighborhood]]
    
- * [[location__province Canadian Province|]]
+ * [[Canadian Province|location__province]]
   
- * [[location__region Region|]]
+ * [[Region|location__region]]
    
- * [[location__us_county US County|]]	
+ * [[US County|location__us_county]]	
   
- * [[location__census_designated_place US Census Designated Place|]]
+ * [[US Census Designated Place|location__census_designated_place]]
    
- * [[location__us_state US State|]]
+ * [[US State|location__us_state]]
   
- * [[location__mailing_address Address|]]
+ * [[Address|location__mailing_address]]
    
- * [[location__postal_code Postal Code|]]
+ * [[Postal Code|location__postal_code]]
   
- * [[location__administrative_division Administrative Division|]]
+ * [[Administrative Division|location__administrative_division]]
    
- * [[location__fr_department French Department|]]
+ * [[French Department|location__fr_department]]
  
- * [[location__fr_region French Region|]]
+ * [[French Region|location__fr_region]]
    
- * [[location__adjoining_relationship Adjoining Relationship|]]	
+ * [[Adjoining Relationship|location__adjoining_relationship]]	
    
- * [[location__us_federal_district US Federal District|]]
+ * [[US Federal District|location__us_federal_district]]
   
- * [[location__us_territory US Territory|]]
+ * [[US Territory|location__us_territory]]
  
- * [[location__ca_territory Canadian Territory|]]
+ * [[Canadian Territory|location__ca_territory]]
   
- * [[location__us_indian_reservation US Indian Reservation|]]
+ * [[US Indian Reservation|location__us_indian_reservation]]
    
- * [[location__ca_Indian_Reserve Canadian Indian Reserve|]]
+ * [[Canadian Indian Reserve|location__ca_Indian_Reserve]]
    
- * [[location__ca_census_division Canadian Census Division|]]
+ * [[Canadian Census Division|location__ca_census_division]]
    
- * [[location__cn_province Chinese province|]]
+ * [[Chinese province|location__cn_province]]
    
- * [[location__cn_autonomous_region Chinese autonomous region|]]
+ * [[Chinese autonomous region|location__cn_autonomous_region]]
    
- * [[location__cn_municipality Chinese municipality|]]
+ * [[Chinese municipality|location__cn_municipality]]
    
- * [[location__cn_special_administrative_region Chinese special administrative region|]]
+ * [[Chinese special administrative region|location__cn_special_administrative_region]]
    
- * [[location__cn_prefecture_level_city Chinese prefecture-level city|]]
+ * [[Chinese prefecture-level city|location__cn_prefecture_level_city]]
 
- * [[location__cn_prefecture Chinese prefecture|]]
+ * [[Chinese prefecture|location__cn_prefecture]]
    
- * [[location__cn_autonomous_prefecture Chinese autonomous prefecture|]]
+ * [[Chinese autonomous prefecture|location__cn_autonomous_prefecture]]
    
- * [[location__cn_county Chinese county|]]
+ * [[Chinese county|location__cn_county]]
    
- * [[location__cn_county_level_city Chinese county-level city|]]
+ * [[Chinese county-level city|location__cn_county_level_city]]
    
- * [[location__cn_autonomous_county Chinese autonomous county|]]
+ * [[Chinese autonomous county|location__cn_autonomous_county]]
    
- * [[location__cn_city_district Chinese city district|]]
+ * [[Chinese city district|location__cn_city_district]]
    
- * [[location__cn_township Chinese township|]]
+ * [[Chinese township|location__cn_township]]
   
- * [[location__cn_town Chinese town|]]
+ * [[Chinese town|location__cn_town]]
   
- * [[location__cn_subdistrict Chinese subdistrict|]]
+ * [[Chinese subdistrict|location__cn_subdistrict]]
  
- * [[location__cn_county_district Chinese county district|]]
+ * [[Chinese county district|location__cn_county_district]]
  
- * [[location__hk_district Hong Kong district|]]
+ * [Hong Kong district|[location__hk_district]]
   
- * [[location__br_state Brazilian state|]]
+ * [[Brazilian state|location__br_state]]
    
- * [[location__br_federal_district Brazilian federal district|]]
+ * [[Brazilian federal district|location__br_federal_district]]
    
- * [[location__kp_province South Korean province|]]
+ * [[South Korean province|location__kp_province]]
    
- * [[location__kp_metropolitan_city South Korean metropolitan city|]]
+ * [[South Korean metropolitan city|location__kp_metropolitan_city]]
    
- * [[location__kp_special_city South Korean special city|]]
+ * [[South Korean special city|location__kp_special_city]]
    
- * [[location__kp_county South Korean county|]]
+ * [[South Korean county|location__kp_county]]
 
- * [[location__kp_city South Korean city|]]
+ * [[South Korean city|location__kp_city]]
    
- * [[location__jp_prefecture Japanese prefecture|]]
+ * [[Japanese prefecture|location__jp_prefecture]]
    
- * [[location__jp_subprefecture Japanese subprefecture|]]
+ * [[Japanese subprefecture|location__jp_subprefecture]]
    
- * [[location__jp_designated_city Japanese designated city|]]
+ * [[Japanese designated city|location__jp_designated_city]]
    
- * [[location__jp_district Japanese district|]]
+ * [[Japanese district|location__jp_district]]
    
- * [[location__jp_special_ward Japanese special ward|]]
+ * [[Japanese special ward|location__jp_special_ward]]
    
- * [[location__jp_ward Japanese ward|]]
+ * [[Japanese ward|location__jp_ward]]
   
  * [[location__jp_city_town Japanese city/town|]]
    
