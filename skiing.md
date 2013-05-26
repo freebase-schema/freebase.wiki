@@ -1,4 +1,4 @@
- ## Skiing Commons
+## Skiing Commons
 This is skiing commons
 
 ## Types
