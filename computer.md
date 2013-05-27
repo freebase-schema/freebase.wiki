@@ -4,64 +4,64 @@ This is computers commons
 ## Types
 Here are the following types in Computers Commons
 
- * [[Operating System|computer__operating_system]]
+ * [[Operating System|computer-operating_system]]
 
- * [[Operating System Developer|computer__operating_system_developer]]
+ * [[Operating System Developer|computer-operating_system_developer]]
    
- * [[Computer Processor|computer__computer_processor]]
+ * [[Computer Processor|computer-computer_processor]]
   
- * [[Processor Manufacturer|computer__processor_manufacturer]]
+ * [[Processor Manufacturer|computer-processor_manufacturer]]
    
- * [[Computer Manufacturer/Brand|computer__computer_manufacturer_Brand]]
+ * [[Computer Manufacturer/Brand|computer-computer_manufacturer_Brand]]
    
- * [[Computer Product Line|computer__computer_product_Line]]
+ * [[Computer Product Line|computer-computer_product_Line]]
    
- * [[Computer|computer__computer]]
+ * [[Computer|computer-computer]]
   
- * [[Computer Designer|computer__computer_designer]]
+ * [[Computer Designer|computer-computer_designer]]
   
- * [[Programming Language|computer__programming_language]]
+ * [[Programming Language|computer-programming_language]]
    
- * [[Programming Language Paradigm|computer__programming_language_paradigm]]
+ * [[Programming Language Paradigm|computer-programming_language_paradigm]]
   
- * [[Programming Language Designer|computer__programming_language_designer]]
+ * [[Programming Language Designer|computer-programming_language_designer]]
    	
- * [[OS Compatibility|computer__os_compatibility]]
+ * [[OS Compatibility|computer-os_compatibility]]
    
- * [[Programming Language Developer|computer__programming_language_developer]]
+ * [[Programming Language Developer|computer-programming_language_developer]]
    
- * [[Software Compatibility|computer__software_compatibility]]
+ * [[Software Compatibility|computer-software_compatibility]]
    
- * [[Software|computer__software]]
+ * [[Software|computer-software]]
   
- * [[computer__software_developer Software Developer|]]
+ * [[Software Developer|computer-software_developer]]
    
- * [[computer__software_license Software License|]]
+ * [[Software License|computer-software_license]]
    
- * [[computer__software_genre Software Genre|]]
+ * [[Software Genre|computer-software_genre]]
    
- * [[computer__content_license Content License|]]
+ * [[Content License|computer-content_license]]
    
- * [[computer__computer_scientist Computer Scientist|]]
+ * [[Computer Scientist|computer-computer_scientist]]
    
- * [[computer__protocol_provider Protocol Provider|]]
+ * [[Protocol Provider|computer-protocol_provider]]
    
- * [[computer__internet_protocol Internet Protocol|]]
+ * [[Internet Protocol|computer-internet_protocol]]
    
- * [[computer__file_format File Format|]]
+ * [[File Format|computer-file_format]]
    
- * [[computer__file_format_genre File Format Genre|]]
+ * [[File Format Genre|computer-file_format_genre]]
    
- * [[computer__computing_platform Computing Platform|]]
+ * [[Computing Platform|computer-computing_platform]]
    
- * [[computer__web_browser Web browser|]]
+ * [[Web browser|computer-web_browser]]
    
- * [[computer__web_browser_extension Web browser extension|]]
+ * [[Web browser extension|computer-web_browser_extension]]
    
- * [[computer__html_layout_engine HTML Layout Engine|]]
+ * [[HTML Layout Engine|computer-html_layout_engine]]
    
- * [[computer__computer_emulator Computer Emulator|]]
+ * [[Computer Emulator|computer-computer_emulator]]
    
- * [[computer__computer_peripheral Computer Peripheral|]]
+ * [[Computer Peripheral|computer-computer_peripheral]]
    
- * [[computer__computer_peripheral_class Computer Peripheral Class|]]
+ * [[Computer Peripheral Class|computer-computer_peripheral_class]]

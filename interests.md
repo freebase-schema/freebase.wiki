@@ -5,18 +5,18 @@ This is interests commons
 Here are the following types in Interests Commons
 
 
- * [[Collector|interets-collector]]
+ * [[Collector|interests-collector]]
 
- * [[Interest|interets-interest]]
+ * [[Interest|interests-interest]]
 
- * [[Collection activity|interets-collection_activity]]
+ * [[Collection activity|interests-collection_activity]]
 
- * [[Hobbyist|interets-hobbyist]]
+ * [[Hobbyist|interests-hobbyist]]
 
- * [[Collection category|interets-collection_category]]
+ * [[Collection category|interests-collection_category]]
 
- * [[Hobby|interets-hobby]]
+ * [[Hobby|interests-hobby]]
 
- * [[Collectable item|interets-collectable_item]]
+ * [[Collectable item|interests-collectable_item]]
 
- * [[Collection|interets-collection]]
+ * [[Collection|interests-collection]]

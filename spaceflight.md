@@ -5,60 +5,60 @@ This is spaceflight commons
 Here are the following types in spaceflight Commons
 
 
- *[[Astronaut|spaceflight-astronaut]]
+ * [[Astronaut|spaceflight-astronaut]]
 
- *[[Space Mission|spaceflight-space_mission]]
+ * [[Space Mission|spaceflight-space_mission]]
 
- *[[Rocket|spaceflight-rocket]]
+ * [[Rocket|spaceflight-rocket]]
 
- *[[Rocket Stage|spaceflight-rocket_stage]]
+ * [[Rocket Stage|spaceflight-rocket_stage]]
 
- *[[Rocket Manufacturer|spaceflight-rocket_manufacturer]]
+ * [[Rocket Manufacturer|spaceflight-rocket_manufacturer]]
 
- *[[Rocket Function|spaceflight-rocket_function]]
+ * [[Rocket Function|spaceflight-rocket_function]]
 
- *[[Spaceport|spaceflight-rocket_launch_site]]
+ * [[Spaceport|spaceflight-rocket_launch_site]]
 
- *[[Rocket engine|spaceflight-Rocket_engine]]
+ * [[Rocket engine|spaceflight-Rocket_engine]]
 
- *[[Rocket Fuel|spaceflight-rocket_fuel]]
+ * [[Rocket Fuel|spaceflight-rocket_fuel]]
 
- *[[Rocket Status|spaceflight-rocket_status]]
+ * [[Rocket Status|spaceflight-rocket_status]]
 
- *[[Space Agency|spaceflight-space_agency]]
+ * [[Space Agency|spaceflight-space_agency]]
 
- *[[Launch Payload|spaceflight-launch_payload]]
+ * [[Launch Payload|spaceflight-launch_payload]]
 
- *[[Satellite|spaceflight-satellite]]
+ * [[Satellite|spaceflight-satellite]]
 
- *[[Spacecraft Manufacturer|spaceflight-satellite_manufacturer]]
+ * [[Spacecraft Manufacturer|spaceflight-satellite_manufacturer]]
 
- *[[Satellite Type|spaceflight-satellite_type]]
+ * [[Satellite Type|spaceflight-satellite_type]]
 
- *[[Satellite Orbit, Asynchronous|spaceflight-satellite_orbit_asynchronous]]
+ * [[Satellite Orbit, Asynchronous|spaceflight-satellite_orbit_asynchronous]]
 
- *[[Satellite Orbit, Synchronous|spaceflight-satellite_orbit_synchronous]]
+ * [[Satellite Orbit, Synchronous|spaceflight-satellite_orbit_synchronous]]
 
- *[[Satellite Orbit Type|spaceflight-satellite_orbit_type]]
+ * [[Satellite Orbit Type|spaceflight-satellite_orbit_type]]
 
- *[[Spacecraft|spaceflight-spacecraft]]
+ * [[Spacecraft|spaceflight-spacecraft]]
 
- *[[Space program|spaceflight-space_program]]
+ * [[Space program|spaceflight-space_program]]
 
- *[[Space program sponsor|spaceflight-space_program_sponsor]]
+ * [[Space program sponsor|spaceflight-space_program_sponsor]]
 
- *[[Rocket engine designer|spaceflight-rocket_engine_designer]]
+ * [[Rocket engine designer|spaceflight-rocket_engine_designer]]
 
- *[[Rocket engine manufacturer|spaceflight-rocket_engine_manufacturer]]
+ * [[Rocket engine manufacturer|spaceflight-rocket_engine_manufacturer]]
 
- *[[Bipropellant rocket engine|spaceflight-bipropellant_rocket_engine]]
+ * [[Bipropellant rocket engine|spaceflight-bipropellant_rocket_engine]]
 
- *[[Rocket engine oxidizer|spaceflight-rocket_engine_oxidizer]]
+ * [[Rocket engine oxidizer|spaceflight-rocket_engine_oxidizer]]
 
- *[[Rocket engine fuel|spaceflight-rocket_engine_fuel]]
+ * [[Rocket engine fuel|spaceflight-rocket_engine_fuel]]
 
- *[[Rocket engine cycle|spaceflight-rocket_engine_cycle]]
+ * [[Rocket engine cycle|spaceflight-rocket_engine_cycle]]
 
- *[[Rocket engine development status|spaceflight-rocket_engine_status]]	
+ * [[Rocket engine development status|spaceflight-rocket_engine_status]]	
 
- *[[Mission destination|spaceflight-mission_destination]]
+ * [[Mission destination|spaceflight-mission_destination]]
