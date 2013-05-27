@@ -4,292 +4,196 @@ This is  location commons
 ## Types
 Here are the following types in Location Commons
 
- * [[City/Town/Village|location__citytown]]
+ * [[City/Town/Village|location-citytown]]
 
+ * [[Continent|location-continent]]
 
- * [[Continent|location__continent]]
+ * [[Country|location-country]]
 
+ * [[Geocode|location-geocode]]
 
- * [[Country|location__country]]
+ * [[Location|location-location]]
 
+ * [[Neighborhood|location-neighborhood]]
 
- * [[Geocode|location__geocode]]
+ * [[Canadian Province|location-province]]
 
+ * [[Region|location-region]]
 
- * [[Location|location__location]]
+ * [[US County|location-us_county]]
 
+ * [[US Census Designated Place|location-census_designated_place]]
 
- * [[Neighborhood|location__neighborhood]]
+ * [[US State|location-us_state]]
 
+ * [[Address|location-mailing_address]]
 
- * [[Canadian Province|location__province]]
+ * [[Postal Code|location-postal_code]]
 
+ * [[Administrative Division|location-administrative_division]]
 
- * [[Region|location__region]]
+ * [[French Department|location-fr_department]]
 
+ * [[French Region|location-fr_region]]
 
- * [[US County|location__us_county]]
+ * [[Adjoining Relationship|location-adjoining_relationship]]	
 
+ * [[US Federal District|location-us_federal_district]]
 
- * [[US Census Designated Place|location__census_designated_place]]
+ * [[US Territory|location-us_territory]]
 
+ * [[Canadian Territory|location-ca_territory]]
 
- * [[US State|location__us_state]]
+ * [[US Indian Reservation|location-us_indian_reservation]]
 
+ * [[Canadian Indian Reserve|location-ca_Indian_Reserve]]
 
- * [[Address|location__mailing_address]]
+ * [[Canadian Census Division|location-ca_census_division]]
 
+ * [[Chinese province|location-cn_province]]
 
- * [[Postal Code|location__postal_code]]
+ * [[Chinese autonomous region|location-cn_autonomous_region]]
 
+ * [[Chinese municipality|location-cn_municipality]]
 
- * [[Administrative Division|location__administrative_division]]
+ * [[Chinese special administrative region|location-cn_special_administrative_region]]
 
+ * [[Chinese prefecture-level city|location-cn_prefecture_level_city]]
 
- * [[French Department|location__fr_department]]
+ * [[Chinese prefecture|location-cn_prefecture]]
 
+ * [[Chinese autonomous prefecture|location-cn_autonomous_prefecture]]
 
- * [[French Region|location__fr_region]]
+ * [[Chinese county|location-cn_county]]
 
+ * [[Chinese county-level city|location-cn_county_level_city]]
 
- * [[Adjoining Relationship|location__adjoining_relationship]]	
+ * [[Chinese autonomous county|location-cn_autonomous_county]]
 
+ * [[Chinese city district|location-cn_city_district]]
 
- * [[US Federal District|location__us_federal_district]]
+ * [[Chinese township|location-cn_township]]
 
+ * [[Chinese town|location-cn_town]]
 
- * [[US Territory|location__us_territory]]
+ * [[Chinese subdistrict|location-cn_subdistrict]]
 
+ * [[Chinese county district|location-cn_county_district]]
 
- * [[Canadian Territory|location__ca_territory]]
+ * [[Hong Kong district|location-hk_district]]
 
+ * [[Brazilian state|location-br_state]]
 
- * [[US Indian Reservation|location__us_indian_reservation]]
+ * [[Brazilian federal district|location-br_federal_district]]
 
+ * [[South Korean province|location-kp_province]]
 
- * [[Canadian Indian Reserve|location__ca_Indian_Reserve]]
+ * [[South Korean metropolitan city|location-kp_metropolitan_city]]
 
+ * [[South Korean special city|location-kp_special_city]]
 
- * [[Canadian Census Division|location__ca_census_division]]
+ * [[South Korean county|location-kp_county]]
 
+ * [[South Korean city|location-kp_city]]
 
- * [[Chinese province|location__cn_province]]
+ * [[Japanese prefecture|location-jp_prefecture]]
 
+ * [[Japanese subprefecture|location-jp_subprefecture]]
 
- * [[Chinese autonomous region|location__cn_autonomous_region]]
+ * [[Japanese designated city|location-jp_designated_city]]
 
+ * [[Japanese district|location-jp_district]]
 
- * [[Chinese municipality|location__cn_municipality]]
+ * [[Japanese special ward|location-jp_special_ward]]
 
+ * [[Japanese ward|location-jp_ward]]
 
- * [[Chinese special administrative region|location__cn_special_administrative_region]]
-
-
- * [[Chinese prefecture-level city|location__cn_prefecture_level_city]]
-
-
- * [[Chinese prefecture|location__cn_prefecture]]
-
-
- * [[Chinese autonomous prefecture|location__cn_autonomous_prefecture]]
-
-
- * [[Chinese county|location__cn_county]]
-
-
- * [[Chinese county-level city|location__cn_county_level_city]]
+ * [[Japanese city/town|location-jp_city_town]]
    
-
- * [[Chinese autonomous county|location__cn_autonomous_county]]
-
-
- * [[Chinese city district|location__cn_city_district]]
-
-
- * [[Chinese township|location__cn_township]]
-
-
- * [[Chinese town|location__cn_town]]
-
-
- * [[Chinese subdistrict|location__cn_subdistrict]]
-
-
- * [[Chinese county district|location__cn_county_district]]
-
-
- * [[Hong Kong district|location__hk_district]]
-
-
- * [[Brazilian state|location__br_state]]
-
-
- * [[Brazilian federal district|location__br_federal_district]]
-
-
- * [[South Korean province|location__kp_province]]
-
-
- * [[South Korean metropolitan city|location__kp_metropolitan_city]]
-
-
- * [[South Korean special city|location__kp_special_city]]
-
-
- * [[South Korean county|location__kp_county]]
-
-
- * [[South Korean city|location__kp_city]]
-
-
- * [[Japanese prefecture|location__jp_prefecture]]
-
-
- * [[Japanese subprefecture|location__jp_subprefecture]]
-
-
- * [[Japanese designated city|location__jp_designated_city]]
-
-
- * [[Japanese district|location__jp_district]]
-
-
- * [[Japanese special ward|location__jp_special_ward]]
-
-
- * [[Japanese ward|location__jp_ward]]
-
-
- * [[Japanese city/town|location__jp_city_town]]
+ * [[Indian state|location-in_state]]
    
-
- * [[Indian state|location__in_state]]
+ * [[Indian union territory|location-in_union_territory]]
    
-
- * [[Indian union territory|location__in_union_territory]]
+ * [[Indian division|location-in_division]]
    
-
- * [[Indian division|location__in_division]]
+ * [[Indian district|location-in_district]]
    
-
- * [[Indian district|location__in_district]]
-   
-
- * [[Indian sub-division|location__in_subdivision]]
+ * [[Indian sub-division|location-in_subdivision]]
  
-
- * [[Indian city|location__in_city]]
+ * [[Indian city|location-in_city]]
    
-
- * [[Italian region|location__it_region]]
+ * [[Italian region|location-it_region]]
   
+ * [[Italian province|location-it_province]]
 
- * [[Italian province|location__it_province]]
-
-
- * [[Italian comune|location__it_comune]]
+ * [[Italian comune|location-it_comune]]
    
-
- * [[Italian frazione|location__it_frazione]]
+ * [[Italian frazione|location-it_frazione]]
   
-
- * [[German state|location__de_state]]
+ * [[German state|location-de_state]]
   
-
- * [[German regierungsbezirk|location__de_regierungsbezirk]]
+ * [[German regierungsbezirk|location-de_regierungsbezirk]]
    
-
- * [[German rural district|location__de_rural_district]]
+ * [[German rural district|location-de_rural_district]]
  
-
- * [[German urban district|location__de_urban_district]]
+ * [[German urban district|location-de_urban_district]]
  
-
- * [[German borough|location__de_borough]]
+ * [[German borough|location-de_borough]]
   
-
- * [[German city|location__de_city]]
+ * [[German city|location-de_city]]
   
-
- * [[UK constituent country|location__uk_constituent_country]]
+ * [[UK constituent country|location-uk_constituent_country]]
   
-
- * [[English region|location__uk_region]]
+ * [[English region|location-uk_region]]
    
-
- * [[English metropolitan county|location__uk_metropolitan_county]]
+ * [[English metropolitan county|location-uk_metropolitan_county]]
    
+ * [[English non-metropolitan county|location-uk_non_metropolitan_county]]
 
- * [[English non-metropolitan county|location__uk_non_metropolitan_county]]
-
-
- * [[English unitary authority|location__uk_unitary_authority]]
+ * [[English unitary authority|location-uk_unitary_authority]]
    
-
- * [[English metropolitan borough|location__uk_metropolitan_borough]]
+ * [[English metropolitan borough|location-uk_metropolitan_borough]]
  
-
- * [[English non-metropolitan district|location__uk_non_metropolitan_district]]
+ * [[English non-metropolitan district|location-uk_non_metropolitan_district]]
   
-
- * [[London borough|location__uk_london_borough]]
+ * [[London borough|location-uk_london_borough]]
    
-
- * [[English civil parish|location__uk_civil_parish]]
+ * [[English civil parish|location-uk_civil_parish]]
   
-
- * [[Northern Irish district|location__uk_district]]
+ * [[Northern Irish district|location-uk_district]]
  
-
- * [[Scottish council area|location__uk_council_area]]
+ * [[Scottish council area|location-uk_council_area]]
    
-
- * [[Welsh principal area|location__uk_principal_area]]
+ * [[Welsh principal area|location-uk_principal_area]]
   
-
- * [[UK crown dependency|location__uk_crown_dependency]]
+ * [[UK crown dependency|location-uk_crown_dependency]]
    
+ * [[UK overseas territory|location-uk_overseas_territory]]
 
- * [[UK overseas territory|location__uk_overseas_territory]]
+ * [[Spanish autonomous community|location-es_autonomous_community]]
 
+ * [[Spanish autonomous city|location-es_autonomous_city]]
 
- * [[Spanish autonomous community|location__es_autonomous_community]]
+ * [[Spanish province|location-es_province]]
 
-
- * [[Spanish autonomous city|location__es_autonomous_city]]
-
-
- * [[Spanish province|location__es_province]]
-
-
- * [[Spanish place of sovereignty|location__es_place_of_sovereignty]]
+ * [[Spanish place of sovereignty|location-es_place_of_sovereignty]]
    
-
- * [[Spanish comarca|location__es_comarca]]
+ * [[Spanish comarca|location-es_comarca]]
   
-
- * [[Dutch province|location__nl_province]]
+ * [[Dutch province|location-nl_province]]
   
-
- * [[Dutch municipality|location__nl_municipality]]
+ * [[Dutch municipality|location-nl_municipality]]
    
-
- * [[Mexican state|location__mx_state]]
+ * [[Mexican state|location-mx_state]]
    
-
- * [[Mexican federal district|location__mx_federal_district]]
+ * [[Mexican federal district|location-mx_federal_district]]
   
-
- * [[Mexican municipality|location__mx_municipality]]
+ * [[Mexican municipality|location-mx_municipality]]
   
-
- * [[Mexican federal district borough|location__mx_federal_district_borough]]
+ * [[Mexican federal district borough|location-mx_federal_district_borough]]
    
-
- * [[Turkish province|location__tr_province]]
+ * [[Turkish province|location-tr_province]]
    
-
- * [[Turkish district|location__tr_district]]
+ * [[Turkish district|location-tr_district]]
    
-
- * [[Malaysian state|location__my_state]]
+ * [[Malaysian state|location-my_state]]
