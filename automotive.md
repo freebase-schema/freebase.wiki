@@ -10,9 +10,9 @@ Here are the following types in Automotive Commons
 
 * [[Body Style|automotive-body_style]]
 
-* [[Automobile Company|automotive-automobile_company]]
+* [[Automobile Company|automotive-company]]
 
-* [[Automotive Designer|automotive-automotive_designer]]
+* [[Automotive Designer|automotive-designer]]
 
 * [[Driveline|automotive-driveline]]
 
@@ -22,15 +22,15 @@ Here are the following types in Automotive Commons
 
 * [[Exterior Color|automotive-exterior_color]]
 
-* [[Automobile generation|automotive-automobile_generation]]
+* [[Automobile generation|automotive-generation]]
 
-* [[Automobile Make|automotive-automobile_make]]
+* [[Automobile Make|automotive-make]]
 
 * [[Manufacturing Plant|automotive-manufacturing_plant]]
 
-* [[Automobile Model|automotive-automobile_model]]
+* [[Automobile Model|automotive-model]]
 
-* [[Automobile Model Year|automotive-automobile_model_year]]
+* [[Automobile Model Year|automotive-model_year]]
 
 * [[Option|automotive-option]]
 
@@ -40,15 +40,15 @@ Here are the following types in Automotive Commons
 
 * [[Transmission|automotive-transmission]]
 
-* [[Transmission Classification|automotive-transmission_classification]]
+* [[Transmission Classification|automotive-transmission_type]]
 
-* [[Interior|automotive-interior]]
+* [[Interior|automotive-upholstery]]
 
 * [[Warranty|automotive-warranty]]
 
 * [[Fuel Delivery Method|automotive-fuel_delivery_method]]
 
-* [[US Fuel Economy|automotive-us_fuel_economy]]
+* [[US Fuel Economy|automotive-fuel_economy]]
 
 * [[Fuel|automotive-fuel]]
 
@@ -58,7 +58,7 @@ Here are the following types in Automotive Commons
 
 * [[Truck Trim Level|automotive-truck_trim_level]]
 
-* [[Option/Trim Relationship|automotive-option_trim_relationship]]
+* [[Option/Trim Relationship|automotive-opt_trim_relationship]]
 
 * [[Manufacturing Plant\Model Relationship|automotive-manufacturing_plant_model_relationship]]
 
