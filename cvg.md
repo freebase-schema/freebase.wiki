@@ -4,7 +4,7 @@ This is  video games commons
 ## Types
 Here are the following types in Video Games Commons
 
- * [[Video Game|cvg-computer_video_game]]
+ * [[Video Game|cvg-computer_videogame]]
 
  * [[Video Game Genre|cvg-cvg_genre]]
 
