@@ -13,7 +13,7 @@ The Location type is used for any topic with a fixed location on the planet Eart
 
 * Man-made structures like buildings, roads, monuments, historic landmarks, racetracks, airports, graveyards, archaeological sites, etc. (e.g. [[World's tallest thermometer|http://www.freebase.com/view/en/worlds_tallest_thermometer]] and [[Valley of the Kings|http://www.freebase.com/view/en/valley_of_the_kings]]).
 
-* Governmental districts, electorates, and constituencies  (e.g. [[Pennsylvania House of Representatives, District 91http://www.freebase.com/view/en/pennsylvania_house_of_representatives_district_91]], [[Molonglo electorate|http://www.freebase.com/view/en/molonglo_electorate]], [[Lüderitz Constituency|http://www.freebase.com/view/en/luderitz_constituency]]).
+* Governmental districts, electorates, and constituencies  (e.g. [[Pennsylvania House of Representatives, District 91|http://www.freebase.com/view/en/pennsylvania_house_of_representatives_district_91]], [[Molonglo electorate|http://www.freebase.com/view/en/molonglo_electorate]], [[Lüderitz Constituency|http://www.freebase.com/view/en/luderitz_constituency]]).
 
 * Geographic coordinates (e.g. [[36th parallel south|http://www.freebase.com/view/en/36th_parallel_south]] and [[160th meridian east|http://www.freebase.com/view/en/160th_meridian_east]]).
 
