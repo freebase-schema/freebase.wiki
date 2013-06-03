@@ -53,4 +53,4 @@ Periodical issues, while similar, should not be typed as Books. There is a gray 
 The /book/book type should also be used for connections to other types, such as films that have been adapted from a book. The [[Adaptation|http://www.freebase.com/view/media_common/adaptation]] co-type can be asserted at the Book level if the book contains a single written work (e.g [[Carrie|http://www.freebase.com/view/m/0hngp]]). It can also be asserted at the [[Written Work|http://www.freebase.com/view/book/written_work]] level if the book in which the written work was published is really a collection of multiple works (e.g. [[William Wilson|http://www.freebase.com/view/en/william_wilson]], a short story published in the book [[Tales of the Grotesque and Arabesque|http://www.freebase.com/view/en/tales_of_the_grotesque_and_arabesque]]).
 
 ### Entering Data for a Book 
-Please see [[Entering Data for a Book|book-entering_data_for_a_book]] for more information.
+Please see [[Entering Data for a Book|Entering_data_for_a_book]] for more information.
