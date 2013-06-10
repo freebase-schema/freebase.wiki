@@ -12,7 +12,7 @@ Most varieties of written works in Freebase share a common type, [[Written Work|
 
  * If the editor would be listed as the editor for all editions (e.g. the editor of an anthology or collection), they should be entered on the written work type.
 
- * If the editor is only an editor of one or a few editions (such as a critical or annotated edition), the editor should be entered on the book edition type. See [[Entering_Data_for_a_Book#Book_Editions_.28More_Advanced.29]]
+ * If the editor is only an editor of one or a few editions (such as a critical or annotated edition), the editor should be entered on the book edition type. See [Entering data for a Book#Book_Editions](Entering_data_for_a_book#wiki-anchor1)
 
  * Note that authors (which includes editors), like all topics in Freebase, can have only one display name for their topics. Because many authors publish works either under a pseudonym or under a variation of their given name, the name of their topic may be different from the way their name is listed on the work.
 
