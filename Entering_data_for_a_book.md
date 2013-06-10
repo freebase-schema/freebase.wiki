@@ -12,7 +12,7 @@ Periodical issues, while similar, should not be typed as Books. (There is a gray
 
 ### Adding a Book (Basic)
 
-Much of the information about a book, such as author, copyright date, and language, will be entered in properties on the type Written work. See [[Entering Data for All Written Works|book-entering_data_for_all_written_works]] for more information. The [[Book|http://www.freebase.com/topic/schema/publishing/book]] type contains additional information about the book that will be true of all versions of the book. Information about specific editions such as publisher and ISBN should be entered in the [[Book Edition|http://www.freebase.com/topic/schema/publishing/book_edition]] type (see below). 
+Much of the information about a book, such as author, copyright date, and language, will be entered in properties on the type Written work. See [[Entering Data for All Written Works|Entering_data_for_all_written_works]] for more information. The [[Book|http://www.freebase.com/topic/schema/publishing/book]] type contains additional information about the book that will be true of all versions of the book. Information about specific editions such as publisher and ISBN should be entered in the [[Book Edition|http://www.freebase.com/topic/schema/publishing/book_edition]] type (see below). 
 
 * The convention is to use the full name of the book (including subtitle) as the name of the topic; if the book is commonly known by a shorter name however, the full name can be put in the Also known as field instead. If the book has been published under multiple names, try to use the most commonly-known one; if you’re not sure, pick one, and put the others in the Also known as field.
 
@@ -30,7 +30,7 @@ A Book Edition represents a specific publication of a book. Print, audio, and el
 
 * Edition of: this property connects to the topic for the book that this is an edtion of.
 
-* Contributing authors: enter the names of people who have contributed content to the book, but who are not credited as one of the primary authors or editors. This is especially useful if you know that someone contributed something to a book, but don’t know the title. This is a partial duplication of the Contents property on the [[Published Work|http://www.freebase.com/topic/schema/publishing/published_work]] type (see [[Entering the Contents of a Book or Periodical]] for more information about contents).
+* Contributing authors: enter the names of people who have contributed content to the book, but who are not credited as one of the primary authors or editors. This is especially useful if you know that someone contributed something to a book, but don’t know the title. This is a partial duplication of the Contents property on the [[Published Work|http://www.freebase.com/topic/schema/publishing/published_work]] type (see [[Entering the Contents of a Book or Periodical|Entering_the_contents_of_a_book_or_periodical]] for more information about contents).
 
 * Editor of this edition: if the editor would be listed as the editor for all editions (e.g. the editor of an anthology or collection), they should be entered instead on the written work type. If the editor is only an editor of one or a few editions (such as a critical or annotated edition), the editor should be entered on this property of the book edition type.
 
@@ -64,7 +64,7 @@ A Book Edition represents a specific publication of a book. Print, audio, and el
 
 ### Translations
 
-The simplest way to enter a book edition that is a translation is to enter it as an edition of the Book. In this case, you should title the edition with the book’s name in the new language (or as close as you can make it with your keyboard, since Freebase doesn’t currently handle some non-Latin alphabets well). Note that you cannot enter the translator or the language of the translation. If you want to enter this data, see [[Entering a Translated Work of Literature|Entering_translated_work_of_literature]].
+The simplest way to enter a book edition that is a translation is to enter it as an edition of the Book. In this case, you should title the edition with the book’s name in the new language (or as close as you can make it with your keyboard, since Freebase doesn’t currently handle some non-Latin alphabets well). Note that you cannot enter the translator or the language of the translation. If you want to enter this data, see [[Entering a Translated Work of Literature|Entering_a_translated_work_of_literature]].
 
 ### Contents
 
