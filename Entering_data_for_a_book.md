@@ -22,6 +22,7 @@ Much of the information about a book, such as author, copyright date, and langua
 
 * Interior Illustrations by: on books in which the illustrations will be the same in all editions, enter the illustrator(s) here. Children’s picture books are a good example of this sort of book. Illustrators for books in which the illustrations may differ between editions should be entered in the [[Book Edition|http://www.freebase.com/topic/schema/publishing/book_edition]] type (see below).
 
+<a name="anchor1"/>
 ### Book Editions (More Advanced)
 
 A Book Edition represents a specific publication of a book. Print, audio, and electronic versions of books can all be represented as book editions. Note that we are not, for the most part, interested in tracking separate printings of an edition, except in rare cases where there has been significant change between printings (such as a new cover or additional contents).
