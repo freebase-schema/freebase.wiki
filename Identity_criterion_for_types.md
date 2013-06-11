@@ -9,33 +9,33 @@ We intend for these descriptions of identity to be improving over time, based on
 
 | S No.        | Type           | Link to Identity Criteria  |
 | ------------- |:-------------:|:-----:|
-| 1.      | /location/location | Location identity criteria |
-| 2. | /people/person     |  Person identity criteria   |
-| 3. |  /film/film    |   Film identity criteria  |
-| 4. |  /film/director    |  Film Director identity criteria  |
-| 5. |   /book/book   |  Book identity criteria  |
-| 6. |  /tv/tv_actor    |  TV Actor identity criteria  |
-| 7. |  /film/actor    |   Film Actor identity criteria  |
-| 8. |  /book/author    |  Author identity criteria   |
-| 9. |   /sports/sports_team   |  Sports Team identity criteria   |
-| 10. |  /film/producer   |  Film Producer identity criteria   |
-| 11. |   /film/writer   |  Film Writer identity criteria  |
-| 12. |  /location/country    |  Country identity criteria   |
-| 13. |  /sports/pro_athlete    |  Athlete identity criteria  |
-| 14. | /music/producer | Record Producer identity criteria  |
-| 15. | /architecture/structure | Architecture Structure identity criteria  |
-| 16. | /music/composer| Composer identity criteria  |
-| 17. | /architecture/building | Building identity criteria  |
-| 18. | /music/composition | Composition identity criteria  |
-| 19. | /music/lyricist | Lyricist identity criteria  |
-| 20. | /travel/tourist_attraction | Tourist Attraction identity criteria  |
-| 21. | /architecture/museum | Museum identity criteria  |
-| 22. | /geography/geographical_feature | Geographical Feature identity criteria  |
+| 1. | /location/location | [[Location identity criteria|location-location-id_criteria]] |
+| 2. | /people/person     |  [[Person identity criteria|people-person-id_criteria]]   |
+| 3. |  /film/film    |   [[Film identity criteria|film-film-id_criteria]]  |
+| 4. |  /film/director    |  [[Film Director identity criteria|film-director-id_criteria]]  |
+| 5. |   /book/book   |  [[Book identity criteria|book-book-id_criteria]]  |
+| 6. |  /tv/tv_actor    |  [[TV Actor identity criteria|tv-tv_actor-id_criteria]]  |
+| 7. |  /film/actor    |   [[Film Actor identity criteria|film-actor-id_criteria]]  |
+| 8. |  /book/author    |  [[Author identity criteria|book-author-id_criteria]]   |
+| 9. |   /sports/sports_team   |  [[Sports Team identity criteria|sports-sports_team-id_criteria]]   |
+| 10. |  /film/producer   |  [[Film Producer identity criteria|film-producer-id_criteria]]   |
+| 11. |   /film/writer   |  [[Film Writer identity criteria|film-writer-id_criteria]]  |
+| 12. |  /location/country    |  [[Country identity criteria|location-country-id_criteria]]   |
+| 13. |  /sports/pro_athlete    |  [[Athlete identity criteria|sports-pro_athlete-id_criteria]]  |
+| 14. | /music/producer | [[Record Producer identity criteria|music-producer-id_criteria]]  |
+| 15. | /architecture/structure | [[Architecture Structure identity criteria|architecture-structure-id_criteria]]  |
+| 16. | /music/composer| [[Composer identity criteria|music-composer-id_criteria]]  |
+| 17. | /architecture/building | [[Building identity criteria|architecture-building-id_criteria]]  |
+| 18. | /music/composition | [[Composition identity criteria|music-composition-id_criteria]]  |
+| 19. | /music/lyricist | [[Lyricist identity criteria|music-lyricist-id_criteria]]  |
+| 20. | /travel/tourist_attraction | [[Tourist Attraction identity criteria|travel-tourist_attraction-id_criteria]]  |
+| 21. | /architecture/museum | [[Museum identity criteria|[[Museum identity criteria|architecture-museum-id_criteria]]  |
+| 22. | /geography/geographical_feature | [[Geographical Feature identity criteria|geography-geographical_feature-id_criteria]]  |
 | 23. | /tv/tv_program | In Progress  |
 | 24. | /chemistry/chemical_compound | In Progress  |
 | 25. | /music/album | In Progress  |
 | 26. | /government/politician | In Progress  |
-| 27. | /american_football/football_team | American Football Team identity criteria  |
+| 27. | /american_football/football_team | [[American Football Team identity criteria|american_football-football_team-id_criteria]]  |
 | 28. | /soccer/football_team | In Progress  |
 | 29. | /american_football/football_player | [[American Football Player identity criteria|american_football-football_player-id_criteria]]  |
 | 30. | /visual_art/visual_artist | In Progress  |
