@@ -41,3 +41,6 @@ The Location type is used for any topic with a fixed location on the planet Eart
 * GNIS ID: A unique id given to geographic features within the U.S. and its territories by the United States Board on Geographic Names. GNIS stands for Geographic Names Information System. More information can be found on their website.
 
 * GEOnet Feature ID: The UFI (Unique Feature ID) used by GeoNet for features outside of the United States. More information can be found on their website.
+
+## Identity Criterion
+* [[Location Identity Criteria|location-location-id_criteria]]
