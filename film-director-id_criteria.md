@@ -1,5 +1,5 @@
 ## Identity Criterion for Film Director type 
-The general information on the Identity Criterion for various freebase types is given at [[identity criteria for types|https://github.com/freebase-schema/freebase/wiki/Identity_criterion_for_types]]. If anyone in the community want any changes to be done to the identity criterion for [[/film/director|https://www.freebase.com/film/director]], please make edits directly to the features and guidelines below.
+The general information on the Identity Criterion for various freebase types is given at [[identity criteria for types|Identity_criterion_for_types]]. If anyone in the community want any changes to be done to the identity criterion for [[/film/director|https://www.freebase.com/film/director]], please make edits directly to the features and guidelines below.
 
 ### Features for establishing identity relationships
 
@@ -10,12 +10,11 @@ The general information on the Identity Criterion for various freebase types is 
 ### General guidelines for establishing identity between two Film Directors
 Here are some typical patterns for determining identity of two film directors:
 
-
 1. <a name="pattern1"></a> _name_match_ and _films_directed_match_. ([Example 1](#wiki-example1))
 1. <a name="pattern2"></a> _name_match_ and _awards_match_. ([Example 2](#wiki-example2))
 
 ### Additional Patterns and Features
-[[Identity features, patterns and examples|https://github.com/freebase-schema/freebase/wiki/people-person-id_criteria]] for [[/people/person/|https://www.freebase.com/people/person]] type are also applicable for establishing identity in type [[/film/director|http://www.freebase.com/film/director]].
+[[Identity features, patterns and examples|/people-person-id_criteria]] for [[/people/person/|https://www.freebase.com/people/person]] type are also applicable for establishing identity in type [[/film/director|http://www.freebase.com/film/director]].
 
 ### Examples
 
