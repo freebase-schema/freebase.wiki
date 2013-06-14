@@ -15,9 +15,9 @@ The general information on the Identity Criterion for various freebase types is 
 ### General guidelines for establishing identity between two Film Producers
 Here are some typical patterns for determining identity of two film producers:
 
-1. _name_match_ and _films_produced_match_. ([Example 1](#wiki-pattern1) )
-1. _name_match_ and _films_executive_produced_match_. ([Example 2](#wiki-pattern2) )
-1. _name_match_ and _awards_match_. ([Example 3](#wiki-pattern3) )
+1. <a name="pattern1"></a> _name_match_ and _films_produced_match_. ([Example 1](#wiki-example1) )
+1. <a name="pattern2"></a> _name_match_ and _films_executive_produced_match_. ([Example 2](#wiki-example2) )
+1. <a name="pattern3"></a> _name_match_ and _awards_match_. ([Example 3](#wiki-example3) )
 
 ### Additional Patterns and Features
 [[Identity features, patterns and examples|people-person-id_criteria]] for [[/people/person/|https://www.freebase.com/people/person]] type are also applicable for establishing identity relationships in type [[/film/producer|http://www.freebase.com/film/producer]].
