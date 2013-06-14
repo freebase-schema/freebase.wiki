@@ -1,5 +1,5 @@
 ## Identity Criterion for Composer type
-The general information on the Identity Criterion for various freebase types is given at [[identity criteria for types|https://github.com/freebase-schema/freebase/wiki/Identity_criterion_for_types]]. If anyone in the community want any changes to be done to the identity criterion for [[/music/composer|http://www.freebase.com/music/composer]], please make edits directly to the features and guidelines below.
+The general information on the Identity Criterion for various freebase types is given at [[identity criteria for types|Identity_criterion_for_types]]. If anyone in the community want any changes to be done to the identity criterion for [[/music/composer|http://www.freebase.com/music/composer]], please make edits directly to the features and guidelines below.
 
 ### Features for establishing identity relationships
 
@@ -15,7 +15,7 @@ Here are some typical patterns for determining identity of music composers:
 
 
 ### Additional Patterns and Features
-[[Identity features, patterns and examples|https://github.com/freebase-schema/freebase/wiki/people-person-id_criteria]] for [[/people/person/|http://www.freebase.com/people/person]] type are also applicable for establishing identity relationships in type [[/music/composer|http://www.freebase.com/music/composer]].
+[[Identity features, patterns and examples|people-person-id_criteria]] for [[/people/person/|http://www.freebase.com/people/person]] type are also applicable for establishing identity relationships in type [[/music/composer|http://www.freebase.com/music/composer]].
 
 ### Examples
 
@@ -24,7 +24,6 @@ Here are some typical patterns for determining identity of music composers:
 [[/images/Example168muscomp.jpg|frame|align=center]]
 
 <br/><br/>
-
 [Pattern 1](#wiki-pattern1) Example 1: [[Permalink|http://www.fabermusic.com/Composers-Featured-Works.aspx?ComposerId=376]] Here the names of the composers and one of their composed works match on both the sources. Hence the music composers are identical.
 
 <br/><br/>
@@ -32,5 +31,4 @@ Here are some typical patterns for determining identity of music composers:
 [[/images/Example167muscomp.jpg|frame|align=center]]
 
 <br/><br/>
-
 [Pattern 2](#wiki-pattern2) Example 2: [[Permalink|http://www.presser.com/Composers/info.cfm?Name=ELLENTAAFFEZWILICH]] Here the names of the composers and one of the awards received by them match on both the sources. Hence the composers are identical.
