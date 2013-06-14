@@ -29,3 +29,7 @@ A sports team is two or more athletes working toward an objective in a competiti
  * This is a [[League or Sports Association|http://www.freebase.com/view/sports/sports_league]]
 
 * Teams not involved in competition (e.g.: [[The Quebecers|http://www.freebase.com/view/en/the_quebecers]] tag team in the World Wrestling Federation)
+
+## Identity Criterion
+
+* [[Sports Team Identity Criteria|sports-sports_team-id_criteria]]
