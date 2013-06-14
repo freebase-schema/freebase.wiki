@@ -1,5 +1,5 @@
 ## Identity Criterion for Sports Team type
-The general information on the Identity Criterion for various freebase types is given at [[identity criteria for types|http://wiki.freebase.com/wiki/Identity_criterion_for_types]]. If anyone in the community want any changes to be done to the identity criterion for [[/sports/sports_team|https://www.freebase.com/sports/sports_team]], please make edits directly to the features and guidelines below.
+The general information on the Identity Criterion for various freebase types is given at [[identity criteria for types|https://github.com/freebase-schema/freebase/wiki/Identity_criterion_for_types]]. If anyone in the community want any changes to be done to the identity criterion for [[/sports/sports_team|https://www.freebase.com/sports/sports_team]], please make edits directly to the features and guidelines below.
 
 ### Features for establishing identity relationships
 * _**name_match**_: There is a _name_match_ if both the sources have the matching names for the sports team. Sometimes names may match approximately due to abbreviations, and foreign language translations.
