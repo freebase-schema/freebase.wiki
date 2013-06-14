@@ -1,5 +1,5 @@
 ## Identity Criterion for Composer type
-The general information on the Identity Criterion for various freebase types is given at <https://github.com/freebase-schema/freebase/wiki/Identity_criterion_for_types>. If anyone in the community want any changes to be done to the identity criterion for /music/composer, please make edits directly to the features and guidelines below.
+The general information on the Identity Criterion for various freebase types is given at [[identity criteria for types|https://github.com/freebase-schema/freebase/wiki/Identity_criterion_for_types]]. If anyone in the community want any changes to be done to the identity criterion for [[/music/composer|http://www.freebase.com/music/composer]], please make edits directly to the features and guidelines below.
 
 ### Features for establishing identity relationships
 
@@ -15,7 +15,7 @@ Here are some typical patterns for determining identity of music composers:
 
 
 ### Additional Patterns and Features
-* Identity features, patterns and examples for /people/person/ http://wiki.freebase.com/wiki/Commons/people/person#Identity_Criterion_for_Person_type are also applicable for establishing identity relationships in type /music/composer.
+[[Identity features, patterns and examples|https://github.com/freebase-schema/freebase/wiki/people-person-id_criteria]] for [[/people/person/|http://www.freebase.com/people/person]] type are also applicable for establishing identity relationships in type [[/music/composer|http://www.freebase.com/music/composer]].
 
 ### Examples
 
