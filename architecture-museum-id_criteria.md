@@ -22,7 +22,7 @@ Here are some typical patterns for determining identity of two museums:
 ([Example 3](#wiki-example3))
 
 ### Additional Patterns and Features
-[[Identity features, patterns and examples|travel-tourist_attraction_id_criteria]] for [[/travel/tourist_attraction|http://www.freebase.com/travel/tourist_attraction]] type are also applicable for establishing identity relationships in type [[/architecture/museum|http://www.freebase.com/architecture/museum]].
+[[Identity features, patterns and examples|travel-tourist_attraction-id_criteria]] for [[/travel/tourist_attraction|http://www.freebase.com/travel/tourist_attraction]] type are also applicable for establishing identity relationships in type [[/architecture/museum|http://www.freebase.com/architecture/museum]].
 
 
 ### Examples
