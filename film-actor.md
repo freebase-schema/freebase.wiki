@@ -34,3 +34,6 @@ The Film Actor type includes people (and credited animals) who have appeared in 
 
 * Documentary subjects (e.g.: [[Stephen Hawking|http://www.freebase.com/view/en/stephen_hawking]] in A Brief History of Time, [[Timothy McVeigh|http://www.freebase.com/view/en/timothy_mcveigh]] in Bowling for Columbine and [[Koko the gorilla|http://www.freebase.com/view/m/0127wv]] in [[Koko: A Talking Gorilla|http://www.freebase.com/view/en/koko_a_talking_gorilla]])'' 
  * Type as [[Person or entity appearing in film|http://www.freebase.com/view/film/person_or_entity_appearing_in_film]]
+
+## Identity Criterion
+* [[Film Actor Identity Criteria|film-actor-id_criteria]]
