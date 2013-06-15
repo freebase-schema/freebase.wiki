@@ -32,3 +32,7 @@ A museum is an institution dedicated to the acquisition, conservation and public
 
 * National parks and wildlife reserves (e.g. [[Patvinsuo National Park|http://www.freebase.com/view/en/patvinsuo_national_park]], [[Okapi Wildlife Preserve|http://www.freebase.com/view/en/okapi_wildlife_reserve]], [[Cutervo National Park|http://www.freebase.com/view/en/cutervo_national_park]], [[Corredor Fronterizo Wildlife Refuge|http://www.freebase.com/view/en/corredor_fronterizo_wildlife_refuge]])
  * Use the [[Protected Site|http://www.freebase.com/view/protected_sites/protected_site]] type for these.
+
+## Identity Criterion
+
+* [[Museum Identity Criteria|architecture-museum-id_criteria]]
