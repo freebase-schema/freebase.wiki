@@ -36,3 +36,6 @@ A structure is a large, outdoor and immobile man-made object that is constructed
  * Use the [[Lake|http://www.freebase.com/view/geography/lake]], [[Body Of Water|http://www.freebase.com/view/geography/body_of_water]] and [[Geographical Feature|http://www.freebase.com/view/geography/geographical_feature]] types for these.
 
 * Construction projects that include more than one single and separate structure such as canals, highways, airports or just group of buildings (e.g. [[Panama Canal|http://www.freebase.com/view/en/panama_canal]], [[Alaska Highway|http://www.freebase.com/view/en/alaska_highway]], [[John F. Kennedy International Airport|http://www.freebase.com/view/en/john_f_kennedy_international_airport]], [[Niels and Mellie Esperson buildings|http://www.freebase.com/view/en/niels_and_mellie_esperson_buildings]]). They can be typed as a [[project focus|http://www.freebase.com/view/projects/project_focus]].
+
+## Identity Criterion
+* [[Structure Identity Criteria|architecture-structure-id_criteria]]
