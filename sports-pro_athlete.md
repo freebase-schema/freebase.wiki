@@ -41,4 +41,6 @@ An athlete is a person who participates in a sport for personal fitness (or any 
 
  * These people may have hobbies that make them an athlete, but their non-sport activities should not be part of the athlete schema
 
+## Identity Criterion
 
+* [[Athlete Identity Criteria|sports-pro_athlete-id_criteria]]
