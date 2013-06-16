@@ -34,3 +34,6 @@
 
 ### Edge Cases 
  * Uncredited writers of screenplays, IMDB and some other sources will list writers as uncredited to a film even though they are not officially listed in the film credits for some films. This may be due to the very strict guild rules or due to other circumstances (eg. William Faulkner's contribution to [[Gunga Din|http://www.freebase.com/view/en/gunga_din_1939]] or Roman Polanski's contributions for [[Chinatown|http://www.freebase.com/topic/edit/en/chinatown_1974]]).
+
+## Identity Criterion
+* [[Film Writer Identity Criteria|film-writer-id_criteria]]
