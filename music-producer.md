@@ -43,3 +43,6 @@ A Record Producer is a person, group, or company responsible for overseeing all 
 * Film producers (e.g. [[Kathleen Kennedy|http://www.freebase.com/view/en/kathleen_kennedy]], [[Shin Sang-ok|http://www.freebase.com/view/en/shin_sang-ok]], [[Emeric Pressburger|http://www.freebase.com/view/en/emeric_pressburger]])
 
  * Use the [[Film producer|http://www.freebase.com/view/film/producer]] type for these.
+
+## Identity Criterion
+* [[Music Producer Identity Criteria|music-producer-id_criteria]]
