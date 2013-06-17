@@ -21,3 +21,7 @@ A building is a man-made structure designed for shelter or for continuous or per
  * Use the [[building complex|http://www.freebase.com/view/architecture/building_complex]] type for these.
 * anything that is mobile such as circus tents
 * small structures such as doghouses
+
+## Identity Criterion
+
+* [[Building Identity Criteria|architecture-building-id_criteria]]
