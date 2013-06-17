@@ -32,3 +32,6 @@ A composition may include smaller compositions such as arias, movements, etc. (e
 
 * Poems and any written work with parts adapted or used in songs (e.g. [[To Celia|http://www.freebase.com/view/en/to_celia]], [[Gadji Beri Bimba|http://www.freebase.com/view/en/gadji_beri_bimba]]).
  * Use the [[written work|http://www.freebase.com/view/book/written_work]] type for these.
+
+## Identity Criterion
+* [[Music Composition Identity Criteria|music-composition-id_criteria]]
