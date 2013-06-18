@@ -24,7 +24,7 @@ Here are some typical patterns for determining identity of two books:
 1. <a name="pattern1"/> _title_match_ and _author_match_ ([Example 1](#wiki-example1))
 1. <a name="pattern2"/> _title_match_ and _first_publication_date_match_ ([Example 2](#wiki-example2))
 1. <a name="pattern3"/> _title_match_ and _part_of_series_match_ ([Example 3](#wiki-example3))
-1. <a name="pattern4"/> _title_match_ and _editions_match_ ([Example 4](#wiki-example4), [Example 5](#wiki-example5))
+1. <a name="pattern4"/> _title_match_ and _editions_match_ ([Example 4](#wiki-example4) , [Example 5](#wiki-example5))
 1. <a name="pattern5"/> _title_match_ and _awards_match_ ([Example 6](#wiki-example6))
 1. <a name="pattern6"/> _title_match_ and _cover_page_match_ ([Example 7](#wiki-example7))
 
@@ -54,12 +54,11 @@ Here are some typical patterns for determining identity of two books:
 [Pattern 3](#wiki-pattern3) Example 3: [[Permalink|http://en.wikipedia.org/wiki/The_Clue_in_the_Crumbling_Wall]] Here the title of the books match. Also the name of the series that the book is a part of, match. Hence the books are identical.
 
 <br/><br/>
-<a name="example3"/>
+<a name="example4"/>
 [[/images/Example174book.jpg|frame|align=center]]
 
 <br/><br/>
-[Pattern 4](#wiki-pattern4) Example 4:  
-[[Permalink|http://en.wikipedia.org/wiki/The_Caves_of_Steel]] The title of the books and details about one of the editions (Published Year, Publisher) of the book match on both the sources. Hence the books are identical.
+[Pattern 4](#wiki-pattern4) Example 4: [[Permalink|http://en.wikipedia.org/wiki/The_Caves_of_Steel]] The title of the books and details about one of the editions (Published Year, Publisher) of the book match on both the sources. Hence the books are identical.
 
 <br/><br/>
 <a name="example5"/>
