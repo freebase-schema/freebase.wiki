@@ -55,3 +55,7 @@ An author is a creator of a written or published work. The Author type is used f
 * visual artists such as painters (e.g. [[Thomas Kinkade|http://www.freebase.com/view/en/thomas_kinkade]])
 
  * Use the [[visual artist|http://www.freebase.com/view/visual_art/visual_artist]] type for these.
+
+## Identity Criterion
+
+* [[Author Identity Criteria|book-author-id_criteria]]
