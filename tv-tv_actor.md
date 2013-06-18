@@ -44,3 +44,6 @@ A TV actor is anyone (including people and credited animals) who has portrayed a
 ### Edge Cases 
 
 * [[Are professional wrestlers TV actors or TV personalities?|http://wrestling.freebase.com/discuss/threads/m/05yn4h3]]
+
+## Identity Criterion
+* [[TV Actor Identity Criteria|tv-tv_actor-id_criteria]]
