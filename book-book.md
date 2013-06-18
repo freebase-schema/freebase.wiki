@@ -54,3 +54,6 @@ The /book/book type should also be used for connections to other types, such as 
 
 ### Entering Data for a Book 
 Please see [[Entering Data for a Book|Entering_data_for_a_book]] for more information.
+
+## Identity Criterion
+* [[Book Identity Criteria|book-book-id_criteria]]
