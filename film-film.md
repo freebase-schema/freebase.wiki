@@ -59,3 +59,7 @@ Film is a release of a visual narrative composed of a series of moving images th
 * TV pilots for a TV series are sometimes of a longer length than the TV show's episodic run-time. Occasionally released as a film, sometimes edited into two-parters as episodes. [[The Homecoming: A Christmas Story|http://www.freebase.com/view/m/05ddf8m]] was a TV movie that spawned the TV series eg. [[The Waltons|http://www.freebase.com/view/en/the_waltons]].
 
  * Type as [[TV Episode|http://www.freebase.com/type/schema/tv/tv_series_episode]], usually as episode #0 and possibly co-type as [[Film|http://www.freebase.com/type/schema/film/film]] depending on the circumstances of it's initial presentation or subsequent re-release.
+
+
+## Identity Criterion
+* [[Film Identity Criteria|film-film-id_criteria]]
