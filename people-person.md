@@ -49,3 +49,6 @@ A person is a human being (man, woman or child) known to have actually existed. 
 
 ### Edge Cases
 * For some topics in Freebase, it can be difficult to tell if the person really existed or not. For example, there are a number of topics in Freebase (from Wikipedia pages) referring to ancient Chinese characters  (e.g. [[Qin Mi|http://www.freebase.com/view/en/qin_mi]], [[Chen Heng|http://www.freebase.com/view/en/chen_heng]], [[Bao Xin|http://www.freebase.com/view/en/bao_xin]]). How to type these is currently being discussed.
+
+## Identity Criterion
+* [[Person Identity Criteria|people-person-id_criteria]]
