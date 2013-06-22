@@ -1,5 +1,5 @@
 ## Identity Criterion for Person type  
-The general information on the Identity Criterion for various freebase types is given at <http://wiki.freebase.com/wiki/Identity_criterion_for_types>. If anyone in the community want any changes to be done to the identity criterion for /people/person, please make edits directly to the features and guidelines below.
+The general information on the Identity Criterion for various freebase types is given at [[identity criteria for types|Identity_criterion_for_types]]. If anyone in the community want any changes to be done to the identity criterion for [[/people/person|http://www.freebase.com/people/person]], please make edits directly to the features and guidelines below.
 
 ### Features for establishing identity relationships
 
@@ -32,94 +32,90 @@ Real persons should not be matched to fictional characters ([Example 11](#wiki-e
 
 Here are some typical patterns for determining identity of two persons:
 
-1. <a name="pattern1"></a> _name_match_ and _image_match_ ([Example 1]())
-1. <a name="pattern1"></a> _name_match_ and _date_of_birth_match_ ([Example 2](), [Example 3]()). ([Example 4]() for counterexample)
-1. <a name="pattern1"></a> _name_match_ and _date_of_death_match_ ([Example 5]())
-1. <a name="pattern1"></a> _name_match_ and _works_match_ ([Example 6]())
-1. <a name="pattern1"></a> _name_match_ and _profession_match_ and _education_match_ ([Example 7]())
-1. <a name="pattern1"></a> _name_match_ and _profession_match_ and _employment_match_ ([Example 8]())
-1. <a name="pattern1"></a> _name_match_ and _achievements_match_ ([Example 9](), [Example 10]())
+1. <a name="pattern1"></a> _name_match_ and _image_match_ ([Example 1](#wiki-example1))
+1. <a name="pattern2"></a> _name_match_ and _date_of_birth_match_ ([Example 2](#wiki-example2), [Example 3](#wiki-example3)). ([Example 4](#wiki-example4) for counterexample)
+1. <a name="pattern3"></a> _name_match_ and _date_of_death_match_ ([Example 5](#wiki-example5))
+1. <a name="pattern4"></a> _name_match_ and _works_match_ ([Example 6](#wiki-example6))
+1. <a name="pattern5"></a> _name_match_ and _profession_match_ and _education_match_ ([Example 7](#wiki-example7))
+1. <a name="pattern6"></a> _name_match_ and _profession_match_ and _employment_match_ ([Example 8](#wiki-example8))
+1. <a name="pattern7"></a> _name_match_ and _achievements_match_ ([Example 9](#wiki-example9), [Example 10](#wiki-example10))
 
 
 ### Examples 
 
 <br/><br/>
-<a name="pattern1"></a>
+<a name="example1"></a>
 [[/images/Example9.png|frame|align=center]]
 
 <br/><br/>
-[Pattern 1]() Example 1. Here we have a matching image on both the sources. So it is the same person.
+[Pattern 1](#wiki-pattern1) Example 1. Here we have a matching image on both the sources. So it is the same person.
 
 <br/><br/>
-<a name="pattern1"></a>
+<a name="example2"></a>
 [[/images/Example70.jpg|frame|align=center]]
 
 <br/><br/>
-[Pattern 2]() Example 2 [[Permalink|http://en.wikipedia.org/wiki/Martin_Adams]]: Here the name, and full date of birth (to the day level) match for the person on both the sources. Hence the persons are identical.
+[Pattern 2](#wiki-pattern2) Example 2 [[Permalink|http://en.wikipedia.org/wiki/Martin_Adams]]: Here the name, and full date of birth (to the day level) match for the person on both the sources. Hence the persons are identical.
 
 <br/><br/>
-<a name="pattern1"></a>
+<a name="example3"></a>
 [[/images/Example105person.jpg|frame|align=center]]
 
 <br/><br/>
-[Pattern 2]() Example 3 [[Permalink|http://www.enotes.com/emma-jung-rauschenbach-reference/emma-jung-rauschenbach]]: Here the names on Left Hand Side (LHS) and Right Hand Side (RHS) topics match partially, since LHS uses her married name while RHS has the maiden name. But since there is a full date of birth match, the persons are identical.
+[Pattern 2](#wiki-pattern2) Example 3 [[Permalink|http://www.enotes.com/emma-jung-rauschenbach-reference/emma-jung-rauschenbach]]: Here the names on Left Hand Side (LHS) and Right Hand Side (RHS) topics match partially, since LHS uses her married name while RHS has the maiden name. But since there is a full date of birth match, the persons are identical.
 
 <br/><br/>
-<a name="pattern1"></a>
+<a name="example4"></a>
 [[/images/Example10.png|frame|align=center]]
 
 <br/><br/>
-[Pattern 2]() Example 4. Here both the sources have a name match, but the Google+ person’s date of birth is March 15, 1960 which contradicts the date of birth of the Freebase person (July 26, 1950). Hence these two persons are not identical.
+[Pattern 2](#wiki-pattern2) Example 4. Here both the sources have a name match, but the Google+ person’s date of birth is March 15, 1960 which contradicts the date of birth of the Freebase person (July 26, 1950). Hence these two persons are not identical.
 
 <br/><br/>
-<a name="pattern1"></a>
+<a name="example5"></a>
 [[/images/Example71.jpg|frame|align=center]]
 
 <br/><br/>
-[Pattern 3] Example 5 [[Permalink|http://en.wikipedia.org/wiki/Aubrey_Beardsley]]: Here the name, and complete date of death (to the day level) match for the person on both the sources. Hence the persons are identical.
+[Pattern 3](#wiki-pattern3) Example 5 [[Permalink|http://en.wikipedia.org/wiki/Aubrey_Beardsley]]: Here the name, and complete date of death (to the day level) match for the person on both the sources. Hence the persons are identical.
 
 <br/><br/>
-<a name="pattern1"></a>
+<a name="example6"></a>
 [[/images/Example11.png|frame|align=center]]
 
 <br/><br/>
-[Pattern 4] Example 6.  In this example, Linkedin from LHS and IMDB from RHS both have matching name and cite the person's works on the “Ed, Edd ‘n’ Eddie” TV cartoon series. Hence the persons are identical.
+[Pattern 4](#wiki-pattern4) Example 6.  In this example, Linkedin from LHS and IMDB from RHS both have matching name and cite the person's works on the “Ed, Edd ‘n’ Eddie” TV cartoon series. Hence the persons are identical.
 
 <br/><br/>
-<a name="pattern1"></a>
+<a name="example7"></a>
 [[/images/Example72.jpg|frame|align=center]]
 
 <br/><br/>
-[Pattern 5]() Example 7 [[Permalink|http://www.linkedin.com/in/nicholaspaldino]]  Here the name, profession, and school attended with corresponding years match for the person between Linkedin from LHS and Freebase from RHS. Hence the persons are identical.
+[Pattern 5](#wiki-pattern5) Example 7 [[Permalink|http://www.linkedin.com/in/nicholaspaldino]]  Here the name, profession, and school attended with corresponding years match for the person between Linkedin from LHS and Freebase from RHS. Hence the persons are identical.
 
 <br/><br/>
-  
-<span id="2.8"></span>[[File:Example75.jpg|border|720px]]
+<a name="example8"></a>
+[[/images/Example75.jpg|frame|align=center]]
 
 <br/><br/>
-
-[[#2.f|Rule f]] Example 8 [http://en.wikipedia.org/wiki/Betty_Holberton Permalink] Here the name, profession and the employment history of the person match on LHS and RHS. Hence the persons are identical.
-
-<br/><br/>
-
-<span id="2.9"></span>[[File:Example74.jpg|border|720px]]
+[Pattern 6](#wiki-pattern6) Example 8 [[Permalink|http://en.wikipedia.org/wiki/Betty_Holberton]] Here the name, profession and the employment history of the person match on LHS and RHS. Hence the persons are identical.
 
 <br/><br/>
-
-[[#2.g|Rule g]] Example 9 [http://en.wikipedia.org/wiki/John_Pople Permalink] Here the name, profession and the achievements (noble prize and year) of the person match on both the sources. Hence the persons are identical.
-
-<br/><br/>
-
-<span id="2.10"></span>[[File:Example73.jpg|border|720px]]
+<a name="example9"></a>
+[[/images/Example74.jpg|frame|align=center]]
 
 <br/><br/>
-
-[[#2.g|Rule g]] Example 10 [http://en.wikipedia.org/wiki/Jack_Dorsey Permalink]  Here the name, profession and the achievement (Twitter Founder) match for the person on both the sources. Hence the persons are identical.
-
-<br/><br/>
-
-<span id="2.11"></span>[[File:Example15.jpg|border|720px]]
+[Pattern 7](#wiki-pattern7) Example 9 [[Permalink|http://en.wikipedia.org/wiki/John_Pople]] Here the name, profession and the achievements (noble prize and year) of the person match on both the sources. Hence the persons are identical.
 
 <br/><br/>
+<a name="example10"></a>
+[[/images/Example73.jpg|frame|align=left]]
 
-Example 11. Here the topic on the LHS is about the real person, while the RHS topic is about a fictional character ( a fictional depiction of the person on the LHS). A real person should be matched to the real person only, not to fictional character. Hence these topics are not identical.
+<br/><br/>
+[Pattern 7](#wiki-pattern7) Example 10 [[Permalink|http://en.wikipedia.org/wiki/Jack_Dorsey]]  Here the name, profession and the achievement (Twitter Founder) match for the person on both the sources. Hence the persons are identical.
+
+<br/><br/>
+<a name="example11"></a>
+[[/images/Example15.jpg|frame|align=left]]
+
+<br/><br/>
+Example 11. Here the topic on the LHS is about the real person, while the RHS topic is about a fictional character (a fictional depiction of the person on the LHS). A real person should be matched to the real person only, not to fictional character. Hence these topics are not identical.
