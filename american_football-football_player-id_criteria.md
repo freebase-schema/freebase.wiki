@@ -24,7 +24,7 @@ Identity features, Patterns and Examples for following types are also applicable
 
 <br/><br/>
 <a name="example1"/>
-[[/images/Example218amefootplayer.png|frame|align=center]]
+[[/images/Example218amefootplayer.png|frame|align=left|width=700px|height=500px]]
 
 <br/><br/>
 
@@ -32,7 +32,7 @@ Identity features, Patterns and Examples for following types are also applicable
 
 <br/><br/>
 <a name="example2"/>
-[[/images/Example219amefootplayer.jpg|frame|align=center]]
+[[/images/Example219amefootplayer.jpg|frame|align=center|width=700px|height=500px]]
 
 <br/><br/>
 
