@@ -28,14 +28,14 @@ Identity features, Patterns and Examples for following types are also applicable
 
 <br/><br/>
 <a name="example1"></a>
-[[/images/Example190building.jpg|frame|align=center]]
+[[/images/Example190building.jpg|frame|align=center|width=600px|height=450px]]
 
 <br/><br/>
 [Pattern 1](#wiki-pattern1) Example 1: [[Permalink|http://rom.on.ca/about/crystal/index.php]] Here the names of the buildings and their occupants match on both the sources. Hence the buildings are identical.
 
 <br/><br/>
 <a name="example2"></a>
-[[/images/Example189building.jpg|frame|align=center]]
+[[/images/Example189building.jpg|frame|align=center|width=600px|height=450px]]
 
 <br/><br/>
 [Pattern 2](#wiki-pattern2) Example 2: [[Permalink|http://www.experiencela.com/destinations/859]] Here the names of the buildings and their building complexes match on both the sources. Hence the buildings are identical.
