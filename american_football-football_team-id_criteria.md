@@ -31,21 +31,31 @@ Here are some typical patterns for determining identity of american football tea
 
 <br/><br/>
 <a name="example1"></a>
-[[/images/Example211americanfootballteam.jpg|frame|align=center|width=600px|height=450px]]
+<a href="images/Example211americanfootballteam.jpg" target="_blank">
+ <img src="images/Example211americanfootballteam.jpg" border="1" height="400" width="625">
+</a>
+
 
 <br/><br/>
 [Pattern 1](#wiki-pattern1) Example 1: [[Permalink|http://www.jmusports.com/SportSelect.dbml?&DB_OEM_ID=14400&SPID=8113&SPSID=71030]] Here the names of the football teams and their head coaches match on both the sources. Hence the football teams are identical.
 
 <br/><br/>
 <a name="example2"></a>
-[[/images/Example224americanfootballteam.jpg|frame|align=center|width=600px|height=450px]]
+<a href="images/Example224americanfootballteam.jpg" target="_blank">
+ <img src="images/Example224americanfootballteam.jpg" border="1" height="400" width="625">
+</a>
+
 
 <br/><br/>
 [Pattern 2](#wiki-pattern2) Example 2: [[Permalink|http://www.lasvegaslocos.com/team/players/]] Here the names of the football teams and few of their current players on the roster match on both the sources. Hence the football teams are identical. 
 
 <br/><br/>
 <a name="example3"></a>
-[[/images/Example225americanfootballteam.jpg|frame|align=center|width=600px|height=450px]]
+<a href="images/Example225americanfootballteam.jpg" target="_blank">
+ <img src="images/Example225americanfootballteam.jpg" border="1" height="400" width="625">
+</a>
+
+
 
 <br/><br/>
 [Pattern 3](#wiki-pattern3) Example 3: [[Permalink|http://www.worldleagueofamericanfootball.com/id11.html]] Here the names of the football teams and some of their historical players match on both the sources. Hence the football teams are identical.
@@ -53,7 +63,11 @@ Here are some typical patterns for determining identity of american football tea
 
 <br/><br/>
 <a name="example4"></a>
-[[/images/Example256americanfootballteam.jpg|frame|align=center|width=600px|height=450px]]
+<a href="images/Example256americanfootballteam.jpg" target="_blank">
+ <img src="images/Example256americanfootballteam.jpg" border="1" height="400" width="625">
+</a>
+
+
 
 <br/><br/>
 [Pattern 4](#wiki-pattern4) Example 4: [[Permalink|http://www.chargers.com/team/history/coaches.html]] Here the names of the football teams and some of their historical coaches match on both the sources. Hence the football teams are identical.
