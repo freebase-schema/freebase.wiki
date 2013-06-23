@@ -29,21 +29,30 @@ Here are some typical patterns for determining identity of two museums:
 
 <br/><br/>
 <a name="example1"></a>
-[[/images/Example212museum.jpg|frame|align=center]]
+<a href="images/Example212museum.jpg" target="_blank">
+ <img src="images/Example212museum.jpg" border="1" height="400" width="625">
+</a>
+
 
 <br/><br/>
 [Pattern 1](#wiki-pattern1) Example 1: [[Permalink|http://whitney.org/About/History]] Here the names of the museums and the years of their establishment are same on both the sources. Hence the museums are identical.
 
 <br/><br/>
 <a name="example2"></a>
-[[/images/Example213museum.jpg|frame|align=center]]
+<a href="images/Example213museum.jpg" target="_blank">
+ <img src="images/Example213museum.jpg" border="1" height="400" width="625">
+</a>
+
 
 <br/><br/>
 [Pattern 2](#wiki-pattern2) Example 2: [[Permalink|http://www.amnh.org/]] Here the names of the museums and their addresses match on both the sources. Hence the museums are identical.
 
 <br/><br/>
 <a name="example3"></a>
-[[/images/Example214museum.jpg|frame|align=center]]
+<a href="images/Example214museum.jpg" target="_blank">
+ <img src="images/Example214museum.jpg" border="1" height="400" width="625">
+</a>
+
 
 <br/><br/>
 [Pattern 3](#wiki-pattern3) Example 3: [[Permalink|http://www.guggenheim.org/bilbao]] Here the names of the museums and their directors match on both the sources. Hence the museums are identical.
