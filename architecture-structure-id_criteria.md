@@ -40,42 +40,56 @@ Here are some typical patterns for determining identity of two structures:
 
 <br/><br/>
 <a name="example1"></a>
-[[/images/Example153structure.jpg|frame|align=center]]
+<a href="images/Example153structure.jpg" target="_blank">
+ <img src="images/Example153structure.jpg" border="1" height="400" width="625">
+</a>
+
 
 <br/><br/>
 [Pattern 1](#wiki-pattern1) Example 1: [[Permalink|http://www.royalalberthall.com/about/default.aspx]] Here the names of the structures and their opening dates match on both the sources. Hence the structures are identical.
 
 <br/><br/>
 <a name="example2"></a>
-[[/images/Example152structure.jpg|frame|align=center]]
+<a href="images/Example152structure.jpg" target="_blank">
+ <img src="images/Example152structure.jpg" border="1" height="400" width="625">
+</a>
+
 
 <br/><br/>
 [Pattern 2](#wiki-pattern2) Example 2: [[Permalink|http://www.chicagoarchitecture.info/Building/3168/The-Home-Insurance-Building.php]] Here the names of the structures and their closing dates match on both the sources. Hence it is a match.
 
 <br/><br/>
 <a name="example3"></a>
-[[/images/Example154structure.jpg|frame|align=center]]
+<a href="images/Example154structure.jpg" target="_blank">
+ <img src="images/Example154structure.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 3](#wiki-pattern3) Example 3: [[Permalink|http://www.ueharlax.ac.uk/harlaxton/history/BriefHistory.cfm]] Here the names of the structures and their owners match. Hence the structures are identical.
 
 <br/><br/>
 <a name="example4"></a>
-[[/images/Example178structure.jpg|frame|align=center]]
+<a href="images/Example178structure.jpg" target="_blank">
+ <img src="images/Example178structure.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 4](#wiki-pattern4) Example 4:[[Permalink|http://www.hvtesla.com/fonthill/]] Here the names of the structures and their destruction dates (years) match. Hence the structures are identical.
 
 <br/><br/>
 <a name="example5"></a>
-[[/images/Example193structure.jpg|frame|align=center]]
+<a href="images/Example193structure.jpg" target="_blank">
+ <img src="images/Example193structure.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 5](#wiki-pattern5) Example 5: [[Permalink|http://www.nationaltrust.org.uk/cragside/history/]] Here the names of the structures and their architects match on both the sources. Hence the structures are identical.
 
 <br/><br/>
 <a name="example6"></a>
-[[/images/Example194structure.jpg|frame|align=center]]
+<a href="images/Example194structure.jpg" target="_blank">
+ <img src="images/Example194structure.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 6](#wiki-pattern6) Example 6: [[Permalink|http://www.aviewoncities.com/nyc/grandcentralterminal.htm]] Here the names of the structures and one of their architecture firms match on both the sources. Hence the structures are identical.
