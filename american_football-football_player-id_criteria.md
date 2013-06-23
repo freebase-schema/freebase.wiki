@@ -24,7 +24,10 @@ Identity features, Patterns and Examples for following types are also applicable
 
 <br/><br/>
 <a name="example1"/>
-[[/images/Example218amefootplayer.png|frame|align=left|width=600px|height=450px]]
+<a href="images/Example218amefootplayer.png" target="_blank">
+ <img src="images/Example218amefootplayer.png" border="1" height="400" width="625">
+</a>
+
 
 <br/><br/>
 
@@ -32,8 +35,9 @@ Identity features, Patterns and Examples for following types are also applicable
 
 <br/><br/>
 <a name="example2"/>
-[[/images/Example219amefootplayer.jpg|frame|align=center|width=600px|height=450px]]
-
+<a href="images/Example219amefootplayer.png" target="_blank">
+ <img src="images/Example219amefootplayer.png" border="1" height="400" width="625">
+</a>
 <br/><br/>
 
 [Pattern 2](#wiki-pattern2) Example 2: [[Permalink|http://www.aeispeakers.com/speakerbio.php?SpeakerID=1044]] Here the names of the football players and their former teams match on both the sources. Hence the american football players are identical.
