@@ -26,21 +26,27 @@ Here are some typical patterns for determining identity of two film producers:
 
 <br/><br/>
 <a name="example1"/>
-[[/images/Example166filmprod.jpg|frame|align=center]]
+<a href="images/Example166filmprod.jpg" target="_blank">
+ <img src="images/Example166filmprod.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 1](#wiki-pattern1) Example 1: [[Permalink|http://www.imdb.com/name/nm0672061/]] Here the names of the producers and several of the films produced by them match on both the sources. Hence the producers are identical.
 
 <br/><br/>
 <a name="example2"/>
-[[/images/Example52.jpg|frame|align=center]]
+<a href="images/Example52.jpg" target="_blank">
+ <img src="images/Example52.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 2](#wiki-pattern2) Example 2: [[Permalink|http://www.imdb.com/name/nm0386256/]] Here the names of the producers and one of the films executive produced by them match on both the sources. Hence the producers are identical.
 
 <br/><br/>
 <a name="example3"/>
-[[/images/Example188filmprod.jpg|frame|align=center]]
+<a href="images/Example188filmprod.jpg" target="_blank">
+ <img src="images/Example188filmprod.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 3](#wiki-pattern3) Example 3: [[Permalink|http://www.imdb.com/name/nm0163229/awards]] Here the names of the producers and one of the awards received by them match on both the sources. Hence the producers are identical.
