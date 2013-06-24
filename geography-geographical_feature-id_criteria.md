@@ -21,7 +21,9 @@ Here are some typical patterns for determining identity of geographical features
 
 <br/><br/>
 <a name="example1"/>
-[[/images/Example210geofeature.jpg|frame|align=center]]
+<a href="images/Example210geofeature.jpg" target="_blank">
+ <img src="images/Example210geofeature.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 1](#wiki-pattern1) Example 1: [[Permalink|http://www.turkeytravelplanner.com/go/Istanbul/Sights/Bosphorus]] Here the names of the geographical features and their categories match on both the sources. Hence the geographical features are identical.
