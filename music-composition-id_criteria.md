@@ -43,63 +43,81 @@ Here are some typical patterns for determining identity of music compositions:
 
 <br/><br/>
 <a name="example1"></a>
-[[/images/Example56.jpg|frame|align=center]]
+<a href="images/Example56.jpg" target="_blank">
+ <img src="images/Example56.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 1](#wiki-pattern1) Example 1: [[Permalink|http://en.wikipedia.org/wiki/Wooden_Ships]] Here the names of the compositions and their composers match on both the sources. Hence the compositions are identical.
 
 <br/><br/>
 <a name="example2"></a>
-[[/images/Example57.jpg|frame|align=center]]
+<a href="images/Example57.jpg" target="_blank">
+ <img src="images/Example57.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 2](#wiki-pattern2) Example 2: [[Permalink|http://en.wikipedia.org/wiki/A_Dream_Within_a_Dream]] Here the names of the compositions and their lyricists match on both the sources. Hence the compositions are identical.
 
 <br/><br/>
 <a name="example3"></a>
-[[/images/Example220composition.jpg|frame|align=center]]
+<a href="images/Example220composition.jpg" target="_blank">
+ <img src="images/Example220composition.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 3](#wiki-pattern3) Example 3: [[Permalink|http://en.vionto.com/show/me/Symphony+No.+1+%28Haydn%29]] Here the names of the compositions, their years of completion and the places where the compositions were composed, match on both the sources. Hence the compositions are identical.
 
 <br/><br/>
 <a name="example4"></a>
-[[/images/Example198muscomposition.jpg|frame|align=center]]
+<a href="images/Example198muscomposition.jpg" target="_blank">
+ <img src="images/Example198muscomposition.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 4](#wiki-pattern4) Example 4: [[Permalink|http://www.nonesuch.com/albums/nixon-in-china]] Here the names of the compositions and their included compositions match on both the sources. Hence the music compositions are identical.
 
 <br/><br/>
 <a name="example5"></a>
-[[/images/Example201muscomposition.jpg|frame|align=center]]
+<a href="images/Example201muscomposition.jpg" target="_blank">
+ <img src="images/Example201muscomposition.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 5](#wiki-pattern5) Example 5: [[Permalink|http://wicked.wikia.com/wiki/One_Short_Day]] Here the names of the compositions and the bigger compositions they are part of, match on both the sources. Hence the compositions are identical.
 
 <br/><br/>
 <a name="example6"></a>
-[[/images/Example203muscomposition.jpg|frame|align=center]]
+<a href="images/Example203muscomposition.jpg" target="_blank">
+ <img src="images/Example203muscomposition.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 6](#wiki-pattern6) Example 6: [[Permalink|http://imslp.org/wiki/The_Star-Spangled_Banner_%28Smith,_John_Stafford%29]] Here the names of the compositions and their arrangements match on both the sources. Hence the music compositions are identical.
 
 <br/><br/>
 <a name="example7"></a>
-[[/images/Example215composition.jpg|frame|align=center]]
+<a href="images/Example215composition.jpg" target="_blank">
+ <img src="images/Example215composition.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 7](#wiki-pattern7) Example 7: [[Permalink|http://www.secondhandsongs.com/performance/38178]] Here the names of the compositions and a few of their recorded versions match on both the sources. Hence the compositions are identical.
 
 <br/><br/>
 <a name="example8"></a>
-[[/images/Example204muscomposition.jpg|frame|align=center]]
+<a href="images/Example204muscomposition.jpg" target="_blank">
+ <img src="images/Example204muscomposition.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 8](#wiki-pattern8) Example 8: [[Permalink|http://www.allmusic.com/song/i-can-never-say-goodbye-mt0029022869]] Here the names of the compositions and their recorded albums match on both the sources. Hence the compositions are identical.
 
 <br/><br/>
 <a name="example9"></a>
-[[/images/Example221composition.jpg|frame|align=center]]
+<a href="images/Example221composition.jpg" target="_blank">
+ <img src="images/Example221composition.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 9](#wiki-pattern9) Example 9: [[Permalink|http://imslp.org/wiki/Sea_Pictures,_Op.37_%28Elgar,_Edward%29]] Here the names of the compositions, their first performance dates and their places of first performance match on both the sources. Hence the compositions are identical.
