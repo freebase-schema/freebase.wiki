@@ -27,21 +27,27 @@ Identity features, Patterns and Examples for following types are also applicable
 
 <br/><br/>
 <a name="example1"></a>
-[[/images/Example165athlete.jpg|frame|align=center]]
+<a href="images/Example165athlete.jpg" target="_blank">
+ <img src="images/Example165athlete.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 1](#wiki-pattern1)  Example 1: [[Permalink|http://www.gostanford.com/sports/w-baskbl/mtt/vanderveer_tara00.html]] Here the names of the athletes and their Hall of Fame information match on both the sources. Hence the athletes are identical.
 
 <br/><br/>
 <a name="example2"></a>
-[[/images/Example184athlete.jpg|frame|align=center]]
+<a href="images/Example184athlete.jpg" target="_blank">
+ <img src="images/Example184athlete.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 2](#wiki-pattern2)  Example 2: [[Permalink|http://www.carltonfc.com.au/players/playerprofile/kanelucas/tabid/7854/playerid/21599/category/senior/season/2012/selected/bio/default.aspx]] Here the names of the athletes and their teams match. Hence the athletes are identical.
 
 <br/><br/>
 <a name="example3"></a>
-[[/images/Example183athlete.jpg|frame|align=center]]
+<a href="images/Example183athlete.jpg" target="_blank">
+ <img src="images/Example183athlete.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 3](#wiki-pattern3)  Example 3: [[Permalink|http://www.basketball-reference.com/players/o/olajuha01.html]] Here the names of the athletes and several of the awards received match on both the sources. Hence the athletes are identical.
