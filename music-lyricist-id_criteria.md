@@ -27,14 +27,18 @@ Here are some typical patterns for determining identity of two lyricists:
 
 <br/><br/>
 <a name="example1"></a>
-[[/images/Example207lyricist.jpg|frame|align=center]]
+<a href="images/Example207lyricist.jpg" target="_blank">
+ <img src="images/Example207lyricist.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 1](#wiki-pattern1) Example 1: [[Permalink|http://www.discogs.com/artist/Michael+Julien]] Here the names of the lyricists and one of their written lyrics match on both the sources. Hence the music lyricists are identical.
 
 <br/><br/>
 <a name="example2"></a>
-[[/images/Example208lyricist.jpg|frame|align=center]]
+<a href="images/Example208lyricist.jpg" target="_blank">
+ <img src="images/Example208lyricist.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 2](#wiki-pattern2) Example 2: [[Permalink|http://www.gradesaver.com/author/bertolt-brecht/]] Here the names of the lyricists and one awards received by them match on both the sources. Hence the lyricists are identical.
