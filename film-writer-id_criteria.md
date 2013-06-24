@@ -26,14 +26,18 @@ If the film screenplay writer is a person, then the [[identity features, pattern
 
 <br/><br/>
 <a name="example1"></a>
-[[/images/Example205filmwriter.jpg|frame|align=center]]
+<a href="images/Example205filmwriter.jpg" target="_blank">
+ <img src="images/Example205filmwriter.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 1](#wiki-pattern1) Example 1: [[Permalink|http://www.filmreference.com/film/33/Kar-Wai-Wong.html]] Here the names of the film writers and several of their screenplays (some of the film titles translated) match on both the sources. Hence the film writers are identical.
 
 <br/><br/>
 <a name="example2"></a>
-[[/images/Example206filmwriter.jpg|frame|align=center]]
+<a href="images/Example206filmwriter.jpg" target="_blank">
+ <img src="images/Example206filmwriter.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 2](#wiki-pattern2) Example 2: [[Permalink|http://literature.britishcouncil.org/frank-cottrell-boyce]] Here the names of the film writers and some of their received awards match on both the sources. Hence the film writers are identical.
