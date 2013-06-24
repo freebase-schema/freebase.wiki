@@ -33,7 +33,10 @@ Here are some typical patterns for determining identity of two books:
 
 <br/><br/>
 <a name="example1"/>
-[[/images/Example106book.jpg|frame|align=center]]
+<a href="images/Example106book.jpg" target="_blank">
+ <img src="images/Example106book.jpg" border="1" height="400" width="625">
+</a>
+
 
 <br/><br/>
 [Pattern 1](#wiki-pattern1) Example 1: [[Permalink|http://en.wikipedia.org/wiki/The_Diamond_Age]] Here the title of the books and their authors match on both the sources. Hence the books are identical.
@@ -41,28 +44,38 @@ Here are some typical patterns for determining identity of two books:
 
 <br/><br/>
 <a name="example2"/>
-[[/images/Example109book.jpg|frame|align=center]]
+<a href="images/Example109book.jpg" target="_blank">
+ <img src="images/Example109book.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 2](#wiki-pattern2) Example 2: [[Permalink|http://en.wikipedia.org/wiki/Surely_You%27re_Joking,_Mr._Feynman!]] In this example the title of the books and the full date of their first release match on both the sources. Hence the books are identical.
 
 <br/><br/>
 <a name="example3"/>
-[[/images/Example110book.jpg|frame|align=center]]
+<a href="images/Example110book.jpg" target="_blank">
+ <img src="images/Example110book.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 3](#wiki-pattern3) Example 3: [[Permalink|http://en.wikipedia.org/wiki/The_Clue_in_the_Crumbling_Wall]] Here the title of the books match. Also the name of the series that the book is a part of, match. Hence the books are identical.
 
 <br/><br/>
 <a name="example4"/>
-[[/images/Example174book.jpg|frame|align=center]]
+<a href="images/Example174book.jpg" target="_blank">
+ <img src="images/Example174book.jpg" border="1" height="400" width="625">
+</a>
+
 
 <br/><br/>
 [Pattern 4](#wiki-pattern4) Example 4: [[Permalink|http://en.wikipedia.org/wiki/The_Caves_of_Steel]] The title of the books and details about one of the editions (Published Year, Publisher) of the book match on both the sources. Hence the books are identical.
 
 <br/><br/>
 <a name="example5"/>
-[[/images/Example175book.jpg|frame|align=center]]
+<a href="images/Example175book.jpg" target="_blank">
+ <img src="images/Example175book.jpg" border="1" height="400" width="625">
+</a>
+
 
 <br/><br/>
 [Pattern 4](#wiki-pattern4) Example 5:
@@ -71,21 +84,28 @@ The title of the books and the information about first edition of the book (firs
 
 <br/><br/>
 <a name="example6"/>
-[[/images/Example112book.jpg|frame|align=center]]
+<a href="images/Example112book.jpg" target="_blank">
+ <img src="images/Example112book.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 5](#wiki-pattern5) Example 6:  [[Permalink|http://en.wikipedia.org/wiki/The_English_Patient]] The title of the books and the awards received by the books match on both the sources. Hence the books are identical.
 
 <br/><br/>
 <a name="example7"/>
-[[/images/Example173book.jpg|frame|align=center]]
+<a href="images/Example173book.jpg" target="_blank">
+ <img src="images/Example173book.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 6](#wiki-pattern6) Example 7: [[Permalink|http://www.kk.org/outofcontrol/]] The title of the books and their cover pages are an exact match. Hence the books are identical.
 
 <br/><br/>
 <a name="example8"/>
-[[/images/Example115book.jpg|frame|align=center]]
+<a href="images/Example115book.jpg" target="_blank">
+ <img src="images/Example115book.jpg" border="1" height="400" width="625">
+</a>
+
 
 <br/><br/>
 Example 8:
