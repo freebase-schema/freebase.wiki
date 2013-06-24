@@ -20,14 +20,18 @@ Here are some typical patterns for determining identity of two film directors:
 
 <br/><br/>
 <a name="example1"/>
-[[/images/Example107filmdir.jpg|frame|align=center]]
+<a href="images/Example107filmdir.jpg" target="_blank">
+ <img src="images/Example107filmdir.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 1](#wiki-pattern1) Example 1: [[Permalink|http://www.imdb.com/name/nm0281507/]] Here the name of the film directors and some of their directed films match on both the sources. Hence the directors are identical.
 
 <br/><br/>
 <a name="example2"/>
-[[/images/Example108filmdir.jpg|frame|align=center]]
+<a href="images/Example108filmdir.jpg" target="_blank">
+ <img src="images/Example108filmdir.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 2](#wiki-pattern2) Example 2: [[Permalink|http://www.imdb.com/name/nm0499724/awards]] Here the name of the film directors and some of their awards and nominations match on both the sources. Hence the directors are identical.
