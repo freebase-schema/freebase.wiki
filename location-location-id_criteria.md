@@ -57,76 +57,96 @@ Here are some typical patterns for determining identity of two locations:
 ### Examples 
 
 <a name="example1"/>
-[[/images/Example1.png|frame|align=center]]
+<a href="images/Example1.png" target="_blank">
+ <img src="images/Example1.png" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 1](#wiki-pattern1) Example 1: Here the difference in geocodes is equivalent to 2.328 km which is very small compared to a 600.6 km<sup>2</sup> area of [[SanFrancisco|http://en.wikipedia.org/wiki/San_Francisco]]) and less than 5% of the size of San Francisco area. Hence it is a match. 
 
 <br/><br/>
 <a name="example2"/>
-[[/images/Example2.png|frame|align=center]]
+<a href="images/Example2.png" target="_blank">
+ <img src="images/Example2.png" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 1](#wiki-pattern1) Example 2: Here the same geocodes as in Example 1 are used for Tenderloin and Telegraph Hill, which are neighborhoods in San Francisco. But the difference in geocodes equivalent to 2.328 km, is much larger (more than 100%) than the neighborhood size of 0.56 km<sup>2</sup> for [[TelegraphHill|http://en.wikipedia.org/wiki/Telegraph_Hill,_San_Francisco]]). Hence it is not a match since we are comparing the neighborhoods.
 
 <br/><br/>
 <a name="example3"/>
-[[/images/Example65.jpg|frame|align=center]]
+<a href="images/Example65.jpg" target="_blank">
+ <img src="images/Example65.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 2](#wiki-pattern2) Example 3: [[Permalink|http://en.wikipedia.org/wiki/Valley_of_the_Kings]] Here the names of both the locations match and both of them contain KV5. Hence it is a match.
 
 <br/><br/>
 <a name="example4"/>
-[[/images/Example66.jpg|frame|align=center]]
+<a href="images/Example66.jpg" target="_blank">
+ <img src="images/Example66.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 3](#wiki-pattern3) Example 4: [[Permalink|http://www.millcitymuseum.org/building-history]] In this example, the name of the location on Left Hand Side (LHS) matches with the Alias name on the Right Hand Side (RHS). Also the value of the contained_by property matches on both the sources. Hence it is a match.
 
 <br/><br/>
 <a name="example5"/>
-[[/images/Example68.jpg|frame|align=center]]
+<a href="images/Example68.jpg" target="_blank">
+ <img src="images/Example68.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 4](#wiki-pattern4) Example 5: [[Permalink|http://www.bl.uk/]] Here the name of the location and their complete street addresses (including street name, city, country) match on both the sources. Hence it is a match.
 
 <br/><br/>
 <a name="example6"/>
-[[/images/Example67.jpg|frame|align=center]]
+<a href="images/Example67.jpg" target="_blank">
+ <img src="images/Example67.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 5](#wiki-pattern5) Example 6: [[Permalink|http://en.wikipedia.org/wiki/Pitcairn]] Here the names of the locations match and an event that occurred at this location also matches between the sources. Hence it is a match.
 
 <br/><br/>
 <a name="example7"/>
-[[/images/Example78.jpg|frame|align=center]]
+<a href="images/Example78.jpg" target="_blank">
+ <img src="images/Example78.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 9](#wiki-pattern9) Example 7: Here the locations listed on both sides have a name match and are also listed as the birthplace of Yuri Gagarin (First Soviet Astronaut). Hence it is a match.
 
 <br/><br/>
 <a name="example8"/>
-[[/images/Example143location.jpg|frame|align=center]]
+<a href="images/Example143location.jpg" target="_blank">
+ <img src="images/Example143location.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 1](#wiki-pattern1) Example 8: These topics have approximately matching names and geolocation match (an acceptable geocode difference equivalent to 3.813km computed [[here|http://www.movable-type.co.uk/scripts/latlong.html]]) ), but due to their geographic region incompatibility (province vs /location/citytown), it is not a match.
 
 <br/><br/>
 <a name="example9"/>
-[[/images/Example5.png|frame|align=center]]
+<a href="images/Example5.png" target="_blank">
+ <img src="images/Example5.png" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 Example 9: Queensland Museum South Bank on LHS is a specific location of the Queensland Museum, which is an entity. Hence these two topics are not a match.
 
-
 <a name="example10 "/>
-[[/images/Example6.png|frame|align=center]]
+<a href="images/Example6.png" target="_blank">
+ <img src="images/Example6.png" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 Example 10: The RHS source has Ars Electronica organization which is an arts and technology museum organization, while LHS has Ars Electronica Center which is one of the museum center location for the organization. Hence these two topics are not a match.
 
 <a name="example11"/>
-[[/images/Example7.jpg|frame|align=center]]
-
+<a href="images/Example7.jpg" target="_blank">
+ <img src="images/Example7.jpg" border="1" height="400" width="625">
+</a>
 
 Example 11: Stanford University  is an educational institution entity while Stanford University, main campus is the grounds or property on which the Stanford University is located. Hence these two topics are not a match.
