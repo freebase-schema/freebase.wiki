@@ -29,21 +29,27 @@ If the music producer is a person, then the [[identity features, patterns and ex
 
 <br/><br/>
 <a name="example1"></a>
-[[/images/Example195musicprod.jpg|frame|align=center]]
+<a href="images/Example195musicprod.jpg" target="_blank">
+ <img src="images/Example195musicprod.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 1](#wiki-pattern1) Example 1: [[Permalink|http://www.allmusic.com/artist/jon-landau-mn0000255986]] Here the names of the music producers and several of their releases produced match on both the sources. Hence the music producers are identical.
 
 <br/><br/>
 <a name="example2"></a>
-[[/images/Example196musicprod.jpg|frame|align=center]]
+<a href="images/Example196musicprod.jpg" target="_blank">
+ <img src="images/Example196musicprod.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 2](#wiki-pattern2) Example 2: [[Permalink|http://www.discogs.com/artist/Iain+O%27Higgins]] Here the names of the music producers and some of their produced tracks match on both the sources. Hence the music producers are identical.
 
 <br/><br/>
 <a name="example3"></a>
-[[/images/Example197musicprod.jpg|frame|align=center]]
+<a href="images/Example197musicprod.jpg" target="_blank">
+ <img src="images/Example197musicprod.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 3](#wiki-pattern3) Example 3: [[Permalink|http://www.imdb.com/name/nm0419889/]] Here the names of the music producers and one of their awards match on both the sources. Hence the music producers are identical.
