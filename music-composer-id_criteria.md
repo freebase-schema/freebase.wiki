@@ -21,14 +21,18 @@ Here are some typical patterns for determining identity of music composers:
 
 <br/><br/>
 <a name="example1"/>
-[[/images/Example168muscomp.jpg|frame|align=center]]
+<a href="images/Example168muscomp.jpg" target="_blank">
+ <img src="images/Example168muscomp.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 1](#wiki-pattern1) Example 1: [[Permalink|http://www.fabermusic.com/Composers-Featured-Works.aspx?ComposerId=376]] Here the names of the composers and one of their composed works match on both the sources. Hence the music composers are identical.
 
 <br/><br/>
 <a name="example2"/>
-[[/images/Example167muscomp.jpg|frame|align=center]]
+<a href="images/Example167muscomp.jpg" target="_blank">
+ <img src="images/Example167muscomp.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 2](#wiki-pattern2) Example 2: [[Permalink|http://www.presser.com/Composers/info.cfm?Name=ELLENTAAFFEZWILICH]] Here the names of the composers and one of the awards received by them match on both the sources. Hence the composers are identical.
