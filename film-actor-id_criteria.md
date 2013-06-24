@@ -26,21 +26,27 @@ Here are some typical patterns for determining identity of two film actors:
 
 <br/><br/>
 <a name="example1"></a>
-[[/images/Example141filmactor.jpg|frame|align=center]]
+<a href="images/Example141filmactor.jpg" target="_blank">
+ <img src="images/Example141filmactor.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 1](#wiki-pattern1) Example 1: [[Permalink|http://www.imdb.com/name/nm1030819/]] Here the names of the actors in the topic titles do not match but are matched using the aliases. Also some of the film performances done by the actor match on both the sources. Hence the film actors are identical.
 
 <br/><br/>
 <a name="example2"></a>
-[[/images/Example142filmactor.jpg|frame|align=center]]
+<a href="images/Example142filmactor.jpg" target="_blank">
+ <img src="images/Example142filmactor.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 2](#wiki-pattern2) Example 2: [[Permalink|http://www.imdb.com/name/nm0001691/]] Here the names of the actors and one of their dubbing performances match on both the sources. Hence the film actors are identical.
 
 <br/><br/>
 <a name="example3"></a>
-[[/images/Example170filmactor.jpg|frame|align=center]]
+<a href="images/Example170filmactor.jpg" target="_blank">
+ <img src="images/Example170filmactor.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 3](#wiki-pattern3) Example 3: [[Permalink|http://www.imdb.com/name/nm0286579/awards]] Here the names of the actors and several awards and nominations received by them match on both the sources. Hence the film actors are identical.
