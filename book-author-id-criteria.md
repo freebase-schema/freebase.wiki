@@ -36,35 +36,50 @@ Here are some typical patterns for determining identity of two book authors:
 
 <br/><br/>
 <a name="example1"></a> 
-[[/images/Example138bookauthor.jpg|frame|align=center]]
+<a href="images/Example138bookauthor.jpg" target="_blank">
+ <img src="images/Example138bookauthor.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 1](#wiki-pattern1) Example 1: [[Permalink|http://www.isfdb.org/cgi-bin/ea.cgi?Gene_Wolfe]] Here the names of the authors and several of their written works match on both the sources. Hence the authors are identical.
 
 <br/><br/>
 <a name="example2"></a> 
-[[/images/Example139bookauthor.jpg|frame|align=center]]
+<a href="images/Example139bookauthor.jpg" target="_blank">
+ <img src="images/Example139bookauthor.jpg" border="1" height="400" width="625">
+</a>
+
 
 <br/><br/>
 [Pattern 2](#wiki-pattern2) Example 2: [[Permalink|http://www.ericflint.net/index.php/bibliography/]] Here the names of the authors and one of the books edited by them match on both the sources. Hence the book authors are identical.
 
 <br/><br/>
 <a name="example3"></a>
-[[/images/Example137bookauthor.jpg|frame|align=center]]
+<a href="images/Example137bookauthor.jpg" target="_blank">
+ <img src="images/Example137bookauthor.jpg" border="1" height="400" width="625">
+</a>
+
 
 <br/><br/>
 [Pattern 3](#wiki-pattern3) Example 3: [[Permalik|http://www.michaelcross.me.uk/isfdb/ShowAuthor.php?selected_author=Frederik+Pohl]] Here the names of the authors and some of the series written by them match on both the sources. Hence the book authors are identical.
 
 <br/><br/>
 <a name="example4"></a> 
-[[/images/Example179author.jpg|frame|align=center]]
+<a href="images/Example179author.jpg" target="_blank">
+ <img src="images/Example179author.jpg" border="1" height="400" width="625">
+</a>
+
 
 <br/><br/>
 [Pattern 4](#wiki-pattern4) Example 4:[[Permalink|http://www.michaelswanwick.com/nonfic/biblio.html]] Here the names of the authors and one of the books/story collection they have contributed to match on both the sources. Hence the book authors are identical.
 
 <br/><br/>
 <a name="example5"></a> 
-[[/images/Example140bookauthor.jpg|frame|align=center]]
+<a href="images/Example140bookauthor.jpg" target="_blank">
+ <img src="images/Example140bookauthor.jpg" border="1" height="400" width="625">
+</a>
+
+
 
 <br/><br/>
 [Pattern 5](#wiki-pattern5) Example 5: [[Permalink|http://www.tracykidder.com/about.php]] In this example the names of the authors and several of the awards received by them match on both the sources. Hence it is a match.
