@@ -59,119 +59,155 @@ Here are some typical patterns for determining identity of two films:
 
 <br/><br/>
 <a name="example1"></a>
-[[/images/Example81film.jpg|frame|align=center]]
+<a href="images/Example81film.jpg" target="_blank">
+ <img src="images/Example81film.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 1](#wiki-pattern1) Example 1: [[Permalink|http://www.imdb.com/title/tt0083511/]] The name of the films and the name of the persons who gave music for the film, match on both the sources. Hence it is a match.
 
 <br/><br/>
 <a name="example2"></a>
-[[/images/Example85film.jpg|frame|align=center]]
+<a href="images/Example85film.jpg" target="_blank">
+ <img src="images/Example85film.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 2](#wiki-pattern2) Example 2: [[Permalink|http://www.imdb.com/title/tt0183790/awards]] The name of the films and the nominations and awards received by the movie match on both the sources. Hence it is a match.
 
 <br/><br/>
 <a name="example3"></a>
-[[/images/Example87film.jpg|frame|align=center]]
+<a href="images/Example87film.jpg" target="_blank">
+ <img src="images/Example87film.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 3](#wiki-pattern3) Example 3: [[Permalink|http://www.imdb.com/title/tt0310281/]] The name of the films and the movie editors match on both the sources. Hence it is a match.
 
 <br/><br/>
 <a name="example4"></a>
-[[/images/Example171film.jpg|frame|align=center]]
+<a href="images/Example171film.jpg" target="_blank">
+ <img src="images/Example171film.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 4](#wiki-pattern4) Example 4: [[Permalink|http://www.imdb.com/title/tt0028772/]] The names of the films, initial release dates (years) and the names of the persons who wrote the screenplay match on both the sources. Hence it is a match.
 
 <br/><br/>
 <a name="example5"></a>
-[[/images/Example94film.jpg|frame|align=center]]
+<a href="images/Example94film.jpg" target="_blank">
+ <img src="images/Example94film.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 4](#wiki-pattern4) Example 5: [[Permalink1|http://www.imdb.com/title/tt0050083/]] [[Permalink2|http://www.imdb.com/title/tt0118528/]] The name of the film and the name of the person who wrote screenplay for film in freebase topic match with two films on IMDB. Since screenplays can be adapted for different movies with the same title, initial release year is also used in addition of the writer for the match. Hence the middle topic is a match with the Left Hand Side.
 
 <br/><br/>
 <a name="example6"></a>
-[[/images/Example90film.jpg|frame|align=center]]
+<a href="images/Example90film.jpg" target="_blank">
+ <img src="images/Example90film.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 5](#wiki-pattern5) Example 6: [[Permalink|http://www.imdb.com/title/tt0268978/]] The name of the films and a song written for the film match on both the sources. Hence it is a match.
 
 <br/><br/>
 <a name="example7"></a>
-[[/images/Example89film.jpg|frame|align=center]]
+<a href="images/Example89film.jpg" target="_blank">
+ <img src="images/Example89film.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 6](#wiki-pattern6) Example 7: [[Permalink|http://www.imdb.com/title/tt0243736/]] The name of the films and two of the production companies match on both the sources. Hence it is a match.
 
 <br/><br/>
 <a name="example8"></a>
-[[/images/Example82film.jpg|frame|align=center]]
+<a href="images/Example82film.jpg" target="_blank">
+ <img src="images/Example82film.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 7](#wiki-pattern7) Example 8: [[Permalink|http://www.imdb.com/title/tt0424757/]] The name of the films and the cinematographers match on both the sources. Hence it is a match.
 
 <br/><br/>
 <a name="example9"></a>
-[[/images/Example88film.jpg|frame|align=center]]
+
+<a href="images/Example88film.jpg" target="_blank">
+ <img src="images/Example88film.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 8](#wiki-pattern8) Example 9: [[Permalink|http://www.imdb.com/title/tt0060665/]] The name of the films and the casting directors match on both the sources. Hence it is a match.
 
 <br/><br/>
 <a name="example10"></a>
-[[/images/Example95film.jpg|frame|align=center]]
+<a href="images/Example95film.jpg" target="_blank">
+ <img src="images/Example95film.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 9](#wiki-pattern9) Example 10: [[Permalink|http://www.imdb.com/title/tt0039335/]] The name of the films and their producers match on both the sources. Hence it is a match.
 
 <br/><br/>
 <a name="example11"></a>
-[[/images/Example84film.jpg|frame|align=center]]
+<a href="images/Example84film.jpg" target="_blank">
+ <img src="images/Example84film.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 10](#wiki-pattern10) Example 11: [[Permalink|http://www.imdb.com/title/tt0298203/]] The name of the films and their executive producers match on both the sources. Hence it is a match.
 
 <br/><br/>
 <a name="example12"></a>
-[[/images/Example91film.jpg|frame|align=center]]
+<a href="images/Example91film.jpg" target="_blank">
+ <img src="images/Example91film.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 11](#wiki-pattern11) Example 12: [[Permalink|http://www.imdb.com/title/tt0117913]] The film names and some of the lead actors and actresses match on both the sources. Hence it is a match.
 
 <br/><br/>
 <a name="example13"></a>
-[[/images/Example93film.jpg|frame|align=center]]
+<a href="images/Example93film.jpg" target="_blank">
+ <img src="images/Example93film.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 12](#wiki-pattern12) Example 13: [[Permalink|http://www.imdb.com/title/tt0080339/]] The film names and the directors match on both the sources. Hence it is a match.
 
 <br/><br/>
 <a name="example14"></a>
-[[/images/Example16.png|frame|align=center]]
+<a href="images/Example16.png" target="_blank">
+ <img src="images/Example16.png" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 12](#wiki-pattern12) Example 14: In this example, there are 3 topics on the Right Hand Side (RHS) that have a matching name with the Left Hand Side (LHS) topic. But only the first one has a director match in addition to name match with the topic on LHS. Hence it is a match.
 
 <br/><br/>
 <a name="example15"></a>
-[[/images/Example92film.jpg|frame|align=center]]
+<a href="images/Example92film.jpg" target="_blank">
+ <img src="images/Example92film.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 13](#wiki-pattern13) Example 15: [[Permalink|http://www.imdb.com/title/tt0086859/]] The posters of the film match on both the sources. Hence it is a match.
 
 <br/><br/>
 <a name="example16"></a>
-[[/images/Example172film.jpg|frame|align=center]]
+<a href="images/Example172film.jpg" target="_blank">
+ <img src="images/Example172film.jpg" border="1" height="400" width="625">
+</a>
+
 
 <br/><br/>
 [Pattern 14](#wiki-pattern14) Example 16: [[Permalink|http://www.imdb.com/title/tt0092494/]] The film titles, the initial release dates and the story writers of the film match on both the sources. Hence it is a match.
 
 <br/><br/>
 <a name="example17"></a>
-[[/images/Example164film.jpg|border|720px]]
+<a href="images/Example164film.jpg" target="_blank">
+ <img src="images/Example164film.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 Example 17: [[Permalink|http://www.goodreads.com/book/show/702539.Get_Shorty]] Here the topic titles match but Left Hand Side consists of a film topic while Right Hand Side has a book topic. Hence these incompatible topics should not be reconciled.
