@@ -23,7 +23,9 @@ Here are some typical patterns for determining identity of tourist attractions:
 
 <br/><br/>
 <a name="example1"></a>
-[[/images/Example209tourattraction.jpg|frame|align=center]]
+<a href="images/Example209tourattraction.jpg" target="_blank">
+ <img src="images/Example209tourattraction.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 1](#wiki-pattern1) Example 1: [[Permalink|http://www.visitsierraleone.org/attractions/nature-and-wildlife/Yawri-Bay.html]] Here the names of the tourist attractions and their near travel destinations match on both the sources. Hence the tourist attractions are identical.
