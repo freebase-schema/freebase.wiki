@@ -29,7 +29,7 @@ We intend for these descriptions of identity to be improving over time, based on
 | 18. | /music/composition | [[Composition identity criteria|music-composition-id_criteria]]  |
 | 19. | /music/lyricist | [[Lyricist identity criteria|music-lyricist-id_criteria]]  |
 | 20. | /travel/tourist_attraction | [[Tourist Attraction identity criteria|travel-tourist_attraction-id_criteria]]  |
-| 21. | /architecture/museum | [[Museum identity criteria|[[Museum identity criteria|architecture-museum-id_criteria]]  |
+| 21. | /architecture/museum | [[Museum identity criteria|architecture-museum-id_criteria]]  |
 | 22. | /geography/geographical_feature | [[Geographical Feature identity criteria|geography-geographical_feature-id_criteria]]  |
 | 23. | /tv/tv_program | In Progress  |
 | 24. | /chemistry/chemical_compound | In Progress  |
