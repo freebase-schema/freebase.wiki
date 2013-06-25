@@ -28,21 +28,27 @@ Here are some typical patterns for determining identity of two TV actors:
 
 <br/><br/>
 <a name="example1"></a>
-[[/images/Example134tvactor.jpg|frame|align=center]]
+<a href="images/Example134tvactor.jpg" target="_blank">
+ <img src="images/Example134tvactor.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 1](#wiki-pattern1) Example 1. [[Permalink|http://www.imdb.com/name/nm0498472/]] Here the actor names have variations in spellings between the sources and are matched using other known names. Also some of the TV programs that the actor has performed in also match. Hence the TV actors are identical.
 
 <br/><br/>
 <a name="example2"></a>
-[[/images/Example135tvactor.jpg|frame|align=center]]
+<a href="images/Example135tvactor.jpg" target="_blank">
+ <img src="images/Example135tvactor.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 2](#wiki-pattern2) Example 2. [[Permalink|http://www.imdb.com/name/nm0005577/]] In this example, the names of the actors match on both the sources. Also some of the guest TV appearances done by the actors match. Hence the TV actors are identical.
 
 <br/><br/>
 <a name="example3"></a>
-[[/images/Example136tvactor.jpg|frame|align=center]]
+<a href="images/Example136tvactor.jpg" target="_blank">
+ <img src="images/Example136tvactor.jpg" border="1" height="400" width="625">
+</a>
 
 <br/><br/>
 [Pattern 3](#wiki-pattern3) Example 3. [[Permalink|http://www.imdb.com/name/nm1955294/awards]] Here the names of the actors and the award nominations for them match on both the sides. Hence the TV actors are identical.
