@@ -1,5 +1,5 @@
 ## Freebase Wiki
 
-* [[Freebase Schema Documentation|commonsdocumentation/freebase_commons_schemas]]
+* [Freebase Schema Documentation](commonsdocumentation/freebase_commons_schemas)
 
-* [[KG Labs|kgl/kg_labs]]
+* [KG Labs](kgl/kg_labs)
