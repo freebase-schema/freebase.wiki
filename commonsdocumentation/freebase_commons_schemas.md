@@ -2,19 +2,19 @@
 This wiki contains documentation for freebase commons schemas. There are currently 76 Freebase commons schemas listed here. Follow the links to navigate about each schema, their types, properties and identity criteria.
 
 ## **A**
-* [[American Football|commonsdocumentation/american_football]]
-* [[Amusement Parks|commonsdocumentation/amusement_parks]]
-* [[Architecture|commonsdocumentation/architecture]]
-* [[Astronomy|commonsdocumentation/astronomy]]
-* [[Automotive|commonsdocumentation/automotive]]
-* [[Aviation|commonsdocumentationaviation]]
-* [[Awards|commonsdocumentation/award]]
+* [[American Football|american_football]]
+* [[Amusement Parks|amusement_parks]]
+* [[Architecture|architecture]]
+* [[Astronomy|astronomy]]
+* [[Automotive|automotive]]
+* [[Aviation|aviation]]
+* [[Awards|award]]
 
 ## **B**
-* [[Baseball|commonsdocumentation/baseball]]
-* [[Basketball|commonsdocumentation/basketball]]
-* [[Bicycles|commonsdocumentation/bicycles]]
-* [[Biology|commonsdocumentation/biology]]
+* [[Baseball|baseball]]
+* [[Basketball|basketball]]
+* [[Bicycles|bicycles]]
+* [[Biology|biology]]
 * [[Boats|boats]]
 * [[Books|book]]
 * [[Boxing|boxing]]
