@@ -50,7 +50,7 @@ This wiki contains documentation for freebase commons schemas. There are current
 * [[Government|government]]
 
 ## **H**
-* [[Hobbies and Interests|commonsdocumentation/interests]]
+* [[Hobbies and Interests|interests]]
 
 ## **I**
 * [[Ice Hockey|ice_hockey]]
