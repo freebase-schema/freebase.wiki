@@ -1,5 +1,5 @@
 ### What is a song?
-(image)
+(image)  
 Think about your favorite song for a moment. What is it?  
 
 What genre is it: rock, hiphop, jazz? Something else?  
