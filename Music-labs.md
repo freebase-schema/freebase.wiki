@@ -1,8 +1,8 @@
 ### Compositions
-Introduction: What is a song?  
-Lab 1: A composition is not a musical recording  
-	Questions  
-	Answers  
+* Introduction: What is a song?  
+* Lab 1: A composition is not a musical recording  
+	* Questions  
+	* Answers  
 Lab 2: Lyricist and composer: Not always who we assume they are  
 	Questions  
 	Answers  
