@@ -3,7 +3,7 @@
 * Lab 1: A composition is not a musical recording  
 	* Questions  
 	* Answers  
-Lab 2: Lyricist and composer: Not always who we assume they are  
+* Lab 2: Lyricist and composer: Not always who we assume they are  
 	Questions  
 	Answers  
 Lab 3: Something special about classical compositions (TBA)  
