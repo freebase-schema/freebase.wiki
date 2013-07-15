@@ -4,11 +4,11 @@
 	* Questions  
 	* Answers  
 * Lab 2: Lyricist and composer: Not always who we assume they are  
-	Questions  
-	Answers  
-Lab 3: Something special about classical compositions (TBA)  
-	Questions (TBA)  
-	Answers (TBA)  
+	* Questions  
+	* Answers  
+* Lab 3: Something special about classical compositions (TBA)  
+	* Questions (TBA)  
+	* Answers (TBA)  
 
 ### Musical recordings  
 Lab 1: The people involved in creating a musical recording (TBA)  
