@@ -1,9 +1,3 @@
-                                                                     
-                                                                     
-                                                                     
-                                             
-A composition is not a musical recording
-
 [[TOC]]
 
 # What’s a composition?
