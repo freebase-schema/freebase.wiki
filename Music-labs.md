@@ -11,13 +11,13 @@
 	* Answers (TBA)  
 
 ### Musical recordings  
-Lab 1: The people involved in creating a musical recording (TBA)  
-	Questions (TBA)  
-	Answers (TBA)  
-(etc, TBA)  
+* Lab 1: The people involved in creating a musical recording (TBA)  
+	* Questions (TBA)  
+	* Answers (TBA)  
+* (etc, TBA)  
 
 ### Albums  
-(TBA)  
+* (TBA)  
 
 ### Getting to know MusicBrainz  
-(TBA)
+* (TBA)
