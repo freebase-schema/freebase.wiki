@@ -1,3 +1,5 @@
+_Table of contents_
+
 ### Compositions
 * Introduction: What is a song?  
 * Lab 1: A composition is not a musical recording  
