@@ -16,6 +16,7 @@ What can be a song? Is Beethoven’s 5th a song? What about “Mary Had A Little
 
 If you think about the word “song” from a few angles, you’ll realize pretty quickly that it could be defined in a number of ways.
 ***
+(image)  
 On Freebase, we are more exact. We don’t use the word “song”. Instead, we break a musical piece up into its various parts. 
 
 If you haven’t thought about music in such a way before, it might sound confusing to think of breaking up a musical composition (a “song”) into parts, but you’ll get the hang of it quickly.
