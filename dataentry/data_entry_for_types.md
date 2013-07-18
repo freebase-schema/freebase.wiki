@@ -1,6 +1,6 @@
 ## Data entry for various types
 
-* [[Data entry for Translated work of literature|Entering_a_translated_work_of_literature]]
+* [[Data entry for translated work of literature|Entering_a_translated_work_of_literature]]
 
 * [[Data entry for award|Entering_award_information]] 
 
