@@ -1,4 +1,4 @@
-## Data Entry for various Types
+## Data entry for various types
 
 * [[Data entry for Translated work of literature|Entering_a_translated_work_of_literature]]
 
