@@ -2,4 +2,4 @@
  
 [[Music labs|Music labs]]
 
-[[G+ pages|Gplus pages]]
+[[G+ pages|Gplus-pages]]
