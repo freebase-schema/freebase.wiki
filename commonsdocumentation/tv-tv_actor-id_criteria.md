@@ -1,5 +1,4 @@
 ## Identity Criterion for TV Actor type 
-The general information on the Identity Criterion for various freebase types is given at [[identity criteria for types|https://github.com/freebase-schema/freebase/wiki/Identity_criterion_for_types]]. If anyone in the community want any changes to be done to the identity criterion for [[/tv/tv_actor|http://www.freebase.com/tv/tv_actor]], please make edits directly to the features and guidelines below:
 
 ### Features for establishing identity relationships
 
