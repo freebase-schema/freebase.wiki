@@ -1,5 +1,5 @@
 ## Identity Criterion for Film Writer type
-The general information on the Identity Criterion for various freebase types is given at [[identity criteria 
+
 
 ### Features for establishing identity relationships
 
