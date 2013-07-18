@@ -1,5 +1,4 @@
 ##Identity Criterion for Athlete type
-The general information on the Identity Criterion for various freebase types is given at [[identity criteria for types|Identity_criterion_for_types]]. If anyone in the community want any changes to be done to the identity criterion for [[/sports/pro_athlete|http://www.freebase.com/sports/pro_athlete]], please make edits directly to the features and guidelines below.
 
 ### Features for establishing identity relationships
 * _**name_match**_: There is a _name_match_  if the names or aliases of the athletes match on both the sources. Sometimes athlete names may have initials, prefix, maiden names, nick names. These should be taken into consideration.
