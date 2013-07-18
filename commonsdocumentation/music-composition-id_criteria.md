@@ -1,5 +1,5 @@
 ## Identity Criterion for Music Composition type
-The general information on the Identity Criterion for various freebase types is given at [[identity criteria for types|Identity_criterion_for_types]]. If anyone in the community want any changes to be done to the identity criterion for [[/music/composition|http://www.freebase.com/music/composition]], please make edits directly to the features and guidelines below.
+
 
 ### Features for establishing identity relationships
 * _**name_match**_: There is a _name_match_ if the names of the music compositions or aliases on both the sources match. Some composition names may be displayed in their original language while some may use the English translation.
