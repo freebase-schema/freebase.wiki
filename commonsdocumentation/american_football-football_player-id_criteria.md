@@ -1,5 +1,5 @@
 ##Identity Criterion for American Football Player type
-The general information on the Identity Criterion for various freebase types is given at [[identity criteria for types|Identity_criterion_for_types]]. If anyone in the community want any changes to be done to the identity criterion for [[/american_football/football_player|https://www.freebase.com/american_football/football_player]], please make edits directly to the features and guidelines below.
+
 
 ###Features for establishing identity relationships
 * _**name_match**_: There is a _name_match_ if the names of the football players or their aliases on both the sources match. The match may also be approximate due to the topics using football players' nick names, missing/extra middle names, prefix/suffix (such as Jr., Sr.), or initials.
