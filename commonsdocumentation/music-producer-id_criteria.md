@@ -1,6 +1,4 @@
 ## Identity Criterion for Record Producer type
-The general information on the Identity Criterion for various freebase types is given at  [[identity criteria for types|https://github.com/freebase-schema/freebase/wiki/Identity_criterion_for_types]]. If anyone in the community want any changes to be done to the identity criterion for [[/music/producer|http://www.freebase.com/music/producer]], please make edits directly to the features and guidelines below.
-
 
 ### Features for establishing identity relationships
 
