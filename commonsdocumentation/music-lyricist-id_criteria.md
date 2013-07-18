@@ -1,5 +1,4 @@
 ## Identity Criterion for Music Lyricist type
-The general information on the Identity Criterion for various freebase types is given at [[identity criteria for types|Identity_criterion_for_types]]. If anyone in the community want any changes to be done to the identity criterion for [[/music/lyricist|http://www.freebase.com/music/lyricist]], please make edits directly to the features and guidelines below.
 
 
 ### Features for establishing identity relationships
