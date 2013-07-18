@@ -1,5 +1,6 @@
 ## Identity Criterion for Museum type
-The general information on the Identity Criterion for various freebase types is given at  [[identity criteria for types|Identity_criterion_for_types]]. If anyone in the community want any changes to be done to the identity criterion for [[/architecture/museum|http://www.freebase.com/architecture/museum]], please make edits directly to the features and guidelines below.
+
+
 
 ### Features for establishing identity relationships
 * _**name_match**_: There is a _name_match_ if the names of the museum or their aliases on both the sources are same or close match.
