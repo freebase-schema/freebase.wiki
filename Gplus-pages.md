@@ -2,7 +2,9 @@
 
 _Table of contents_
 
-* [[Introduction|https://github.com/freebase-schema/freebase/wiki/_preview#introduction]]  
+* [[Introduction|https://github.com/freebase-schema/freebase/wiki/_preview#introduction]] 
+* [[What is a Google+ page?|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#what-is-a-google-page]]
+*  
 
 
 
