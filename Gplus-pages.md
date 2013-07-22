@@ -24,6 +24,24 @@ unofficial - fan clubs, pages about persons/brands/etc created by content aggreg
 When you see a Google+ page you need to ask yourself 2 questions:
 1. What is this Google+ page about?
 2. Is this Google+ page official?
-How to determine Google+ page type?
+
+#How to determine Google+ page type?
 
 Check "About" tab of the Google+ page.
+![About](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/g%2Babout.png?attredirects=0)
+
+There will be a description of the page, links to the website and other helpful information. Read this information and check the website (if needed) to determine what Google+ page is about. Here are the most common types of Google+ pages
+
+1. **Person**. Google+ page is about a personal and may have personal posts from this person. For example, Madonna - Google+ page for singer [Madonna](https://plus.google.com/+Madonna).
+
+2. **Organization**. Google+ page is about organization with organization contacts and external links, may have posts about organization news. For example, [Google](https://plus.google.com/+google/).
+
+3. **Organization branch**. Google+ page is about local branch of an organization. It is not the same as organization type, for example: [AXA Ukraine](https://plus.google.com/105181913156299741641/about) is a local Ukrainian branch of international insurance company AXA. 
+
+4. **Company web-service**. Google+ page is about online service provided by some company. For example [SpringerOpen](https://plus.google.com/101714021929763578604) - online portfolio of Springer with an access to journals and books.
+
+5. **Product**. Google+ page is about a product, for example [Android](https://plus.google.com/+android/about).
+
+6. **Brand**. Google+ page is about a brand, for example 
+
+7. **Tourism information**. Google+ page is about a city or other location and has useful information for tourists. For example, [Discover Ireland](https://plus.google.com/102306037744358330905), Google+ page with the guide to the island of Ireland.
