@@ -43,14 +43,13 @@
       
 
 #Introduction
-<span style="font-size: x-small;">[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)</span>  
 [go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 Google+ is a multilingual social networking and identity service owned and operated by Google Inc. It is the second largest social networking site in the world. As of May 2013, Google+ had a total of 500 million registered users, of whom 235 million are active in a given month (reference [Wikipedia](http://en.wikipedia.org/wiki/Google)).
 
 
 ##What is a Google+ page?
-[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 Google+ page is a page created in Google+ network to represent a person, organization, product, brand, sport and others. We use the following terms for the Google+ pages:
 * official - created and updated by the person/organization official representative.
@@ -59,7 +58,7 @@ Google+ page is a page created in Google+ network to represent a person, organiz
 
 
 #Google+ page
-[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 When you see a Google+ page you need to ask yourself 2 questions:
 
@@ -68,7 +67,7 @@ When you see a Google+ page you need to ask yourself 2 questions:
 2. Is this Google+ page official?
 
 ##How to determine Google+ page type?
-[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 Check "About" tab of the Google+ page.
 ![About](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/g%2Babout.png?attredirects=0)
@@ -91,7 +90,7 @@ There will be a description of the page, links to the website and other helpful 
 
 
 ##How to detect official Google+ page?
-[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 1. Check if Google+ page name is verified. Most official pages have verified names. Google+ pages with verified name has this icon , for example:
 
@@ -118,7 +117,7 @@ There will be a description of the page, links to the website and other helpful 
 # Examples
 
 ## Person
-[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 **Google+ page URL**: [https://plus.google.com/+Madonna](https://plus.google.com/+Madonna)
 
@@ -137,7 +136,7 @@ There is a corresponding topic in Freebase: https://www.freebase.com/m/01vs_v8 (
 
 
 ##Organization
-[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 **Google+ page URL**: https://plus.google.com/117095418270962665452
 
@@ -153,7 +152,7 @@ The corresponding topic in Freebase is https://www.freebase.com/m/045c7b (Google
 
 
 ##Organization branch
-[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 **Google+ page URL**: https://plus.google.com/103061342499057883572
 
@@ -169,7 +168,7 @@ Freebase search by Ogilvy South Africa returns only https://www.freebase.com/m/0
 
 
 ##Location travel information
-[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 **Google+ page URL**: https://plus.google.com/102306037744358330905
 
@@ -185,7 +184,7 @@ There is no corresponding topic in Freebase for the web-source Discover Ireland.
 
 
 ##Fan page
-[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 **Google+ page URL**: https://plus.google.com/107337299762605675178
 
@@ -201,7 +200,7 @@ There is no Freebase topic for the fan club http://manchesteruni-fc.blogspot.com
 
 
 ##Product fan page
-[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 **Google+ page URL**: https://plus.google.com/108923588121289432153
 
@@ -217,7 +216,7 @@ There is no Freebase topic for the fan page of Peugeot 308 http://www.308ownersc
 
 
 ##Person unofficial page
-[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 **Google+ page URL**: https://plus.google.com/+ВераБрежнева
 
