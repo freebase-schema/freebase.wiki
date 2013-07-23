@@ -84,7 +84,7 @@ There will be a description of the page, links to the website and other helpful 
 
 5. **Product**. Google+ page is about a product, for example [Android](https://plus.google.com/+android/about).
 
-6. **Brand**. Google+ page is about a brand, for example 
+6. **Brand**. Google+ page is about a brand, for example [Lacoste](https://plus.google.com/+Lacoste).
 
 7. **Tourism information**. Google+ page is about a city or other location and has useful information for tourists. For example, [Discover Ireland](https://plus.google.com/102306037744358330905), Google+ page with the guide to the island of Ireland.
 
