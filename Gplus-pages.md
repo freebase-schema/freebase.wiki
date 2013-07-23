@@ -67,7 +67,22 @@ There will be a description of the page, links to the website and other helpful 
 * Page for an organization managed by official representatives of this organization
 * Page for a product/product line managed by official representatives of the organization produced this product/product line
 
+
 **Things that are not an official Google+ page**: 
 * Page for a popular person managed by a content aggregator company and created for advertising purposes
 * Page for a sports team/musical artist/film/etc managed by fans
 * Page for a product/service/etc managed by its users
+
+
+# Examples
+
+## Person
+
+**Google+ page URL**: [https://plus.google.com/+Madonna](https://plus.google.com/+Madonna)
+
+About says it is a Google+ page about a musician, singer, entertainer, actress, director. So this is a page about a **person**.
+
+Google+ page name is verified. There is no contact information on the About tab so we need to check the links. Links are:
+* official website [http://www.madonna.com](http://www.madonna.com)
+* official Youtube channel http://www.youtube.com/madonna
+* other official links to different social networks, store and other sources
