@@ -3,8 +3,9 @@
 _Table of contents_
 
 * [[Introduction|https://github.com/freebase-schema/freebase/wiki/_preview#introduction]] 
-* [[What is a Google+ page?|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#what-is-a-google-page]]
-*  
+       * [[What is a Google+ page?|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#what-is-a-google-page]]
+* [[Google+ page|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#google-page]]
+       * [[How to determine Google+ page type?|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#how-to-determine-google-page-type]]
 
 
 
@@ -27,7 +28,7 @@ When you see a Google+ page you need to ask yourself 2 questions:
 1. What is this Google+ page about?
 2. Is this Google+ page official?
 
-#How to determine Google+ page type?
+##How to determine Google+ page type?
 
 Check "About" tab of the Google+ page.
 ![About](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/g%2Babout.png?attredirects=0)
