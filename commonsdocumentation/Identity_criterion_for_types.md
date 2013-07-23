@@ -62,3 +62,7 @@ We intend for these descriptions of identity to be improving over time, based on
 | 51. | /education/school| In Progress  |
 | 52. | /location/us_state|  In Progress |
 | 53. | /location/us_county|  In Progress |
+| 54. | /education/educational_institution| In Progress |
+| 55. | /location/dated_location | In Progress |
+| 56. | /location/statistical_region | In Progress |
+| 57. | /location/administrative_region| In Progress |
