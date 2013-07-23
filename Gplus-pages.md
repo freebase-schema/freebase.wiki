@@ -102,7 +102,7 @@ There will be a description of the page, links to the website and other helpful 
 
 ![step2](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/3.png?attredirects=0)
 
-3. 3. Check "Links" section on the "About" tab. If links redirect to the official website or other official sources Google+ page is official.
+3. Check "Links" section on the "About" tab. If links redirect to the official website or other official sources Google+ page is official.
 
 ![step3](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/4.png?attredirects=0)
 
