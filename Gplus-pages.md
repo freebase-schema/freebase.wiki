@@ -70,7 +70,9 @@ When you see a Google+ page you need to ask yourself 2 questions:
 [go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 Check "About" tab of the Google+ page.
+
 ![About](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/g%2Babout.png?attredirects=0)
+
 
 There will be a description of the page, links to the website and other helpful information. Read this information and check the website (if needed) to determine what Google+ page is about. Here are the most common types of Google+ pages
 
@@ -97,9 +99,11 @@ There will be a description of the page, links to the website and other helpful 
 ![step1](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/2.png?attredirects=0)
 
 2. Go to "About" tab and read contact information. For official page contact information belongs to the person or organization responsible for this page. 
+
 ![step2](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/3.png?attredirects=0)
 
 3. 3. Check "Links" section on the "About" tab. If links redirect to the official website or other official sources Google+ page is official.
+
 ![step3](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/4.png?attredirects=0)
 
 **Things that are an official Google+ page**:
