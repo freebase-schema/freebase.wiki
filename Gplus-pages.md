@@ -52,16 +52,18 @@ Google+ is a multilingual social networking and identity service owned and opera
 [go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 Google+ page is a page created in Google+ network to represent a person, organization, product, brand, sport and others. We use the following terms for the Google+ pages:
-official - created and updated by the person/organization official representative.
-semi-official - for example, officially created page for the city tourists.
-unofficial - fan clubs, pages about persons/brands/etc created by content aggregators, spammers, etc.
+* official - created and updated by the person/organization official representative.
+* semi-official - for example, officially created page for the city tourists.
+* unofficial - fan clubs, pages about persons/brands/etc created by content aggregators, spammers, etc.
 
 
 #Google+ page
 [go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 When you see a Google+ page you need to ask yourself 2 questions:
+
 1. What is this Google+ page about?
+
 2. Is this Google+ page official?
 
 ##How to determine Google+ page type?
