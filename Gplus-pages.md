@@ -1,13 +1,26 @@
 **Review plan**
 <table width="50%">
   <tr>
-    <th>Date</th>
+    <th>Review type</th>
     <th>Name</th>
+    <th>Date</th>
     <th>Comments</th>
   </tr>
   <tr>
-    <td></td>
+    <td>Internal review</td>
     <td>Jon</td>
+    <td></td>
+    <td></td>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
     <td></td>
   </tr>
 </table>
