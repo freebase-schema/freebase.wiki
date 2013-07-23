@@ -1,6 +1,6 @@
-#Review plan
+**Review plan**
 
-**Table of contents**
+### Table of contents
 
 * [[Introduction|https://github.com/freebase-schema/freebase/wiki/_preview#introduction]] 
        * [[What is a Google+ page?|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#what-is-a-google-page]]
@@ -18,11 +18,13 @@
       
 
 #Introduction
+[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 Google+ is a multilingual social networking and identity service owned and operated by Google Inc. It is the second largest social networking site in the world. As of May 2013, Google+ had a total of 500 million registered users, of whom 235 million are active in a given month (reference).
 
 
 ##What is a Google+ page?
+[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 Google+ page is a page created in Google+ network to represent a person, organization, product, brand, sport and others. We use the following terms for the Google+ pages:
 official - created and updated by the person/organization official representative.
@@ -31,12 +33,14 @@ unofficial - fan clubs, pages about persons/brands/etc created by content aggreg
 
 
 #Google+ page
+[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 When you see a Google+ page you need to ask yourself 2 questions:
 1. What is this Google+ page about?
 2. Is this Google+ page official?
 
 ##How to determine Google+ page type?
+[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 Check "About" tab of the Google+ page.
 ![About](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/g%2Babout.png?attredirects=0)
@@ -59,6 +63,7 @@ There will be a description of the page, links to the website and other helpful 
 
 
 ##How to detect official Google+ page?
+[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 1. Check if Google+ page name is verified. Most official pages have verified names. Google+ pages with verified name has this icon , for example:
 
@@ -85,6 +90,7 @@ There will be a description of the page, links to the website and other helpful 
 # Examples
 
 ## Person
+[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 **Google+ page URL**: [https://plus.google.com/+Madonna](https://plus.google.com/+Madonna)
 
@@ -101,6 +107,7 @@ So this is an **official Google+ page for a person**.
 
 
 ##Organization
+[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 **Google+ page URL**: https://plus.google.com/117095418270962665452
 
@@ -114,6 +121,7 @@ So this is an **official Google+ page for an organization**.
 
 
 ##Organization branch
+[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 **Google+ page URL**: https://plus.google.com/103061342499057883572
 
@@ -127,6 +135,7 @@ So this is an **official Google+ page for an organization branch**.
 
 
 ##Location travel information
+[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 **Google+ page URL**: https://plus.google.com/102306037744358330905
 
@@ -139,6 +148,7 @@ So this is a **semi-official Google+ page for the island of Ireland** and **offi
 
 
 ##Fan page
+[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 **Google+ page URL**: https://plus.google.com/107337299762605675178
 
@@ -151,6 +161,7 @@ So this is an **unofficial Google+ page for the Manchester United** and **offici
 
 
 ##Product fan page
+[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 **Google+ page URL**: https://plus.google.com/108923588121289432153
 
@@ -163,7 +174,7 @@ So this is an **unofficial Google+ page for the Peugeot 308** and **official pag
 
 
 ##Person unofficial page
-
+[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 **Google+ page URL**: https://plus.google.com/+ВераБрежнева
 
