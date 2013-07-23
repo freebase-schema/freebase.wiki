@@ -43,7 +43,8 @@
       
 
 #Introduction
-[go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
+<span style="font-size: x-small;">[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)</span>  
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
 Google+ is a multilingual social networking and identity service owned and operated by Google Inc. It is the second largest social networking site in the world. As of May 2013, Google+ had a total of 500 million registered users, of whom 235 million are active in a given month (reference [Wikipedia](http://en.wikipedia.org/wiki/Google)).
 
