@@ -121,6 +121,7 @@ So this is an **official Google+ page for an organization branch**.
 ##Location travel information
 
 **Google+ page URL**: https://plus.google.com/102306037744358330905
+
 **Google+ page name**: Discover Ireland
 
 About confirms that it is a Google+ page is the guide to the island of Ireland.
@@ -132,6 +133,7 @@ So this is a **semi-official Google+ page for the island of Ireland** and **offi
 ##Fan page
 
 **Google+ page URL**: https://plus.google.com/107337299762605675178
+
 **Google+ page name**: Manchester United
 
 According to About it is a Manchester United Fan Page. 
@@ -143,6 +145,7 @@ So this is an **unofficial Google+ page for the Manchester United** and **offici
 ##Product fan page
 
 **Google+ page URL**: https://plus.google.com/108923588121289432153
+
 **Google+ page name**: Peugeot 308
 
 According to About this is a page for Peugeot 308 owners where they can chat, get news and technical information.
@@ -155,6 +158,7 @@ So this is an **unofficial Google+ page for the Peugeot 308** and **official pag
 
 
 **Google+ page URL**: https://plus.google.com/+ВераБрежнева
+
 **Google+ page name**: Вера Брежнева (Vera Brezhneva)
 
 This page is about Russian singer Vera Brezhneva however the website redirects to Youtube channel called ELLO. ELLO is one of largest music aggregators in Russia.
