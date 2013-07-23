@@ -1,4 +1,16 @@
 **Review plan**
+<table border="1" width="600">
+  <tr>
+    <th>Date</th>
+    <th>Name</th>
+    <th>Comments</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Jon</td>
+    <td>Jon</td>
+  </tr>
+</table>
 
 ### Table of contents
 
