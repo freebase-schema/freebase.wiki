@@ -55,3 +55,19 @@ There will be a description of the page, links to the website and other helpful 
 1. Check if Google+ page name is verified. Most official pages have verified names. Google+ pages with verified name has this icon , for example:
 
 ![step1](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/2.png?attredirects=0)
+
+2. Go to "About" tab and read contact information. For official page contact information belongs to the person or organization responsible for this page. 
+![step2](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/3.png?attredirects=0)
+
+3. 3. Check "Links" section on the "About" tab. If links redirect to the official website or other official sources Google+ page is official.
+![step3](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/4.png?attredirects=0)
+
+**Things that are an official Google+ page**:
+    *Page for a person managed by this person or official representatives
+    *Page for an organization managed by official representatives of this organization
+    *Page for a product/product line managed by official representatives of the organization produced this product/product line
+
+**Things that are not an official Google+ page**: 
+    *Page for a popular person managed by a content aggregator company and created for advertising purposes
+    *Page for a sports team/musical artist/film/etc managed by fans
+    *Page for a product/service/etc managed by its users
