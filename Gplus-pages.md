@@ -48,3 +48,10 @@ There will be a description of the page, links to the website and other helpful 
 6. **Brand**. Google+ page is about a brand, for example 
 
 7. **Tourism information**. Google+ page is about a city or other location and has useful information for tourists. For example, [Discover Ireland](https://plus.google.com/102306037744358330905), Google+ page with the guide to the island of Ireland.
+
+
+##How to detect official Google+ page?
+
+1. Check if Google+ page name is verified. Most official pages have verified names. Google+ pages with verified name has this icon , for example:
+
+![step1](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/2.png?attredirects=0)
