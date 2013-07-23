@@ -86,3 +86,20 @@ Google+ page name is verified. There is no contact information on the About tab 
 * official website [http://www.madonna.com](http://www.madonna.com)
 * official Youtube channel http://www.youtube.com/madonna
 * other official links to different social networks, store and other sources
+
+![example1](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/5.png?attredirects=0)
+
+So this is an **official Google+ page for a person**.
+
+
+##Organization
+
+**Google+ page URL**: https://plus.google.com/117095418270962665452
+
+About confirms that it is a Google+ page about an **organization** called Manhattan Construction Group.
+
+Google+ page name is not verified however phone and email belong to the company, website is official. 
+
+![example2](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/6.png?attredirects=0)
+
+So this is an **official Google+ page for an organization**.
