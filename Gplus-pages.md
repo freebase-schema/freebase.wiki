@@ -1,5 +1,5 @@
 **Review plan**
-<table border="1" width="600">
+<table border="1" width="50%">
   <tr>
     <th>Date</th>
     <th>Name</th>
@@ -8,7 +8,7 @@
   <tr>
     <td></td>
     <td>Jon</td>
-    <td>Jon</td>
+    <td></td>
   </tr>
 </table>
 
