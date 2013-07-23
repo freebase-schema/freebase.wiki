@@ -103,3 +103,61 @@ Google+ page name is not verified however phone and email belong to the company,
 ![example2](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/6.png?attredirects=0)
 
 So this is an **official Google+ page for an organization**.
+
+
+##Organization branch
+
+**Google+ page URL**: https://plus.google.com/103061342499057883572
+
+About confirms that it is a Google+ page about Ogilvy South Africa - an **organization branch** of Ogilvy & Mather.
+
+Google+ page name is verified and phone numbers are official (the same as on the official website). There are also links to the official website, official blog and other official sources.
+
+![example3](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/7.png?attredirects=0)
+
+So this is an **official Google+ page for an organization branch**.
+
+
+##Location travel information
+
+**Google+ page URL**: https://plus.google.com/102306037744358330905
+**Google+ page name**: Discover Ireland
+
+About confirms that it is a Google+ page is the guide to the island of Ireland.
+Links section has a website: www.ireland.com.
+
+So this is a **semi-official Google+ page for the island of Ireland** and **official page for the web-source ireland.com**.
+
+
+##Fan page
+
+**Google+ page URL**: https://plus.google.com/107337299762605675178
+**Google+ page name**: Manchester United
+
+According to About it is a Manchester United Fan Page. 
+Links section has a website: http://manchesteruni-fc.blogspot.com. Post tabs has Manchester United news, stats and results.
+
+So this is an **unofficial Google+ page for the Manchester United** and **official page for the web-source http://manchesteruni-fc.blogspot.com**.
+
+
+##Product fan page
+
+**Google+ page URL**: https://plus.google.com/108923588121289432153
+**Google+ page name**: Peugeot 308
+
+According to About this is a page for Peugeot 308 owners where they can chat, get news and technical information.
+Links section has a website: http://www.308ownersclub.co.uk.
+
+So this is an **unofficial Google+ page for the Peugeot 308** and **official page for the web-source http://www.308ownersclub.co.uk**.
+
+
+##Person unofficial page
+
+
+**Google+ page URL**: https://plus.google.com/+ВераБрежнева
+**Google+ page name**: Вера Брежнева (Vera Brezhneva)
+
+This page is about Russian singer Vera Brezhneva however the website redirects to Youtube channel called ELLO. ELLO is one of largest music aggregators in Russia.
+
+So this is an **unofficial Google+ page for Vera Brezhneva**.
+
