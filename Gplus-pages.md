@@ -1,5 +1,5 @@
 **Review plan**
-<table border="1" width="50%">
+<table width="50%">
   <tr>
     <th>Date</th>
     <th>Name</th>
