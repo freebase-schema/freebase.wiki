@@ -6,8 +6,16 @@
        * [[What is a Google+ page?|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#what-is-a-google-page]]
 * [[Google+ page|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#google-page]]
        * [[How to determine Google+ page type?|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#how-to-determine-google-page-type]]
-
-
+       * [[How to detect official Google+ page?|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#how-to-detect-official-google-page]]
+* [[Examples|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#examples]]
+       * [[Person|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#person]]
+       * [[Organization|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#organization]]
+       * [[Organization branch|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#organization-branch]]
+       * [[Location travel information|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#location-travel-information]]
+       * [[Fan page|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#fan-page]]
+       * [[Product fan page|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#product-fan-page]]
+       * [[Person unofficial page|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#person-unofficial-page]]
+      
 
 #Introduction
 
@@ -164,4 +172,3 @@ So this is an **unofficial Google+ page for the Peugeot 308** and **official pag
 This page is about Russian singer Vera Brezhneva however the website redirects to Youtube channel called ELLO. ELLO is one of largest music aggregators in Russia.
 
 So this is an **unofficial Google+ page for Vera Brezhneva**.
-
