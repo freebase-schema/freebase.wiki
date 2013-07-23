@@ -130,6 +130,8 @@ Google+ page name is verified. There is no contact information on the About tab 
 
 So this is an **official Google+ page for a person**.
 
+There is a corresponding topic in Freebase: https://www.freebase.com/m/01vs_v8 (Madonna).
+
 
 ##Organization
 [go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
@@ -143,6 +145,8 @@ Google+ page name is not verified however phone and email belong to the company,
 ![example2](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/6.png?attredirects=0)
 
 So this is an **official Google+ page for an organization**.
+
+The corresponding topic in Freebase is https://www.freebase.com/m/045c7b (Google).
 
 
 ##Organization branch
@@ -158,6 +162,8 @@ Google+ page name is verified and phone numbers are official (the same as on the
 
 So this is an **official Google+ page for an organization branch**.
 
+Freebase search by Ogilvy South Africa returns only https://www.freebase.com/m/05qsqw (Ogilvy & Mather). However this topic represents a parent company and differs from Ogilvy South Africa. So there is no corresponding topic in Freebase for Ogilvy South Africa.
+
 
 ##Location travel information
 [go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
@@ -171,6 +177,9 @@ Links section has a website: www.ireland.com.
 
 So this is a **semi-official Google+ page for the island of Ireland** and **official page for the web-source ireland.com**.
 
+There is a topic in Freebase about island of Ireland https://www.freebase.com/m/012wgb but it is not the same as this G+ page.
+There is no corresponding topic in Freebase for the web-source Discover Ireland.
+
 
 ##Fan page
 [go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
@@ -180,9 +189,12 @@ So this is a **semi-official Google+ page for the island of Ireland** and **offi
 **Google+ page name**: Manchester United
 
 According to About it is a Manchester United Fan Page. 
-Links section has a website: http://manchesteruni-fc.blogspot.com. Post tabs has Manchester United news, stats and results.
+Links section has a website: http://manchesteruni-fc.blogspot.com. Post tab has Manchester United news, stats and results.
 
 So this is an **unofficial Google+ page for the Manchester United** and **official page for the web-source http://manchesteruni-fc.blogspot.com**.
+
+There is Freebase topic called Manchester United (https://www.freebase.com/m/050fh) but it is about football club itself. And it is not the same as fan club.
+There is no Freebase topic for the fan club http://manchesteruni-fc.blogspot.com.
 
 
 ##Product fan page
@@ -197,6 +209,9 @@ Links section has a website: http://www.308ownersclub.co.uk.
 
 So this is an **unofficial Google+ page for the Peugeot 308** and **official page for the web-source http://www.308ownersclub.co.uk**.
 
+There is Freebase topic called Peugeot 308 (https://www.freebase.com/m/0cwgk2) but since the topic is about automotive model is it not the same as fan page http://www.308ownersclub.co.uk.
+There is no Freebase topic for the fan page of Peugeot 308 http://www.308ownersclub.co.uk.
+
 
 ##Person unofficial page
 [go to table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
@@ -208,3 +223,5 @@ So this is an **unofficial Google+ page for the Peugeot 308** and **official pag
 This page is about Russian singer Vera Brezhneva however the website redirects to Youtube channel called ELLO. ELLO is one of largest music aggregators in Russia.
 
 So this is an **unofficial Google+ page for Vera Brezhneva**.
+
+There is Freebase topic for Vera Brezhneva (https://www.freebase.com/m/04ctl0f) but since Google+ page is unofficial one. So Freebase topic https://www.freebase.com/m/04ctl0f is not the same as Google+ page https://plus.google.com/+ВераБрежнева.
