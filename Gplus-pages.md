@@ -63,9 +63,9 @@ There will be a description of the page, links to the website and other helpful 
 ![step3](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/4.png?attredirects=0)
 
 **Things that are an official Google+ page**:
-    * Page for a person managed by this person or official representatives
-    * Page for an organization managed by official representatives of this organization
-    * Page for a product/product line managed by official representatives of the organization produced this product/product line
+       * Page for a person managed by this person or official representatives
+       * Page for an organization managed by official representatives of this organization
+       * Page for a product/product line managed by official representatives of the organization produced this product/product line
 
 **Things that are not an official Google+ page**: 
     * Page for a popular person managed by a content aggregator company and created for advertising purposes
