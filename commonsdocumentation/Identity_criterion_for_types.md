@@ -31,30 +31,34 @@ We intend for these descriptions of identity to be improving over time, based on
 | 20. | /travel/tourist_attraction | [[Tourist Attraction identity criteria|travel-tourist_attraction-id_criteria]]  |
 | 21. | /architecture/museum | [[Museum identity criteria|architecture-museum-id_criteria]]  |
 | 22. | /geography/geographical_feature | [[Geographical Feature identity criteria|geography-geographical_feature-id_criteria]]  |
-| 23. | /tv/tv_program | In Progress  |
-| 24. | /chemistry/chemical_compound | In Progress  |
-| 25. | /music/album | In Progress  |
-| 26. | /government/politician | In Progress  |
-| 27. | /american_football/football_team | [[American Football Team identity criteria|american_football-football_team-id_criteria]]  |
+| 23. | /american_football/football_team | [[American Football Team identity criteria|american_football-football_team-id_criteria]]  |
+| 24. | /american_football/football_player | [[American Football Player identity criteria|american_football-football_player-id_criteria]]  |
+| 25. | /tv/tv_program | In Progress  |
+| 26. | /music/musical_release|  In Progress |
+| 27. | /music/album | In Progress  |
 | 28. | /soccer/football_team | In Progress  |
-| 29. | /american_football/football_player | [[American Football Player identity criteria|american_football-football_player-id_criteria]]  |
-| 30. | /visual_art/visual_artist | In Progress  |
-| 31. | /soccer/football_player | In Progress  |
-| 32. | /geography/body_of_water | In Progress  |
-| 33. | /olympics/olympic_athlete | In Progress  |
-| 34. | /amusement_parks/park |  In Progress |
-| 35. | /biology/animal_breed | In Progress  |
-| 36. | /theater/theater_actor | In Progress  |
-| 37. | /film/film_series| In Progress  |
-| 38. | /music/musical_group | In Progress  |
-| 39. | /music/artist| In Progress  |
-| 40. | /music/group_member| In Progress  |
-| 41. | /biology/organism_classification | In Progress  |
-| 42. | /education/university|  In Progress |
-| 43. | /education/school| In Progress  |
-| 44. | /location/us_state|  In Progress |
-| 45. | /geography/island| In Progress  |
-| 46. | /location/us_county|  In Progress |
-| 47. | /music/musical_release|  In Progress |
-| 48. | |   |
-| 49. | |   |
+| 29. | /geography/body_of_water | In Progress  |
+| 30. | /geography/island| In Progress  |
+| 31. | /film/film_series| In Progress  |
+| 32. | /music/musical_group | In Progress  |
+| 33. | /music/artist| In Progress  |
+| 34. | /music/group_member| In Progress  |
+| 35. | /business/issue | In Progress  |
+| 36. | /business/issuer | In Progress  |
+| 37. | /business/employer | In Progress  |
+| 38. | /business/business_operation | In Progress  |
+| 39. | /organization/organization| In Progress  |
+| 40. | /soccer/football_player| In Progress  |
+| 41. | /music/recording| In Progress  |
+| 42. | /chemistry/chemical_compound| In Progress  |
+| 43. | /government/politician | In Progress  |
+| 44. | /visual_art/visual_artist | In Progress  |
+| 45. | /olympics/olympic_athlete | In Progress  |
+| 46. | /amusement_parks/park |  In Progress |
+| 47. | /biology/animal_breed | In Progress  |
+| 48. | /theater/theater_actor | In Progress  |
+| 49. | /biology/organism_classification | In Progress  |
+| 50. | /education/university|  In Progress |
+| 51. | /education/school| In Progress  |
+| 52. | /location/us_state|  In Progress |
+| 53. | /location/us_county|  In Progress |
