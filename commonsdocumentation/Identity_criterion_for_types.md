@@ -34,35 +34,35 @@ We intend for these descriptions of identity to be improving over time, based on
 | 23. | /american_football/football_team | [[American Football Team identity criteria|american_football-football_team-id_criteria]]  |
 | 24. | /american_football/football_player | [[American Football Player identity criteria|american_football-football_player-id_criteria]]  |
 | 25. | /tv/tv_program | In Progress  |
-| 26. | /music/musical_release|  In Progress |
-| 27. | /music/album | In Progress  |
-| 28. | /soccer/football_team | In Progress  |
-| 29. | /geography/body_of_water | In Progress  |
-| 30. | /geography/island| In Progress  |
-| 31. | /film/film_series| In Progress  |
-| 32. | /music/musical_group | In Progress  |
-| 33. | /music/artist| In Progress  |
-| 34. | /music/group_member| In Progress  |
+| 26. | /music/musical_release|  In Queue |
+| 27. | /music/album | In Queue  |
+| 28. | /soccer/football_team | In Queue  |
+| 29. | /geography/body_of_water | Under kg review  |
+| 30. | /geography/island| Under kg review  |
+| 31. | /film/film_series| In Queue  |
+| 32. | /music/musical_group | In Queue  |
+| 33. | /music/artist| In Queue  |
+| 34. | /music/group_member| In Queue  |
 | 35. | /business/issue | In Progress  |
-| 36. | /business/issuer | In Progress  |
+| 36. | /business/issuer | Under kg review  |
 | 37. | /business/employer | In Progress  |
 | 38. | /business/business_operation | In Progress  |
-| 39. | /organization/organization| In Progress  |
-| 40. | /soccer/football_player| In Progress  |
-| 41. | /music/recording| In Progress  |
-| 42. | /chemistry/chemical_compound| In Progress  |
-| 43. | /government/politician | In Progress  |
-| 44. | /visual_art/visual_artist | In Progress  |
-| 45. | /olympics/olympic_athlete | In Progress  |
-| 46. | /amusement_parks/park |  In Progress |
-| 47. | /biology/animal_breed | In Progress  |
-| 48. | /theater/theater_actor | In Progress  |
-| 49. | /biology/organism_classification | In Progress  |
-| 50. | /education/university|  In Progress |
-| 51. | /education/school| In Progress  |
-| 52. | /location/us_state|  In Progress |
-| 53. | /location/us_county|  In Progress |
-| 54. | /education/educational_institution| In Progress |
-| 55. | /location/dated_location | In Progress |
-| 56. | /location/statistical_region | In Progress |
-| 57. | /location/administrative_region| In Progress |
+| 39. | /organization/organization| In Queue  |
+| 40. | /soccer/football_player| In Queue  |
+| 41. | /music/recording| In Queue  |
+| 42. | /chemistry/chemical_compound| In Queue  |
+| 43. | /government/politician | In Queue  |
+| 44. | /visual_art/visual_artist | In Queue  |
+| 45. | /olympics/olympic_athlete | In Queue  |
+| 46. | /amusement_parks/park |  In Queue |
+| 47. | /biology/animal_breed | In Queue  |
+| 48. | /theater/theater_actor | In Queue  |
+| 49. | /biology/organism_classification | In Queue  |
+| 50. | /education/university|  In Queue |
+| 51. | /education/school| In Queue  |
+| 52. | /location/us_state|  In Queue |
+| 53. | /location/us_county|  In Queue |
+| 54. | /education/educational_institution| In Queue |
+| 55. | /location/dated_location | In Queue |
+| 56. | /location/statistical_region | In Queue |
+| 57. | /location/administrative_region| In Queue |
