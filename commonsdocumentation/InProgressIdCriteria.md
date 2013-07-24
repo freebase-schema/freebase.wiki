@@ -123,3 +123,66 @@ Here are some typical patterns for determining identity of two issuers:
 <br/><br/>
 [Pattern 1](#wiki-pattern36.1) Example 1: [[Permalink|
 http://www.gurufocus.com/term/CommonStock/GMT/Common%2BStock/GATX%2BCorp]] Here the names of the issuers and their issues match on both the sources. Hence the issuers are identical.
+
+## Politician
+
+**/government/politician**
+
+### Features for establishing identity relationships
+
+* _**name_match**_ : There is a _name_match_ if the names of the politicians or their aliases on both the sources match. The match may also be approximate due to the topics having person’s maiden names, nick names, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
+
+* _**government_positions_held_match**_ : There is a _government_positions_held_match_ if at least one of the government positions and the position tenure listed in Freebase property /government/politician/government_positions_held (Government Positions Held) matches with the government positions on the other source.
+
+* _**party_match**_: There is a _party_match_  if at least one of the politician’s affiliated political party listed in Freebase property /government/politician/party (Party) matches with the parties on the other source.
+
+* _**elections_campaign_match**_: There is an _election_campaign_match_  if at least one of the election campaigns listed in Freebase property /government/politician/election_campaigns (Election campaigns) matches with the election campaigns on the other source.
+
+* _**legislative_committees_served_on_match**_ : There is a _legislative_committees_served_on_match_  if at least one of the politician’s legislative committees listed in Freebase property /government/politician/legislative_committees_served_on (Legislative committees served on) matches with the legislative committees on the other source.
+
+
+### General guidelines for establishing identity between two politicians
+Here are some typical patterns for determining identity of two politicians:
+
+
+1. <a name="pattern1"></a> _name_match_ and _government_positions_held_match_ 
+ ([Example 1](#wiki-example1))
+
+2. <a name=”pattern2”></a> _name_match_ and _party_match_ ([Example 2](#wiki-example2))
+
+3. <a name=”pattern3”></a> _name_match_ and _election_campaign_match_ . ([Example 3](#wiki-example3))
+
+
+### Examples
+
+<br/><br/>
+<a name="example1"/>
+<a href="images/Example268politician.jpg" target="_blank">
+<img src="images/Example268politician.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 1](#wiki-pattern1) Example 1: [[Permalink|] Here the names of the politicians and one of their government positions held by them match on both the sources. Hence the politicians are identical.
+
+<br/><br/>
+
+<a name="example2"/>
+<a href="images/Example268politician.jpg" target="_blank">
+<img src="images/Example268politician.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 2](#wiki-pattern2) Example 2: [[Permalink|http://www.forbes.com/lists/2005/11/GGD7.html]] Here the names of the politicians and their party affiliations match on both the sources. Hence the politicians are identical.
+
+<br/><br/>
+<a name="example3"/>
+<a href="images/Example269politician.jpg" target="_blank">
+<img src="images/Example269politician.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 3](#wiki-pattern3) Example 3: [[Permalink|http://www.biography.com/people/bob-barr-377166]] Here the names of the politicians and one of their election campaigns match on both the sources. Hence the politicians are identical.
+
