@@ -76,7 +76,7 @@ Check "About" tab of the Google+ page.
 
 There will be a description of the page, links to the website and other helpful information. Read this information and check the website (if needed) to determine what Google+ page is about. Here are the most common types of Google+ pages
 
-1. **Person**. Google+ page is about a personal and may have personal posts from this person. For example, Madonna - Google+ page for singer [Madonna](https://plus.google.com/+Madonna).
+1. **Person**. Google+ page is about a person and may have personal posts from this person. For example, Madonna - Google+ page for singer [Madonna](https://plus.google.com/+Madonna).
 
 2. **Organization**. Google+ page is about organization with organization contacts and external links, may have posts about organization news. For example, [Google](https://plus.google.com/+google/).
 
