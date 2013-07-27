@@ -41,13 +41,11 @@ This **composition** has been recorded many times by many people. Here are 2 suc
 - as played by [Ricardo Viñes in 1930](http://quietube6.com/v.php/http://www.youtube.com/watch?v=vd4nc4tE4Sw) (♫)
 
 ![image alt text](images/music-lab-1/image_5.jpg)
-
-*Ricard Viñes*
+*Ricardo Viñes*
 
 - as played by [Sergio Fiorentino in 1966](http://quietube6.com/v.php/http://www.youtube.com/watch?v=RlB9FM6ynlg) (♫)
 
 ![image alt text](images/music-lab-1/image_6.jpg)
-
 *Sergio Fiorentino*
 
 What you are listening to above are **musical recordings**, separate recordings of a single **composition**.
