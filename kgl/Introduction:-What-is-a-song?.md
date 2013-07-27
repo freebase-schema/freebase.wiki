@@ -1,5 +1,5 @@
 ### What is a song?
-![image alt text](images/music-lab-intro/image_0.jpg)
+![image alt text](images/music-lab-intro/image_0.jpeg)
 
 Think about your favorite song for a moment. What is it?  
 
