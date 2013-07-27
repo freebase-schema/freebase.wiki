@@ -1,5 +1,3 @@
-[[TOC]]
-
 # What’s a composition?
 
 On Freebase, a **composition** is a written musical work. It includes musical works ranging from classical to modern. It may or may not have words.
