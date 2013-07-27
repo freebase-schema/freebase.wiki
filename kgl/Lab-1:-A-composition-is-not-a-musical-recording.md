@@ -97,7 +97,7 @@ You can always reference the schema itself for further examples and more informa
 
 - **[composition](https://github.com/freebase-schema/freebase/wiki/music-composition)**
 
-- **[musical** ](https://github.com/freebase-schema/freebase/wiki/music-recording)**[recordin**g](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Ffreebase-schema%2Ffreebase%2Fwiki%2Fmusic-recording&sa=D&sntz=1&usg=AFQjCNHDZFODwg0TRrrbx7ox0CFl-t7dlw)
+- **[musical recording](https://github.com/freebase-schema/freebase/wiki/music-recording)**
 
 # Helpful sources
 
