@@ -14,15 +14,15 @@ Here is the first 6 bars of Borodin's "Scherzo in A-flat", part of a **compositi
 
 Here is the first bit of a musical **composition** by Vampire Weekend:
 
-![image alt text](image_1.png)
+![image alt text](images/music-lab-1/image_1.png)
 
 Here is an excerpt from a 13th-century Dominican missal musical **composition**:
 
-![image alt text](image_2.jpg)
+![image alt text](images/music-lab-1/image_2.jpg)
 
 Here is an example of a musical **composition** created using the rare graphic notation: ("Terretektorh 1966" by Iannis Xenakis):
 
-![image alt text](image_3.png)
+![image alt text](images/music-lab-1/image_3.png)
 
 One thing you’ll notice in all of the examples above is that we don’t hear anything! 
 
@@ -34,7 +34,7 @@ Let’s use the first example from above to explore why **composition** and **mu
 
 ## **Composition**: Borodin's Scherzo in A-flat
 
-![image alt text](image_4.png)
+![image alt text](images/music-lab-1/image_4.png)
 
 Borodin's Scherzo in A-flat is a musical **composition**, a written musical work.
 
@@ -42,13 +42,13 @@ This **composition** has been recorded many times by many people. Here are 2 suc
 
 - as played by [Ricardo Viñes in 1930](http://quietube6.com/v.php/http://www.youtube.com/watch?v=vd4nc4tE4Sw) (♫)
 
-![image alt text](image_5.jpg)
+![image alt text](images/music-lab-1/image_5.jpg)
 
 *Ricard Viñes*
 
 - as played by [Sergio Fiorentino in 1966](http://quietube6.com/v.php/http://www.youtube.com/watch?v=RlB9FM6ynlg) (♫)
 
-![image alt text](image_6.jpg)
+![image alt text](images/music-lab-1/image_6.jpg)
 
 *Sergio Fiorentino*
 
@@ -62,7 +62,7 @@ Now let’s use a very famous example to really grasp the idea of separating **c
 
 ## **Composition**: John Lennon and Paul McCartney "Yesterday"
 
-![image alt text](image_7.png)
+![image alt text](images/music-lab-1/image_7.png)
 
 "Yesterday" has been a very popular song for musical artists to record since the original **musical recording** was released in 1965 by the Beatles. [Wikipedia](http://en.wikipedia.org/wiki/Yesterday) tells us that there are 2200+ known cover version recordings. These are all considered **musical recordings** of the single **composition** we see above.
 
@@ -74,25 +74,25 @@ Here are just a few examples of cover version **musical recordings** of "Yesterd
 
 - [Boyz II Men](http://quietube6.com/v.php/http://www.youtube.com/watch?v=C6J50Pjd9jA) (1994)
 
-![image alt text](image_8.jpg)
+![image alt text](images/music-lab-1/image_8.jpg)
 
 - [Frank Sinatra](http://quietube6.com/v.php/http://www.youtube.com/watch?v=6LZKWHYIfns) (1969)
 
-![image alt text](image_9.jpg)
+![image alt text](images/music-lab-1/image_9.jpg)
 
 - [Ray Charles](http://quietube6.com/v.php/http://www.youtube.com/watch?v=Cjcmvtv6GlA) (1977?) 
 
-![image alt text](image_10.jpg)
+![image alt text](images/music-lab-1/image_10.jpg)
 
 - [Bob Dylan](http://quietube6.com/v.php/http://www.youtube.com/watch?v=4_0SUUq6joo) (1970)
 
-![image alt text](image_11.jpg)
+![image alt text](images/music-lab-1/image_11.jpg)
 
 And by the way, the original recording is also a **musical recording**!
 
 - [The Beatles](http://quietube6.com/v.php/http://www.youtube.com/watch?v=S09F5MejfBE) (1965)
 
-![image alt text](image_12.jpg)
+![image alt text](images/music-lab-1/image_12.jpg)
 
 If you can break the concepts of **composition** and **musical recording **apart in your head, you’re on your way!
 
