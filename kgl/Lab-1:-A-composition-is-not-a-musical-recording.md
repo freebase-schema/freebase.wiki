@@ -89,13 +89,13 @@ And by the way, the original recording is also a **musical recording**!
 
 ![image alt text](images/music-lab-1/image_12.jpg)
 
-If you can break the concepts of **composition** and **musical recording **apart in your head, you’re on your way!
+If you can break the concepts of **composition** and **musical recording** apart in your head, you’re on your way!
 
 # Schema
 
 You can always reference the schema itself for further examples and more information:
 
-- **[compositio**n](https://github.com/freebase-schema/freebase/wiki/music-composition)
+- **[composition](https://github.com/freebase-schema/freebase/wiki/music-composition)**
 
 - **[musical** ](https://github.com/freebase-schema/freebase/wiki/music-recording)**[recordin**g](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Ffreebase-schema%2Ffreebase%2Fwiki%2Fmusic-recording&sa=D&sntz=1&usg=AFQjCNHDZFODwg0TRrrbx7ox0CFl-t7dlw)
 
