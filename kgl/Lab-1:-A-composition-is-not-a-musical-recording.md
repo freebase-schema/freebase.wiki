@@ -10,7 +10,7 @@ The word "written" is going to be key here. Let’s have a look at some examples
 
 Here is the first 6 bars of Borodin's "Scherzo in A-flat", part of a **composition**:
 
-![image alt text](/images/music-lab-1/image_0.png)
+![image alt text](/music-lab-1/image_0.png)
 
 Here is the first bit of a musical **composition** by Vampire Weekend:
 
