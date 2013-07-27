@@ -63,7 +63,7 @@ Now let’s use a very famous example to really grasp the idea of separating **c
 "Yesterday" has been a very popular song for musical artists to record since the original **musical recording** was released in 1965 by the Beatles. [Wikipedia](http://en.wikipedia.org/wiki/Yesterday) tells us that there are 2200+ known cover version recordings. These are all considered **musical recordings** of the single **composition** we see above.
 
 "Yesterday" is an extreme example, so the difference is clear: 
-1 **composition**, 2200+ **musical recordings**
+1 **composition**, 2200+ **musical recordings**.
 
 Here are just a few examples of cover version **musical recordings** of "Yesterday"; maybe you already know other examples as well:
 
