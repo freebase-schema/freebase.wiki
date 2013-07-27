@@ -28,7 +28,7 @@ That’s obvious, but we have to keep the difference in mind: a **composition** 
 
 # Composition vs Musical recording
 
-Let’s use the first example from above to explore why **composition** and **musical recording **are different. 
+Let’s use the first example from above to explore why **composition** and **musical recording** are different. 
 
 ## **Composition**: Borodin's Scherzo in A-flat
 
