@@ -155,6 +155,9 @@ Here are some typical patterns for determining identity of two politicians:
 
 4. <a name="pattern43.4"></a> _name_match_ and _legislative_committees_served_on_match_ . ([Example 4](#wiki-example43.4))
 
+### Additional Patterns and Features
+[[Identity features, patterns and examples|/people-person-id_criteria]] for [[/people/person/|https://www.freebase.com/people/person]] type are also applicable for establishing identity in type [[/government/politician|http://www.freebase.com/government/politician]].
+
 
 ### Examples
 
