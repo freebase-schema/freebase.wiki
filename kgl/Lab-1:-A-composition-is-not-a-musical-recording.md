@@ -141,7 +141,7 @@ However, most of the time, text-based sources are the most reliable sources for 
 
 3. Using evidence you can find on Google search, how many **musical recordings** can you find for this **composition**? (try to find at least 3)
 
-    **Composition**: "Summertime", composed by George Gershwin
+    > **Composition**: "Summertime", composed by George Gershwin
 
 4. Can you find other **compositions** or related **musical recordings** titled "Summertime" that are not related to the George Gershwin **composition**? (try to find 1 or 2 examples)
 
@@ -153,18 +153,18 @@ However, most of the time, text-based sources are the most reliable sources for 
 
 3. Example answers below.
 
-**Musical recordings** by:
+    **Musical recordings** by:
 
-Billy Stewart, 1966 ([Discogs](http://www.discogs.com/Billy-Stewart-Summertime-To-Love-To-Love/release/1137390), [YouTube](http://www.youtube.com/watch?v=MbjZDPidbGw))
+    Billy Stewart, 1966 ([Discogs](http://www.discogs.com/Billy-Stewart-Summertime-To-Love-To-Love/release/1137390), [YouTube](http://www.youtube.com/watch?v=MbjZDPidbGw))
 
-Ella Fitzgerald & Louis Armstrong, 1957 ([Discogs](http://www.discogs.com/Ella-Fitzgerald--Louis-Armstrong-Porgy-Bess/master/173483), [YouTube](http://www.youtube.com/watch?v=OdueU1NnbiU))
+    Ella Fitzgerald & Louis Armstrong, 1957 ([Discogs](http://www.discogs.com/Ella-Fitzgerald--Louis-Armstrong-Porgy-Bess/master/173483), [YouTube](http://www.youtube.com/watch?v=OdueU1NnbiU))
 
-Brian Wilson, 2010 ([Discogs](http://www.discogs.com/Brian-Wilson-Reimagines-Gershwin/master/275087), [YouTube](http://www.youtube.com/watch?v=Ud2o38cJtDY))
+    Brian Wilson, 2010 ([Discogs](http://www.discogs.com/Brian-Wilson-Reimagines-Gershwin/master/275087), [YouTube](http://www.youtube.com/watch?v=Ud2o38cJtDY))
 
 4. Example answers below.
 
-**Musical recordings** by:
+    **Musical recordings** by:
 
-DJ Jazzy Jeff & The Fresh Prince (Will Smith), 1991 ([Discogs](http://www.discogs.com/DJ-Jazzy-Jeff-The-Fresh-Prince-Summertime/master/93342), [YouTube](http://www.youtube.com/watch?v=S6WpvBHdk1c))
+    DJ Jazzy Jeff & The Fresh Prince (Will Smith), 1991 ([Discogs](http://www.discogs.com/DJ-Jazzy-Jeff-The-Fresh-Prince-Summertime/master/93342), [YouTube](http://www.youtube.com/watch?v=S6WpvBHdk1c))
 
-Beyonce ft Ghostface Killah, 2003 ([Discogs](http://www.discogs.com/Beyonc%C3%A9-Summertime/master/41228), [YouTube](http://www.youtube.com/watch?v=pgEtVGony_Y))
+    Beyonce ft Ghostface Killah, 2003 ([Discogs](http://www.discogs.com/Beyonc%C3%A9-Summertime/master/41228), [YouTube](http://www.youtube.com/watch?v=pgEtVGony_Y))
