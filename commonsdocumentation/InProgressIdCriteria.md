@@ -201,3 +201,63 @@ Here are some typical patterns for determining identity of two politicians:
 <br/><br/>
 
 [Pattern 4](#wiki-pattern43.4) Example 4: [[Permalink|http://ballotpedia.org/wiki/index.php/Christopher_Bray]] Here the names of the politicians and one of their committees match on both the sources. Hence the politicians are identical.
+
+
+## ISSUE
+
+**/business/issue**
+
+### Features for establishing identity relationships
+
+* _**name_match**_: There is a _name_match_ if the business issues’ names match on both the sources.
+
+* _**issuer_match**_: There is an _issuer_match_ if the business issuer which issued the issue listed in Freebase property /business/issue/issuer (Issuer) matches on both the sources. 
+
+* _**type_of_issue_match**_: There is a ''type_of_issue_match'' if the business issue type listed in freebase property/issue/type_of_issue(Type of Issue) is same on both the sources.
+
+* _**trading_symbol_match**_: There is a _trading_symbol_match_ if the business trading symbol listed in Freebase property /business/issue/trading_symbol (Trading symbol) matches with the trading symbol on the other source.
+
+* _**holders_match**_: There is a _holders_match_ if at least one of the issue holders listed on Freebase property /business/issue/holder (Holders) matches on both the sources.
+
+
+### General guidelines for establishing identity between two business issues  
+:Here are some typical patterns for determining identity of business issues:
+
+1. <a name="pattern35.1"></a> _name_match_ and _issuer_match_ and _type_of_issue_match_. ([Example 1](#wiki-example35.1))
+
+2. <a name="pattern35.2"></a> _name_match_ and _trading_symbol_match_ ([Example 2](#wiki-example35.2))
+
+3. <a name="pattern35.3"></a> _name_match_ and _holders_match_ ([Example 3](#wiki-example35.3))
+
+
+### Examples
+
+<br/><br/>
+<a name="example35.1"/>
+<a href="images/Example271issue.jpg" target="_blank">
+<img src="images/Example271issue.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 1](#wiki-pattern35.1) Example 1: [[Permalink|http://ih.advfn.com/p.php?pid=qkquote&symbol=N%5EMGLN]] Here the names of the issues, their stock types and the issuers match on both the sources. Hence the issues are identical.
+
+<br/><br/>
+<a name="example35.2"/>
+<a href="images/Example272issue.jpg" target="_blank">
+<img src="images/Example272issue.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 2](#wiki-pattern35.2) Example 2: [[Permalink|http://www.nasdaq.com/symbol/tops]] Here the names of the issues and their trading symbols match on both the sources. Hence the issues are identical.
+
+<br/><br/>
+<a name="example35.3"/>
+<a href="images/Example273issue.jpg" target="_blank">
+<img src="images/Example273issue.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 3](#wiki-pattern35.3) Example 1: [[Permalink|http://finance.yahoo.com/q/mh?s=OPTT+Major+Holders]] Here the names of the issues and one of their holders match on both the sources. Hence the issues are identical. 
