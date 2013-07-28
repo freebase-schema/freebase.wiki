@@ -54,7 +54,7 @@ For any single **composition**, there can be many **musical recordings** (though
 
 To reiterate: a **composition** is a more general *concept*, represented in some way by writing, and a **musical recording** is a single instance of a single recording of that **composition**.
 
-Now let’s use a very famous example to really grasp the idea of separating **composition** and **musical recording**:
+Now let’s use a very famous example to really grasp the idea of separating **composition** and **musical recording**.
 
 ## **Composition**: John Lennon and Paul McCartney "Yesterday"
 
