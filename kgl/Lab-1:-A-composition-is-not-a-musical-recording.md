@@ -131,17 +131,17 @@ However, most of the time, text-based sources are the most reliable sources for 
 
 2. Which of the following is a **musical recording**?
 
-[Item 1](http://www.di-arezzo.com/multimedia/images/alfred/part/00-gf0281.jpg)
+    [Item 1](http://www.di-arezzo.com/multimedia/images/alfred/part/00-gf0281.jpg)
 
-[Item 2](http://www.mohicanpress.com/images/lotm_theme_sheet_music.jpg)
+    [Item 2](http://www.mohicanpress.com/images/lotm_theme_sheet_music.jpg)
 
-[Item 3](http://www.youtube.com/watch?v=_4IRMYuE1hI)
+    [Item 3](http://www.youtube.com/watch?v=_4IRMYuE1hI)
 
-[Item 4](http://notendatenbank.net/demonoten/8268700b.gif) 
+    [Item 4](http://notendatenbank.net/demonoten/8268700b.gif) 
 
 3. Using evidence you can find on Google search, how many **musical recordings** can you find for this **composition**? (try to find at least 3)
 
-**Composition**: "Summertime", composed by George Gershwin
+    **Composition**: "Summertime", composed by George Gershwin
 
 4. Can you find other **compositions** or related **musical recordings** titled "Summertime" that are not related to the George Gershwin **composition**? (try to find 1 or 2 examples)
 
