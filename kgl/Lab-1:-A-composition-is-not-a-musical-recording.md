@@ -39,7 +39,7 @@ Borodin's Scherzo in A-flat is a musical **composition**, a written musical work
 This **composition** has been recorded many times by many people. Here are 2 such examples, which you can listen to on YouTube:
 
 - as played by [Ricardo Viñes in 1930](http://quietube6.com/v.php/http://www.youtube.com/watch?v=vd4nc4tE4Sw) (♫)
-
+<iframe width="420" height="315" src="//www.youtube.com/embed/vd4nc4tE4Sw" frameborder="0" allowfullscreen></iframe>
 ![image alt text](images/music-lab-1/image_5.jpg)
 *Ricardo Viñes*
 
