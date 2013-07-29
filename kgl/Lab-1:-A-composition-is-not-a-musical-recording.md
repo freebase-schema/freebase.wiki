@@ -40,6 +40,8 @@ This **composition** has been recorded many times by many people. Here are 2 suc
 
 - as played by [Ricardo Viñes in 1930](http://quietube6.com/v.php/http://www.youtube.com/watch?v=vd4nc4tE4Sw) (♫)
 
+YT(path = "vd4nc4tE4Sw", print = FALSE)
+
 ![image alt text](images/music-lab-1/image_5.jpg)
 *Ricardo Viñes*
 
