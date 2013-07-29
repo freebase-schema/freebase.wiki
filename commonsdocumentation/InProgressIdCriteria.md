@@ -95,7 +95,8 @@ Identity features, Patterns and Examples for following types are also applicable
 http://www.biohere.com/natural_areas/california/Mono_County/negit_island_natural_area.php]] Here the names of the island and their water bodies match on both the sources. Hence the islands are identical.
 
 
-<a name='issuer'></a>
+<a name="issuer"/>
+
 ## BUSINESS ISSUER
 
 **/business/issuer**
