@@ -152,13 +152,13 @@ If, based on your sources, you thought the answer was Prince, you are correct! P
 
 Case A: Sometimes the **composer** and **lyricist **will be two different people:
 
-![image alt text](images/music-lab-2/image_12.png)![image alt text](image_13.png)
+![image alt text](images/music-lab-2/image_12.png)![image alt text](images/music-lab-2/image_13.png)
 
 (Note that "Stopping By Woods..." is this kind of case: 1 **lyricist** and 1 **composer**.)
 
 Case B: Sometimes there may be multiple people credited as either **composer** or **lyricist**: 
 
-![image alt text](images/music-lab-2/image_14.png)![image alt text](images/music-lab-2/image_15.png)![images/music-lab-2/image alt text](image_16.png)![image alt text](images/music-lab-2/image_17.png)![image alt text](images/music-lab-2/image_18.png)
+![image alt text](images/music-lab-2/image_14.png)![image alt text](images/music-lab-2/image_15.png)![images/music-lab-2/image alt text](images/music-lab-2/image_16.png)![image alt text](images/music-lab-2/image_17.png)![image alt text](images/music-lab-2/image_18.png)
 
 Case C: Sometimes the **composer** and **lyricist** are the same person, or people:
 
