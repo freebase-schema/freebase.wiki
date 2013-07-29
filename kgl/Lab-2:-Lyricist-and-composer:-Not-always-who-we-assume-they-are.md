@@ -1,9 +1,3 @@
-Lyricist and composer
-
-Not always who we assume they are
-
-[[TOC]]
-
 # Introduction
 
 ## Musical recordings get all the glory
