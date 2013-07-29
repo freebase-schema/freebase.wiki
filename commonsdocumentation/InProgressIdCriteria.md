@@ -1,3 +1,6 @@
+
+<a name="body_of_water"/>
+
 ## Body of Water
 
 **/geography/body_of_water**
@@ -47,7 +50,7 @@ Identity features, Patterns and Examples for following types are also applicable
 
 [Pattern 2](#wiki-pattern29.2) Example 2: [[Permalink|http://grandcircle.org/index.php/scenic-byways/scenic-byways-of-nevada/pyramid-lake]] Here the names of the water bodies and the islands located in them match. Hence the bodies of water are identical.
 
-
+<a name="island"/>
 ## ISLAND
 
 **/geography/island**
@@ -96,6 +99,7 @@ Identity features, Patterns and Examples for following types are also applicable
 http://www.biohere.com/natural_areas/california/Mono_County/negit_island_natural_area.php]] Here the names of the island and their water bodies match on both the sources. Hence the islands are identical.
 
 
+<a name="issuer"/>
 ## BUSINESS ISSUER
 
 **/business/issuer**
@@ -125,6 +129,7 @@ Here are some typical patterns for determining identity of two issuers:
 http://www.gurufocus.com/term/CommonStock/GMT/Common%2BStock/GATX%2BCorp]] Here the names of the issuers and their issues match on both the sources. Hence the issuers are identical.
 
 
+<a name="politician"/>
 ## POLITICIAN
 
 **/government/politician**
@@ -202,7 +207,7 @@ Here are some typical patterns for determining identity of two politicians:
 
 [Pattern 4](#wiki-pattern43.4) Example 4: [[Permalink|http://ballotpedia.org/wiki/index.php/Christopher_Bray]] Here the names of the politicians and one of their committees match on both the sources. Hence the politicians are identical.
 
-
+<a name="issue"/>
 ## ISSUE
 
 **/business/issue**
