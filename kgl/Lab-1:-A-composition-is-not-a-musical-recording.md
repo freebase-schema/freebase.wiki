@@ -42,6 +42,11 @@ This **composition** has been recorded many times by many people. Here are 2 suc
 
 YT(path = "vd4nc4tE4Sw", print = FALSE)
 
+<div class='input'>YT("7Sb_QLk2BYU", print = TRUE)
+</div>
+<div class='output'><iframe class="youtube-player" type="text/html" width="640" height="360" src="http://www.youtube.com/embed/7Sb_QLk2BYU?autoplay=0" frameborder="0"></iframe>
+</div>
+
 ![image alt text](images/music-lab-1/image_5.jpg)
 *Ricardo Viñes*
 
