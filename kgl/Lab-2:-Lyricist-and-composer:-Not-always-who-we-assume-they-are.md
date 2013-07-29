@@ -1,7 +1,3 @@
-                                                                     
-                                                                     
-                                                                     
-                                             
 Lyricist and composer
 
 Not always who we assume they are
@@ -12,7 +8,7 @@ Not always who we assume they are
 
 ## Musical recordings get all the glory
 
-![image alt text](image_0.jpg)
+![image alt text](images/music-lab-2/image_0.jpg)
 
 First let’s recall that **composition** and **musical recording **are not the same thing: a **composition** is the general *concept* of a musical piece, usually represented in some form of writing.
 
