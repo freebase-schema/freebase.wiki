@@ -1,4 +1,3 @@
-
 <a name="body_of_water"/>
 
 ## Body of Water
@@ -45,7 +44,6 @@ Identity features, Patterns and Examples for following types are also applicable
 <img src="images/Example217bodyofwater.jpg" border="1" height="400" width="625">
 </a>
 
-
 <br/><br/>
 
 [Pattern 2](#wiki-pattern29.2) Example 2: [[Permalink|http://grandcircle.org/index.php/scenic-byways/scenic-byways-of-nevada/pyramid-lake]] Here the names of the water bodies and the islands located in them match. Hence the bodies of water are identical.
@@ -69,13 +67,11 @@ Here are some typical patterns for determining identity of two islands:
 1. <a name="pattern30.1"></a> _name_match_ and _island_group_match_. ([Example 1](#wiki-example30.1))
 1. <a name="pattern30.2"></a> _name_match_ and _body_of_water_match_. ([Example 2](#wiki-example30.2))
 
-
 ### Additional Patterns and Features
 
 Identity features, Patterns and Examples for following types are also applicable for establishing identity relationships in type [[/geography/island|http://www.freebase.com/geography/island]]:
 * [[/geography/geographical_feature id criteria|geography-geographical_feature-id_criteria]]
 * [[/location/location id criteria|location-location-id_criteria]].
-
 
 ### Examples
 
