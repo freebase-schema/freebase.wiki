@@ -46,7 +46,7 @@ Identity features, Patterns and Examples for following types are also applicable
 
 <br/><br/>
 
-[Pattern 2](#wiki-pattern29.2) Example 2: [[Permalink|http://grandcircle.org/index.php/scenic-byways/scenic-byways-of-nevada/pyramid-lake]] Here the names of the water bodies and the islands located in them match. Hence the bodies of water are identical.
+[Pattern 2](#wiki-pattern29.2) Example 2: [[Permalink|http://www.africa-expert.com/about-kenya/the-great-lakes/lake-turkana/]] Here the names of the water bodies and the islands located in them match. Hence the bodies of water are identical.
 
 <a name="island"/>
 ## ISLAND
