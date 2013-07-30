@@ -1,8 +1,8 @@
-<a name='bodyofwater'/>
+<a name="bodyofwater"/>
 
 ## Body of Water
 
-**/geography/body_of_water**
+**[[/geography/body_of_water|http://www.freebase.com/geography/body_of_water]]**
 
 ### Features for establishing identity relationships
 
@@ -40,8 +40,8 @@ Identity features, Patterns and Examples for following types are also applicable
 <br/><br/>
 
 <a name="example29.2"/>
-<a href="images/Example217bodyofwater.jpg" target="_blank">
-<img src="images/Example217bodyofwater.jpg" border="1" height="400" width="625">
+<a href="images/Example274bodyofwater.jpg" target="_blank">
+<img src="images/Example274bodyofwater.jpg" border="1" height="400" width="625">
 </a>
 
 <br/><br/>
