@@ -46,12 +46,12 @@ Identity features, Patterns and Examples for following types are also applicable
 
 <br/><br/>
 
-[Pattern 2](#wiki-pattern29.2) Example 2: [[Permalink|http://grandcircle.org/index.php/scenic-byways/scenic-byways-of-nevada/pyramid-lake]] Here the names of the water bodies and the islands located in them match. Hence the bodies of water are identical.
+[Pattern 2](#wiki-pattern29.2) Example 2: [[Permalink|http://www.africa-expert.com/about-kenya/the-great-lakes/lake-turkana/]] Here the names of the water bodies and the islands located in them match. Hence the bodies of water are identical.
 
 <a name="island"/>
 ## ISLAND
 
-**/geography/island**
+**[[/geography/island|http://www.freebase.com/geography/island]]**
 
 ### Features for establishing identity relationships
 
@@ -99,7 +99,7 @@ http://www.biohere.com/natural_areas/california/Mono_County/negit_island_natural
 
 ## BUSINESS ISSUER
 
-**/business/issuer**
+**[[/business/issuer|http://www.freebase.com/business/issuer]]**
 
 ### Features for establishing identity relationships
 
@@ -129,7 +129,7 @@ http://www.gurufocus.com/term/CommonStock/GMT/Common%2BStock/GATX%2BCorp]] Here 
 <a name="politician"/>
 ## POLITICIAN
 
-**/government/politician**
+**[[/government/politician|http://www.freebase.com/government/politician]]**
 
 ### Features for establishing identity relationships
 
@@ -207,7 +207,7 @@ Here are some typical patterns for determining identity of two politicians:
 <a name="issue"/>
 ## ISSUE
 
-**/business/issue**
+**[[/business/issue|http://www.freebase.com/business/issue]]**
 
 ### Features for establishing identity relationships
 
@@ -263,3 +263,32 @@ Here are some typical patterns for determining identity of two politicians:
 <br/><br/>
 
 [Pattern 3](#wiki-pattern35.3) Example 1: [[Permalink|http://finance.yahoo.com/q/mh?s=OPTT+Major+Holders]] Here the names of the issues and one of their holders match on both the sources. Hence the issues are identical. 
+
+
+<a name="employer"/>
+## EMPLOYER
+
+**[[/business/employer|http://www.freebase.com/business/employer]]**
+
+### Features for establishing identity relationships
+
+* _**name_match**_: There is a _name_match_ if the employer names or aliases match on both the sources. Sometimes the names may be abbreviated such as IBM vs International Business Machines.
+
+* _**employee_match**_: There is an _employee_match_ if at least one of the employees and their tenures or titles match on both the sources. 
+
+### General guidelines for establishing identity between two Employers
+Here are some typical patterns for determining identity of employers:
+
+1. <a name="pattern37.1"></a> _name_match_ and _employee_match_. ([Example 1](#wiki-example37.1))
+
+### Examples
+
+<br/><br/>
+<a name="example37.1"/>
+<a href="images/Example275employer.jpg" target="_blank">
+<img src="images/Example275employer.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 1](#wiki-pattern37.1) Example 1: [[Permalink|http://www.crunchbase.com/company/radar-networks]] Here the names of the employers and few of their employees and their titles match on both the sources. Hence the employers are identical.
