@@ -2,7 +2,7 @@
 
 ## Musical recordings get all the glory
 
-![image alt text](images/music-lab-2/image_0.jpg)
+![image alt text](images/music-lab-2/image_0)
 
 First let’s recall that **composition** and **musical recording **are not the same thing: a **composition** is the general *concept* of a musical piece, usually represented in some form of writing.
 
@@ -24,11 +24,11 @@ Of course, The Beatles are very famous for "Yesterday", but we need to be clear 
 
 Simple: The Beatles didn’t write "Yesterday". 
 
-![image alt text](images/music-lab-2/image_1.jpg)
+![image alt text](images/music-lab-2/image_1)
 
 Let’s have a look at the written **composition**:
 
-![image alt text](images/music-lab-2/image_2.png)
+![image alt text](images/music-lab-2/image_2)
 
 Have a look at the top right of the **composition** above. You see the following text:
 
@@ -40,7 +40,7 @@ PAUL McCARTNEY
 
 So first of all, we know that while The Beatles are famous for the original **musical recording** of "Yesterday", the **composition** itself is by John Lennon and Paul McCartney:
 
-![image alt text](images/music-lab-2/image_3.jpg)
+![image alt text](images/music-lab-2/image_3)
 
 But we can go further than this on Freebase.
 
@@ -64,19 +64,19 @@ That means that it doesn’t matter whether they intended their words to be put 
 
 Take, for example, the poet Robert Frost’s poem "Stopping By Woods On A Snowy Evening".
 
-![image alt text](images/music-lab-2/image_4.jpg)
+![image alt text](images/music-lab-2/image_4)
 
 Frost wrote this famous poem in 1922 (you can also [read the original poem on Poetry Foundation](http://www.poetryfoundation.org/poem/171621)). 
 
 Almost 40 years later, in 1959, **composer** Randall Thompson wrote music for this poem, which you can [listen to on YouTube](http://www.youtube.com/watch?v=puSbjCzESpA) (♫).
 
-![image alt text](images/music-lab-2/image_5.jpg)
+![image alt text](images/music-lab-2/image_5)
 
 *Randall Thompson*
 
 Since Robert Frost wrote the words that are set to this music, Frost is the **lyricist**. It doesn’t matter that he wrote the words almost 40 years before as a poem.
 
-![image alt text](images/music-lab-2/image_6.jpg)
+![image alt text](images/music-lab-2/image_6)
 
 *Robert Frost*
 
@@ -90,7 +90,7 @@ A **composer** is a person or group who has created the music for a musical **co
 
 When you think of the word **composer**, you might immediately think of someone like Beethoven:
 
-![image alt text](images/music-lab-2/image_7.jpg)
+![image alt text](images/music-lab-2/image_7)
 
 *Beethoven: *** *composer* **
 
@@ -98,11 +98,11 @@ And you are correct!
 
 But it’s not just classical music that needs a **composer**. All music does. Someone (or some group of people) must write the music for a **composition**. That person is the **composer**: all genres of music have **composers**.
 
-![image alt text](images/music-lab-2/image_8.jpg)
+![image alt text](images/music-lab-2/image_8)
 
 *Beck: *** *composer* **
 
-![image alt text](images/music-lab-2/image_9.jpg)
+![image alt text](images/music-lab-2/image_9)
 
 *Madonna: *** *composer* **
 
@@ -130,7 +130,7 @@ Let’s do one more: this time you try to answer it first based on information y
 
 Who is the **composer** for "[Nothing Compares 2 U](http://quietube6.com/v.php/http://www.youtube.com/watch?v=KF_jb23qllo)" (♫)? 
 
-![image alt text](images/music-lab-2/image_10.jpg)
+![image alt text](images/music-lab-2/image_10)
 
 *Sinéad O'Connor: Singing "Nothing Compares 2 U", but **not** the *** *composer* **
 
@@ -138,7 +138,7 @@ Did you find the **composer**?
 
 If, based on your sources, you thought the answer was Prince, you are correct! Prince is the **composer** for this **composition** (if you are completely on board by now, you will have also noticed that Prince is the **lyricist** too).
 
-![image alt text](images/music-lab-2/image_11.jpg)
+![image alt text](images/music-lab-2/image_11)
 
 *Prince: *** *composer * ***and *** *lyricist* *** for "Nothing Compares 2 U"*
 
@@ -176,7 +176,7 @@ Since an instrumental doesn’t have words, there is no **lyricist**, but there 
 
 As we learned above, an instrumental uses only instruments to make music. There is no human voice used in instrumental** compositions**. So in this case, we can only have a **composer**.
 
-![image alt text](images/music-lab-2/image_22.jpg)
+![image alt text](images/music-lab-2/image_22)
 
 *Miles Davis: *** *composer * ***of "So What" *
 
@@ -194,13 +194,13 @@ Because even if a **composition** only uses human voice, someone still has to wr
 
 Philip Glass is the **composer** of this a capella. Even though there are no instruments in an a capella, the voices are still singing music. The person who writes that music is the **composer**.
 
-![image alt text](images/music-lab-2/image_23.jpg)
+![image alt text](images/music-lab-2/image_23)
 
 *Philip Glass: *** *composer* **
 
 The **lyricist** is Leonard Cohen. As we know, the **lyricist** writes the words that are set to music.
 
-![image alt text](images/music-lab-2/image_24.jpg)
+![image alt text](images/music-lab-2/image_24)
 
 *Leonard Cohen: *** *lyricist* **
 
