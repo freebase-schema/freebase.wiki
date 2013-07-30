@@ -1,5 +1,5 @@
 ### What is a song?
-![image alt text](images/music-lab-intro/image-0.jpeg)
+![image alt text](images/music-lab-intro/image-0)
 
 Think about your favorite song for a moment. What is it?  
 
@@ -10,7 +10,7 @@ Just think of one song that you really enjoy listening to again and again.
   
 Now while thinking about that song, try to define what exactly a song is...  
 ***
-![image alt text](images/music-lab-intro/image-1.jpg) 
+![image alt text](images/music-lab-intro/image-1) 
 
 What is a song? Is it a recording? Is a set of lyrics? Is it sheet music? Is it a certain melody that we can sing along to? 
 
@@ -18,7 +18,7 @@ What can be a song? Is Beethoven’s 5th a song? What about “Mary Had A Little
 
 If you think about the word “song” from a few angles, you’ll realize pretty quickly that it could be defined in a number of ways.
 ***
-![image alt text](images/music-lab-intro/image-2.jpg)
+![image alt text](images/music-lab-intro/image-2)
 
 On Freebase, we are more exact. We don’t use the word “song”. Instead, we break a musical piece up into its various parts. 
 
