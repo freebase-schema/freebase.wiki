@@ -51,7 +51,7 @@ Identity features, Patterns and Examples for following types are also applicable
 <a name="island"/>
 ## ISLAND
 
-**/geography/island**
+**[[/geography/island|http://www.freebase.com/geography/island]]**
 
 ### Features for establishing identity relationships
 
@@ -99,7 +99,7 @@ http://www.biohere.com/natural_areas/california/Mono_County/negit_island_natural
 
 ## BUSINESS ISSUER
 
-**/business/issuer**
+**[[/business/issuer|http://www.freebase.com/business/issuer]]**
 
 ### Features for establishing identity relationships
 
@@ -129,7 +129,7 @@ http://www.gurufocus.com/term/CommonStock/GMT/Common%2BStock/GATX%2BCorp]] Here 
 <a name="politician"/>
 ## POLITICIAN
 
-**/government/politician**
+**[[/government/politician|http://www.freebase.com/government/politician]]**
 
 ### Features for establishing identity relationships
 
@@ -207,7 +207,7 @@ Here are some typical patterns for determining identity of two politicians:
 <a name="issue"/>
 ## ISSUE
 
-**/business/issue**
+**[[/business/issue|http://www.freebase.com/business/issue]]**
 
 ### Features for establishing identity relationships
 
