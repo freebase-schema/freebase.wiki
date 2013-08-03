@@ -214,7 +214,7 @@ You can always reference the schema itself for further examples and more informa
 
 - **[composer](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Ffreebase-schema%2Ffreebase%2Fwiki%2Fmusic-composer&sa=D&sntz=1&usg=AFQjCNEi-rL41BYcKmyFx977MFTuV_8JSQ)**
 
-# [Questions](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Ffreebase-schema%2Ffreebase%2Fwiki%2Fmusic-composer&sa=D&sntz=1&usg=AFQjCNEi-rL41BYcKmyFx977MFTuV_8JSQ)
+# Questions
 
 Use Google search to find the answers to the following questions.
 
