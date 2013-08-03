@@ -23,9 +23,6 @@ That’s obvious, but we have to keep the difference in mind: a **composition** 
 Let’s use the first example from above to explore why **composition** and **musical recording** are different. 
 
 ## **Composition**: Borodin's Scherzo in A-flat
-
-![image alt text](images/music-lab-1/image_4)
-
 <a href="http://en.wikipedia.org/wiki/File:Scherzo_in_A_flat_(Borodin).png">Borodin's "Scherzo in A-flat"</a> is a musical **composition**, a written musical work.
 
 This **composition** has been recorded many times by many people. Here are 2 such examples, which you can listen to on YouTube:
