@@ -41,14 +41,12 @@ Now let’s use a very famous example to really grasp the idea of separating **c
 1 **composition**, 2200+ **musical recordings**.
 
 Here are just a few examples of cover version **musical recordings** of "Yesterday"; maybe you already know other examples as well:
-
 - [Boyz II Men](http://quietube6.com/v.php/http://www.youtube.com/watch?v=C6J50Pjd9jA) (1994)
 - [Frank Sinatra](http://quietube6.com/v.php/http://www.youtube.com/watch?v=6LZKWHYIfns) (1969)
 - [Ray Charles](http://quietube6.com/v.php/http://www.youtube.com/watch?v=Cjcmvtv6GlA) (1977?) 
 - [Bob Dylan](http://quietube6.com/v.php/http://www.youtube.com/watch?v=4_0SUUq6joo) (1970)
 
-And by the way, the original recording is also a **musical recording**!
-
+Of course, the original recording is also a **musical recording**!
 - [The Beatles](http://quietube6.com/v.php/http://www.youtube.com/watch?v=S09F5MejfBE) (1965)
 
 If you can break the concepts of **composition** and **musical recording** apart in your head, you’re on your way!
