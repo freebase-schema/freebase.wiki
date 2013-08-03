@@ -56,10 +56,8 @@ If you can break the concepts of **composition** and **musical recording** apart
 # Schema
 
 You can always reference the schema itself for further examples and more information:
-
-- **[composition](https://github.com/freebase-schema/freebase/wiki/music-composition)**
-
-- **[musical recording](https://github.com/freebase-schema/freebase/wiki/music-recording)**
+- [composition](https://github.com/freebase-schema/freebase/wiki/music-composition)
+- [musical recording](https://github.com/freebase-schema/freebase/wiki/music-recording)
 
 # Helpful sources
 
@@ -71,13 +69,10 @@ However, most of the time, text-based sources are the most reliable sources for 
 
 ## List
 
-[Discogs](http://www.discogs.com/)
-
-[MusicBrainz](http://musicbrainz.org/) (We will look at MusicBrainz in detail in another lab.)
-
-[Wikipedia](http://en.wikipedia.org/wiki/Main_Page)
-
-[Amazon](http://www.amazon.com/)
+- [Discogs](http://www.discogs.com/)
+- [MusicBrainz](http://musicbrainz.org/) (We will look at MusicBrainz in detail in another lab.)
+- [Wikipedia](http://en.wikipedia.org/wiki/Main_Page)
+- [Amazon](http://www.amazon.com/)
 
 # Questions
 
