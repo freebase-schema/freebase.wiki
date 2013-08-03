@@ -10,13 +10,9 @@ Here is the first 6 bars of <a href="http://en.wikipedia.org/wiki/File:Scherzo_i
 
 Here is the first bit of <a href="http://cloud.freehandmusic.netdna-cdn.com/preview/530x4/warner/avwvwtkdsac.png">a musical **composition** by Vampire Weekend</a>.
 
-Here is an excerpt from a 13th-century Dominican missal musical **composition**:
+Here is an excerpt from <a href="http://en.wikipedia.org/wiki/File:Missel_dominicain_MG_2113.jpg">a 13th-century Dominican missal</a>, a musical **composition**.
 
-![image alt text](images/music-lab-1/image_2)
-
-Here is an example of a musical **composition** created using the rare graphic notation: ("Terretektorh 1966" by Iannis Xenakis):
-
-![image alt text](images/music-lab-1/image_3)
+Here is an example of a musical **composition** created using the rare graphic notation: <a href="http://disquiet.com/images/2010/2010.01/2010.01-xenakis1.jpg">"Terretektorh 1966" by Iannis Xenakis</a>.
 
 One thing you’ll notice in all of the examples above is that we don’t hear anything! 
 
