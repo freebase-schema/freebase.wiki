@@ -234,18 +234,18 @@ Use Google search to find the answers to the following questions.
 
 1. 
 
-**Composer**: Bob Dylan
+    **Composer**: Bob Dylan
 
-**Lyricist**: Bob Dylan
+    **Lyricist**: Bob Dylan
 
 2. 
 
-**Composers**: Bob Thiele and George David Weiss
+    **Composers**: Bob Thiele and George David Weiss
 
-**Lyricists**: Bob Thiele and George David Weiss
+    **Lyricists**: Bob Thiele and George David Weiss
 
 3. 
 
-**Composer**: George Harrison
+    **Composer**: George Harrison
 
-**Lyricist**: George Harrison
+    **Lyricist**: George Harrison
