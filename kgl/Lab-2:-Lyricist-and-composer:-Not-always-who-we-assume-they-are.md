@@ -92,7 +92,7 @@ When you think of the word **composer**, you might immediately think of someone 
 
 ![image alt text](images/music-lab-2/image_7)
 
-*Beethoven: *** *composer* **
+*Beethoven: **composer** *
 
 And you are correct!
 
@@ -100,11 +100,11 @@ But it’s not just classical music that needs a **composer**. All music does. S
 
 ![image alt text](images/music-lab-2/image_8)
 
-*Beck: *** *composer* **
+*Beck: **composer** *
 
 ![image alt text](images/music-lab-2/image_9)
 
-*Madonna: *** *composer* **
+*Madonna: **composer** *
 
 But note well that Beck and Madonna (or most musical artists, for that matter) have not composed every song they’ve ever recorded!
 
@@ -120,7 +120,7 @@ So if you’re keeping score, "Yesterday" has 2 **lyricists** (John Lennon and P
 
 #### "Stopping By Woods On A Snowy Evening"
 
-How about the **composer **for the musical **composition** "Stopping By Woods On A Snowy Evening?". (Go back up and look for yourself!)
+How about the **composer** for the musical **composition** "Stopping By Woods On A Snowy Evening?". (Go back up and look for yourself!)
 
 Randall Thompson is the **composer** because he wrote the music, and Robert Frost is the **lyricist** because he wrote the words.
 
@@ -132,7 +132,7 @@ Who is the **composer** for "[Nothing Compares 2 U](http://quietube6.com/v.php/h
 
 ![image alt text](images/music-lab-2/image_10)
 
-*Sinéad O'Connor: Singing "Nothing Compares 2 U", but **not** the *** *composer* **
+*Sinéad O'Connor: Singing "Nothing Compares 2 U", but not the **composer** *
 
 Did you find the **composer**?
 
