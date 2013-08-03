@@ -8,11 +8,7 @@ The word "written" is going to be key here. Let’s have a look at some examples
 
 Here is the first 6 bars of <a href="http://en.wikipedia.org/wiki/File:Scherzo_in_A_flat_(Borodin).png">Borodin's "Scherzo in A-flat"</a>, part of a **composition**.
 
-![image alt text](images/music-lab-1/image_0)
-
-Here is the first bit of a musical **composition** by Vampire Weekend:
-
-![image alt text](images/music-lab-1/image_1)
+Here is the first bit of <a href="http://cloud.freehandmusic.netdna-cdn.com/preview/530x4/warner/avwvwtkdsac.png">a musical **composition** by Vampire Weekend</a>.
 
 Here is an excerpt from a 13th-century Dominican missal musical **composition**:
 
