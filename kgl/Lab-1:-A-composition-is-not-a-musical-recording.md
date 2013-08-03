@@ -26,19 +26,11 @@ Let’s use the first example from above to explore why **composition** and **mu
 
 ![image alt text](images/music-lab-1/image_4)
 
-Borodin's Scherzo in A-flat is a musical **composition**, a written musical work.
+<a href="http://en.wikipedia.org/wiki/File:Scherzo_in_A_flat_(Borodin).png">Borodin's "Scherzo in A-flat"</a> is a musical **composition**, a written musical work.
 
 This **composition** has been recorded many times by many people. Here are 2 such examples, which you can listen to on YouTube:
-
 - as played by [Ricardo Viñes in 1930](http://quietube6.com/v.php/http://www.youtube.com/watch?v=vd4nc4tE4Sw) (♫)
-
-![image alt text](images/music-lab-1/image_5)
-*Ricardo Viñes*
-
 - as played by [Sergio Fiorentino in 1966](http://quietube6.com/v.php/http://www.youtube.com/watch?v=RlB9FM6ynlg) (♫)
-
-![image alt text](images/music-lab-1/image_6)
-*Sergio Fiorentino*
 
 What you are listening to above are **musical recordings**, separate recordings of a single **composition**.
 
