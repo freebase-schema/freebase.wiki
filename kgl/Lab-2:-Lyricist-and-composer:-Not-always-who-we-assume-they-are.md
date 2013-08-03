@@ -68,7 +68,7 @@ Take, for example, the poet Robert Frost’s poem "Stopping By Woods On A Snowy 
 
 ![image alt text](images/music-lab-2/image_4)
 
-Frost wrote this famous poem in 1922 (you can also [read the original poem on Poetry Foundation](http://www.poetryfoundation.org/poem/171621)). 
+Frost wrote this famous poem in 1922 (you can [read the original poem on Poetry Foundation](http://www.poetryfoundation.org/poem/171621)). 
 
 Almost 40 years later, in 1959, **composer** Randall Thompson wrote music for this poem, which you can [listen to on YouTube](http://www.youtube.com/watch?v=puSbjCzESpA) (♫).
 
