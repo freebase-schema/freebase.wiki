@@ -92,7 +92,7 @@ When you think of the word **composer**, you might immediately think of someone 
 
 ![image alt text](images/music-lab-2/image_7)
 
-*Beethoven: **composer** *
+*Beethoven: ***composer*** *
 
 And you are correct!
 
