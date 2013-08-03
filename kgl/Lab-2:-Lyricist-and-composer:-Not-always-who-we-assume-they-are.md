@@ -92,7 +92,7 @@ When you think of the word **composer**, you might immediately think of someone 
 
 ![image alt text](images/music-lab-2/image_7)
 
-*Beethoven: ***composer*** *
+*Beethoven: composer*
 
 And you are correct!
 
@@ -100,11 +100,11 @@ But it’s not just classical music that needs a **composer**. All music does. S
 
 ![image alt text](images/music-lab-2/image_8)
 
-*Beck: **composer** *
+*Beck: composer*
 
 ![image alt text](images/music-lab-2/image_9)
 
-*Madonna: **composer** *
+*Madonna: composer*
 
 But note well that Beck and Madonna (or most musical artists, for that matter) have not composed every song they’ve ever recorded!
 
@@ -132,7 +132,7 @@ Who is the **composer** for "[Nothing Compares 2 U](http://quietube6.com/v.php/h
 
 ![image alt text](images/music-lab-2/image_10)
 
-*Sinéad O'Connor: Singing "Nothing Compares 2 U", but not the **composer** *
+*Sinéad O'Connor: Singing "Nothing Compares 2 U", but not the composer*
 
 Did you find the **composer**?
 
@@ -140,11 +140,11 @@ If, based on your sources, you thought the answer was Prince, you are correct! P
 
 ![image alt text](images/music-lab-2/image_11)
 
-*Prince: *** *composer * ***and *** *lyricist* *** for "Nothing Compares 2 U"*
+*Prince: composer and lyricist for "Nothing Compares 2 U"*
 
 # Head count varies
 
-Case A: Sometimes the **composer** and **lyricist **will be two different people:
+Case A: Sometimes the **composer** and **lyricist** will be two different people:
 
 ![image alt text](images/music-lab-2/image_12.png)![image alt text](images/music-lab-2/image_13.png)
 
@@ -156,7 +156,7 @@ Case B: Sometimes there may be multiple people credited as either **composer** o
 
 Case C: Sometimes the **composer** and **lyricist** are the same person, or people:
 
-![image alt text](images/music-lab-2/image_19.png)		**or		** ![image alt text](images/music-lab-2/image_20.png)![image alt text](images/music-lab-2/image_21.png)
+![image alt text](images/music-lab-2/image_19.png)		**or** ![image alt text](images/music-lab-2/image_20.png)![image alt text](images/music-lab-2/image_21.png)
 
 (Note that "Yesterday" is this kind of case: 2 people credited as both **lyricist** and **composer**. “Nothing Compares 2 U” is also this kind of case: 1 person credited as both **lyricist** and **composer.**)
 
@@ -166,7 +166,7 @@ Many **compositions** will have credits for both **composer** and **lyricist**. 
 
 ## Instrumentals
 
-In a general sense, an instrumental is a **composition **without human voice. Instrumentals are comprised of only instruments playing music.
+In a general sense, an instrumental is a **composition** without human voice. Instrumentals are comprised of only instruments playing music.
 
 Since an instrumental doesn’t have words, there is no **lyricist**, but there is a **composer**, the person who wrote the music.
 
@@ -174,17 +174,17 @@ Since an instrumental doesn’t have words, there is no **lyricist**, but there 
 
 "So What" is an instrumental you can [listen to on YouTube](http://quietube6.com/v.php/http://www.youtube.com/watch?v=DEC8nqT6Rrk) (♫).
 
-As we learned above, an instrumental uses only instruments to make music. There is no human voice used in instrumental** compositions**. So in this case, we can only have a **composer**.
+As we learned above, an instrumental uses only instruments to make music. There is no human voice used in instrumental **compositions**. So in this case, we can only have a **composer**.
 
 ![image alt text](images/music-lab-2/image_22)
 
-*Miles Davis: *** *composer * ***of "So What" *
+*Miles Davis: composer of "So What"*
 
 ## A capellas
 
 An a capella is a **composition** that uses only human voice. Most of the time that means there is a **lyricist**. 
 
-But there will always be a **composer **no matter what. Why?
+But there will always be a **composer** no matter what. Why?
 
 Because even if a **composition** only uses human voice, someone still has to write the music that those voices sing. The person that writes that music is the **composer**.
 
@@ -196,23 +196,23 @@ Philip Glass is the **composer** of this a capella. Even though there are no ins
 
 ![image alt text](images/music-lab-2/image_23)
 
-*Philip Glass: *** *composer* **
+*Philip Glass: composer*
 
 The **lyricist** is Leonard Cohen. As we know, the **lyricist** writes the words that are set to music.
 
 ![image alt text](images/music-lab-2/image_24)
 
-*Leonard Cohen: *** *lyricist* **
+*Leonard Cohen: lyricist*
 
 # Schema
 
 You can always reference the schema itself for further examples and more information:
 
-- **[lyricis**t](https://github.com/freebase-schema/freebase/wiki/music-lyricist)
+- **[lyricist](https://github.com/freebase-schema/freebase/wiki/music-lyricist)**
 
-- **[compose**r](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Ffreebase-schema%2Ffreebase%2Fwiki%2Fmusic-composer&sa=D&sntz=1&usg=AFQjCNEi-rL41BYcKmyFx977MFTuV_8JSQ)
+- **[composer](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Ffreebase-schema%2Ffreebase%2Fwiki%2Fmusic-composer&sa=D&sntz=1&usg=AFQjCNEi-rL41BYcKmyFx977MFTuV_8JSQ)**
 
-# [Que](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Ffreebase-schema%2Ffreebase%2Fwiki%2Fmusic-composer&sa=D&sntz=1&usg=AFQjCNEi-rL41BYcKmyFx977MFTuV_8JSQ)stions
+# [Questions](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Ffreebase-schema%2Ffreebase%2Fwiki%2Fmusic-composer&sa=D&sntz=1&usg=AFQjCNEi-rL41BYcKmyFx977MFTuV_8JSQ)
 
 Use Google search to find the answers to the following questions.
 
@@ -238,9 +238,9 @@ Use Google search to find the answers to the following questions.
 
 2. 
 
-**Composers: **Bob Thiele and George David Weiss
+**Composers**: Bob Thiele and George David Weiss
 
-**Lyricists: **Bob Thiele and George David Weiss
+**Lyricists**: Bob Thiele and George David Weiss
 
 3. 
 
