@@ -20,7 +20,9 @@ Of course, The Beatles are very famous for "Yesterday", but we need to be clear 
 
 1. The Beatles are very famous for their **musical recording** called "Yesterday".
 
-2. The Beatles are not famous for the **composition** "Yesterday". Why?
+2. The Beatles are not famous for the **composition** "Yesterday". 
+
+Why?
 
 Simple: The Beatles didn’t write "Yesterday". 
 
