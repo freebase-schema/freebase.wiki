@@ -35,9 +35,6 @@ To reiterate: a **composition** is a more general *concept*, represented in some
 Now let’s use a very famous example to really grasp the idea of separating **composition** and **musical recording**.
 
 ## **Composition**: John Lennon and Paul McCartney "Yesterday"
-
-![image alt text](images/music-lab-1/image_7)
-
 "Yesterday" has been a very popular song for musical artists to record since the original **musical recording** was released in 1965 by the Beatles. [Wikipedia](http://en.wikipedia.org/wiki/Yesterday) tells us that there are 2200+ known cover version recordings. These are all considered **musical recordings** of the single **composition** we see above.
 
 "Yesterday" is an extreme example, so the difference is clear: 
@@ -46,26 +43,13 @@ Now let’s use a very famous example to really grasp the idea of separating **c
 Here are just a few examples of cover version **musical recordings** of "Yesterday"; maybe you already know other examples as well:
 
 - [Boyz II Men](http://quietube6.com/v.php/http://www.youtube.com/watch?v=C6J50Pjd9jA) (1994)
-
-![image alt text](images/music-lab-1/image_8)
-
 - [Frank Sinatra](http://quietube6.com/v.php/http://www.youtube.com/watch?v=6LZKWHYIfns) (1969)
-
-![image alt text](images/music-lab-1/image_9)
-
 - [Ray Charles](http://quietube6.com/v.php/http://www.youtube.com/watch?v=Cjcmvtv6GlA) (1977?) 
-
-![image alt text](images/music-lab-1/image_10)
-
 - [Bob Dylan](http://quietube6.com/v.php/http://www.youtube.com/watch?v=4_0SUUq6joo) (1970)
-
-![image alt text](images/music-lab-1/image_11)
 
 And by the way, the original recording is also a **musical recording**!
 
 - [The Beatles](http://quietube6.com/v.php/http://www.youtube.com/watch?v=S09F5MejfBE) (1965)
-
-![image alt text](images/music-lab-1/image_12)
 
 If you can break the concepts of **composition** and **musical recording** apart in your head, you’re on your way!
 
