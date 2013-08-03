@@ -6,7 +6,7 @@ The word "written" is going to be key here. Let’s have a look at some examples
 
 # Examples of compositions
 
-Here is the first 6 bars of [Borodin's "Scherzo in A-flat"](http://en.wikipedia.org/wiki/File:Scherzo_in_A_flat_\(Borodin\).png), part of a **composition**.
+Here is the first 6 bars of <a href="http://en.wikipedia.org/wiki/File:Scherzo_in_A_flat_(Borodin).png>Borodin's "Scherzo in A-flat"</a>, part of a **composition**.
 
 ![image alt text](images/music-lab-1/image_0)
 
