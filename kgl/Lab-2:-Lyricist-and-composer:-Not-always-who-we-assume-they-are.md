@@ -1,9 +1,6 @@
 # Introduction
 
 ## Musical recordings get all the glory
-
-![image alt text](images/music-lab-2/image_0)
-
 First let’s recall that **composition** and **musical recording** are not the same thing: a **composition** is the general *concept* of a musical piece, usually represented in some form of writing.
 
 In pop music, **musical recordings** (single instances of a recording of a **composition**) are what become famous. **Compositions** aren’t so much the focus of attention.
@@ -13,7 +10,6 @@ Do you know how to tell the difference in pop music?
 Let’s look at an example we already covered.
 
 ## Who was "Yesterday" by? 
-
 Well, it depends on what you mean by "by".
 
 Of course, The Beatles are very famous for "Yesterday", but we need to be clear about what that means: 
@@ -25,8 +21,6 @@ Of course, The Beatles are very famous for "Yesterday", but we need to be clear 
 Why?
 
 Simple: The Beatles didn’t write "Yesterday". 
-
-![image alt text](images/music-lab-2/image_1)
 
 Let’s have a look at the written **composition**:
 
