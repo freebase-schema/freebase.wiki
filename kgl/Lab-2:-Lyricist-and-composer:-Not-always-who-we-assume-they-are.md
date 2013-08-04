@@ -95,15 +95,11 @@ Let’s do one more: this time you try to answer it first based on information y
 
 Who is the **composer** for "[Nothing Compares 2 U](http://quietube6.com/v.php/http://www.youtube.com/watch?v=KF_jb23qllo)" (♫)? 
 
-_Hint: Sinéad O'Connor is singing "Nothing Compares 2 U" in the video above, she is not the composer_
+_Hint: While Sinéad O'Connor is singing "Nothing Compares 2 U" in the video above, she is not the composer_
 
 Did you find the **composer**?
 
 If, based on your sources, you thought the answer was Prince, you are correct! Prince is the **composer** for this **composition** (if you are completely on board by now, you will have also noticed that Prince is the **lyricist** too).
-
-![image alt text](images/music-lab-2/image_11)
-
-*Prince: composer and lyricist for "Nothing Compares 2 U"*
 
 # Head count varies
 
