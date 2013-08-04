@@ -61,23 +61,15 @@ A **composer** is a person or group who has created the music for a musical **co
 
 ### Beethoven to Beck
 
-When you think of the word **composer**, you might immediately think of someone like Beethoven:
-
-![image alt text](images/music-lab-2/image_7)
-
-*Beethoven: composer*
+When you think of the word **composer**, you might immediately think of someone like Beethoven.
 
 And you are correct!
 
 But it’s not just classical music that needs a **composer**. All music does. Someone (or some group of people) must write the music for a **composition**. That person is the **composer**: all genres of music have **composers**.
 
-![image alt text](images/music-lab-2/image_8)
-
-*Beck: composer*
-
-![image alt text](images/music-lab-2/image_9)
-
-*Madonna: composer*
+Many people that you might not normally think of in this way actually do write music and are therefore **composers**: 
+- Beck is a composer
+- Madonna is a composer
 
 But note well that Beck and Madonna (or most musical artists, for that matter) have not composed every song they’ve ever recorded!
 
