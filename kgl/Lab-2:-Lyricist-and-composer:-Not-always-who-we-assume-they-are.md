@@ -91,13 +91,11 @@ Randall Thompson is the **composer** because he wrote the music, and Robert Fros
 
 #### "Nothing Compares 2 U"
 
-Let’s do one more: this time you try to answer it first based on information you find on the web (the answer is just below Sinéad O'Connor’s head).
+Let’s do one more: this time you try to answer it first based on information you find on the web.
 
 Who is the **composer** for "[Nothing Compares 2 U](http://quietube6.com/v.php/http://www.youtube.com/watch?v=KF_jb23qllo)" (♫)? 
 
-![image alt text](images/music-lab-2/image_10)
-
-*Sinéad O'Connor: Singing "Nothing Compares 2 U", but not the composer*
+_Hint: Sinéad O'Connor is singing "Nothing Compares 2 U" in the video above, she is not the composer_
 
 Did you find the **composer**?
 
