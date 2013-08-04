@@ -12,9 +12,9 @@ Let’s look at an example we already covered in Lab 1.
 ## Who was "Yesterday" by? 
 Well, it depends on what you mean by "by".
 
-Of course, The Beatles are very famous for "Yesterday", but we need to be clear about what that means: 
-1. The Beatles are very famous for their **musical recording** called "Yesterday".
-2. The Beatles are not famous for the **composition** "Yesterday". 
+Of course, The Beatles are very famous for "Yesterday", but we need to be clear about what that means:   
+1. The Beatles are very famous for their **musical recording** called "Yesterday".  
+2. The Beatles are not famous for the **composition** "Yesterday".  
 
 Why?
 
