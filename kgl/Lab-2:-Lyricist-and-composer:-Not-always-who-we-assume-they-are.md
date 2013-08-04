@@ -13,9 +13,7 @@ Let’s look at an example we already covered in Lab 1.
 Well, it depends on what you mean by "by".
 
 Of course, The Beatles are very famous for "Yesterday", but we need to be clear about what that means: 
-
 1. The Beatles are very famous for their **musical recording** called "Yesterday".
-
 2. The Beatles are not famous for the **composition** "Yesterday". 
 
 Why?
@@ -23,9 +21,9 @@ Why?
 Simple: The Beatles didn’t write "Yesterday". 
 
 Have a look at <a href="http://cloud.freehandmusic.netdna-cdn.com/preview/530x4/sony/snylmyest.png">the written **composition**</a>. At the top right of this **composition**, you see the following text:
->Words and music by
->JOHN LENNON
->PAUL McCARTNEY
+>Words and music by  
+>JOHN LENNON  
+>PAUL McCARTNEY  
 
 So first of all, we know that while The Beatles are famous for the original **musical recording** of "Yesterday", the **composition** itself is by John Lennon and Paul McCartney:
 
