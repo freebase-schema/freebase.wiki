@@ -25,9 +25,7 @@ Have a look at <a href="http://cloud.freehandmusic.netdna-cdn.com/preview/530x4/
 >JOHN LENNON  
 >PAUL McCARTNEY  
 
-So first of all, we know that while The Beatles are famous for the original **musical recording** of "Yesterday", the **composition** itself is by John Lennon and Paul McCartney:
-
-![image alt text](images/music-lab-2/image_3)
+So first of all, we know that while The Beatles are famous for the original **musical recording** of "Yesterday", the **composition** itself is by John Lennon and Paul McCartney.
 
 But we can go further than this on Freebase.
 
