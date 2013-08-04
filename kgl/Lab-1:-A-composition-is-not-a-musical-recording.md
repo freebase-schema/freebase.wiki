@@ -5,7 +5,7 @@ On Freebase, a **composition** is a written musical work. It includes musical wo
 The word "written" is going to be key here. Let’s have a look at some examples of **compositions**.
 
 # Examples of compositions
-Before we take a closer look, let's have a look at a few examples:
+Let's have a quick look at a few examples:
 - Here is the first 6 bars of <a href="http://en.wikipedia.org/wiki/File:Scherzo_in_A_flat_(Borodin).png">Borodin's "Scherzo in A-flat"</a>, part of a **composition**.
 - Here is the first bit of <a href="http://cloud.freehandmusic.netdna-cdn.com/preview/530x4/warner/avwvwtkdsac.png">a musical **composition** by Vampire Weekend</a>.
 - Here is an excerpt from <a href="http://en.wikipedia.org/wiki/File:Missel_dominicain_MG_2113.jpg">a 13th-century Dominican missal</a>, a musical **composition**.
