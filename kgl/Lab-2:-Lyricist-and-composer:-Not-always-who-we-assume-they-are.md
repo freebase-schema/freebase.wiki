@@ -47,23 +47,11 @@ Again: A **lyricist** is someone who writes words that are put to music.
 
 That means that it doesn’t matter whether they intended their words to be put to music or not. It doesn’t matter when or why the words were written. The writer becomes a lyricist when his or her words are put to music.
 
-Take, for example, the poet Robert Frost’s poem "Stopping By Woods On A Snowy Evening".
-
-![image alt text](images/music-lab-2/image_4)
-
-Frost wrote this famous poem in 1922 (you can [read the original poem on Poetry Foundation](http://www.poetryfoundation.org/poem/171621)). 
+Take, for example, the poet Robert Frost’s poem "Stopping By Woods On A Snowy Evening". Frost wrote this famous poem in 1922 (you can [read the original poem on Poetry Foundation](http://www.poetryfoundation.org/poem/171621)). 
 
 Almost 40 years later, in 1959, **composer** Randall Thompson wrote music for this poem, which you can [listen to on YouTube](http://www.youtube.com/watch?v=puSbjCzESpA) (♫).
 
-![image alt text](images/music-lab-2/image_5)
-
-*Randall Thompson*
-
 Since Robert Frost wrote the words that are set to this music, Frost is the **lyricist**. It doesn’t matter that he wrote the words almost 40 years before as a poem.
-
-![image alt text](images/music-lab-2/image_6)
-
-*Robert Frost*
 
 Not only can writers become **lyricists** 40 years after they write something, they can even become **lyricists** long after they die!
 
