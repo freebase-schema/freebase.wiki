@@ -22,17 +22,10 @@ Why?
 
 Simple: The Beatles didn’t write "Yesterday". 
 
-Let’s have a look at the written **composition**:
-
-![image alt text](images/music-lab-2/image_2)
-
-Have a look at the top right of the **composition** above. You see the following text:
-
-Words and music by
-
-JOHN LENNON
-
-PAUL McCARTNEY
+Have a look at <a href="http://cloud.freehandmusic.netdna-cdn.com/preview/530x4/sony/snylmyest.png">the written **composition**</a>. At the top right of this **composition**, you see the following text:
+>Words and music by
+>JOHN LENNON
+>PAUL McCARTNEY
 
 So first of all, we know that while The Beatles are famous for the original **musical recording** of "Yesterday", the **composition** itself is by John Lennon and Paul McCartney:
 
