@@ -7,7 +7,7 @@ In pop music, **musical recordings** (single instances of a recording of a **com
 
 Do you know how to tell the difference in pop music?
 
-Let’s look at an example we already covered.
+Let’s look at an example we already covered in Lab 1.
 
 ## Who was "Yesterday" by? 
 Well, it depends on what you mean by "by".
