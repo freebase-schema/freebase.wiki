@@ -37,18 +37,18 @@ We intend for these descriptions of identity to be improving over time, based on
 | 26. | /music/musical_release|  In queue |
 | 27. | /music/album | In queue  |
 | 28. | /soccer/football_team | In queue  |
-| 29. | /geography/body_of_water | Under kg review  |
-| 30. | /geography/island| Under kg review  |
+| 29. | /geography/body_of_water | Ready for launching |
+| 30. | /geography/island| Ready for launching |
 | 31. | /film/film_series| In queue  |
 | 32. | /music/musical_group | In queue  |
 | 33. | /music/artist| In queue  |
 | 34. | /music/group_member| In queue  |
 | 35. | /business/issue | Under team review  |
-| 36. | /business/issuer | Under kg review  |
-| 37. | /business/employer | In progress  |
-| 38. | /business/business_operation | In progress  |
-| 39. | /organization/organization| In queue  |
-| 40. | /soccer/football_player| In queue  |
+| 36. | /business/issuer | Ready for launching |
+| 37. | /business/employer | Under team review  |
+| 38. | /business/business_operation | Under team review  |
+| 39. | /organization/organization| In progress  |
+| 40. | /soccer/football_player| In progress |
 | 41. | /music/recording| In queue  |
 | 42. | /chemistry/chemical_compound| In queue  |
 | 43. | /government/politician | Under team review  |
