@@ -105,7 +105,7 @@ http://www.biohere.com/natural_areas/california/Mono_County/negit_island_natural
 
 * **_name_match_**: There is a _name_match_ if the issuer name matches on both the sources or are closely match. Frequently issuers may use abbreviations such as GE for General Electric.
 
-* **_issue_match_**: There is an _issue_match_ if at least one of the company’s issues listed in Freebase property /business/issuer/issue matches with the issues on the other source.
+* **_issue_match_**: There is an _issue_match_ if at least one of the company’s issues listed in Freebase property /business/issuer/issue (Issue) matches with the issues on the other source.
 
 
 ### General guidelines for establishing identity between two issuers  
@@ -274,7 +274,7 @@ Here are some typical patterns for determining identity of two politicians:
 
 * _**name_match**_: There is a _name_match_ if the employer names or aliases match on both the sources. Sometimes the names may be abbreviated such as IBM vs International Business Machines.
 
-* _**employee_match**_: There is an _employee_match_ if at least one of the employees and their tenures or titles match on both the sources. 
+* _**employee_match**_: There is an _employee_match_ if at least one of the employees and their tenures or titles listed in Freebase property /business/employer/employees (Employees and other personnel) match on both the sources.
 
 ### General guidelines for establishing identity between two Employers
 Here are some typical patterns for determining identity of employers:
@@ -305,12 +305,11 @@ Here are some typical patterns for determining identity of employers:
 
 * _**name_match**_: There is a _name_match_ if the business operation names or aliases match on both the sources. Sometimes the names may be abbreviated such as PWC vs PricewaterhouseCoopers.
 
+* _**major_customer_match**_: There is a _major_customer_match_ if at least one of the big customers of the business operation listed in Freebase property /business/business_operation/major_customer (Major customer) matches with the customers on the other  source.
 
-* _**major_customer_match**_: There is a _major_customer_match_ if at least one of the big customers of the business operation listed in Freebase property /business/business_operation/major_customer matches with the customer on the other  source.
+* _**industry_match**_: There is an _industry_match_ if the industry that the business operation operates in listed in Freebase property /business/business_operation/industry (Industry) matches with the industry on the other source.
 
-* _**industry_match**_: There is an _industry_match_ if the industry that the business operation operates in listed in Freebase property /business/business_operation/industry matches with the industry on the other source.
-
-* _**competitive_space_match**_: There is a _competitive_space_match_ if at least one of the competitive spaces that the business operations have brands and products in listed in Freebase property /business/business_operation/competitive_space matches with the competitive space on the other source. 
+* _**competitive_space_match**_: There is a _competitive_space_match_ if at least one of the competitive spaces that the business operations have brands and products in listed in Freebase property /business/business_operation/competitive_space (Competitive space) matches with the competitive space on the other source. 
 
 
 ### General guidelines for establishing identity between two Business Operations
@@ -357,3 +356,107 @@ Here are some typical patterns for determining identity of two Business Operatio
 <br/><br/>
 
 [Pattern 3](#wiki-pattern38.3) Example 3: [[Permalink|http://www.npsp.com/]] Here the names of the business operations and their competitive spaces match on both the sources. Hence the business operations are identical.
+
+<a name="socplayer">
+## SOCCER PLAYER
+
+**[[/soccer/football_player|http://www.freebase.com/soccer/football_player]]**
+
+### Features for establishing identity relationships
+
+* _**name_match**_: There is a _name_match_ if the names or aliases of football players match on both the sources. The match may also be approximate due to the topics having player nicknames, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
+
+* _**matches_played**_: There is a _matches_played_match_ if at least one of the matches played by the player listed in Freebase property /soccer/football_player/matches_played (Matches played) match on both the sources.
+
+* _**transfers_match**_: There is a _transfers_match_ if at least one of the player's selling or purchasing teams listed in Freebase property /soccer/football_player/transfers (Transfers) matches with the selling or purchasing teams on the other source.
+
+* _**loans_match**_: There is a _loans_match_ if at least one of the player’s lending or borrowing teams listed in Freebase property /soccer/football_player/loans (Loans) matches with the lending or borrowing teams on the other source. 
+
+* _**statistics_match**_: There is a _statistics_match_ if at least one of the player statistics listed in Freebase property /soccer/football_player/ (Statistics) matches with the statistics on the other source. 
+
+* _**goals_scored_match**_: There is a _goals_scored_match_ if at least one of the goals scored by the player listed in Freebase property /soccer/football_player/goals_scored (Goals scored) matches with the goals on the other source.
+
+* _**disciplinary_action_match**_: There is a _disciplinary_action_match_ if at least one of the disciplinary actions taken against the player listed in Freebase property /soccer/football_player/disciplinary_action (Disciplinary action) matches with the disciplinary actions on the other source.
+
+### General guidelines for establishing identity between two Soccer Football Players Here are some typical patterns for determining identity of soccer football players:
+
+1. <a name="pattern40.1"></a>  _name_match_ and _matches_played_match_ . ([Example 1](#wiki-example40.1))
+
+2. <a name="pattern40.2"></a> _name_match_ and _transfers_match_ . ([Example 2](#wiki-example40.2))
+
+3. <a name="pattern40.3"></a> _name_match and _loans_match_ . ([Example 3](#wiki-example40.3))
+
+4. <a name="pattern40.4"></a> _name_match_ and _statistics_match_ . ([Example 4](#wiki-example40.4))
+
+5. <a name="pattern40.5"></a> _name_match_ and _goals_scored_match_ . ([Example 5](#wiki-example40.5))
+
+6. <a name="pattern40.6"></a> _name_match_ and _disciplinary_action_match_ . ([Example 6](#wiki-example40.6))
+
+
+### Additional Patterns and Features
+Identity features, Patterns and Examples for following types are also applicable for establishing identity relationships in type /soccer/football_player:
+* [[/people/person|http://www.freebase.com/people/person]] type [[identity criteria|https://github.com/freebase-schema/freebase/wiki/people-person-id_criteria]] .
+* [[/sports/pro_athlete|http://www.freebase.com/sports/pro_athlete]] type [[identity criteria|https://github.com/freebase-schema/freebase/wiki/sports-athlete-id_criteria]].
+
+### Examples
+
+<br/><br/>
+<a name="example40.1"/>
+<a href="images/Example281socplayer.jpg" target="_blank">
+<img src="images/Example281socplayer.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 1](#wiki-pattern40.1) Example 1: [[Permalink|http://www.fifa.com/worldcup/archive/southafrica2010/players/player=303034/index.html]] Here the names of the soccer football players and several of their played matches match on both the sources. Hence the soccer football players are identical.
+
+<br/><br/>
+<a name="example40.2"/>
+<a href="images/Example280socplayer.jpg" target="_blank">
+<img src="images/Example280socplayer.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 2](#wiki-pattern40.2) Example 2: [[Permalink|http://arshavin.eu/en/page.php?id=1]] Here the names of the soccer football players and their transfer information match on both the sources. Hence the soccer football players are identical.
+
+<br/><br/>
+<a name="example40.3"/>
+<a href="images/Example282socplayer.jpg" target="_blank">
+<img src="images/Example282socplayer.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 3](#wiki-pattern40.3) Example 3: [[Permalink|http://www.skysports.com/football/player/0,,11668_211367,00.html]] Here the names of the soccer football players and the clubs that loaned them match on both the sources. Hence the soccer football players are identical.
+
+<br/><br/>
+<a name="example40.4"/>
+<a href="images/Example279socplayer.jpg" target="_blank">
+<img src="images/Example279socplayer.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 4](#wiki-pattern40.4) Example 4: [[Permalink|http://www.fulhamfc.com/history/legends/sir-bobby-robson]] Here the names of the soccer football players and some of their statistics match on both the sources. Hence the soccer football players are identical.
+
+<br/><br/>
+<a name="example40.5"/>
+<a href="images/Example283socplayer.jpg" target="_blank">
+<img src="images/Example283socplayer.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 5](#wiki-pattern40.5) Example 5: [[Permalink|http://www.davedavies.co.uk/products/Alan-Taylor.html]] Here the names of the soccer football players and few of the goals they scored match on both the sources. Hence the soccer football players are identical.
+
+<br/><br/>
+<a name="example40.6"/>
+<a href="images/Example284socplayer.jpg" target="_blank">
+<img src="images/Example284socplayer.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 6](#wiki-pattern40.6) Example 6: [[Permalink|http://www.gfdb.com/Player.7567.John-Heitinga.aspx
+]] Here the names of the soccer football players and few of the goals they scored match on both the sources. Hence the soccer football players are identical.
