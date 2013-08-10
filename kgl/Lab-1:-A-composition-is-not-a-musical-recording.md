@@ -5,22 +5,11 @@ On Freebase, a **composition** is a written musical work. It includes musical wo
 The word "written" is going to be key here. Let’s have a look at some examples of **compositions**.
 
 # Examples of compositions
-
-Here is the first 6 bars of Borodin's "Scherzo in A-flat", part of a **composition**:
-
-![image alt text](images/music-lab-1/image_0)
-
-Here is the first bit of a musical **composition** by Vampire Weekend:
-
-![image alt text](images/music-lab-1/image_1)
-
-Here is an excerpt from a 13th-century Dominican missal musical **composition**:
-
-![image alt text](images/music-lab-1/image_2)
-
-Here is an example of a musical **composition** created using the rare graphic notation: ("Terretektorh 1966" by Iannis Xenakis):
-
-![image alt text](images/music-lab-1/image_3)
+A quick look to get us started:
+- Here is the first 6 bars of <a href="http://en.wikipedia.org/wiki/File:Scherzo_in_A_flat_(Borodin).png">Borodin's "Scherzo in A-flat"</a>, part of a **composition**.
+- Here is the first bit of <a href="http://cloud.freehandmusic.netdna-cdn.com/preview/530x4/warner/avwvwtkdsac.png">a musical **composition** by Vampire Weekend</a>.
+- Here is an excerpt from <a href="http://en.wikipedia.org/wiki/File:Missel_dominicain_MG_2113.jpg">a 13th-century Dominican missal</a>, a musical **composition**.
+- Here is an example of a musical **composition** created using the rare graphic notation: <a href="http://disquiet.com/images/2010/2010.01/2010.01-xenakis1.jpg">"Terretektorh 1966" by Iannis Xenakis</a>.
 
 One thing you’ll notice in all of the examples above is that we don’t hear anything! 
 
@@ -31,22 +20,11 @@ That’s obvious, but we have to keep the difference in mind: a **composition** 
 Let’s use the first example from above to explore why **composition** and **musical recording** are different. 
 
 ## **Composition**: Borodin's Scherzo in A-flat
-
-![image alt text](images/music-lab-1/image_4)
-
-Borodin's Scherzo in A-flat is a musical **composition**, a written musical work.
+<a href="http://en.wikipedia.org/wiki/File:Scherzo_in_A_flat_(Borodin).png">Borodin's "Scherzo in A-flat"</a> is a musical **composition**, a written musical work.
 
 This **composition** has been recorded many times by many people. Here are 2 such examples, which you can listen to on YouTube:
-
 - as played by [Ricardo Viñes in 1930](http://quietube6.com/v.php/http://www.youtube.com/watch?v=vd4nc4tE4Sw) (♫)
-
-![image alt text](images/music-lab-1/image_5)
-*Ricardo Viñes*
-
 - as played by [Sergio Fiorentino in 1966](http://quietube6.com/v.php/http://www.youtube.com/watch?v=RlB9FM6ynlg) (♫)
-
-![image alt text](images/music-lab-1/image_6)
-*Sergio Fiorentino*
 
 What you are listening to above are **musical recordings**, separate recordings of a single **composition**.
 
@@ -54,50 +32,32 @@ For any single **composition**, there can be many **musical recordings** (though
 
 To reiterate: a **composition** is a more general *concept*, represented in some way by writing, and a **musical recording** is a single instance of a single recording of that **composition**.
 
+It's also worth noting that a **recording** of a **composition** can be done in a studio, a home studio, during a concert, or in any other way that results in audio that can be stored as a file, a master disc, on tape, etc.
+
 Now let’s use a very famous example to really grasp the idea of separating **composition** and **musical recording**.
 
 ## **Composition**: John Lennon and Paul McCartney "Yesterday"
-
-![image alt text](images/music-lab-1/image_7)
-
-"Yesterday" has been a very popular song for musical artists to record since the original **musical recording** was released in 1965 by the Beatles. [Wikipedia](http://en.wikipedia.org/wiki/Yesterday) tells us that there are 2200+ known cover version recordings. These are all considered **musical recordings** of the single **composition** we see above.
+"Yesterday" has been a very popular song for musical artists to record since the original **musical recording** was released in 1965 by The Beatles. [Wikipedia](http://en.wikipedia.org/wiki/Yesterday) tells us that there are 2200+ known cover version recordings. These are all considered **musical recordings** of the single **composition** we see above.
 
 "Yesterday" is an extreme example, so the difference is clear: 
 1 **composition**, 2200+ **musical recordings**.
 
 Here are just a few examples of cover version **musical recordings** of "Yesterday"; maybe you already know other examples as well:
-
 - [Boyz II Men](http://quietube6.com/v.php/http://www.youtube.com/watch?v=C6J50Pjd9jA) (1994)
-
-![image alt text](images/music-lab-1/image_8)
-
 - [Frank Sinatra](http://quietube6.com/v.php/http://www.youtube.com/watch?v=6LZKWHYIfns) (1969)
-
-![image alt text](images/music-lab-1/image_9)
-
 - [Ray Charles](http://quietube6.com/v.php/http://www.youtube.com/watch?v=Cjcmvtv6GlA) (1977?) 
-
-![image alt text](images/music-lab-1/image_10)
-
 - [Bob Dylan](http://quietube6.com/v.php/http://www.youtube.com/watch?v=4_0SUUq6joo) (1970)
 
-![image alt text](images/music-lab-1/image_11)
-
-And by the way, the original recording is also a **musical recording**!
-
+Of course, the original recording is also a **musical recording**!
 - [The Beatles](http://quietube6.com/v.php/http://www.youtube.com/watch?v=S09F5MejfBE) (1965)
-
-![image alt text](images/music-lab-1/image_12)
 
 If you can break the concepts of **composition** and **musical recording** apart in your head, you’re on your way!
 
 # Schema
 
 You can always reference the schema itself for further examples and more information:
-
-- **[composition](https://github.com/freebase-schema/freebase/wiki/music-composition)**
-
-- **[musical recording](https://github.com/freebase-schema/freebase/wiki/music-recording)**
+- [composition](https://github.com/freebase-schema/freebase/wiki/music-composition)
+- [musical recording](https://github.com/freebase-schema/freebase/wiki/music-recording)
 
 # Helpful sources
 
@@ -109,13 +69,10 @@ However, most of the time, text-based sources are the most reliable sources for 
 
 ## List
 
-[Discogs](http://www.discogs.com/)
-
-[MusicBrainz](http://musicbrainz.org/) (We will look at MusicBrainz in detail in another lab.)
-
-[Wikipedia](http://en.wikipedia.org/wiki/Main_Page)
-
-[Amazon](http://www.amazon.com/)
+- [Discogs](http://www.discogs.com/)
+- [MusicBrainz](http://musicbrainz.org/) (We will look at MusicBrainz in detail in another lab.)
+- [Wikipedia](http://en.wikipedia.org/wiki/Main_Page)
+- [Amazon](http://www.amazon.com/)
 
 # Questions
 

@@ -1,6 +1,6 @@
 <a name="bodyofwater"/>
 
-## Body of Water
+## BODY OF WATER
 
 **[[/geography/body_of_water|http://www.freebase.com/geography/body_of_water]]**
 
@@ -133,7 +133,7 @@ http://www.gurufocus.com/term/CommonStock/GMT/Common%2BStock/GATX%2BCorp]] Here 
 
 ### Features for establishing identity relationships
 
-* _**name_match**_ : There is a _name_match_ if the names of the politicians or their aliases on both the sources match. The match may also be approximate due to the topics having person’s maiden names, nick names, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
+* _**name_match**_ : There is a _name_match_ if the names of the politicians or their aliases on both the sources match. The match may also be approximate due to the topics having politician's maiden names, nick names, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
 
 * _**government_positions_held_match**_ : There is a _government_positions_held_match_ if at least one of the government positions and the position tenure listed in Freebase property /government/politician/government_positions_held (Government Positions Held) matches with the government positions on the other source.
 
@@ -292,3 +292,68 @@ Here are some typical patterns for determining identity of employers:
 <br/><br/>
 
 [Pattern 1](#wiki-pattern37.1) Example 1: [[Permalink|http://www.crunchbase.com/company/radar-networks]] Here the names of the employers and few of their employees and their titles match on both the sources. Hence the employers are identical.
+
+
+<a name="busoperation">
+
+## BUSINESS OPERATION
+
+**[[/business/business_operation|http://www.freebase.com/business/business_operation]]**
+
+### Features for establishing identity relationships
+
+
+* _**name_match**_: There is a _name_match_ if the business operation names or aliases match on both the sources. Sometimes the names may be abbreviated such as PWC vs PricewaterhouseCoopers.
+
+
+* _**major_customer_match**_: There is a _major_customer_match_ if at least one of the big customers of the business operation listed in Freebase property /business/business_operation/major_customer matches with the customer on the other  source.
+
+* _**industry_match**_: There is an _industry_match_ if the industry that the business operation operates in listed in Freebase property /business/business_operation/industry matches with the industry on the other source.
+
+* _**competitive_space_match**_: There is a _competitive_space_match_ if at least one of the competitive spaces that the business operations have brands and products in listed in Freebase property /business/business_operation/competitive_space matches with the competitive space on the other source. 
+
+
+### General guidelines for establishing identity between two Business Operations
+Here are some typical patterns for determining identity of two Business Operations:
+
+1. <a name="pattern38.1"></a> _name_match_ and _major_customer_match_
+([Example 1](#wiki-example38.1))
+
+2. <a name="pattern38.2"></a> _name_match_ and _industry_match_
+([Example 2](#wiki-example38.2))
+
+3. <a name="pattern38.3"></a> _name_match_ and _competitive_space_match_ ([Example 3](#wiki-example38.3))
+
+
+### Examples
+
+<br/><br/>
+<a name="example38.1"/>
+<a href="images/Example276busoperation.jpg" target="_blank">
+<img src="images/Example276busoperation.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 1](#wiki-pattern38.1) Example 1: [[Permalink|http://www.mondeca.com/Clients]] Here the names of the business operations and their major customers match on both the sources. Hence the business operations are identical.
+
+
+<br/><br/>
+<a name="example38.2"/>
+<a href="images/Example277busoperation.jpg" target="_blank">
+<img src="images/Example277busoperation.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 2](#wiki-pattern38.2) Example 2: [[Permalink|https://www.ubisoftgroup.com/en-us/about_ubisoft/world_presence/studio_toronto.aspx]] Here the names of the business operations and their industries match on both the sources. Hence the business operations are identical.
+
+<br/><br/>
+<a name="example38.3"/>
+<a href="images/Example278busoperation.jpg" target="_blank">
+<img src="images/Example278busoperation.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 3](#wiki-pattern38.3) Example 3: [[Permalink|http://www.npsp.com/]] Here the names of the business operations and their competitive spaces match on both the sources. Hence the business operations are identical.
