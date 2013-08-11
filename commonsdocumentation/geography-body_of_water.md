@@ -43,3 +43,8 @@ A body of water is any geographical feature composed of water including oceans, 
 
 * Man-made  structures built on or near bodies of water such as dams, spillways and breakwaters (e.g. [[Three Gorges Dam|http://www.freebase.com/view/en/three_gorges_dam]], [[Morganza Spillway|http://www.freebase.com/view/en/morganza_spillway]], [[Plymouth Breakwater|http://www.freebase.com/view/en/plymouth_breakwater]])
  * Use the [[Structure|http://www.freebase.com/view/architecture/structure]] type for these.
+
+## Identity Criterion
+
+* [[Body of Water Identity Criteria|geography-body_of_water-id_criteria]]
+
