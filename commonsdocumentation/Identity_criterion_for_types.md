@@ -37,7 +37,7 @@ We intend for these descriptions of identity to be improving over time, based on
 | 26. | /music/musical_release|  In queue |
 | 27. | /music/album | In queue  |
 | 28. | /soccer/football_team | In queue  |
-| 29. | /geography/body_of_water | Ready for launching |
+| 29. | /geography/body_of_water|[[ Body of Water identity criteria|geography-body_of_water-id_criteria]] |
 | 30. | /geography/island| Ready for launching |
 | 31. | /film/film_series| In queue  |
 | 32. | /music/musical_group | In queue  |
