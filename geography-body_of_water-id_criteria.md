@@ -1,4 +1,4 @@
-## Identity Criterion for Sports Team type
+## Identity Criterion for Body of Water type
 
 ### Features for establishing identity relationships
 
