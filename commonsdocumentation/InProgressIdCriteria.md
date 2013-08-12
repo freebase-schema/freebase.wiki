@@ -259,7 +259,7 @@ Here are some typical patterns for determining identity of employers:
 
 * _**industry_match**_: There is an _industry_match_ if the industry that the business operation operates in listed in Freebase property /business/business_operation/industry (Industry) matches with the industry on the other source.
 
-* _**competitive_space_match**_: There is a _competitive_space_match_ if at least one of the competitive spaces that the business operations have brands and products in listed in Freebase property /business/business_operation/competitive_space (Competitive space) matches with the competitive space on the other source. 
+* _**competitive_space_match**_: There is a competitive_space_match if the business operation has brands and products in a competitive space listed in Freebase property /business/business_operation/competitive_space (Competitive space) and it matches with the competitive space on the other source. 
 
 
 ### General guidelines for establishing identity between two Business Operations
