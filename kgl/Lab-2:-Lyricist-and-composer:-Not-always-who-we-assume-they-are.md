@@ -105,17 +105,17 @@ If, based on your sources, you thought the answer was Prince, you are correct! P
 
 Case A: Sometimes the **composer** and **lyricist** will be two different people:
 
-![image alt text](images/music-lab-2/image_12)![image alt text](images/music-lab-2/image_13)
+![image alt text](images/music-lab-2/People-C.png)![image alt text](images/music-lab-2/People-L.png)
 
 (Note that "Stopping By Woods On A Snowy Evening" is this kind of case: 1 **lyricist** and 1 **composer**.)
 
 Case B: Sometimes there may be multiple people credited as either **composer** or **lyricist**: 
 
-![image alt text](images/music-lab-2/image_14)![image alt text](images/music-lab-2/image_15)![images/music-lab-2/image alt text](images/music-lab-2/image_16)![image alt text](images/music-lab-2/image_17)![image alt text](images/music-lab-2/image_18)
+![image alt text](images/music-lab-2/People-C.png)![image alt text](images/music-lab-2/People-C.png)![images/music-lab-2/image alt text](images/music-lab-2/People-C.png)![image alt text](images/music-lab-2/People-L.png)![image alt text](images/music-lab-2/People-L.png)
 
 Case C: Sometimes the **composer** and **lyricist** are the same person, or people:
 
-![image alt text](images/music-lab-2/image_19)		**or** ![image alt text](images/music-lab-2/image_20)![image alt text](images/music-lab-2/image_21)
+![image alt text](images/music-lab-2/People-CL.png)		**or** ![image alt text](images/music-lab-2/People-CL.png)![image alt text](images/music-lab-2/People-CL.png)
 
 (Note that "Yesterday" is this kind of case: 2 people credited as both **lyricist** and **composer**. “Nothing Compares 2 U” is also this kind of case: 1 person credited as both **lyricist** and **composer.**)
 
