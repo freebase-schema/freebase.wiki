@@ -117,6 +117,7 @@ There will be a description of the page, links to the website and other helpful 
 * Page for a popular person managed by a content aggregator company and created for advertising purposes
 * Page for a sports team/musical artist/film/etc managed by fans
 * Page for a product/service/etc managed by its users
+* Page for a location tourist promotion (even if it looks like an official website for a location)
 
 
 # Examples
