@@ -183,7 +183,7 @@ Freebase search by Ogilvy South Africa returns only https://www.freebase.com/m/0
 About confirms that this Google+ page is the guide to the island of Ireland.
 Links section has a website: www.ireland.com.
 
-So this is a **semi-official Google+ page for the island of Ireland** and **official page for the web-source ireland.com**.
+So this is an **unofficial Google+ page for the island of Ireland** and **official page for the web-source ireland.com**.
 
 There is a topic in Freebase about island of Ireland https://www.freebase.com/m/012wgb but it is not the same as this G+ page.
 There is no corresponding topic in Freebase for the web-source Discover Ireland.
