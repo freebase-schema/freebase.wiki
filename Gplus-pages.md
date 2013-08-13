@@ -239,8 +239,29 @@ There is Freebase topic for Vera Brezhneva (https://www.freebase.com/m/04ctl0f) 
 
 ###Example 2
 
-**Google+ page URL**: https://plus.google.com/107298631085502591609/posts
+**Google+ page URL**: https://plus.google.com/107298631085502591609/about
 
 **Google+ page name**: Lady Gaga Fan Page
 
-This is an **unofficial page for Lady Gaga**. 
+According to the about this is a fan club for Lady Gaga. So Google+ page is an **unofficial page for Lady Gaga**. 
+
+
+###Example 3
+
+**Google+ page URL**: https://plus.google.com/109226156395384428416/about
+
+**Google+ page name**: Nicolas Sarkozy
+
+Google+ page looks like an official one, it even has the name verified. However About doesn't say anything except for the website. If we check this website http://www.lafranceforte.fr we'll be redirected to the political party website (UNION POUR UN MOUVEMENT POPULAIRE). And Google+ posts are about Nicolas Sarkozy presidential campaign. So we can say that Google+ page is an **unofficial page**.
+
+##Page about generic entity
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
+
+**Google+ page URL**: https://plus.google.com/101228029896738185359/about
+
+**Google+ page name**: Gardening
+
+According to the description Google+ page is about gardening in general and is a personal project of the page owners. So this is an **unofficial Google+ page**.
+
+There is a topic about gardening in Freebase http://www.freebase.com/m/034v_ but we should never match generic entities with Google+ pages. Such topics cannot have official pages.
+
