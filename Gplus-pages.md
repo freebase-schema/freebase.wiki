@@ -230,8 +230,17 @@ There is no Freebase topic for the fan page of Peugeot 308 http://www.308ownersc
 
 **Google+ page name**: Вера Брежнева (Vera Brezhneva)
 
-This page is about Russian singer Vera Brezhneva however the website redirects to Youtube channel called ELLO. ELLO is one of largest music aggregators in Russia.
+The page is in Russian but it says "official page" and is about Russian singer Vera Brezhneva however the website redirects to Youtube channel called ELLO. ELLO is one of largest music aggregators in Russia.
 
 So this is an **unofficial Google+ page for Vera Brezhneva**.
 
 There is Freebase topic for Vera Brezhneva (https://www.freebase.com/m/04ctl0f) but since Google+ page is unofficial one. So Freebase topic https://www.freebase.com/m/04ctl0f is not the same as Google+ page https://plus.google.com/+ВераБрежнева.
+
+
+###Example 2
+
+**Google+ page URL**: https://plus.google.com/107298631085502591609/posts
+
+**Google+ page name**: Lady Gaga Fan Page
+
+This is an **unofficial page for Lady Gaga**. 
