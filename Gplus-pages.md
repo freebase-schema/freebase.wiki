@@ -40,7 +40,7 @@
        * [[Fan page|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#fan-page]]
        * [[Product fan page|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#product-fan-page]]
        * [[Person unofficial page|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#person-unofficial-page]]
-       * [[Page about generic entity|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#page-about-generic-entity]
+       * [[Page about generic entity|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#page-about-generic-entity]]
       
 
 #Introduction
