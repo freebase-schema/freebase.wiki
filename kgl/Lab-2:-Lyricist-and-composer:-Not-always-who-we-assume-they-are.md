@@ -1,5 +1,4 @@
 # Introduction
-<img src="http://github.com/freebase-schema/freebase/images/music-lab-2/People-C.png">
 
 ## Musical recordings get all the glory
 First let’s recall that **composition** and **musical recording** are not the same thing: a **composition** is the general *concept* of a musical piece, usually represented in some form of writing.
