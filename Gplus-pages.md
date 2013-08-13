@@ -40,6 +40,7 @@
        * [[Fan page|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#fan-page]]
        * [[Product fan page|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#product-fan-page]]
        * [[Person unofficial page|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#person-unofficial-page]]
+       * [[Page about generic entity|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#page-about-generic-entity]
       
 
 #Introduction
@@ -264,4 +265,3 @@ Google+ page looks like an official one, it even has the name verified. However 
 According to the description Google+ page is about gardening in general and is a personal project of the page owners. So this is an **unofficial Google+ page**.
 
 There is a topic about gardening in Freebase http://www.freebase.com/m/034v_ but we should never match generic entities with Google+ pages. Such topics cannot have official pages.
-
