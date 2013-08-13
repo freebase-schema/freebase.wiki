@@ -51,16 +51,15 @@ Google+ is a multilingual social networking and identity service owned and opera
 ##What is a Google+ page?
 [go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
-Google+ page is a page created in Google+ network to represent a person, organization, product, brand, sport and others. We use the following terms for the Google+ pages:
+Google+ page is a page created in Google+ network to represent a person, organization, product, brand, sport and others. One can categorize Google+ pages into the following levels of how they represent real world entities:
 * official - created and updated by the person/organization official representative.
-* semi-official - for example, officially created page for the city tourists.
-* unofficial - fan clubs, pages about persons/brands/etc created by content aggregators, spammers, etc.
+* unofficial - fan clubs, pages about persons/brands/etc created by content aggregators, spammers, location information for tourists, etc.
 
 
-#Google+ page
+#Google+ page: connecting to Freebase
 [go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
-When you see a Google+ page you need to ask yourself 2 questions:
+When you see a Google+ page you need to ask yourself 2 questions if you are reconciling the page to a Freebase topic:
 
 1. What is this Google+ page about?
 
@@ -76,17 +75,17 @@ Check "About" tab of the Google+ page.
 
 There will be a description of the page, links to the website and other helpful information. Read this information and check the website (if needed) to determine what Google+ page is about. Here are the most common types of Google+ pages
 
-1. **Person**. Google+ page is about a person and may have personal posts from this person. For example, Madonna - Google+ page for singer [Madonna](https://plus.google.com/+Madonna).
+1. **Person**. Google+ page is about a [person](https://www.freebase.com/people/person?schema=&lang=en) and may have personal posts from this person. For example, Madonna - Google+ page for singer [Madonna](https://plus.google.com/+Madonna).
 
-2. **Organization**. Google+ page is about organization with organization contacts and external links, may have posts about organization news. For example, [Google](https://plus.google.com/+google/).
+2. **Organization**. Google+ page is about [organization](https://www.freebase.com/organization/organization?schema=) with organization contacts and external links, may have posts about organization news. For example, [Google](https://plus.google.com/+google/).
 
 3. **Organization branch**. Google+ page is about local branch of an organization. It is not the same as organization type, for example: [AXA Ukraine](https://plus.google.com/105181913156299741641/about) is a local Ukrainian branch of international insurance company AXA. 
 
 4. **Company web-service**. Google+ page is about online service provided by some company. For example [SpringerOpen](https://plus.google.com/101714021929763578604) - online portfolio of Springer with an access to journals and books.
 
-5. **Product**. Google+ page is about a product, for example [Android](https://plus.google.com/+android/about).
+5. **Product**. Google+ page is about a [consumer product](https://www.freebase.com/business/consumer_product?schema=), for example [Android](https://plus.google.com/+android/about).
 
-6. **Brand**. Google+ page is about a brand, for example [Lacoste](https://plus.google.com/+Lacoste).
+6. **Brand**. Google+ page is about a [brand](https://www.freebase.com/business/brand?schema=), for example [Lacoste](https://plus.google.com/+Lacoste).
 
 7. **Tourism information**. Google+ page is about a city or other location and has useful information for tourists. For example, [Discover Ireland](https://plus.google.com/102306037744358330905), Google+ page with the guide to the island of Ireland.
 
