@@ -224,6 +224,8 @@ There is no Freebase topic for the fan page of Peugeot 308 http://www.308ownersc
 ##Person unofficial page
 [go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
+###Example 1
+
 **Google+ page URL**: https://plus.google.com/+ВераБрежнева
 
 **Google+ page name**: Вера Брежнева (Vera Brezhneva)
