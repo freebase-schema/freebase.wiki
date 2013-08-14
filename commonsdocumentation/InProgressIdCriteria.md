@@ -322,8 +322,6 @@ Here are some typical patterns for determining identity of two Business Operatio
 
 * _**loans_match**_: There is a _loans_match_ if at least one of the player’s lending or borrowing teams listed in Freebase property /soccer/football_player/loans (Loans) matches with the lending or borrowing teams on the other source. 
 
-* _**statistics_match**_: There is a _statistics_match_ if at least one of the player statistics listed in Freebase property /soccer/football_player/ (Statistics) matches with the statistics on the other source. 
-
 * _**goals_scored_match**_: There is a _goals_scored_match_ if at least one of the goals scored by the player listed in Freebase property /soccer/football_player/goals_scored (Goals scored) matches with the goals on the other source.
 
 * _**disciplinary_action_match**_: There is a _disciplinary_action_match_ if at least one of the disciplinary actions taken against the player listed in Freebase property /soccer/football_player/disciplinary_action (Disciplinary action) matches with the disciplinary actions on the other source.
@@ -336,11 +334,9 @@ Here are some typical patterns for determining identity of two Business Operatio
 
 3. <a name="pattern40.3"></a> _name_match and _loans_match_ . ([Example 3](#wiki-example40.3))
 
-4. <a name="pattern40.4"></a> _name_match_ and _statistics_match_ . ([Example 4](#wiki-example40.4))
+4. <a name="pattern40.4"></a> _name_match_ and _goals_scored_match_ . ([Example 4](#wiki-example40.4))
 
-5. <a name="pattern40.5"></a> _name_match_ and _goals_scored_match_ . ([Example 5](#wiki-example40.5))
-
-6. <a name="pattern40.6"></a> _name_match_ and _disciplinary_action_match_ . ([Example 6](#wiki-example40.6))
+5. <a name="pattern40.5"></a> _name_match_ and _disciplinary_action_match_ . ([Example 5](#wiki-example40.5))
 
 
 ### Additional Patterns and Features
@@ -382,31 +378,21 @@ Identity features, Patterns and Examples for following types are also applicable
 
 <br/><br/>
 <a name="example40.4"/>
-<a href="images/Example279socplayer.jpg" target="_blank">
-<img src="images/Example279socplayer.jpg" border="1" height="400" width="625">
-</a>
-
-<br/><br/>
-
-[Pattern 4](#wiki-pattern40.4) Example 4: [[Permalink|http://www.fulhamfc.com/history/legends/sir-bobby-robson]] Here the names of the soccer football players and some of their statistics match on both the sources. Hence the soccer football players are identical.
-
-<br/><br/>
-<a name="example40.5"/>
 <a href="images/Example283socplayer.jpg" target="_blank">
 <img src="images/Example283socplayer.jpg" border="1" height="400" width="625">
 </a>
 
 <br/><br/>
 
-[Pattern 5](#wiki-pattern40.5) Example 5: [[Permalink|http://www.davedavies.co.uk/products/Alan-Taylor.html]] Here the names of the soccer football players and few of the goals they scored match on both the sources. Hence the soccer football players are identical.
+[Pattern 4](#wiki-pattern40.4) Example 4: [[Permalink|http://www.davedavies.co.uk/products/Alan-Taylor.html]] Here the names of the soccer football players and few of the goals they scored match on both the sources. Hence the soccer football players are identical.
 
 <br/><br/>
-<a name="example40.6"/>
+<a name="example40.5"/>
 <a href="images/Example284socplayer.jpg" target="_blank">
 <img src="images/Example284socplayer.jpg" border="1" height="400" width="625">
 </a>
 
 <br/><br/>
 
-[Pattern 6](#wiki-pattern40.6) Example 6: [[Permalink|http://www.gfdb.com/Player.7567.John-Heitinga.aspx
+[Pattern 5](#wiki-pattern40.5) Example 5: [[Permalink|http://www.gfdb.com/Player.7567.John-Heitinga.aspx
 ]] Here the names of the soccer football players and few of the goals they scored match on both the sources. Hence the soccer football players are identical.
