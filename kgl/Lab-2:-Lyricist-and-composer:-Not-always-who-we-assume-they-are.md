@@ -39,7 +39,7 @@ A **lyricist** is someone who writes words that are put to music.
 
 Looking at our example above, who is the **lyricist** for "Yesterday"?
 
-We know by looking at the example above that both John Lennon and Paul McCartney are: they are both credited for the words for "Yesterday". They are the **lyricists** for this **composition**.
+Actually, both John Lennon and Paul McCartney are: they are both credited for the words for "Yesterday". They are the **lyricists** for this **composition**.
 
 ### It doesn’t matter when or why
 
