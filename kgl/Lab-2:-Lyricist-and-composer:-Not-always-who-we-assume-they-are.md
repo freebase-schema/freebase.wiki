@@ -37,7 +37,7 @@ Let’s look at the two kinds of people responsible for creating a **composition
 
 A **lyricist** is someone who writes words that are put to music.
 
-Who is the **lyricist** for "Yesterday"?
+Looking at our example above, who is the **lyricist** for "Yesterday"?
 
 We know by looking at the example above that both John Lennon and Paul McCartney are: they are both credited for the words for "Yesterday". They are the **lyricists** for this **composition**.
 
