@@ -105,17 +105,19 @@ If, based on your sources, you thought the answer was Prince, you are correct! P
 
 Case A: Sometimes the **composer** and **lyricist** will be two different people:
 
->1 contributor, 1 lyricist
+>1 composer, 1 lyricist
 
 (Note that "Stopping By Woods On A Snowy Evening" is this kind of case: 1 **lyricist** and 1 **composer**.)
 
 Case B: Sometimes there may be multiple people credited as either **composer** or **lyricist**: 
 
-![image alt text](images/music-lab-2/People-C.png)![image alt text](images/music-lab-2/People-C.png)![images/music-lab-2/image alt text](images/music-lab-2/People-C.png)![image alt text](images/music-lab-2/People-L.png)![image alt text](images/music-lab-2/People-L.png)
+>3 composers, 2 lyricists
 
 Case C: Sometimes the **composer** and **lyricist** are the same person, or people:
 
-![image alt text](images/music-lab-2/People-CL.png)		**or** ![image alt text](images/music-lab-2/People-CL.png)![image alt text](images/music-lab-2/People-CL.png)
+>2 composer-lyricists
+or
+>1 composer-lyricist
 
 (Note that "Yesterday" is this kind of case: 2 people credited as both **lyricist** and **composer**. “Nothing Compares 2 U” is also this kind of case: 1 person credited as both **lyricist** and **composer.**)
 
@@ -135,9 +137,7 @@ Since an instrumental doesn’t have words, there is no **lyricist**, but there 
 
 As we learned above, an instrumental uses only instruments to make music. There is no human voice used in instrumental **compositions**. So in this case, we can only have a **composer**.
 
-![image alt text](images/music-lab-2/image_22)
-
-*Miles Davis: composer of "So What"*
+Miles Davis is the **composer** of "So What".
 
 ## A capellas
 
@@ -153,15 +153,7 @@ Because even if a **composition** only uses human voice, someone still has to wr
 
 Philip Glass is the **composer** of this a capella. Even though there are no instruments in an a capella, the voices are still singing music. The person who writes that music is the **composer**.
 
-![image alt text](images/music-lab-2/image_23)
-
-*Philip Glass: composer*
-
 The **lyricist** is Leonard Cohen. As we know, the **lyricist** writes the words that are set to music.
-
-![image alt text](images/music-lab-2/image_24)
-
-*Leonard Cohen: lyricist*
 
 # Schema
 
