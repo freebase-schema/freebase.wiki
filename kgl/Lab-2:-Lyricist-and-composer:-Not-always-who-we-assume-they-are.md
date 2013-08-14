@@ -49,7 +49,7 @@ That means that it doesn’t matter whether they intended their words to be put 
 
 Take, for example, the poet [Robert Frost’s](http://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Jb_modern_frost_2_e.jpg/180px-Jb_modern_frost_2_e.jpg) poem "Stopping By Woods On A Snowy Evening". Frost wrote this famous poem in 1922 (you can [read the original poem on Poetry Foundation](http://www.poetryfoundation.org/poem/171621)). 
 
-Almost 40 years later, in 1959, **composer** Randall Thompson wrote music for this poem, which you can [listen to on YouTube](http://www.youtube.com/watch?v=puSbjCzESpA) (♫).
+Almost 40 years later, in 1959, **composer** [Randall Thompson](http://upload.wikimedia.org/wikipedia/commons/2/29/Randallthompson.jpeg) wrote music for this poem, which you can [listen to on YouTube](http://www.youtube.com/watch?v=puSbjCzESpA) (♫).
 
 Since Robert Frost wrote the words that are set to this music, Frost is the **lyricist**. It doesn’t matter that he wrote the words almost 40 years before as a poem.
 
@@ -61,15 +61,15 @@ A **composer** is a person or group who has created the music for a musical **co
 
 ### Beethoven to Beck
 
-When you think of the word **composer**, you might immediately think of someone like Beethoven.
+When you think of the word **composer**, you might immediately think of someone like [Beethoven](http://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Beethoven.jpg/220px-Beethoven.jpg).
 
 And you are correct!
 
 But it’s not just classical music that needs a **composer**. All music does. Someone (or some group of people) must write the music for a **composition**. That person is the **composer**: all genres of music have **composers**.
 
 Many people that you might not normally think of in this way actually do write music and are therefore **composers**: 
-- Beck is a composer
-- Madonna is a composer
+- [Beck](http://userserve-ak.last.fm/serve/_/76858616/Beck.png) is a composer
+- [Madonna](http://upload.wikimedia.org/wikipedia/commons/d/dd/Madonna_en_Chelsea.jpg) is a composer
 
 But note well that Beck and Madonna (or most musical artists, for that matter) have not composed every song they’ve ever recorded!
 
