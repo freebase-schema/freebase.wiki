@@ -95,11 +95,11 @@ Let’s do one more: this time you try to answer it first based on information y
 
 Who is the **composer** for "[Nothing Compares 2 U](http://quietube6.com/v.php/http://www.youtube.com/watch?v=KF_jb23qllo)" (♫)? 
 
-_Hint: While Sinéad O'Connor is singing "Nothing Compares 2 U" in the video above, she is not the composer_
+_Hint: While [Sinéad O'Connor](http://24.media.tumblr.com/tumblr_m87vxwOQgR1rc8l6jo1_400.jpg) is singing "Nothing Compares 2 U" in the video above, she is not the composer_
 
 Did you find the **composer**?
 
-If, based on your sources, you thought the answer was Prince, you are correct! Prince is the **composer** for this **composition** (if you are completely on board by now, you will have also noticed that Prince is the **lyricist** too).
+If, based on your sources, you thought the answer was [Prince](http://proguitarshop.com/media/cms/blog/prince-purple-rain.jpg), you are correct! Prince is the **composer** for this **composition** (if you are completely on board by now, you will have also noticed that Prince is the **lyricist** too).
 
 # Head count varies
 
