@@ -105,7 +105,7 @@ If, based on your sources, you thought the answer was Prince, you are correct! P
 
 Case A: Sometimes the **composer** and **lyricist** will be two different people:
 
-![image alt text](images/music-lab-2/People-C.png)![image alt text](images/music-lab-2/People-L.png)
+>1 contributor, 1 lyricist
 
 (Note that "Stopping By Woods On A Snowy Evening" is this kind of case: 1 **lyricist** and 1 **composer**.)
 
