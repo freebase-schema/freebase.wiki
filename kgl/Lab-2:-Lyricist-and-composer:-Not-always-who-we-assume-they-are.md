@@ -103,17 +103,20 @@ If, based on your sources, you thought the answer was [Prince](http://proguitars
 
 # Head count varies
 
-Case A: Sometimes the **composer** and **lyricist** will be two different people:
+## Case A
+Sometimes the **composer** and **lyricist** will be two different people:
 
 >1 composer, 1 lyricist
 
 (Note that "Stopping By Woods On A Snowy Evening" is this kind of case: 1 **lyricist** and 1 **composer**.)
 
-Case B: Sometimes there may be multiple people credited as either **composer** or **lyricist**: 
+##Case B
+Sometimes there may be multiple people credited as either **composer** or **lyricist**: 
 
 >3 composers, 2 lyricists
 
-Case C: Sometimes the **composer** and **lyricist** are the same person, or people:
+##Case C
+Sometimes the **composer** and **lyricist** are the same person, or people:
 
 >2 composer-lyricists
 or
@@ -137,7 +140,7 @@ Since an instrumental doesn’t have words, there is no **lyricist**, but there 
 
 As we learned above, an instrumental uses only instruments to make music. There is no human voice used in instrumental **compositions**. So in this case, we can only have a **composer**.
 
-Miles Davis is the **composer** of "So What".
+[Miles Davis](http://upload.wikimedia.org/wikipedia/commons/f/fa/Miles_Davis_by_Palumbo.jpg) is the **composer** of "So What".
 
 ## A capellas
 
@@ -151,9 +154,9 @@ Because even if a **composition** only uses human voice, someone still has to wr
 
 "There Are Some Men" is an a capella you can [listen to on YouTube](http://quietube6.com/v.php/http://www.youtube.com/watch?v=kW5h50EYubU) (♫). 
 
-Philip Glass is the **composer** of this a capella. Even though there are no instruments in an a capella, the voices are still singing music. The person who writes that music is the **composer**.
+[Philip Glass](http://upload.wikimedia.org/wikipedia/commons/5/5b/Philip_Glass_018.jpg) is the **composer** of this a capella. Even though there are no instruments in an a capella, the voices are still singing music. The person who writes that music is the **composer**.
 
-The **lyricist** is Leonard Cohen. As we know, the **lyricist** writes the words that are set to music.
+The **lyricist** is [Leonard Cohen](http://upload.wikimedia.org/wikipedia/commons/4/4b/Leonard_Cohen17b.jpg). As we know, the **lyricist** writes the words that are set to music.
 
 # Schema
 
