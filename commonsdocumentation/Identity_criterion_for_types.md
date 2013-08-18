@@ -37,14 +37,14 @@ We intend for these descriptions of identity to be improving over time, based on
 | 26. | /music/musical_release|  In queue |
 | 27. | /music/album | In queue  |
 | 28. | /soccer/football_team | In queue  |
-| 29. | /geography/body_of_water|[[ Body of Water identity criteria|geography-body_of_water-id_criteria]] |
-| 30. | /geography/island| Ready for launching |
+| 29. | /geography/body_of_water|[[Body of Water identity criteria|geography-body_of_water-id_criteria]] |
+| 30. | /geography/island| [[Island identity criteria|geography-island-id_criteria]] |
 | 31. | /film/film_series| In queue  |
 | 32. | /music/musical_group | In queue  |
 | 33. | /music/artist| In queue  |
 | 34. | /music/group_member| In queue  |
 | 35. | /business/issue | Under team review  |
-| 36. | /business/issuer | Ready for launching |
+| 36. | /business/issuer | [[Issuer identity criteria|business-issuer-id_criteria]] |
 | 37. | /business/employer | Under team review  |
 | 38. | /business/business_operation | Under team review  |
 | 39. | /organization/organization| In progress  |
