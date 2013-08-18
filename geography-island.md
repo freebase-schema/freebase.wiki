@@ -6,4 +6,4 @@ An island is any piece of land surrounded entirely by water. Archipelagoes and o
 
 ## Identity Criterion
 
-* [[Island Identity Criteria|geography-island_feature-id_criteria]]
+* [[Island Identity Criteria|geography-island-id_criteria]]
