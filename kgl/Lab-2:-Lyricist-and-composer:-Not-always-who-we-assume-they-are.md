@@ -148,7 +148,7 @@ An a capella is a **composition** that uses only human voice. Most of the time t
 
 But there will always be a **composer** no matter what. Why?
 
-Because even if a **composition** only uses human voice, someone still has to write the music that those voices sing. The person that writes that music is the **composer**.
+Because even if a **composition** only uses human voice, someone still has to write the music that those voices sing. The person who writes that music is the **composer**.
 
 ### "There Are Some Men"
 
