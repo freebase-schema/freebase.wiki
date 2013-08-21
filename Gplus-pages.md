@@ -193,17 +193,17 @@ There is no corresponding topic in Freebase for the web-source Discover Ireland.
 ##Fan page
 [go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
-**Google+ page URL**: https://plus.google.com/107337299762605675178
+**Google+ page URL**: https://plus.google.com/103589286767736718157
 
 **Google+ page name**: Manchester United
 
 According to About it is a Manchester United Fan Page. 
-Links section has a website: http://manchesteruni-fc.blogspot.com. Post tab has Manchester United news, stats and results.
+Links section has a website: http://manchesterunitedforum.org. Post tab has Manchester United news, stats and results.
 
-So this is an **unofficial Google+ page for the Manchester United** and **official page for the web-source http://manchesteruni-fc.blogspot.com**.
+So this is an **unofficial Google+ page for the Manchester United** and **official page for the web-source http://manchesterunitedforum.org**.
 
 There is Freebase topic called Manchester United (https://www.freebase.com/m/050fh) but it is about football club itself. And it is not the same as fan club.
-There is no Freebase topic for the fan club http://manchesteruni-fc.blogspot.com.
+There is no Freebase topic for the fan club http://manchesterunitedforum.org.
 
 
 ##Product fan page
