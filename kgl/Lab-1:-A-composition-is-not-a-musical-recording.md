@@ -112,11 +112,11 @@ However, most of the time, text-based sources are the most reliable sources for 
 
     **Musical recordings** by:
 
-    Billy Stewart, 1966 (<a href="http://www.discogs.com/Billy-Stewart-Summertime-To-Love-To-Love/release/1137390" target="_blank">Discogs</a>), <a href="http://www.youtube.com/watch?v=MbjZDPidbGw" target="_blank">YouTube</a>)
+    Billy Stewart, 1966 (<a href="http://www.discogs.com/Billy-Stewart-Summertime-To-Love-To-Love/release/1137390" target="_blank">Discogs</a>, <a href="http://www.youtube.com/watch?v=MbjZDPidbGw" target="_blank">YouTube</a>)
 
-    Ella Fitzgerald & Louis Armstrong, 1957 (<a href="http://www.discogs.com/Ella-Fitzgerald--Louis-Armstrong-Porgy-Bess/master/173483" target="_blank">Discogs</a>), <a href="http://www.youtube.com/watch?v=OdueU1NnbiU" target="_blank">YouTube</a>)
+    Ella Fitzgerald & Louis Armstrong, 1957 (<a href="http://www.discogs.com/Ella-Fitzgerald--Louis-Armstrong-Porgy-Bess/master/173483" target="_blank">Discogs</a>, <a href="http://www.youtube.com/watch?v=OdueU1NnbiU" target="_blank">YouTube</a>)
 
-    Brian Wilson, 2010 (<a href="http://www.discogs.com/Brian-Wilson-Reimagines-Gershwin/master/275087" target="_blank">Discogs</a>), <a href="http://www.youtube.com/watch?v=Ud2o38cJtDY" target="_blank">YouTube</a>)
+    Brian Wilson, 2010 (<a href="http://www.discogs.com/Brian-Wilson-Reimagines-Gershwin/master/275087" target="_blank">Discogs</a>, <a href="http://www.youtube.com/watch?v=Ud2o38cJtDY" target="_blank">YouTube</a>)
 
 4. Example answers below.
 
