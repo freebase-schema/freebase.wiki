@@ -6,10 +6,10 @@ The word "written" is going to be key here. Let’s have a look at some examples
 
 # Examples of compositions
 A quick look to get us started:
-- Here is the first 6 bars of <a href="http://en.wikipedia.org/wiki/File:Scherzo_in_A_flat_(Borodin).png">Borodin's "Scherzo in A-flat"</a>, part of a **composition**.
-- Here is the first bit of <a href="http://cloud.freehandmusic.netdna-cdn.com/preview/530x4/warner/avwvwtkdsac.png">a musical **composition** by Vampire Weekend</a>.
-- Here is an excerpt from <a href="http://en.wikipedia.org/wiki/File:Missel_dominicain_MG_2113.jpg">a 13th-century Dominican missal</a>, a musical **composition**.
-- Here is an example of a musical **composition** created using the rare graphic notation: <a href="http://disquiet.com/images/2010/2010.01/2010.01-xenakis1.jpg">"Terretektorh 1966" by Iannis Xenakis</a>.
+- Here is the first 6 bars of <a href="http://en.wikipedia.org/wiki/File:Scherzo_in_A_flat_(Borodin).png" target="_blank">Borodin's "Scherzo in A-flat"</a>, part of a **composition**.
+- Here is the first bit of <a href="http://cloud.freehandmusic.netdna-cdn.com/preview/530x4/warner/avwvwtkdsac.png" target="_blank">a musical **composition** by Vampire Weekend</a>.
+- Here is an excerpt from <a href="http://en.wikipedia.org/wiki/File:Missel_dominicain_MG_2113.jpg" target="_blank">a 13th-century Dominican missal</a>, a musical **composition**.
+- Here is an example of a musical **composition** created using the rare graphic notation: <a href="http://disquiet.com/images/2010/2010.01/2010.01-xenakis1.jpg" target="_blank">"Terretektorh 1966" by Iannis Xenakis</a>.
 
 One thing you’ll notice in all of the examples above is that we don’t hear anything! 
 
@@ -20,11 +20,11 @@ That’s obvious, but we have to keep the difference in mind: a **composition** 
 Let’s use the first example from above to explore why **composition** and **musical recording** are different. 
 
 ## **Composition**: Borodin's Scherzo in A-flat
-<a href="http://en.wikipedia.org/wiki/File:Scherzo_in_A_flat_(Borodin).png">Borodin's "Scherzo in A-flat"</a> is a musical **composition**, a written musical work.
+<a href="http://en.wikipedia.org/wiki/File:Scherzo_in_A_flat_(Borodin).png" target="_blank">Borodin's "Scherzo in A-flat"</a> is a musical **composition**, a written musical work.
 
 This **composition** has been recorded many times by many people. Here are 2 such examples, which you can listen to on YouTube:
-- as played by [Ricardo Viñes in 1930](http://quietube6.com/v.php/http://www.youtube.com/watch?v=vd4nc4tE4Sw) (♫)
-- as played by [Sergio Fiorentino in 1966](http://quietube6.com/v.php/http://www.youtube.com/watch?v=RlB9FM6ynlg) (♫)
+- as played by <a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=vd4nc4tE4Sw" target="_blank">Ricardo Viñes in 1930</a> (♫)
+- as played by <a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=RlB9FM6ynlg" target="_blank">Sergio Fiorentino in 1966</a> (♫)
 
 What you are listening to above are **musical recordings**, separate recordings of a single **composition**.
 
@@ -37,27 +37,27 @@ It's also worth noting that a **recording** of a **composition** can be done in 
 Now let’s use a very famous example to really grasp the idea of separating **composition** and **musical recording**.
 
 ## **Composition**: John Lennon and Paul McCartney "Yesterday"
-"Yesterday" has been a very popular song for musical artists to record since the original **musical recording** was released in 1965 by The Beatles. [Wikipedia](http://en.wikipedia.org/wiki/Yesterday) tells us that there are 2200+ known cover version recordings. These are all considered **musical recordings** of the single **composition** we see above.
+"Yesterday" has been a very popular song for musical artists to record since the original **musical recording** was released in 1965 by The Beatles. <a href="http://en.wikipedia.org/wiki/Yesterday" target="_blank">Wikipedia</a> tells us that there are 2200+ known cover version recordings. These are all considered **musical recordings** of the single **composition** we see above.
 
 "Yesterday" is an extreme example, so the difference is clear: 
 1 **composition**, 2200+ **musical recordings**.
 
 Here are just a few examples of cover version **musical recordings** of "Yesterday"; maybe you already know other examples as well:
-- [Boyz II Men](http://quietube6.com/v.php/http://www.youtube.com/watch?v=C6J50Pjd9jA) (1994)
-- [Frank Sinatra](http://quietube6.com/v.php/http://www.youtube.com/watch?v=6LZKWHYIfns) (1969)
-- [Ray Charles](http://quietube6.com/v.php/http://www.youtube.com/watch?v=Cjcmvtv6GlA) (1977?) 
-- [Bob Dylan](http://quietube6.com/v.php/http://www.youtube.com/watch?v=4_0SUUq6joo) (1970)
+- <a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=C6J50Pjd9jA" target="_blank">Boyz II Men</a> (1994)
+- <a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=6LZKWHYIfns" target="_blank">Frank Sinatra</a> (1969)
+- <a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=Cjcmvtv6GlA" target="_blank">Ray Charles</a> (1977?) 
+- <a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=4_0SUUq6joo" target="_blank">Bob Dylan</a> (1970)
 
 Of course, the original recording is also a **musical recording**!
-- [The Beatles](http://quietube6.com/v.php/http://www.youtube.com/watch?v=S09F5MejfBE) (1965)
+- <a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=S09F5MejfBE" target="_blank">The Beatles</a> (1965)
 
 If you can break the concepts of **composition** and **musical recording** apart in your head, you’re on your way!
 
 # Schema
 
 You can always reference the schema itself for further examples and more information:
-- [composition](https://github.com/freebase-schema/freebase/wiki/music-composition)
-- [musical recording](https://github.com/freebase-schema/freebase/wiki/music-recording)
+- <a href="https://github.com/freebase-schema/freebase/wiki/music-composition" target="_blank">composition</a>
+- <a href="https://github.com/freebase-schema/freebase/wiki/music-recording" target="_blank">musical recording</a>
 
 # Helpful sources
 
@@ -69,32 +69,32 @@ However, most of the time, text-based sources are the most reliable sources for 
 
 ## List
 
-- [Discogs](http://www.discogs.com/)
-- [MusicBrainz](http://musicbrainz.org/) (We will look at MusicBrainz in detail in another lab.)
-- [Wikipedia](http://en.wikipedia.org/wiki/Main_Page)
-- [Amazon](http://www.amazon.com/)
+- <a href="http://www.discogs.com/" target="_blank">Discogs</a>
+- <a href="http://musicbrainz.org/" target="_blank">MusicBrainz</a> (We will look at MusicBrainz in detail in another lab.)
+- <a href="http://en.wikipedia.org/wiki/Main_Page" target="_blank">[Wikipedia</a>
+- <a href="http://www.amazon.com/" target="_blank">Amazon</a>
 
 # Questions
 
 1. Which of the following is a **composition**?
 
-    [Item 1](http://www.youtube.com/watch?v=SsMr_1U_m00)
+    <a href="http://www.youtube.com/watch?v=SsMr_1U_m00" target="_blank">Item 1</a>
 
-    [Item 2](http://www.youtube.com/watch?v=obgU-jZ3L-U)
+    <a href="http://www.youtube.com/watch?v=obgU-jZ3L-U" target="_blank">Item 2</a>
 
-    [Item 3](http://www.youtube.com/watch?v=phnIXtJBI5E)
+    <a href="http://www.youtube.com/watch?v=phnIXtJBI5E" target="_blank">Item 3</a>
 
-    [Item 4](http://g.sheetmusicplus.com/Look-Inside/large/2912393_01.jpg)
+    <a href="http://g.sheetmusicplus.com/Look-Inside/large/2912393_01.jpg" target="_blank">Item 4</a>
 
 2. Which of the following is a **musical recording**?
 
-    [Item 1](http://www.di-arezzo.com/multimedia/images/alfred/part/00-gf0281.jpg)
+    <a href="http://www.di-arezzo.com/multimedia/images/alfred/part/00-gf0281.jpg" target="_blank">Item 1</a>
 
-    [Item 2](http://www.mohicanpress.com/images/lotm_theme_sheet_music.jpg)
+    <a href="http://www.mohicanpress.com/images/lotm_theme_sheet_music.jpg" target="_blank">Item 2</a>
 
-    [Item 3](http://www.youtube.com/watch?v=_4IRMYuE1hI)
+    <a href="http://www.youtube.com/watch?v=_4IRMYuE1hI" target="_blank">Item 3</a>
 
-    [Item 4](http://notendatenbank.net/demonoten/8268700b.gif) 
+    <a href="http://notendatenbank.net/demonoten/8268700b.gif" target="_blank">Item 4</a> 
 
 3. Using evidence you can find on Google search, how many **musical recordings** can you find for this **composition**? (try to find at least 3)
 
@@ -112,16 +112,16 @@ However, most of the time, text-based sources are the most reliable sources for 
 
     **Musical recordings** by:
 
-    Billy Stewart, 1966 ([Discogs](http://www.discogs.com/Billy-Stewart-Summertime-To-Love-To-Love/release/1137390), [YouTube](http://www.youtube.com/watch?v=MbjZDPidbGw))
+    Billy Stewart, 1966 (<a href="http://www.discogs.com/Billy-Stewart-Summertime-To-Love-To-Love/release/1137390" target="_blank">Discogs</a>), <a href="http://www.youtube.com/watch?v=MbjZDPidbGw" target="_blank">YouTube</a>)
 
-    Ella Fitzgerald & Louis Armstrong, 1957 ([Discogs](http://www.discogs.com/Ella-Fitzgerald--Louis-Armstrong-Porgy-Bess/master/173483), [YouTube](http://www.youtube.com/watch?v=OdueU1NnbiU))
+    Ella Fitzgerald & Louis Armstrong, 1957 (<a href="http://www.discogs.com/Ella-Fitzgerald--Louis-Armstrong-Porgy-Bess/master/173483" target="_blank">Discogs</a>), <a href="http://www.youtube.com/watch?v=OdueU1NnbiU" target="_blank">YouTube</a>)
 
-    Brian Wilson, 2010 ([Discogs](http://www.discogs.com/Brian-Wilson-Reimagines-Gershwin/master/275087), [YouTube](http://www.youtube.com/watch?v=Ud2o38cJtDY))
+    Brian Wilson, 2010 (<a href="http://www.discogs.com/Brian-Wilson-Reimagines-Gershwin/master/275087" target="_blank">Discogs</a>), <a href="http://www.youtube.com/watch?v=Ud2o38cJtDY" target="_blank">YouTube</a>)
 
 4. Example answers below.
 
     **Musical recordings** by:
 
-    DJ Jazzy Jeff & The Fresh Prince (Will Smith), 1991 ([Discogs](http://www.discogs.com/DJ-Jazzy-Jeff-The-Fresh-Prince-Summertime/master/93342), [YouTube](http://www.youtube.com/watch?v=S6WpvBHdk1c))
+    DJ Jazzy Jeff & The Fresh Prince (Will Smith), 1991 (<a href="http://www.discogs.com/DJ-Jazzy-Jeff-The-Fresh-Prince-Summertime/master/93342" target="_blank">Discogs</a>, <a href="http://www.youtube.com/watch?v=S6WpvBHdk1c" target="_blank">YouTube</a>)
 
-    Beyonce ft Ghostface Killah, 2003 ([Discogs](http://www.discogs.com/Beyonc%C3%A9-Summertime/master/41228), [YouTube](http://www.youtube.com/watch?v=pgEtVGony_Y))
+    Beyonce ft Ghostface Killah, 2003 (<a href="http://www.discogs.com/Beyonc%C3%A9-Summertime/master/41228" target="_blank">Discogs</a>, <a href="http://www.youtube.com/watch?v=pgEtVGony_Y" target="_blank">YouTube)
