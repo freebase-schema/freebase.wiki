@@ -20,7 +20,7 @@ Why?
 
 Simple: The Beatles didn’t write "Yesterday". 
 
-Have a look at <a href="http://cloud.freehandmusic.netdna-cdn.com/preview/530x4/sony/snylmyest.png">the written **composition**</a>. At the top right of this **composition**, you see the following text:
+Have a look at <a href="http://cloud.freehandmusic.netdna-cdn.com/preview/530x4/sony/snylmyest.png" target="_blank">the written **composition**</a>. At the top right of this **composition**, you see the following text:
 >Words and music by  
 >JOHN LENNON  
 >PAUL McCARTNEY  
