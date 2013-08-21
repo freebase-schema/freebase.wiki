@@ -49,7 +49,7 @@ That means that it doesn’t matter whether they intended their words to be put 
 
 Take, for example, the poet <a href="http://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Jb_modern_frost_2_e.jpg/180px-Jb_modern_frost_2_e.jpg" target="_blank">Robert Frost’s</a> poem "Stopping By Woods On A Snowy Evening". Frost wrote this famous poem in 1922 (you can <a href="http://www.poetryfoundation.org/poem/171621" target="_blank">read the original poem on Poetry Foundation</a>. 
 
-Almost 40 years later, in 1959, **composer** <a href="http://upload.wikimedia.org/wikipedia/commons/2/29/Randallthompson.jpeg" target="_blank">Randall Thompson</a> wrote music for this poem, which you can <a href="http://www.youtube.com/watch?v=puSbjCzESpA" target="_blank">listen to on YouTube</a> (♫).
+Almost 40 years later, in 1959, **composer** <a href="http://upload.wikimedia.org/wikipedia/commons/2/29/Randallthompson.jpeg" target="_blank">Randall Thompson</a> wrote music for this poem, which you can <a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=puSbjCzESpA" target="_blank">listen to on YouTube</a> (♫).
 
 Since Robert Frost wrote the words that are set to this music, Frost is the **lyricist**. It doesn’t matter that he wrote the words almost 40 years before as a poem.
 
