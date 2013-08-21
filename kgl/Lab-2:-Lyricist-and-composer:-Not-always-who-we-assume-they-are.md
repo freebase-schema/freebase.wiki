@@ -172,15 +172,15 @@ Use Google search to find the answers to the following questions.
 
 1. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=TLV4_xaYynY" target="_blank">All Along The Watchtower</a>" (♫).
 
-    Bonus: How many **musical recordings** by different artists can you find?
+    Bonus: How many musical recordings by different artists can you find?
 
 2. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=m5TwT69i1lU" target="_blank">What A Wonderful World</a>" (♫).
 
-    Bonus: How many **musical recordings** by different artists can you find?
+    Bonus: How many musical recordings by different artists can you find?
 
 3. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=IrW7dlDHH28" target="_blank">Something</a>" (♫) (originally recorded by The Beatles in 1969).
 
-    Bonus: How many **musical recordings** by different artists can you find?
+    Bonus: How many musical recordings by different artists can you find?
 
 # Answers
 
