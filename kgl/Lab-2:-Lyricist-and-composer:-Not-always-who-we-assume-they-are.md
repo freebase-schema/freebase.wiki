@@ -170,15 +170,15 @@ You can always reference the schema itself for further examples and more informa
 
 Use Google search to find the answers to the following questions.
 
-1. Find the **composer** and **lyricist** for the composition for "[All Along The Watchtower](http://quietube6.com/v.php/http://www.youtube.com/watch?v=TLV4_xaYynY)" (♫).
+1. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=TLV4_xaYynY" target="_blank">All Along The Watchtower</a>" (♫).
 
     Bonus: How many **musical recordings** by different artists can you find?
 
-2. Find the **composer** and **lyricist** for the composition for "[What A Wonderful World](http://quietube6.com/v.php/http://www.youtube.com/watch?v=m5TwT69i1lU)" (♫).
+2. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=m5TwT69i1lU" target="_blank">What A Wonderful World</a>" (♫).
 
     Bonus: How many **musical recordings** by different artists can you find?
 
-3. Find the **composer** and **lyricist** for the composition for "[Something](http://quietube6.com/v.php/http://www.youtube.com/watch?v=IrW7dlDHH28)" (♫) (originally recorded by The Beatles in 1969).
+3. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=IrW7dlDHH28" target="_blank">Something</a>" (♫) (originally recorded by The Beatles in 1969).
 
     Bonus: How many **musical recordings** by different artists can you find?
 
