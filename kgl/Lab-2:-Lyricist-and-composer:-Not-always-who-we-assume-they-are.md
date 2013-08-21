@@ -47,9 +47,9 @@ Again: A **lyricist** is someone who writes words that are put to music.
 
 That means that it doesn’t matter whether they intended their words to be put to music or not. It doesn’t matter when or why the words were written. The writer becomes a lyricist when his or her words are put to music.
 
-Take, for example, the poet [Robert Frost’s](http://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Jb_modern_frost_2_e.jpg/180px-Jb_modern_frost_2_e.jpg) poem "Stopping By Woods On A Snowy Evening". Frost wrote this famous poem in 1922 (you can [read the original poem on Poetry Foundation](http://www.poetryfoundation.org/poem/171621)). 
+Take, for example, the poet <a href="http://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Jb_modern_frost_2_e.jpg/180px-Jb_modern_frost_2_e.jpg" target="_blank">Robert Frost’s</a> poem "Stopping By Woods On A Snowy Evening". Frost wrote this famous poem in 1922 (you can <a href="http://www.poetryfoundation.org/poem/171621" target="_blank">read the original poem on Poetry Foundation</a>. 
 
-Almost 40 years later, in 1959, **composer** [Randall Thompson](http://upload.wikimedia.org/wikipedia/commons/2/29/Randallthompson.jpeg) wrote music for this poem, which you can [listen to on YouTube](http://www.youtube.com/watch?v=puSbjCzESpA) (♫).
+Almost 40 years later, in 1959, **composer** <a href="http://upload.wikimedia.org/wikipedia/commons/2/29/Randallthompson.jpeg" target="_blank">Randall Thompson</a> wrote music for this poem, which you can <a href="http://www.youtube.com/watch?v=puSbjCzESpA" target="_blank">listen to on YouTube</a> (♫).
 
 Since Robert Frost wrote the words that are set to this music, Frost is the **lyricist**. It doesn’t matter that he wrote the words almost 40 years before as a poem.
 
@@ -61,15 +61,15 @@ A **composer** is a person or group who has created the music for a musical **co
 
 ### Beethoven to Beck
 
-When you think of the word **composer**, you might immediately think of someone like [Beethoven](http://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Beethoven.jpg/220px-Beethoven.jpg).
+When you think of the word **composer**, you might immediately think of someone like <a href="http://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Beethoven.jpg/220px-Beethoven.jpg" target="_blank">Beethoven</a>.
 
 And you are correct!
 
 But it’s not just classical music that needs a **composer**. All music does. Someone (or some group of people) must write the music for a **composition**. That person is the **composer**: all genres of music have **composers**.
 
 Many people that you might not normally think of in this way actually do write music and are therefore **composers**: 
-- [Beck](http://userserve-ak.last.fm/serve/_/76858616/Beck.png) is a composer
-- [Madonna](http://upload.wikimedia.org/wikipedia/commons/d/dd/Madonna_en_Chelsea.jpg) is a composer
+- <a href="http://userserve-ak.last.fm/serve/_/76858616/Beck.png" target="_blank">Beck</a> is a composer
+- <a href="http://upload.wikimedia.org/wikipedia/commons/d/dd/Madonna_en_Chelsea.jpg" target="_blank">Madonna</a> is a composer
 
 But note well that Beck and Madonna (or most musical artists, for that matter) have not composed every song they’ve ever recorded!
 
@@ -93,13 +93,13 @@ Randall Thompson is the **composer** because he wrote the music, and Robert Fros
 
 Let’s do one more: this time you try to answer it first based on information you find on the web.
 
-Who is the **composer** for "[Nothing Compares 2 U](http://quietube6.com/v.php/http://www.youtube.com/watch?v=KF_jb23qllo)" (♫)? 
+Who is the **composer** for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=KF_jb23qllo" target="_blank">Nothing Compares 2 U</a>" (♫)? 
 
-_Hint: While [Sinéad O'Connor](http://24.media.tumblr.com/tumblr_m87vxwOQgR1rc8l6jo1_400.jpg) is singing "Nothing Compares 2 U" in the video above, she is not the composer_
+_Hint: While <a href="http://24.media.tumblr.com/tumblr_m87vxwOQgR1rc8l6jo1_400.jpg" target="_blank">Sinéad O'Connor</a> is singing "Nothing Compares 2 U" in the video above, she is not the composer_
 
 Did you find the **composer**?
 
-If, based on your sources, you thought the answer was [Prince](http://proguitarshop.com/media/cms/blog/prince-purple-rain.jpg), you are correct! Prince is the **composer** for this **composition** (if you are completely on board by now, you will have also noticed that Prince is the **lyricist** too).
+If, based on your sources, you thought the answer was <a href="http://proguitarshop.com/media/cms/blog/prince-purple-rain.jpg" target="_blank">Prince</a>, you are correct! Prince is the **composer** for this **composition** (if you are completely on board by now, you will have also noticed that Prince is the **lyricist** too).
 
 # Head count varies
 
@@ -136,11 +136,11 @@ Since an instrumental doesn’t have words, there is no **lyricist**, but there 
 
 ### "So What"
 
-"So What" is an instrumental you can [listen to on YouTube](http://quietube6.com/v.php/http://www.youtube.com/watch?v=DEC8nqT6Rrk) (♫).
+"So What" is an instrumental you can <a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=DEC8nqT6Rrk" target="_blank">listen to on YouTube</a> (♫).
 
 As we learned above, an instrumental uses only instruments to make music. There is no human voice used in instrumental **compositions**. So in this case, we can only have a **composer**.
 
-[Miles Davis](http://upload.wikimedia.org/wikipedia/commons/f/fa/Miles_Davis_by_Palumbo.jpg) is the **composer** of "So What".
+<a href="http://upload.wikimedia.org/wikipedia/commons/f/fa/Miles_Davis_by_Palumbo.jpg" target="_blank">Miles Davis</a> is the **composer** of "So What".
 
 ## A capellas
 
@@ -152,19 +152,19 @@ Because even if a **composition** only uses human voice, someone still has to wr
 
 ### "There Are Some Men"
 
-"There Are Some Men" is an a capella you can [listen to on YouTube](http://quietube6.com/v.php/http://www.youtube.com/watch?v=kW5h50EYubU) (♫). 
+"There Are Some Men" is an a capella you can <a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=kW5h50EYubU" target="_blank">listen to on YouTube</a> (♫). 
 
-[Philip Glass](http://upload.wikimedia.org/wikipedia/commons/5/5b/Philip_Glass_018.jpg) is the **composer** of this a capella. Even though there are no instruments in an a capella, the voices are still singing music. The person who writes that music is the **composer**.
+<a href="http://upload.wikimedia.org/wikipedia/commons/5/5b/Philip_Glass_018.jpg" target="_blank">Philip Glass</a> is the **composer** of this a capella. Even though there are no instruments in an a capella, the voices are still singing music. The person who writes that music is the **composer**.
 
-The **lyricist** is [Leonard Cohen](http://upload.wikimedia.org/wikipedia/commons/4/4b/Leonard_Cohen17b.jpg). As we know, the **lyricist** writes the words that are set to music.
+The **lyricist** is <a href="http://upload.wikimedia.org/wikipedia/commons/4/4b/Leonard_Cohen17b.jpg" target="_blank">Leonard Cohen</a>. As we know, the **lyricist** writes the words that are set to music.
 
 # Schema
 
 You can always reference the schema itself for further examples and more information:
 
-- **[lyricist](https://github.com/freebase-schema/freebase/wiki/music-lyricist)**
+- **<a href="https://github.com/freebase-schema/freebase/wiki/music-lyricist" target="_blank">lyricist</a>**
 
-- **[composer](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Ffreebase-schema%2Ffreebase%2Fwiki%2Fmusic-composer&sa=D&sntz=1&usg=AFQjCNEi-rL41BYcKmyFx977MFTuV_8JSQ)**
+- **<a href="https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Ffreebase-schema%2Ffreebase%2Fwiki%2Fmusic-composer&sa=D&sntz=1&usg=AFQjCNEi-rL41BYcKmyFx977MFTuV_8JSQ" target="_blank">composer</a>**
 
 # Questions
 
