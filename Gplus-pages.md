@@ -71,7 +71,7 @@ When you see a Google+ page you need to ask yourself 2 questions if you are reco
 
 Check "About" tab of the Google+ page.
 
-![About](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/g%2Babout.png?attredirects=0)
+![About](https://docs.google.com/file/d/0Byjxn7aX5JyjSmFQTDJwMlpXcXM/edit)
 
 
 There will be a description of the page, links to the website and other helpful information. Read this information and check the website (if needed) to determine what Google+ page is about. Here are the most common types of Google+ pages
@@ -94,9 +94,9 @@ There will be a description of the page, links to the website and other helpful 
 ##How to detect official Google+ page?
 [go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
 
-1 - Check if Google+ page name is verified. Most official pages have verified names. Google+ pages with verified name has this ![icon](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/icon.png?attredirects=0) icon, for example:
+1 - Check if Google+ page name is verified. Most official pages have verified names. Google+ pages with verified name has this ![icon](https://docs.google.com/file/d/0Byjxn7aX5JyjTXlId3lBX09uWjQ/edit) icon, for example:
 
-![step1](https://sites.google.com/a/teraneuro.com/kg-labs-gpluspages/home/2.png?attredirects=0)
+![step1](https://docs.google.com/file/d/0Byjxn7aX5JyjSHFkTTYteWRHVlk/edit)
 
 
 2 - Go to "About" tab and read contact information. For official page contact information belongs to the person or organization responsible for this page. 
