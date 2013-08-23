@@ -4,11 +4,6 @@
                                              
 ** *MusicBrainz Website Tutorial* **
 
-Objective:
-What is MusicBrainz?
-Musical Release
-Musical release in MusicBrainz
-Musical Release in Freebase
 
 ## Objective:
 
