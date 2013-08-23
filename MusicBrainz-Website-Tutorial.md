@@ -23,7 +23,7 @@ MusicBrainz is an open music encyclopedia that collects music metadata and makes
 
 MusicBrainz has expanded its goals to reach beyond a compact disc metadata storehouse to become a structured open online database for music.MusicBrainz captures information about artists, their recorded works, and the relationships between them
 
-![image alt text](Downloads/image_0.jpg)
+![image alt text](images/image_0.jpg)
 
 **Web Address**- [musicbrainz.org/](http://musicbrainz.org/)
 
