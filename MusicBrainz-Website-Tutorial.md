@@ -4,7 +4,11 @@
                                              
 ** *MusicBrainz Website Tutorial* **
 
-[[TOC]]
+Objective:
+What is MusicBrainz?
+Musical Release
+Musical release in MusicBrainz
+Musical Release in Freebase
 
 ## Objective:
 
@@ -24,7 +28,7 @@ MusicBrainz is an open music encyclopedia that collects music metadata and makes
 
 MusicBrainz has expanded its goals to reach beyond a compact disc metadata storehouse to become a structured open online database for music.MusicBrainz captures information about artists, their recorded works, and the relationships between them
 
-![image alt text](image_0.jpg)
+![image alt text](images/image_0.jpg)
 
 **Web Address**- [musicbrainz.org/](http://musicbrainz.org/)
 
@@ -156,4 +160,4 @@ A Musical Release is specifically a release of a particular [Musical Album](http
 
 * Format - Similar to MusicBrainz
 
-![image alt text](image_1.png)
+![image alt text](images/image_1.jpg)
