@@ -95,7 +95,7 @@ Here are some typical patterns for determining identity of two politicians:
 
 
 ### General guidelines for establishing identity between two business issues  
-:Here are some typical patterns for determining identity of business issues:
+Here are some typical patterns for determining identity of business issues:
 
 1. <a name="pattern35.1"></a> _name_match_ and _issuer_match_ and _type_of_issue_match_. ([Example 1](#wiki-example35.1))
 
@@ -174,7 +174,6 @@ Here are some typical patterns for determining identity of employers:
 
 ### Features for establishing identity relationships
 
-
 * _**name_match**_: There is a _name_match_ if the business operation names or aliases match on both the sources. Sometimes the names may be abbreviated such as PWC vs PricewaterhouseCoopers.
 
 * _**major_customer_match**_: There is a _major_customer_match_ if at least one of the big customers of the business operation listed in Freebase property /business/business_operation/major_customer (Major customer) matches with the customers on the other  source.
@@ -248,7 +247,8 @@ Here are some typical patterns for determining identity of two Business Operatio
 
 * _**disciplinary_action_match**_: There is a _disciplinary_action_match_ if at least one of the disciplinary actions taken against the player listed in Freebase property /soccer/football_player/disciplinary_action (Disciplinary action) matches with the disciplinary actions on the other source.
 
-### General guidelines for establishing identity between two Soccer Football Players Here are some typical patterns for determining identity of soccer football players:
+### General guidelines for establishing identity between two Soccer Football Players
+Here are some typical patterns for determining identity of soccer football players:
 
 1. <a name="pattern40.1"></a>  _name_match_ and _matches_played_match_ . ([Example 1](#wiki-example40.1))
 
