@@ -631,3 +631,83 @@ Here are some typical patterns for determining identity of two Organizations:
 <br/><br/>
 
 [Pattern 20](#wiki-pattern39.20) Example 20: [[Permalink|http://www.commonground.org/]] Here the names of the organizations and their slogans match on both the sources. Hence the organizations are identical.
+
+
+<a name="olyathlete">
+
+## OLYMPIC ATHLETE
+
+**[[/olympics/olympic_athlete|http://www.freebase.com/olympics/olympic_athlete]]**
+
+### Features for establishing identity relationships
+
+* _**name_match**_: There is a _name_match_ if the names or aliases of olympic athletes match on both the sources. Sometimes names may include nicknames, prefix/suffix, or maiden names.
+
+* _**country_match**_: There is a  _country_match_ if the athlete’s country listed in Freebase property /olympics/olympic_athlete/country (Country) is same on both the sources.
+
+* _**events_competed_in_match**_: There is an  _events_competed_in_match_ if at least one of the athlete’s olympic competing events listed in Freebase property /olympics/olympic_athlete/medals_won (Events Competed In) matches on both the sources.
+
+* _**demonstration_medals_won_match**_: There is a  _demonstrations_medals_won_match_ if at least one of the athlete’s demonstration medals won listed in Freebase property /olympics/olympic_athlete/demonstration_medals_won (Demonstration medals won) matches with the demonstration medals on the other source.
+
+* _**demonstration_events_competed_in_match**_: There is a _demonstration_events_competed_in_match'' if at least one of the demonstration events listed in Freebase property /olympics/olympic_athlete/demonstration_events_competed_in (Demonstration events competed in) matches with the demonstration events on the other source.  
+
+
+### General guidelines for establishing identity between two Olympic Athletes
+Here are some typical patterns for determining identity of olympic athletes:
+
+1. <a name="pattern45.1"></a> _name_match_ and _country_match_ ([Example 1](#wiki-example45.1))
+ 
+2. <a name="pattern45.2"></a> _name_match_ and _events_competed_in_match_ ([Example 2](#wiki-example45.2)) 
+
+3. <a name="pattern45.3"></a> _name_match_ and _demonstration_medals_won_match_ ([Example 3](#wiki-example45.3))
+
+4. <a name="pattern45.4"></a> _name_match_ and _demonstration_events_competed_in_match_ ([Example 4](#wiki-example45.4))
+
+
+### Additional Patterns and Features
+Identity features, Patterns and Examples for following types are also applicable for establishing identity relationships in type /american_football/football_player:
+* [[/people/person|http://www.freebase.com/people/person]] type [[identity criteria|https://github.com/freebase-schema/freebase/wiki/people-person-id_criteria]] .
+* [[/sports/pro_athlete|http://www.freebase.com/sports/pro_athlete]] type [[identity criteria|https://github.com/freebase-schema/freebase/wiki/sports-athlete-id_criteria]].
+
+
+## Examples 
+
+<br/><br/>
+<a name="example45.1"/>
+<a href="images/Example309olyathlete.jpg" target="_blank">
+<img src="images/Example309olyathlete.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 1](#wiki-pattern45.1) Example 1: [[Permalink|http://www.databaseolympics.com/players/playerpage.htm?ilkid=USHAKKON01]] Here the names of the athletes and their countries match on both the sources. Hence the olympic athletes are identical.
+
+<br/><br/>
+<a name="example45.2"/>
+<a href="images/Example306olyathlete.jpg" target="_blank">
+<img src="images/Example306olyathlete.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 2](#wiki-pattern45.2) Example 2: [[Permalink|http://www.databaseolympics.com/players/playerpage.htm?ilkid=KOCOTBEN01]] Here the names of the olympic athletes and the events they competed in match on both the sources. Hence the olympic athletes are identical.
+
+<br/><br/>
+<a name="example45.3"/>
+<a href="images/Example308olyathlete.jpg" target="_blank">
+<img src="images/Example308olyathlete.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 3](#wiki-pattern45.3) Example 3: [[Permalink|http://www.coach.ca/melissa-soligo-p143135]] Here the names of the olympic athletes and the demonstration medals won match on both the sources. Hence the olympic athletes are identical.
+
+<br/><br/>
+<a name="example45.4"/>
+<a href="images/Example307olyathlete.jpg" target="_blank">
+<img src="images/Example307olyathlete.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 4](#wiki-pattern45.4) Example 4: [[Permalink|http://www.sports-reference.com/olympics/athletes/no/dordi-nordby-1.html]] Here the names of the olympic athletes and one of the demonstration events competed in match on both the sources. Hence the olympic athletes are identical.
