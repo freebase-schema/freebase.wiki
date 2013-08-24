@@ -509,7 +509,7 @@ Here are some typical patterns for determining identity of two Organizations:
 
 <br/><br/>
 
-[Pattern 9](#wiki-pattern39.9) Example 9: [[Permalink|http://www.fairmont.com/seattle/]] Here the names of the organizations and their phone numbers match on both the sources. Hence the are identical.
+[Pattern 9](#wiki-pattern39.9) Example 9: [[Permalink|http://www.fairmont.com/seattle/]] Here the names of the organizations and their phone numbers match on both the sources. Hence the organizations are identical.
 
 <br/><br/>
 
