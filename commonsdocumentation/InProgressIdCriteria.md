@@ -491,7 +491,7 @@ Here are some typical patterns for determining identity of two Organizations:
 
 <br/><br/>
 
-<a name="example8"/>
+<a name="example39.8"/>
 <a href="images/Example285organization.jpg" target="_blank">
 <img src="images/Example285organization.jpg" border="1" height="400" width="625">
 </a>
@@ -502,7 +502,7 @@ Here are some typical patterns for determining identity of two Organizations:
 
 <br/><br/>
 
-<a name="example9"/>
+<a name="example39.9"/>
 <a href="images/Example286organization.jpg" target="_blank">
 <img src="images/Example286organization.jpg" border="1" height="400" width="625">
 </a>
@@ -513,7 +513,7 @@ Here are some typical patterns for determining identity of two Organizations:
 
 <br/><br/>
 
-<a name="example10"/>
+<a name="example39.10"/>
 <a href="images/Example297organization.jpg" target="_blank">
 <img src="images/Example297organization.jpg" border="1" height="400" width="625">
 </a>
@@ -524,7 +524,7 @@ Here are some typical patterns for determining identity of two Organizations:
 
 <br/><br/>
 
-<a name="example11"/>
+<a name="example39.11"/>
 <a href="images/Example296organization.jpg" target="_blank">
 <img src="images/Example296organization.jpg" border="1" height="400" width="625">
 </a>
@@ -535,7 +535,7 @@ Here are some typical patterns for determining identity of two Organizations:
 
 <br/><br/>
 
-<a name="example12"/>
+<a name="example39.12"/>
 <a href="images/Example301organization.jpg" target="_blank">
 <img src="images/Example301organization.jpg" border="1" height="400" width="625">
 </a>
@@ -546,7 +546,7 @@ Here are some typical patterns for determining identity of two Organizations:
 
 <br/><br/>
 
-<a name="example13"/>
+<a name="example39.13"/>
 <a href="images/Example300organization.jpg" target="_blank">
 <img src="images/Example300organization.jpg" border="1" height="400" width="625">
 </a>
@@ -557,7 +557,7 @@ Here are some typical patterns for determining identity of two Organizations:
 
 <br/><br/>
 
-<a name="example14"/>
+<a name="example39.14"/>
 <a href="images/Example290organization.jpg" target="_blank">
 <img src="images/Example290organization.jpg" border="1" height="400" width="625">
 </a>
@@ -568,7 +568,7 @@ Here are some typical patterns for determining identity of two Organizations:
 
 <br/><br/>
 
-<a name="example15"/>
+<a name="example39.15"/>
 <a href="images/Example291organization.jpg" target="_blank">
 <img src="images/Example291organization.jpg" border="1" height="400" width="625">
 </a>
@@ -579,7 +579,7 @@ Here are some typical patterns for determining identity of two Organizations:
 
 <br/><br/>
 
-<a name="example16"/>
+<a name="example39.16"/>
 <a href="images/Example304organization.jpg" target="_blank">
 <img src="images/Example304organization.jpg" border="1" height="400" width="625">
 </a>
@@ -590,7 +590,7 @@ Here are some typical patterns for determining identity of two Organizations:
 
 <br/><br/>
 
-<a name="example17"/>
+<a name="example39.17"/>
 <a href="images/Example305organization.jpg" target="_blank">
 <img src="images/Example305organization.jpg" border="1" height="400" width="625">
 </a>
@@ -601,7 +601,7 @@ Here are some typical patterns for determining identity of two Organizations:
 
 <br/><br/>
 
-<a name="example18"/>
+<a name="example39.18"/>
 <a href="images/Example294organization.jpg" target="_blank">
 <img src="images/Example294organization.jpg" border="1" height="400" width="625">
 </a>
@@ -612,7 +612,7 @@ Here are some typical patterns for determining identity of two Organizations:
 
 <br/><br/>
 
-<a name="example19"/>
+<a name="example39.19"/>
 <a href="images/Example298organization.jpg" target="_blank">
 <img src="images/Example298organization.jpg" border="1" height="400" width="625">
 </a>
@@ -623,7 +623,7 @@ Here are some typical patterns for determining identity of two Organizations:
 
 <br/><br/>
 
-<a name="example20"/>
+<a name="example39.20"/>
 <a href="images/Example299organization.jpg" target="_blank">
 <img src="images/Example299organization.jpg" border="1" height="400" width="625">
 </a>
