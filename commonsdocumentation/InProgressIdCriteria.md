@@ -1,81 +1,3 @@
-<a name="island"/>
-## ISLAND
-
-**[[/geography/island|http://www.freebase.com/geography/island]]**
-
-### Features for establishing identity relationships
-
-* _**name_match**_: There is a _name_match_ if the names of the islands or their aliases listed on both the sources match. Sometimes island names may match approximately, may be localized or may be abbreviated on the sources.
-
-* _**island_group_match**_: There is an _island_group_match_ if the archipelago or island group listed in Freebase property /geography/island/island_group (Island Group) matches with the island group on the other source.
-
-* _**body_of_water_match**_: There is a _body_of_water_match_ if the island’s body of water listed in Freebase property /geography/island/body_of_water (Body Of Water) matches with the body of water on the other source.
-
-### General guidelines for establishing identity between two Islands
-Here are some typical patterns for determining identity of two islands:
-
-1. <a name="pattern30.1"></a> _name_match_ and _island_group_match_. ([Example 1](#wiki-example30.1))
-1. <a name="pattern30.2"></a> _name_match_ and _body_of_water_match_. ([Example 2](#wiki-example30.2))
-
-### Additional Patterns and Features
-
-Identity features, Patterns and Examples for following types are also applicable for establishing identity relationships in type [[/geography/island|http://www.freebase.com/geography/island]]:
-* [[/geography/geographical_feature id criteria|geography-geographical_feature-id_criteria]]
-* [[/location/location id criteria|location-location-id_criteria]].
-
-### Examples
-
-<br/><br/>
-<a name="example30.1"/>
-<a href="images/Example264island.jpg" target="_blank">
-<img src="images/Example264island.jpg" border="1" height="400" width="625">
-</a>
-
-<br/><br/>
-[Pattern 1](#wiki-pattern30.1) Example 1: [[Permalink| http://www.symi.gr/en/nisi.html]] Here the names of the islands and the island groups they belong to match on both the sources. Hence the islands are identical.
-
-<br/><br/>
-<a name="example30.2"/>
-<a href="images/Example265island.jpg" target="_blank">
-<img src="images/Example265island.jpg" border="1" height="400" width="625">
-</a>
-
-<br/><br/>
-[Pattern 2](#wiki-pattern30.2) Example 2: [[Permalink|
-http://www.biohere.com/natural_areas/california/Mono_County/negit_island_natural_area.php]] Here the names of the island and their water bodies match on both the sources. Hence the islands are identical.
-
-
-<a name="issuer"/>
-
-## BUSINESS ISSUER
-
-**[[/business/issuer|http://www.freebase.com/business/issuer]]**
-
-### Features for establishing identity relationships
-
-* **_name_match_**: There is a _name_match_ if the issuer name matches on both the sources or are closely match. Frequently issuers may use abbreviations such as GE for General Electric.
-
-* **_issue_match_**: There is an _issue_match_ if at least one of the company’s issues listed in Freebase property /business/issuer/issue (Issue) matches with the issues on the other source.
-
-
-### General guidelines for establishing identity between two issuers  
-Here are some typical patterns for determining identity of two issuers:
-
-1. <a name="pattern36.1"></a> _name_match_ and _issue_match_ . ([Example 1](#wiki-example36.1))
-
-### Examples
-
-<br/><br/>
-<a name="example36.1"/>
-<a href="images/Example266issuer.jpg" target="_blank">
-<img src="images/Example266issuer.jpg" border="1" height="400" width="625">
-</a>
-
-<br/><br/>
-[Pattern 1](#wiki-pattern36.1) Example 1: [[Permalink|
-http://www.gurufocus.com/term/CommonStock/GMT/Common%2BStock/GATX%2BCorp]] Here the names of the issuers and their issues match on both the sources. Hence the issuers are identical.
-
-
 <a name="politician"/>
 ## POLITICIAN
 
@@ -173,7 +95,7 @@ Here are some typical patterns for determining identity of two politicians:
 
 
 ### General guidelines for establishing identity between two business issues  
-:Here are some typical patterns for determining identity of business issues:
+Here are some typical patterns for determining identity of business issues:
 
 1. <a name="pattern35.1"></a> _name_match_ and _issuer_match_ and _type_of_issue_match_. ([Example 1](#wiki-example35.1))
 
@@ -252,7 +174,6 @@ Here are some typical patterns for determining identity of employers:
 
 ### Features for establishing identity relationships
 
-
 * _**name_match**_: There is a _name_match_ if the business operation names or aliases match on both the sources. Sometimes the names may be abbreviated such as PWC vs PricewaterhouseCoopers.
 
 * _**major_customer_match**_: There is a _major_customer_match_ if at least one of the big customers of the business operation listed in Freebase property /business/business_operation/major_customer (Major customer) matches with the customers on the other  source.
@@ -326,7 +247,8 @@ Here are some typical patterns for determining identity of two Business Operatio
 
 * _**disciplinary_action_match**_: There is a _disciplinary_action_match_ if at least one of the disciplinary actions taken against the player listed in Freebase property /soccer/football_player/disciplinary_action (Disciplinary action) matches with the disciplinary actions on the other source.
 
-### General guidelines for establishing identity between two Soccer Football Players Here are some typical patterns for determining identity of soccer football players:
+### General guidelines for establishing identity between two Soccer Football Players
+Here are some typical patterns for determining identity of soccer football players:
 
 1. <a name="pattern40.1"></a>  _name_match_ and _matches_played_match_ . ([Example 1](#wiki-example40.1))
 
@@ -396,3 +318,316 @@ Identity features, Patterns and Examples for following types are also applicable
 
 [Pattern 5](#wiki-pattern40.5) Example 5: [[Permalink|http://www.gfdb.com/Player.7567.John-Heitinga.aspx
 ]] Here the names of the soccer football players and few of the goals they scored match on both the sources. Hence the soccer football players are identical.
+
+
+<a name="organization">
+## ORGANIZATION
+
+**[[/organization/organization|http://www.freebase.com/organization/organization]]**
+
+### Features for establishing identity relationships
+
+* _**name_match**_: There is a _name_match_ if the names of the organizations listed on both the sources are same or match approximately. Sometimes the names may be abbreviated. For ex. EU vs European Union or UN vs United Nations.
+
+* _**headquarters_match**_: There is a _headquarters_match_ if the organization headquarters listed in Freebase property /organization/organization/headquarters (Headquarters) matches with the headquarters on the other source.
+
+* _**date_founded_match**_: There is a _date_founded_match_ if the organization founding date listed in Freebase property /organization/organization/date_founded (Date founded) matches with the date on the other source.
+
+* _**place_founded_match**_: There is a _place_founded_match_ if the organization founded place listed in Freebase property /organization/organization/place_founded (Place founded) matches with the place on the other source.
+
+* _**founders_match**_: There is a _founders_match_ if at least one of the organization founders listed in Freebase property /organization/organization/founder (Founder) matches with the founders on the other source.
+
+* _**board_members_match**_: There is a _board_members_match_ if at least one of the organization board members listed in Freebase property /organization/organization/board_members (Board members) matches with the board members on the other source.
+
+* _**involved_in_merger_match**_: There is an _involved_in_merger_match_ if the organization  merger information listed in Freebase property /organization/organization/involved_in_merger  (Involved in merger) matches with the merger information on the other source.
+
+* _**product_of_merger_match**_: There is a _product_of_merger_match_ if the organization has been created from a merger of organizations and merger information listed in Freebase property /organization/organization/product_of_merger (Product of merger) matches with the merger information on the other source.
+
+* _**email_match**_: There is an _email_match_ if at least one of the organization emails listed in Freebase property /organization/organization/email (Email) matches with the emails on the other source.
+
+* _**phone no_match**_: There is a _phone_no_match_ if at least one of the organization phone numbers listed in Freebase property /organization/organization/phone_number (Phone number) matches with the phone number on the other source.
+
+* _**spun_off_from_match**_: There is a _spun_off_from_match_ if the organization has spun off from another organization and spun off information listed under Freebase property /organization/organization/spun_off_from (Spun Off from) matches with the information on the other source.
+
+* _**spin_off_match**_: There is a _spin_off_match_ if at least one of the organizations that has spun off listed in Freebase property /organization/organization/spin_off (Spin Off) matches with the spun off organization on the other source.
+
+* _**parent_match**_: There is a _parent_match_ if the parent organization listed in Freebase property /organization/organization/parent (Parent) matches with the parent organization on the other source.
+
+* _**child_match**_: There is a _child_match_ if the child organization listed in Freebase property /organization/organization/child (Child) matches with the child organization on the other source.
+
+* _**previous_names_match**_: There is a  _previous_names_match_ if at least one of the organization’s previous names listed in Freebase property /organization/organization/previous_names (Previous names) matches with the previous names on the other source.
+
+* _**locations_match**_: There is a  _locations_match_ if at least one of the organization locations such as offices, stores, outlets, plants, campuses listed in Freebase property /organization/organization/organization_locations (Organization_location) matches with the organization locations on the other source.
+
+* _**acquired_by_match**_: There is an _acquired_by_match_ if the organization has been acquired by another organization and the acquiring organization listed in Freebase property /organization/organization/acquired_by (Acquired_By) matches with the acquiring organization on the other source.
+
+* _**organizations_acquired_match**_: There is an _organizations_acquired_match_ if at least one of the acquired organizations listed in Freebase property /organization/organization/companies_acuired (Organizations acquired) matches with the acquired organizations on the other source.
+
+* _**leadership_match**_: There is a  _leadership_match_ if at least one of the organization leaders listed in Freebase property /organization/organization/leadership (Leadership) matches with the leaders on the other source.
+
+* _**partnership_match**_: There is a _partnership_match_ if at least one of the organization partners listed in Freebase property /organization/organization/partnerships (Partnerships) match with the partners on the other source. 
+
+* _**slogan_match**_: There is a _slogan_match_ if at least one of the company slogans listed in Freebase property /organization/organization/slogan (Slogan) match with the slogans on the other source.
+
+
+### General guidelines for establishing identity between two Organizations  
+Here are some typical patterns for determining identity of two Organizations:
+
+1. <a name="pattern39.1"></a> _name_match_ and _headquarters_match_ . ([Example 1](#wiki-example39.1))
+  
+2. <a name="pattern39.2"></a> _name_match_ and _date_founded_match_ . ([Example 2](#wiki-example39.2))
+
+3. <a name="pattern39.3"></a> _name_match_ and _place_founded_match_ . ([Example 3](#wiki-example39.3))
+
+4. <a name="pattern39.4"></a> _name_match_ and _founders_match_ . ([Example 4](#wiki-example39.4))
+
+5. <a name="pattern39.5"></a> _name_match_ and board_members_match_ . ([Example 5](#wiki-example39.5))  
+
+6. <a name="pattern39.6"></a> _name_match_ and _involved_in_merger_match_ . ([Example 6](#wiki-example39.6))
+
+7. <a name="pattern39.7"></a> _name_match_ and _product_of_merger_match_ . 
+([Example 7](#wiki-example39.7))
+
+8. <a name="pattern39.8"></a> _name_match_ and _email_match_ . ([Example 8](#wiki-example39.8)) 
+ 
+9. <a name="pattern39.9"></a> _name_match_ and _phone_no_match_ . ([Example 9](#wiki-example39.9))
+
+10. <a name="pattern39.10"></a> _name_match_ and _spun_off_from_match_ . ([Example 10](#wiki-example39.10))
+
+11. <a name="pattern39.11"></a> _name_match_ and _spin_off_match_ . ([Example 11](#wiki-example39.11))
+
+12. <a name="pattern39.12"></a> _name_match_ and _parent_match_ . ([Example 12](#wiki-example39.12))
+
+13. <a name="pattern39.13"></a> _name_match_ and _child_match_ . ([Example 13](#wiki-example39.13))
+
+14. <a name="pattern39.14"></a> _name_match_ and _previous_names_match_ . ([Example 14](#wiki-example39.14))
+
+15. <a name="pattern39.15"></a> _name_match_ and _locations_match_ . ([Example 15](#wiki-example39.15))
+
+16. <a name="pattern39.16"></a> _name_match_ and _acquired_by_match_ . ([Example 16](#wiki-example39.16))
+
+17. <a name="pattern39.17"></a> _name_match_ and _acquired_match_ . ([Example 17](#wiki-example39.17))
+
+18. <a name="pattern39.18"></a> _name_match_ and _leadership_match_ . ([Example 18](#wiki-example39.18))
+
+19. <a name="pattern39.19"></a> _name_match_ and _partnership_match_ . ([Example 19](#wiki-example39.19))
+
+20. <a name="pattern39.20"></a> _name_match_ and _slogan_match_ . ([Example 20](#wiki-example39.20))
+
+
+### Examples
+
+<br/><br/>
+<a name="example39.1"/>
+<a href="images/Example287organization.jpg" target="_blank">
+<img src="images/Example287organization.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 1](#wiki-pattern39.1) Example 1: [[Permalink|http://www.fairfieldlocal.org/school_home.aspx?schoolid=1]] Here the names of the organizations and their headquarters match on both the sources. Hence the organizations are identical.
+
+<br/><br/>
+<a name="example39.2"/>
+<a href="images/Example292organization.jpg" target="_blank">
+<img src="images/Example292organization.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 2](#wiki-pattern39.2) Example 2: [[Permalink|http://www.redbox.com/timeline]] Here the names of the organizations and their founding years match on both the sources. Hence the organizations are identical.
+
+<br/><br/>
+<a name="example39.3"/>
+<a href="images/Example293organization.jpg" target="_blank">
+<img src="images/Example293organization.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 3](#wiki-pattern39.3) Example 3: [[Permalink|http://www.playwrightshorizons.org/about/mission-and-history/]] Here the names of the organizations and the places they were founded match on both the sources. Hence the organizations are identical.
+
+<br/><br/>
+<a name="example39.4"/>
+<a href="images/Example289organization.jpg" target="_blank">
+<img src="images/Example289organization.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 4](#wiki-pattern39.4) Example 4: [[Permalink|http://www.crunchbase.com/company/digg]] Here the names of the organizations and one of their founders match on both the sources. Hence the organizations are identical.
+
+<br/><br/>
+<a name="example39.5"/>
+<a href="images/Example288organization.jpg" target="_blank">
+<img src="images/Example288organization.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 5](#wiki-pattern39.5) Example 5: [[Permalink|http://www.reuters.com/finance/stocks/companyOfficers?symbol=DFS]] Here the names of the organizations and several of their board members match on both the sources. Hence the organizations are identical.
+
+<br/><br/>
+
+<a name="example39.6"/>
+<a href="images/Example295organization.jpg" target="_blank">
+<img src="images/Example295organization.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 6](#wiki-pattern39.6) Example 6: [[Permalink|http://wikimapia.org/117515/Dreamworks-Animation-Studio]] Here the names of the organizations and the organizations they have merged match on both the sources. Hence the organizations are identical.
+
+<br/><br/>
+
+<a name="example39.7"/>
+<a href="images/Example303organization.jpg" target="_blank">
+<img src="images/Example303organization.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 7](#wiki-pattern39.7) Example 7: [[Permalink|http://www.vikingline.com/en/Investors-and-the-Group/History/Viking-Line/]] Here the names of the organizations and the organizations that were merged match on both the sources. Hence the organizations are identical.
+
+<br/><br/>
+
+<a name="example39.8"/>
+<a href="images/Example285organization.jpg" target="_blank">
+<img src="images/Example285organization.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 8](#wiki-pattern39.8) Example 8: [[Permalink|http://www.forth.gr/index_main.php?c=13&l=e]] Here the names of the organizations and one of their emails match on both the sources. Hence the organizations are identical.
+
+<br/><br/>
+
+<a name="example39.9"/>
+<a href="images/Example286organization.jpg" target="_blank">
+<img src="images/Example286organization.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 9](#wiki-pattern39.9) Example 9: [[Permalink|http://www.fairmont.com/seattle/]] Here the names of the organizations and their phone numbers match on both the sources. Hence the organizations are identical.
+
+<br/><br/>
+
+<a name="example39.10"/>
+<a href="images/Example297organization.jpg" target="_blank">
+<img src="images/Example297organization.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 10](#wiki-pattern39.10) Example 10: [[Permalink|http://biz.yahoo.com/ic/106/106184.html]] Here the names of the organizations and the organizations they have spun off from match on both the sources. Hence the organizations are identical.
+
+<br/><br/>
+
+<a name="example39.11"/>
+<a href="images/Example296organization.jpg" target="_blank">
+<img src="images/Example296organization.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 11](#wiki-pattern39.11) Example 11: [[Permalink|http://www.imec.be/ScientificReport/SR2009/HTML/1213529.html]] Here the names of the organizations and one of their spin-offs match on both the sources. Hence the organizations are identical.
+
+<br/><br/>
+
+<a name="example39.12"/>
+<a href="images/Example301organization.jpg" target="_blank">
+<img src="images/Example301organization.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 12](#wiki-pattern39.12) Example 12: [[Permalink|http://www.insideview.com/directory/fujitsu-ten-limited]] Here the names of the organizations and their parent companies match on both the sources. Hence the organizations are identical.
+
+<br/><br/>
+
+<a name="example39.13"/>
+<a href="images/Example300organization.jpg" target="_blank">
+<img src="images/Example300organization.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 13](#wiki-pattern39.13) Example 13: [[Permalink|http://www.wesfarmers.com.au/about-us/company-structure.html]] Here the names of the organizations and several of their children organizations match on both the sources. Hence the organizations are identical.
+
+<br/><br/>
+
+<a name="example39.14"/>
+<a href="images/Example290organization.jpg" target="_blank">
+<img src="images/Example290organization.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 14](#wiki-pattern39.14) Example 14: [[Permalink|http://about.umhb.edu/our-history]] Here the names of the organizations and few of their previous names match on both the sources. Hence the organizations are identical.
+
+<br/><br/>
+
+<a name="example39.15"/>
+<a href="images/Example291organization.jpg" target="_blank">
+<img src="images/Example291organization.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 15](#wiki-pattern39.15) Example 15: [[Permalink|http://www.houseofblues.com/venues/]] Here the names of the organizations and few of their venues match on both the sources. Hence the organizations are identical.
+
+<br/><br/>
+
+<a name="example39.16"/>
+<a href="images/Example304organization.jpg" target="_blank">
+<img src="images/Example304organization.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 16](#wiki-pattern39.16) Example 16: [[Permalink|http://www.randomhouse.com/]] Here the names of the organizations and the organizations they were acquired by match on both the sources. Hence the organizations are identical.
+
+<br/><br/>
+
+<a name="example39.17"/>
+<a href="images/Example305organization.jpg" target="_blank">
+<img src="images/Example305organization.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 17](#wiki-pattern39.17) Example 17: [[Permalink|http://www.radio-one.com/about-us/]] Here the names of the organizations and the organizations they acquired match on both the sources. Hence the organizations are identical.
+
+<br/><br/>
+
+<a name="example39.18"/>
+<a href="images/Example294organization.jpg" target="_blank">
+<img src="images/Example294organization.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 18](#wiki-pattern39.18) Example 18: [[Permalink|http://www.insideview.com/directory/hamilton-beach-brands-inc]] Here the names of the organizations and one of their leaders match on both the sources. Hence the organizations are identical.
+
+<br/><br/>
+
+<a name="example39.19"/>
+<a href="images/Example298organization.jpg" target="_blank">
+<img src="images/Example298organization.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 19](#wiki-pattern39.19) Example 19: [[Permalink|http://www.crownpartners.com/about]] Here the names of the organizations and some of their partners match on both the sources. Hence the organizations are identical.
+
+<br/><br/>
+
+<a name="example39.20"/>
+<a href="images/Example299organization.jpg" target="_blank">
+<img src="images/Example299organization.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 20](#wiki-pattern39.20) Example 20: [[Permalink|http://www.commonground.org/]] Here the names of the organizations and their slogans match on both the sources. Hence the organizations are identical.
