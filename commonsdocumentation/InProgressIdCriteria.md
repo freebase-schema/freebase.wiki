@@ -323,9 +323,11 @@ Identity features, Patterns and Examples for following types are also applicable
 <a name="organization">
 ## ORGANIZATION
 
-**[[/organization/organization|http://www.freebase.com/organization/organization]]
+**[[/organization/organization|http://www.freebase.com/organization/organization]]**
 
 ### Features for establishing identity relationships
+
+* _**name_match**_: There is a _name_match_ if the names of the organizations listed on both the sources are same or match approximately. Sometimes the names may be abbreviated. For ex. EU vs European Union or UN vs United Nations.
 
 * _**headquarters_match**_: There is a _headquarters_match_ if the organization headquarters listed in Freebase property /organization/organization/headquarters (Headquarters) matches with the headquarters on the other source.
 
@@ -355,7 +357,7 @@ Identity features, Patterns and Examples for following types are also applicable
 
 * _**previous_names_match**_: There is a  _previous_names_match_ if at least one of the organization’s previous names listed in Freebase property /organization/organization/previous_names (Previous names) matches with the previous names on the other source.
 
- * _**locations_match**_: There is a  _locations_match_ if at least one of the organization locations such as offices, stores, outlets, plants, campuses listed in Freebase property /organization/organization/organization_locations (Organization_location) matches with the organization locations on the other source.
+* _**locations_match**_: There is a  _locations_match_ if at least one of the organization locations such as offices, stores, outlets, plants, campuses listed in Freebase property /organization/organization/organization_locations (Organization_location) matches with the organization locations on the other source.
 
 * _**acquired_by_match**_: There is an _acquired_by_match_ if the organization has been acquired by another organization and the acquiring organization listed in Freebase property /organization/organization/acquired_by (Acquired_By) matches with the acquiring organization on the other source.
 
@@ -411,10 +413,6 @@ Here are some typical patterns for determining identity of two Organizations:
 19. <a name="pattern39.19"></a> _name_match_ and _partnership_match_ . ([Example 19](#wiki-example39.19))
 
 20. <a name="pattern39.20"></a> _name_match_ and _slogan_match_ . ([Example 20](#wiki-example39.20))
-
-
-
-### Additional Patterns and Features
 
 
 ### Examples
@@ -483,8 +481,8 @@ Here are some typical patterns for determining identity of two Organizations:
 <br/><br/>
 
 <a name="example39.7"/>
-<a href="images/Example302organization.jpg" target="_blank">
-<img src="images/Example302organization.jpg" border="1" height="400" width="625">
+<a href="images/Example303organization.jpg" target="_blank">
+<img src="images/Example303organization.jpg" border="1" height="400" width="625">
 </a>
 
 <br/><br/>
