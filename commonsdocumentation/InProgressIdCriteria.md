@@ -649,7 +649,7 @@ Here are some typical patterns for determining identity of two Organizations:
 
 * _**demonstration_medals_won_match**_: There is a  _demonstrations_medals_won_match_ if at least one of the athlete’s demonstration medals won listed in Freebase property /olympics/olympic_athlete/demonstration_medals_won (Demonstration medals won) matches with the demonstration medals on the other source.
 
-* _**demonstration_events_competed_in_match**_: There is a _demonstration_events_competed_in_match'' if at least one of the demonstration events listed in Freebase property /olympics/olympic_athlete/demonstration_events_competed_in (Demonstration events competed in) matches with the demonstration events on the other source.  
+* _**demonstration_events_competed_in_match**_: There is a _demonstration_events_competed_in_match_ if at least one of the demonstration events listed in Freebase property /olympics/olympic_athlete/demonstration_events_competed_in (Demonstration events competed in) matches with the demonstration events on the other source.  
 
 
 ### General guidelines for establishing identity between two Olympic Athletes
@@ -665,7 +665,7 @@ Here are some typical patterns for determining identity of olympic athletes:
 
 
 ### Additional Patterns and Features
-Identity features, Patterns and Examples for following types are also applicable for establishing identity relationships in type /american_football/football_player:
+Identity features, Patterns and Examples for following types are also applicable for establishing identity relationships in type /olympics/olympic_athlete:
 * [[/people/person|http://www.freebase.com/people/person]] type [[identity criteria|https://github.com/freebase-schema/freebase/wiki/people-person-id_criteria]] .
 * [[/sports/pro_athlete|http://www.freebase.com/sports/pro_athlete]] type [[identity criteria|https://github.com/freebase-schema/freebase/wiki/sports-athlete-id_criteria]].
 
