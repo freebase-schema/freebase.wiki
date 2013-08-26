@@ -1,5 +1,3 @@
-## TV vs. Film
-
 For a list of things that are TV programs, refer to [Freebase Wiki](https://github.com/freebase-schema/freebase/wiki/tv-tv_program) on TV program. For a list of things that are films, refer to [Freebase Wiki on Films](https://github.com/freebase-schema/freebase/wiki/film-film). 
 
 It is important to differentiate between films which had been adapted from TV series of the same name. 
