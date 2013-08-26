@@ -11,17 +11,6 @@ alt="The X-Files - 1998 Film" width="240" height="180" border="10" /></a>
 " target="_blank"><img src="http://img.youtube.com/vi/WIJSQKS1R3Y/0.jpg" 
 alt="The X-Files - TV Series" width="240" height="180" border="10" /></a>
 
-Watch | the | Film
---- | --- | ---
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=2Dauoy3H764
-" target="_blank"><img src="http://img.youtube.com/vi/2Dauoy3H764/0.jpg" 
-alt="The X-Files - 1998 Film" width="240" height="180" border="10" /></a> 
-Watch | the | TV Series
---- | --- | ---
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=WIJSQKS1R3Y
-" target="_blank"><img src="http://img.youtube.com/vi/WIJSQKS1R3Y/0.jpg" 
-alt="The X-Files - TV Series" width="240" height="180" border="10" /></a>
-
 A Film can be co-typed as a TV episode, if it was released both independently and as part of a TV program: [Lawrence of Arabia](https://www.freebase.com/m/0bx0l) was a film released in 1962 and then later as an episode of the [Family Classics](https://www.freebase.com/m/02ryvsw) show. <insert screenshot>
 
 Film and TV episode types can also be asserted on a topic for a pilot episode of a TV show (depending on the circumstances of it's initial presentation or subsequent re-release) - [The Seinfeld Chronicles](https://www.freebase.com/m/066j_j) is the pilot episode of the sitcom [Seinfeld](https://www.freebase.com/m/072kp) . The pilot episode features several differences from the rest of the series.  
