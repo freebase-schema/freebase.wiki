@@ -7,6 +7,16 @@ It is important to differentiate between films which had been adapted from TV se
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=2Dauoy3H764
 " target="_blank"><img src="http://img.youtube.com/vi/2Dauoy3H764/0.jpg" 
 alt="The X-Files - 1998 Film" width="240" height="180" border="10" /></a>
+ | Less | <a href="http://www.youtube.com/watch?feature=player_embedded&v=WIJSQKS1R3Y
+" target="_blank"><img src="http://img.youtube.com/vi/WIJSQKS1R3Y/0.jpg" 
+alt="The X-Files - TV Series" width="240" height="180" border="10" /></a>
+--- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=2Dauoy3H764
+" target="_blank"><img src="http://img.youtube.com/vi/2Dauoy3H764/0.jpg" 
+alt="The X-Files - 1998 Film" width="240" height="180" border="10" /></a>
  | vs | <a href="http://www.youtube.com/watch?feature=player_embedded&v=WIJSQKS1R3Y
 " target="_blank"><img src="http://img.youtube.com/vi/WIJSQKS1R3Y/0.jpg" 
 alt="The X-Files - TV Series" width="240" height="180" border="10" /></a>
