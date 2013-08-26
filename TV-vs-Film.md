@@ -15,7 +15,7 @@ Watch | the | Film
 --- | --- | ---
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=2Dauoy3H764
 " target="_blank"><img src="http://img.youtube.com/vi/2Dauoy3H764/0.jpg" 
-alt="The X-Files - 1998 Film" width="240" height="180" border="10" /></a> | and |
+alt="The X-Files - 1998 Film" width="240" height="180" border="10" /></a> 
 Watch | the | TV Series
 --- | --- | ---
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=WIJSQKS1R3Y
