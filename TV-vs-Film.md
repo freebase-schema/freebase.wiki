@@ -3,6 +3,10 @@
 For a list of things that are TV programs, refer to [Freebase Wiki](https://github.com/freebase-schema/freebase/wiki/tv-tv_program) on TV program. For a list of things that are films, refer to [Freebase Wiki on Films](https://github.com/freebase-schema/freebase/wiki/film-film). 
 
 It is important to differentiate between films which had been adapted from TV series of the same name. [The X-Files (Film)](https://www.freebase.com/m/0443v1#/film/film) 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=2Dauoy3H764
+" target="_blank"><img src="http://img.youtube.com/vi/2Dauoy3H764/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
 [![The X-Files (Film)](http://img.youtube.com/vi/2Dauoy3H764/0.jpg)](http://www.youtube.com/watch?v=2Dauoy3H764)
 was adapted from the TV series [The X-Files (TV Series)](https://www.freebase.com/m/07g9f) [![The X-Files (TV Series)](http://img.youtube.com/vi/WIJSQKS1R3Y/0.jpg)](http://www.youtube.com/watch?v=WIJSQKS1R3Y) 
 
