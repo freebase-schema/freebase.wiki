@@ -9,3 +9,11 @@ Freebase currently contains nearly 55k instances of TV Programs. TV programs inc
 ## TV Domain: Types and Properties
 tbd
 
+## Resources
+
+Check out how FB topic [House (TV Series)](https://www.freebase.com/m/04p5cr) is displayed in different sources.
+
+**IMDB 																	[http://www.imdb.com/title/tt0412142/](http://www.imdb.com/title/tt0412142/)      											**Wikipedia
+[http://en.wikipedia.org/wiki/House_(TV_series)](http://en.wikipedia.org/wiki/House_(TV_series))                                                                                                **TVRage																[http://www.tvrage.com/House](http://www.tvrage.com/House)												**TVDB
+[http://thetvdb.com/?tab=series&id=73255](http://thetvdb.com/?tab=series&id=73255)
+
