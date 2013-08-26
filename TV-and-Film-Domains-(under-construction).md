@@ -9,35 +9,13 @@ _Table of contents_
 
 As of August 2013 TV and Film Domains in Freebase contain 17M and 16M facts respectively. TV domain has 2 million topics, Film domain has 1 million topics. We will explore these domains to understand which facts can be found withing each of them.   
 
-## TV vs. Film
-
-For a list of things that are TV programs, refer to [Freebase Wiki](https://github.com/freebase-schema/freebase/wiki/tv-tv_program) on TV program. For a list of things that are films, refer to [Freebase Wiki on Films](https://github.com/freebase-schema/freebase/wiki/film-film). 
-
-It is important to differentiate between films which had been adapted from TV series of the same name. [The X-Files (Film)](https://www.freebase.com/m/0443v1#/film/film) was adapted from the TV series [The X-Files (TV Series)](https://www.freebase.com/m/07g9f) 
-
-A Film can be co-typed as a TV episode, if it was released both independently and as part of a TV program: [Lawrence of Arabia](https://www.freebase.com/m/0bx0l) was a film released in 1962 and then later as an episode of the [Family Classics](https://www.freebase.com/m/02ryvsw) show. <insert screenshot>
-
-Film and TV episode types can also be asserted on a topic for a pilot episode of a TV show (depending on the circumstances of it's initial presentation or subsequent re-release) - [The Seinfeld Chronicles](https://www.freebase.com/m/066j_j) is the pilot episode of the sitcom [Seinfeld](https://www.freebase.com/m/072kp) . The pilot episode features several differences from the rest of the series.  
-
-## TV Domain: Types and Properties
-
-<tbd>
-
 ## Resources
 
 Check out how FB topic [House (TV Series)](https://www.freebase.com/m/04p5cr) is displayed in different sources.
 
-**IMDB 																	**[http://www.imdb.com/title/tt0412142/](http://www.imdb.com/title/tt0412142/)**      											****	   **
-
-**Wikipedia**
-
-[http://en.wikipedia.org/wiki/House_(TV_series)](http://en.wikipedia.org/wiki/House_(TV_series))**                                                                                                **
-
-**TVRage																	****     **[http://www.tvrage.com/House](http://www.tvrage.com/House)	**											****	TVDB**
-
+**IMDB 																	[http://www.imdb.com/title/tt0412142/](http://www.imdb.com/title/tt0412142/)      											**Wikipedia
+[http://en.wikipedia.org/wiki/House_(TV_series)](http://en.wikipedia.org/wiki/House_(TV_series))                                                                                                **TVRage																[http://www.tvrage.com/House](http://www.tvrage.com/House)												**TVDB
 [http://thetvdb.com/?tab=series&id=73255](http://thetvdb.com/?tab=series&id=73255)
-
-                                                
 
 ## Examples
 
