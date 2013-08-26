@@ -10,13 +10,9 @@ Film and TV episode types can also be asserted on a topic for a pilot episode of
 
 ## Examples
 
-#### **Same name, different entities **
+#### Same name, different entities 
 
 (TV series vs. Episode from another show) 
-
-       
-
- 
 
 [Monarch: The Big Bear of Tallac](https://www.freebase.com/m/0vxgbyv) - TV Series with 26 episodes,[ IMDB](http://www.imdb.com/title/tt0298695/),[ AnimeEncyclopedia](http://www.animenewsnetwork.com/encyclopedia/anime.php?id=1944) vs. [Monarch: The Big Bear of Tallac](https://www.freebase.com/m/07mfb9z) - an episode of TV Series of the same name as [1] but released later (45 episodes),[ Seton Doubutsuki](http://www.freebase.com/m/07ch3tq),[ IMDB](http://www.imdb.com/title/tt0888959/),[ AnimeEncyclopedia](http://www.animenewsnetwork.com/encyclopedia/anime.php?id=2144)
 
