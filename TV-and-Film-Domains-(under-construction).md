@@ -9,13 +9,6 @@ _Table of contents_
 
 As of August 2013 TV and Film Domains in Freebase contain 17M and 16M facts respectively. TV domain has 2 million topics, Film domain has 1 million topics. We will explore these domains to understand which facts can be found withing each of them.   
 
-## Resources
-
-Check out how FB topic [House (TV Series)](https://www.freebase.com/m/04p5cr) is displayed in different sources.
-
-**IMDB 																	[http://www.imdb.com/title/tt0412142/](http://www.imdb.com/title/tt0412142/)      											**Wikipedia
-[http://en.wikipedia.org/wiki/House_(TV_series)](http://en.wikipedia.org/wiki/House_(TV_series))                                                                                                **TVRage																[http://www.tvrage.com/House](http://www.tvrage.com/House)												**TVDB
-[http://thetvdb.com/?tab=series&id=73255](http://thetvdb.com/?tab=series&id=73255)
 
 ## Examples
 
