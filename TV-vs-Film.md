@@ -4,7 +4,7 @@ For a list of things that are TV programs, refer to [Freebase Wiki](https://gith
 
 It is important to differentiate between films which had been adapted from TV series of the same name. [The X-Files (Film)](https://www.freebase.com/m/0443v1#/film/film) 
 [![The X-Files (Film)](http://img.youtube.com/vi/2Dauoy3H764/0.jpg)](http://www.youtube.com/watch?v=2Dauoy3H764)
-was adapted from the TV series [The X-Files (TV Series)](https://www.freebase.com/m/07g9f) 
+was adapted from the TV series [![The X-Files (TV Series)](http://img.youtube.com/vi/WIJSQKS1R3Y/0.jpg)](http://www.youtube.com/watch?v=WIJSQKS1R3Y) [The X-Files (TV Series)](https://www.freebase.com/m/07g9f) 
 
 A Film can be co-typed as a TV episode, if it was released both independently and as part of a TV program: [Lawrence of Arabia](https://www.freebase.com/m/0bx0l) was a film released in 1962 and then later as an episode of the [Family Classics](https://www.freebase.com/m/02ryvsw) show. <insert screenshot>
 
