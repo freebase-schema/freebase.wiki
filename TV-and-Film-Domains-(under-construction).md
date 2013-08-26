@@ -4,7 +4,7 @@ As of August 2013 TV and Film Domains in Freebase contain 17M and 16M facts resp
 
 ## TV Domain in Freebase
 
-TV Domain has  
+----------TV Domain definition goes here  ---------
 
 Freebase currently contains nearly 55k instances of TV Programs. TV programs include regular broadcasts (e.g. TV news), TV series (shows) or miniseries, television specials, made-for-TV movies and infomercials. A TV program is subdivided into seasons and each season contains a number of episodes. 
 
