@@ -11,6 +11,11 @@ alt="The X-Files - 1998 Film" width="240" height="180" border="10" /></a>
 " target="_blank"><img src="http://img.youtube.com/vi/WIJSQKS1R3Y/0.jpg" 
 alt="The X-Files - TV Series" width="240" height="180" border="10" /></a>
 
+Markdown | Less | Pretty
+--- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
+
 A Film can be co-typed as a TV episode, if it was released both independently and as part of a TV program: [Lawrence of Arabia](https://www.freebase.com/m/0bx0l) was a film released in 1962 and then later as an episode of the [Family Classics](https://www.freebase.com/m/02ryvsw) show. <insert screenshot>
 
 Film and TV episode types can also be asserted on a topic for a pilot episode of a TV show (depending on the circumstances of it's initial presentation or subsequent re-release) - [The Seinfeld Chronicles](https://www.freebase.com/m/066j_j) is the pilot episode of the sitcom [Seinfeld](https://www.freebase.com/m/072kp) . The pilot episode features several differences from the rest of the series.  
