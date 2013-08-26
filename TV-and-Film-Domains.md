@@ -1,10 +1,10 @@
 ## Introduction
 
-The goal of this KG Lab is to give an overview of Freebase TV and Film Domains as well as analyze some examples involving TV/Film reconciliations.  
+As of August 2013 TV and Film Domains in Freebase contain 17M and 16M facts respectively. TV domain has 2 million topics, Film domain has 1 million topics. We will explore these domains to understand which facts can be found withing each of them.   
 
 ## TV Domain in Freebase
 
-TV Domain has 1 million topics and 15 million facts. 
+TV Domain has  
 
 Freebase currently contains nearly 55k instances of TV Programs. TV programs include regular broadcasts (e.g. TV news), TV series (shows) or miniseries, television specials, made-for-TV movies and infomercials. A TV program is subdivided into seasons and each season contains a number of episodes. 
 
