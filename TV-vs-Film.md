@@ -10,7 +10,6 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
  | vs | <a href="http://www.youtube.com/watch?feature=player_embedded&v=WIJSQKS1R3Y
 " target="_blank"><img src="http://img.youtube.com/vi/WIJSQKS1R3Y/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
---- | --- | ---
 
 A Film can be co-typed as a TV episode, if it was released both independently and as part of a TV program: [Lawrence of Arabia](https://www.freebase.com/m/0bx0l) was a film released in 1962 and then later as an episode of the [Family Classics](https://www.freebase.com/m/02ryvsw) show. <insert screenshot>
 
