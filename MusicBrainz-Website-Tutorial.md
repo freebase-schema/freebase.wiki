@@ -4,6 +4,22 @@
                                              
 ** *MusicBrainz Website Tutorial* **
 
+### Table of contents
+
+* [[Introduction|https://github.com/freebase-schema/freebase/wiki/_preview#introduction]] 
+       * [[What is a Google+ page?|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#what-is-a-google-page]]
+* [[Google+ page|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#google-page]]
+       * [[How to determine Google+ page type?|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#how-to-determine-google-page-type]]
+       * [[How to detect official Google+ page?|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#how-to-detect-official-google-page]]
+* [[Examples|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#examples]]
+       * [[Person|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#person]]
+       * [[Organization|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#organization]]
+       * [[Organization branch|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#organization-branch]]
+       * [[Location travel information|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#location-travel-information]]
+       * [[Fan page|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#fan-page]]
+       * [[Product fan page|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#product-fan-page]]
+       * [[Person unofficial page|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#person-unofficial-page]]
+       * [[Page about generic entity|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#page-about-generic-entity]]
 
 ## Objective:
 
