@@ -25,7 +25,7 @@ The objective of this tutorial module is to make the contributors familiar with 
 
 4. Musical Recording (Work in Progress)
 
-* A common search technique ("How to Search") would also be added at the end of the tutorial
+Note - A common search technique ("How to Search") would also be added at the end of the tutorial
 
 ## What is MusicBrainz?
 
