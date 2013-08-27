@@ -19,11 +19,13 @@ The objective of this tutorial module is to make the contributors familiar with 
 
 1. Musical Release
 
-2. Musical Artist (WIP)
+2. Musical Artist (Work in Progress)
 
-3. Music Album (WIP)
+3. Music Album (Work in Progress)
 
-4. Musical Recording (WIP)
+4. Musical Recording (Work in Progress)
+
+* A common search technique ("How to Search") would also be added at the end of the tutorial
 
 ## What is MusicBrainz?
 
