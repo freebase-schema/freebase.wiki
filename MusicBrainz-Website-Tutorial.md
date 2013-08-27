@@ -7,18 +7,11 @@
 ### Table of contents
 
 * [[Objective|https://github.com/freebase-schema/freebase/wiki/MusicBrainz-Website-Tutorial#objective]] 
-* [[What is MusicBrainz|https://github.com/freebase-schema/freebase/wiki/MusicBrainz-Website-Tutorial##What-is-MusicBrainz]]
-       * [[How to determine Google+ page type?|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#how-to-determine-google-page-type]]
-       * [[How to detect official Google+ page?|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#how-to-detect-official-google-page]]
-* [[Examples|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#examples]]
-       * [[Person|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#person]]
-       * [[Organization|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#organization]]
-       * [[Organization branch|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#organization-branch]]
-       * [[Location travel information|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#location-travel-information]]
-       * [[Fan page|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#fan-page]]
-       * [[Product fan page|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#product-fan-page]]
-       * [[Person unofficial page|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#person-unofficial-page]]
-       * [[Page about generic entity|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#page-about-generic-entity]]
+* [[What is MusicBrainz|https://github.com/freebase-schema/freebase/wiki/MusicBrainz-Website-Tutorial#what-is-musicBrainz]]
+* [[Musical Release?|https://github.com/freebase-schema/freebase/wiki/MusicBrainz-Website-Tutorial#musical-release]]
+* [[Musical release in MusicBrainz?|https://github.com/freebase-schema/freebase/wiki/MusicBrainz-Website-Tutorial#musical-release-in-musicBrainz]]
+* [[Musical Release in Freebase|https://github.com/freebase-schema/freebase/wiki/MusicBrainz-Website-Tutorial#musical-release-in-freebase]]
+       
 
 ## Objective:
 
