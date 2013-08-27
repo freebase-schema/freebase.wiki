@@ -7,7 +7,6 @@
 ### Table of contents
 
 * [[Objective|https://github.com/freebase-schema/freebase/wiki/MusicBrainz-Website-Tutorial##Objective]] 
-     
 * [[What is MusicBrainz|https://github.com/freebase-schema/freebase/wiki/MusicBrainz-Website-Tutorial##What-is-MusicBrainz?]]
        * [[How to determine Google+ page type?|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#how-to-determine-google-page-type]]
        * [[How to detect official Google+ page?|https://github.com/freebase-schema/freebase/wiki/Gplus-pages#how-to-detect-official-google-page]]
