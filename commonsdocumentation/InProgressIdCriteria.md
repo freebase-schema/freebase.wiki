@@ -329,7 +329,7 @@ Identity features, Patterns and Examples for following types are also applicable
 
 * _**name_match**_: There is a _name_match_ if the names of the organizations listed on both the sources are same or match approximately. Sometimes the names may be abbreviated. For ex. EU vs European Union or UN vs United Nations.
 
-* _**headquarters_match**_: There is a _headquarters_match_ if the organization headquarters listed in Freebase property /organization/organization/headquarters (Headquarters) matches with the headquarters on the other source.
+* _**headquarters_match**_: There is a _headquarters_match_ if the organization headquarters address (including city, state, and country) listed in Freebase property /organization/organization/headquarters (Headquarters) matches with the headquarters address on the other source.
 
 * _**date_founded_match**_: There is a _date_founded_match_ if the organization founding date listed in Freebase property /organization/organization/date_founded (Date founded) matches with the date on the other source.
 
@@ -470,13 +470,13 @@ Here are some typical patterns for determining identity of two Organizations:
 <br/><br/>
 
 <a name="example39.6"/>
-<a href="images/Example295organization.jpg" target="_blank">
-<img src="images/Example295organization.jpg" border="1" height="400" width="625">
+<a href="images/Example312organization.jpg" target="_blank">
+<img src="images/Example312organization.jpg" border="1" height="400" width="625">
 </a>
 
 <br/><br/>
 
-[Pattern 6](#wiki-pattern39.6) Example 6: [[Permalink|http://wikimapia.org/117515/Dreamworks-Animation-Studio]] Here the names of the organizations and the organizations they have merged match on both the sources. Hence the organizations are identical.
+[Pattern 6](#wiki-pattern39.6) Example 6: [[Permalink|http://tviv.org/Discovery_Health]] Here the names of the organizations and the new organizations after the merge match on both the sources. Hence the organizations are identical.
 
 <br/><br/>
 
@@ -697,3 +697,55 @@ Identity features, Patterns and Examples for following types are also applicable
 <br/><br/>
 
 [Pattern 3](#wiki-pattern45.3) Example 3: [[Permalink|http://www.sports-reference.com/olympics/athletes/no/dordi-nordby-1.html]] Here the names of the olympic athletes and one of the demonstration events competed in match on both the sources. Hence the olympic athletes are identical.
+
+<a name="school">
+
+## SCHOOL
+
+**[[/education/school|http://www.freebase.com/education/school]]**
+
+### Features for establishing identity relationships
+
+* _**name_match**_: There is a _name_match_ if the names of the schools or their aliases listed on both the sources match. Sometimes school names may match approximately, may be localized or abbreviated.
+
+* _**school_district_match**_: There is a _school_district_match_ if the school district listed in Freebase property /education/school/school_district matches with the school district on the other source.
+
+* _**nces_school_ID_match**_: There is a _nces_school_id_match_ if the NCES school Id listed in Freebase property /education/school/nces_school_id (NCES School ID) matches with the NCES school Id on the other source.
+
+
+### General guidelines for establishing identity between two Schools:  
+Here are some typical patterns for determining identity of two Schools
+
+1. <a name="pattern51.1"></a> _name_match_ and _school_district_match_ ([Example 1](#wiki-example51.1))
+
+2. <a name="pattern51.2"></a> _name_match_ and _nces_school_ID_match_ ([Example 2](#wiki-example51.2))
+
+
+### Additional Patterns and Features
+Identity features, Patterns and Examples for following types are also applicable for establishing identity relationships in type /education/school:
+* [[/education/educational_institution|http://www.freebase.com/education/educational_institution]] type [[identity criteria|https://github.com/freebase-schema/freebase/wiki/education-educational_institution-id_criteria]] .
+* [[/organization/organization|http://www.freebase.com/organization/organization]] type [[identity criteria|https://github.com/freebase-schema/freebase/wiki/organization-organization-id_criteria]].
+
+
+### Examples
+
+<br/><br/>
+<a name="example51.1"/>
+<a href="images/Example310school.jpg" target="_blank">
+<img src="images/Example310school.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 1](#wiki-pattern51.1) Example 1: [[Permalink|http://www.cragmont.org/about-us/
+]] Here the names of the schools and their school districts match on both the sources. Hence the schools are identical.
+
+<br/><br/>
+<a name="example51.2"/>
+<a href="images/Example311school.jpg" target="_blank">
+<img src="images/Example311school.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 2](#wiki-pattern51.2) Example 2: [[Permalink|http://alabama.webschoolpro.com/fairhope-high-school_AL0020020065/school-characteristics.html]] Here the names of the schools and their NCES school Ids match on both the sources. Hence the schools are identical.
