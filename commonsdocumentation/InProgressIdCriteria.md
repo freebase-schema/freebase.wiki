@@ -17,7 +17,7 @@
 
 
 This is a footnotes [^1] with FB. 
-[^1]: Identity criteria citations reference.
+
 
 ### General guidelines for establishing identity between two politicians
 Here are some typical patterns for determining identity of two politicians:
@@ -752,3 +752,6 @@ Identity features, Patterns and Examples for following types are also applicable
 <br/><br/>
 
 [Pattern 2](#wiki-pattern51.2) Example 2: [[Permalink|http://alabama.webschoolpro.com/fairhope-high-school_AL0020020065/school-characteristics.html]] Here the names of the schools and their NCES school Ids match on both the sources. Hence the schools are identical.
+
+
+[^1]: Identity criteria citations reference.
