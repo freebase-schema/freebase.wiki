@@ -16,6 +16,9 @@
 * _**legislative_committees_served_on_match**_ : There is a _legislative_committees_served_on_match_  if at least one of the politician’s legislative committees listed in Freebase property /government/politician/legislative_committees_served_on (Legislative committees served on) matches with the legislative committees on the other source.
 
 
+This is a footnotes [^1] with FB. 
+[^1]: Identity criteria citations reference.
+
 ### General guidelines for establishing identity between two politicians
 Here are some typical patterns for determining identity of two politicians:
 
