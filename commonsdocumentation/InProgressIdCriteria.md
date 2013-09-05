@@ -16,9 +16,6 @@
 * _**legislative_committees_served_on_match**_ : There is a _legislative_committees_served_on_match_  if at least one of the politician’s legislative committees listed in Freebase property /government/politician/legislative_committees_served_on (Legislative committees served on) matches with the legislative committees on the other source.
 
 
-This is a footnotes [^1] with FB. 
-
-
 ### General guidelines for establishing identity between two politicians
 Here are some typical patterns for determining identity of two politicians:
 
@@ -96,6 +93,9 @@ Here are some typical patterns for determining identity of two politicians:
 
 * _**holders_match**_: There is a _holders_match_ if at least one of the issue holders listed on Freebase property /business/issue/holder (Holders) matches on both the sources.
 
+* _**first_issued_match**_ : There is a _first_issued_match_ if the date (year is enough) that the issue was first issued on matches with the date on the other source.
+
+* _**cancellation_date_match**_ : There is a _cancellation_date_match_ if the date (year is enough) that the issue was cancelled on matches with the date on the other source.
 
 ### General guidelines for establishing identity between two business issues  
 Here are some typical patterns for determining identity of business issues:
@@ -105,6 +105,10 @@ Here are some typical patterns for determining identity of business issues:
 2. <a name="pattern35.2"></a> _name_match_ and _trading_symbol_match_ ([Example 2](#wiki-example35.2))
 
 3. <a name="pattern35.3"></a> _name_match_ and _holders_match_ ([Example 3](#wiki-example35.3))
+
+4. <a name="pattern35.4"></a> _name_match_ and _first_issued_match_ ([Example 4](#wiki-example35.4))
+
+5. <a name="pattern35.5"></a> _name_match_ and _cancellation_date_match_ ([Example 5](#wiki-example35.5))
 
 
 ### Examples
@@ -138,6 +142,26 @@ Here are some typical patterns for determining identity of business issues:
 <br/><br/>
 
 [Pattern 3](#wiki-pattern35.3) Example 1: [[Permalink|http://finance.yahoo.com/q/mh?s=OPTT+Major+Holders]] Here the names of the issues and one of their holders match on both the sources. Hence the issues are identical. 
+
+<br/><br/>
+<a name="example35.4"/>
+<a href="images/Example313issue.jpg" target="_blank">
+<img src="images/Example313issue.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 4](#wiki-pattern35.4) Example 4: [[Permalink|http://www.nsandi.com/savings-premium-bonds-history-ernie-and-premium-bonds]] Here the names of the issues and their issued dates match on both the sources. Hence the issues are identical. 
+
+<br/><br/>
+<a name="example35.5"/>
+<a href="images/Example314issue.jpg" target="_blank">
+<img src="images/Example314issue.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 5](#wiki-pattern35.5) Example 5: [[Permalink|http://shares.telegraph.co.uk/quote/?epic=CBRY]] Here the names of the issues and their cancellation dates match on both the sources. Hence the issues are identical. 
 
 
 <a name="employer"/>
