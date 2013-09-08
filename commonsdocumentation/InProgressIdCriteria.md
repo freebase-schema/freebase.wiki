@@ -777,5 +777,227 @@ Identity features, Patterns and Examples for following types are also applicable
 
 [Pattern 2](#wiki-pattern51.2) Example 2: [[Permalink|http://alabama.webschoolpro.com/fairhope-high-school_AL0020020065/school-characteristics.html]] Here the names of the schools and their NCES school Ids match on both the sources. Hence the schools are identical.
 
+<a name="tvprogram">
 
-[^1]: Identity criteria citations reference.
+## TV PROGRAM
+
+**[[/tv/tv_program|http://www.freebase.com/tv/tv_program]]**
+
+
+### Features for establishing identity relationships
+* _**name_match**_: There is a _name_match_ if the names of the TV programs or aliases listed on both the sources are same or match approximately. For ex. Range Rider can be matched to The Range Rider.
+
+* _**program_creator_match**_: There is a _program_creator_match_ if at least one of the creators of the TV program listed in Freebase property /tv/tv_program/program_creator (Program creator) matches with the creators on the other source.
+
+* _**first_airdate_match**_: There is a _first_airdate_match_ if the TV program first aired date (down to the day level) listed in Freebase property /tv/tv_program/air_date_of_first_episode (Air date of first episode)  is same or closely matches with the date on the other source. Sometimes only the year may be available and if it matches on both sources, it is a match.
+
+* _**final_airdate_match**_: There is a _final_airdate_match_ if the TV program final aired date (down to the day level) listed in Freebase property /tv/tv_program/air_date_of_final_episode (Air date of final episode) is same or closely matches with the date on the other source.
+
+* _**tv_producer_match**_: There is a _tv_producer_match_ if at least one of the TV producers listed in Freebase property /tv/tv_program/tv_producer (TV Producer) matches with the TV producers on the other source.
+
+* _**country_of_origin_match**_: There is a _country_of_origin_match_ if at least one of the TV program's countries of origin listed in Freebase property /tv/tv_program/country_of_origin (Country of origin) matches with the countries of origin on the other source.
+
+* _**soundtrack_match**_: There is a _soundtrack_match_ if the TV program soundtrack listed in Freebase property /tv/tv_program/soundtrack (Soundtrack) matches with the soundtrack on the other source.
+
+* _**regular_cast_match**_: There is a _regular_cast_match_ if at least one of the TV program starring actors listed in Freebase property /tv/tv_program/regular_cast (Regular acting performances) matches with the actors on the other source.
+
+* _**personal_appearance_match**_: There is a _personal_appearance_match_ if at least one of the  non-acting appearance listed under Freebase property /tv/tv_program/regular_personal_appearances (Regular personal appearances) matches with the people on the other source.
+
+* _**awards_match**_: There is an _awards_match_ if at least one of the nominations or awards (country/association, category, and year) received by the TV program matches with the nominations or awards on the other source.
+
+* _**spun_off_from_match**_: There is a _spun_off_match_ if the spun-off TV program listed under Freebase property /tv/tv_program/spun_off (Spun-off from) is same as the spun-off tv program on the other source.
+
+* _**spin_offs_match**_: There is a _spin_offs_match_ if at least one of the spin-off TV programs listed under Freebase property /tv/tv_program/spin_offs (Spin-offs) matches with the spin-off tv programs on the other source.
+
+* _**episode_match**_: There is an _episode_match_ if at least one of the episodes listed in Freebase property ''/tv/tv_program/episodes'' (Episodes) match with the episodes on the other source. It is not enough to match only the episode numbers, the names must match in order to consider it as episode_match.
+
+* _**theme_song_match**_: There is a _theme_song_match_ if at least one of the theme songs listed in Freebase property ''/tv/tv_program/theme_song'' (Theme song) match with the theme songs on the other source.
+
+* _**writers_match**_: There is a _writers_match_ if at least one of the writers listed in Freebase property ''/tv/tv_program/recurring_writers'' (Recurring writers) matches with the writers on the other source.
+
+
+### General guidelines for establishing identity between two TV Programs
+TV programs should not be matched to other incompatible types such as books, TV episodes, TV seasons, film  (Not the TV movies such as 12 Angry Men, which are compatible), music videos, radio shows, TV networks. ([Example 14](#wiki-example25.14))
+
+Here are some typical patterns for determining identity of two TV programs:
+
+1. <a name="pattern25.1"></a> _name_match_ and _first_airdate_match_ and _country_of_origin_match_ . ([Example 1](#wiki-example25.1))
+
+2. <a name="pattern25.2"></a> _name_match_ and _final_airdate_match_ and _country_of_origin_match_ . ([Example 2](#wiki-example25.2))
+
+3. <a name="pattern25.3"></a> _name_match_ and _regular_cast_match_ . ([Example 3](#wiki-example25.3))
+
+4. <a name="pattern25.4"></a> _name_match_ and _tv_producer_match_ . ([Example 4](#wiki-example25.4))
+
+5. <a name="pattern25.5"></a> _name_match_ and _awards_match_ . ([Example 5](#wiki-example25.5))
+
+6. <a name="pattern25.6"></a> _name_match_ and _soundtrack match_ . ([Example 6](#wiki-example25.6))
+
+7. <a name="pattern25.7"></a> _name_match_ and _spin_offs_match_ . ([Example 7](#wiki-example25.7))
+
+8. <a name="pattern25.8"></a> _name_match_ and _program_creator_match_ . ([Example 8](#wiki-example25.8))
+
+9. <a name="pattern25.9"></a> _name_match_ and _spun_off_match_ . ([Example 9](#wiki-example25.9))
+
+10. <a name="pattern25.10"></a> _name_match_ and _personal_appearance_match_ . ([Example 10](#wiki-example25.10))
+
+11. <a name="pattern25.11"></a> _name_match_ and _episodes_match_ . ([Example 11](#wiki-example25.11))
+
+12. <a name="pattern25.12"></a> _name_match_ and _theme_song_match_ . ([Example 12](#wiki-example25.12))
+
+13. <a name="pattern25.13"></a> _name_match_ and _writers_match_ . ([Example 13](#wiki-example25.13))
+
+
+
+### Examples
+
+<br/><br/>
+<a name="example25.1"/>
+<a href="images/Example222tvprogram.jpg" target="_blank">
+<img src="images/Example222tvprogram.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 1](#wiki-pattern25.1) Example 1: [[Permalink|http://www.tv.com/shows/dancing-with-the-stars-australia/]] Here the names of the TV programs, the dates (years) of their first release and their countries of origin match on both the sources. Hence the topics are identical.
+
+<br/><br/>
+
+<br/><br/>
+<a name="example25.2"/>
+<a href="images/Example223tvprogram.jpg" target="_blank">
+<img src="images/Example223tvprogram.jpg" border="1" height="400" width="625">
+</a>
+
+
+<br/><br/>
+
+[Pattern 2](#wiki-pattern25.2) Example 2:  [[Permalink|http://www.australiantelevision.net/whitecollarblue/whitecollarblue.html]] Here the names of the TV programs, the dates (years) for their final episode, and their countries of origin match on both the sources. Hence it is a match.
+
+<br/><br/>
+
+<a name="example25.3"/>
+<a href="images/Example133tvprogram.jpg" target="_blank">
+<img src="images/Example133tvprogram.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 3](#wiki-pattern25.3) Example 3: [[Permalink|http://www.imdb.com/title/tt0244926/]] Here the names of the TV programs and several of the regular cast actors match on both the sources. Hence the TV programs are identical.
+
+<br/><br/>
+
+<a name="example25.4"/>
+<a href="images/Example127tvprogram.jpg" target="_blank">
+<img src="images/Example127tvprogram.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 4](#wiki-pattern25.4) Example 4: [[Permalink|http://www.imdb.com/title/tt0123357/]] Here the names of the TV programs and one of the program producers match on both the sources. Hence the TV programs are identical.
+
+<br/><br/>
+
+<a name="example25.5"/>
+<a href="images/Example40.jpg" target="_blank">
+<img src="images/Example40.jpg" border="1" height="400" width="625">
+</a>
+
+
+
+<br/><br/>
+
+[Pattern 5](#wiki-pattern25.5) Example 5: [[Permalink|http://www.imdb.com/title/tt0081863/]] Here the names of the TV programs and one of the award nominations match on both the sources. Hence the TV programs are identical.
+
+<br/><br/>
+
+<a name="example25.6"/>
+<a href="images/Example129tvprogram.jpg" target="_blank">
+<img src="images/Example129tvprogram.jpg" border="1" height="400" width="625">
+
+<br/><br/>
+
+[Pattern 6](#wiki-pattern25.6) Example 6: [[Permalink|http://www.imdb.com/title/tt0108968/soundtrack]] Here the names of the TV programs and several track titles (tracks info from amazon) from their soundtracks match. Hence the TV programs are identical.
+
+<br/><br/>
+
+<a name="example25.7"/>
+<a href="images/Example122tvprogram.jpg" target="_blank">
+<img src="images/Example122tvprogram.jpg" border="1" height="400" width="625">
+
+<br/><br/>
+
+[Pattern 7](#wiki-pattern25.7) Example 7: [[Permalink|http://en.wikipedia.org/wiki/All_in_the_Family]] Here the names of the TV programs and several of the spin-off TV programs match on both the sources. Hence the TV programs are identical.
+
+<br/><br/>
+
+<a name="example25.8"/>
+<a href="images/Example125tvprogram.jpg" target="_blank">
+<img src="images/Example125tvprogram.jpg" border="1" height="400" width="625">
+
+<br/><br/>
+
+[Pattern 8](#wiki-pattern25.8) Example 8: [[Permalink|http://www.imdb.com/title/tt0118298/]] Here the names of the TV programs and one of the program creators match on both the sources. Hence the tv programs are identical.
+
+<br/><br/>
+
+<a name="example25.9"/>
+<a href="images/Example121tvprogram.jpg" target="_blank">
+<img src="images/Example121tvprogram.jpg" border="1" height="400" width="625">
+
+<br/><br/>
+
+[Pattern 9](#wiki-pattern25.9) Example 9: [[Permalink|http://www.imdb.com/title/tt0111892/]] Here the names of the TV programs and the programs they were spun off from match on both the sources. Hence the TV programs are identical.
+
+<br/><br/>
+
+<a name="example25.10"/>
+<a href="images/Example124tvprogram.jpg" target="_blank">
+<img src="images/Example124tvprogram.jpg" border="1" height="400" width="625">
+
+<br/><br/>
+
+[Pattern 10](#wiki-pattern25.10) Example 10: [[Permalink|http://www.imdb.com/title/tt0068120/]] Here the names of the TV programs match. Also several of the hosts listed in regular personal appearance property on Left Hand Side (LHS) match with the hosts on the Right Hand Side (RHS) source. Hence the TV programs are identical.
+
+<br/><br/>
+
+<a name="example25.11"/>
+<a href="images/Example126tvprogram.jpg" target="_blank">
+<img src="images/Example126tvprogram.jpg" border="1" height="400" width="625">
+
+
+<br/><br/>
+
+[Pattern 11](#wiki-pattern25.11) Example 11: [[Permalink|http://www.imdb.com/title/tt0462139/ Permalink] There is a name match and episodes name match between the sources. Hence the TV programs are identical.
+
+<br/><br/>
+
+<a name="example25.12"/>
+<a href="images/Example176tvprogram.jpg" target="_blank">
+<img src="images/Example176tvprogram.jpg" border="1" height="400" width="625">
+
+<br/><br/>
+
+[Pattern 12](#wiki-pattern25.12)  Example 12: [[Permalink|http://www.imdb.com/title/tt0066626/soundtrack]] Here the names of the TV programs and one of their theme songs match on both the sources. Hence it is a match.
+
+<br/><br/>
+
+<a name="example25.13"/>
+<a href="images/Example177tvprogram.jpg" target="_blank">
+<img src="images/Example177tvprogram.jpg" border="1" height="400" width="625">
+
+
+<br/><br/>
+
+[Pattern 13](#wiki-pattern25.13) Example 13: [[Permalink|http://www.imdb.com/title/tt0286486/fullcredits#cast]] Here the names of the TV programs and some of their writers match on both the sources. Hence it is a match.
+
+<br/><br/>
+
+This example needs to be changed to show imcompatibility
+<span id="6.14"></span>[[File:Example130tvprogram.jpg|border|720px]]
+
+<br/><br/>
+
+Example 14: [[Permalink|http://www.imdb.com/title/tt0407304/]] Here the names of the topics match but their types are not compatible since the topic on LHS is about a TV program while RHS is a movie topic. Hence these topics can not be reconciled.
+
+
