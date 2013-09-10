@@ -164,5 +164,4 @@ A Musical Release is specifically a release of a particular [Musical Album](http
 * Region - Country/Region in which the release was launched
 
 * Format - Similar to MusicBrainz
-
-![MB](C:\Users\ssheo\Downloads\image_1.png)
+![MusicBrainz and Freebase Comparision](https://sites.google.com/a/teraneuro.com/musicbrianz-tutorial/home/image_1.png)
