@@ -171,9 +171,9 @@ Comparision - MusicBrainz and Freebase
 
 Reference Table for Image:
 
-1 - Release Date
-2 - Run Time / Length of Release
-3 - Label
-4 - Catalog Number
-5 - Region
-6 - Format
+1 - Release Date    
+2 - Run Time / Length of Release     
+3 - Label    
+4 - Catalog Number    
+5 - Region    
+6 - Format    
