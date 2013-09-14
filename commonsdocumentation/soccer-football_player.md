@@ -20,3 +20,7 @@ A football player or footballer is an individual who participates in association
  * Use the [[rugby player|http://www.freebase.com/view/base/rugby/rugby_player]] type for rugby players such as [[Darren Lockyer|http://www.freebase.com/view/en/darren_lockyer]].
 
  * Use the [[athlete|http://www.freebase.com/view/sports/pro_athlete]] type for other kinds of footballers we don't currently have types for such as Canadian football players, Australian rules football players and Gaelic football players.
+
+## Identity Criterion
+
+* [[Football Player Identity Criteria|soccer-football_player-id_criteria]]
