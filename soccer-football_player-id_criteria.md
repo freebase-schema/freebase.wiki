@@ -1,3 +1,5 @@
+## Identity Criterion for Football Player type
+---
 ### Features for establishing identity relationships
 
 * _**name_match**_: There is a _name_match_ if the names or aliases of football players match on both the sources. The match may also be approximate due to the topics having player nicknames, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
