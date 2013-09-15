@@ -83,7 +83,7 @@ Here are some typical patterns for determining identity of two politicians:
 
 ### Features for establishing identity relationships
 
-* _**name_match**_: There is a _name_match_ if the business issues’ names match on both the sources.
+* _**name_match**_: There is a _name_match_ if the business issues’ names match on both the sources. Sometimes issue names may include or exclude parts such as “common”, “stock”, “share” etc. For ex: “GE share’ vs “General Electric Co Common Stock”.
 
 * _**issuer_match**_: There is an _issuer_match_ if the business issuer which issued the issue listed in Freebase property /business/issue/issuer (Issuer) matches on both the sources. 
 
@@ -999,5 +999,70 @@ This example needs to be changed to show imcompatibility
 <br/><br/>
 
 Example 14: [[Permalink|http://www.imdb.com/title/tt0407304/]] Here the names of the topics match but their types are not compatible since the topic on LHS is about a TV program while RHS is a movie topic. Hence these topics can not be reconciled.
+
+<a name="park">
+
+## PARK
+
+**[[/amusement_parks/park|http://www.freebase.com/amusement_parks/park]]**
+
+
+### Features for establishing identity relationships
+
+* _**name_match**_: There is a _name_match_ if the names or aliases of the amusement parks match on both the sources.
+
+* _**opened_match**_: There is an _opened_match_ if the park’s opened date (year is enough) listed in Freebase property /amusement_parks/park/opened (Opened) matches with the opened date on the other source.
+
+* _**closed_match**_: There is a _closed_match_ if the park’s closed date (year is enough) listed in Freebase property /amusement_parks/park/closed (Closed) matches with the closed date on the other source.
+
+* _**rides_match**_: There is a _rides_match_ if at least one of the park’s rides listed in Freebase property /amusement_parks/park/rides (Rides) matches with the rides on the other source.
+
+
+### General guidelines for establishing identity between two Amusement Parks
+Here are some typical patterns for determining identity of two amusement parks:
+
+1. <a name="pattern46.1"></a> _name_match_ and _opened_match_ ([Example 1](#wiki-example46.1))
+
+2. <a name="pattern46.2"></a> _name_match_ and _closed_match_ ([Example 2](#wiki-example46.2))
+
+3. <a name="pattern46.3"></a> _name_match_ and _rides_match_ ([Example 3](#wiki-example46.3))
+
+
+### Additional Patterns and Features
+Identity features, Patterns and Examples for following types are also applicable for establishing identity relationships in type /amusement_parks/park:
+* [[/location/location|http://www.freebase.com/location/location]] type [[identity criteria|https://github.com/freebase-schema/freebase/wiki/location-location-id_criteria]] .
+* [[/travel/tourist_attraction|http://www.freebase.com/travel/tourist_attraction]] type [[identity criteria|https://github.com/freebase-schema/freebase/wiki/travel-tourist_attraction-id_criteria]].
+
+### Examples
+
+<br/><br/>
+<a name="example46.1"/>
+<a href="images/Example315park.jpg" target="_blank">
+<img src="images/Example315park.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 1](#wiki-pattern46.1) Example 1: [[Permalink|http://www.japan-guide.com/e/e4021.html]] Here the names of the amusement parks and their opening dates match on both the sources. Hence the parks are identical.
+
+<br/><br/>
+<a name="example46.2"/>
+<a href="images/Example316park.jpg" target="_blank">
+<img src="images/Example316park.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 2](#wiki-pattern46.2) Example 2: [[Permalink|http://www.roller-coaster.com.au/park.php?pid=4]] Here the names of the amusement parks and their closing dates match on both the sources. Hence the parks are identical.
+
+<br/><br/>
+<a name="example46.3"/>
+<a href="images/Example317park.jpg" target="_blank">
+<img src="images/Example317park.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 3](#wiki-pattern46.3) Example 3: [[Permalink|http://www.elitchgardens.com/rides/thrill-rides/sidewinder/]] Here the names of the amusement parks and one of the rides match on both the sources. Hence the parks are identical.
 
 
