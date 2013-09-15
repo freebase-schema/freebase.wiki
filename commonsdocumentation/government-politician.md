@@ -42,3 +42,7 @@ The politician type is used for any person who holds, has held, seeks or has sou
 
 ### Notes
 * *excluding voters in a referendum.
+
+## Identity Criterion
+
+* [[Politician Identity Criteria|government-politician-id_criteria]]
