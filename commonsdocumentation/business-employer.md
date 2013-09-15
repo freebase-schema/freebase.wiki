@@ -33,3 +33,7 @@ An employer is any entity that can or has paid people to work for it.
 * Companies using freelancers or independent contractors (e.g.: [[McKinsey & Company|http://www.freebase.com/view/en/mckinsey_company]], when working with [[Brad Greenlee|http://www.freebase.com/view/en/brad_greenlee]])
 
  * Freelancers and independent contractors have clients, not employers
+
+## Identity Criterion
+
+* [[Employer Identity Criteria|business-employer-id_criteria]]
