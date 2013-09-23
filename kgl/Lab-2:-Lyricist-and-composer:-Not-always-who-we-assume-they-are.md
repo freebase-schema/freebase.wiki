@@ -178,11 +178,11 @@ Use Google search to find the answers to the following questions. If you'd like 
 
 4. Find the **composer** for the composition "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=pthTtLZINHQ" target="_blank">Straight, No Chaser</a>" (♫), recorded by Miles Davis.
 
-5. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=IrW7dlDHH28" target="_blank">Something</a>" (♫) (originally recorded by The Beatles in 1969).
+5. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=IrW7dlDHH28" target="_blank">Something</a>" (♫), recorded by The Beatles.
 
 6. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=7DSue36BpH8" target="_blank">Behind the Mask</a>" (♫), recorded by Yellow Magic Orchestra.
 
-7. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=AQZNkzP4kYw" target="_blank">Que Sera, Sera (Whatever Will Be, Will Be)</a>" (♫).
+7. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=AQZNkzP4kYw" target="_blank">Que Sera, Sera (Whatever Will Be, Will Be)</a>" (♫), recorded by Sly and the Family Stone.
 
 8. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=gDhF-PsDuCw" target="_blank">Someone to Watch Over Me</a>" (♫), recorded by Ella Fitzgerald.
 
