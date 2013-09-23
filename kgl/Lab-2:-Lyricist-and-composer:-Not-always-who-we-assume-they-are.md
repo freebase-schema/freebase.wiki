@@ -191,18 +191,15 @@ Use Google search to find the answers to the following questions. If you'd like 
 1. 
 
     **Composer**: Bob Dylan
-
     **Lyricist**: Bob Dylan
 
 2. 
     **Composer**: Elton John 
-
     **Lyricist**: Bernie Taupin
 
 3. 
 
     **Composers**: Bob Thiele and George David Weiss
-
     **Lyricists**: Bob Thiele and George David Weiss
 
 4. 
@@ -212,24 +209,20 @@ Use Google search to find the answers to the following questions. If you'd like 
 5. 
 
     **Composer**: George Harrison
-
     **Lyricist**: George Harrison
 
 6. 
 
     **Composer**: Ryuichi Sakamoto
-
     **Lyricist**: Chris Mosdell
 
 7. 
 
     **Composer**: Jay Livingston
-
     **Lyricist**: Ray Evans
 
 8. 
 
     **Composer**: George Gershwin
-
     **Lyricist**: Ira Gershwin
 
