@@ -168,19 +168,21 @@ You can always reference the schema itself for further examples and more informa
 
 # Questions
 
-Use Google search to find the answers to the following questions.
+Use Google search to find the answers to the following questions. If you'd like an extra challenge, try to find musical recordings of the same composition by other artists.
 
-1. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=TLV4_xaYynY" target="_blank">All Along The Watchtower</a>" (♫).
+1. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=TLV4_xaYynY" target="_blank">All Along The Watchtower</a>" (♫), recorded by The Jimi Hendrix Experience.
 
-    Bonus: How many musical recordings by different artists can you find?
+2. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=DDOL7iY8kfo" target="_blank">Goodbye Yellow Brick Road</a>", recorded by Elton John.
 
-2. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=m5TwT69i1lU" target="_blank">What A Wonderful World</a>" (♫).
+3. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=m5TwT69i1lU" target="_blank">What A Wonderful World</a>" (♫), recorded by Louis Armstrong.
 
-    Bonus: How many musical recordings by different artists can you find?
+4. Find the **composer** for the composition "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=pthTtLZINHQ" target="_blank">Straight, No Chaser</a>" (♫), recorded by Miles Davis.
 
-3. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=IrW7dlDHH28" target="_blank">Something</a>" (♫) (originally recorded by The Beatles in 1969).
+5. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=IrW7dlDHH28" target="_blank">Something</a>" (♫) (originally recorded by The Beatles in 1969).
 
-    Bonus: How many musical recordings by different artists can you find?
+6. Find the **composer** and **lyricist** for the composition for "Behind the Mask" (♫), recorded by Yellow Magic Orchestra.
+
+7. Find the **composer** and **lyricist** for the composition for "Que Sera, Sera (Whatever Will Be, Will Be)" (♫).
 
 # Answers
 
