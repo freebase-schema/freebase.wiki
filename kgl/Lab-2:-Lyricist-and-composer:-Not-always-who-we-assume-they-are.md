@@ -172,7 +172,7 @@ Use Google search to find the answers to the following questions. If you'd like 
 
 1. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=TLV4_xaYynY" target="_blank">All Along The Watchtower</a>" (♫), recorded by The Jimi Hendrix Experience.
 
-2. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=DDOL7iY8kfo" target="_blank">Goodbye Yellow Brick Road</a>", recorded by Elton John.
+2. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=DDOL7iY8kfo" target="_blank">Goodbye Yellow Brick Road</a>" (♫), recorded by Elton John.
 
 3. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=m5TwT69i1lU" target="_blank">What A Wonderful World</a>" (♫), recorded by Louis Armstrong.
 
@@ -182,7 +182,9 @@ Use Google search to find the answers to the following questions. If you'd like 
 
 6. Find the **composer** and **lyricist** for the composition for "Behind the Mask" (♫), recorded by Yellow Magic Orchestra.
 
-7. Find the **composer** and **lyricist** for the composition for "Que Sera, Sera (Whatever Will Be, Will Be)" (♫).
+7. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=AQZNkzP4kYw" target="_blank">Que Sera, Sera (Whatever Will Be, Will Be)</a>" (♫).
+
+8. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=gDhF-PsDuCw" target="_blank">Someone to Watch Over Me</a>" (♫), recorded by Ella Fitzgerald.
 
 # Answers
 
