@@ -6,7 +6,7 @@ _Table of contents_
 	* [[Questions|https://github.com/freebase-schema/freebase/wiki/Lab-1:-A-composition-is-not-a-musical-recording#questions]]  
 	* [[Answers|https://github.com/freebase-schema/freebase/wiki/Lab-1:-A-composition-is-not-a-musical-recording#answers]]  
 * [[Lab 2: Lyricist and composer: Not always who we assume they are|Lab 2: Lyricist and composer: Not always who we assume they are]]  
-	* [[Questions|https://github.com/freebase-schema/freebase/wiki/Lab-2:-Lyricist-and-composer:-Not-always-who-we-assume-they-are#questions]]  
+	* [[Questions|https://github.com/freebase-schema/freebase/wiki/Lyricist-and-composer:-Not-always-who-we-assume-they-are#questions]]  
 	* [[Answers|https://github.com/freebase-schema/freebase/wiki/Lab-2:-Lyricist-and-composer:-Not-always-who-we-assume-they-are#answers]]  
 * Lab 3: Something special about classical compositions (TBA)  
 	* Questions (TBA)  
