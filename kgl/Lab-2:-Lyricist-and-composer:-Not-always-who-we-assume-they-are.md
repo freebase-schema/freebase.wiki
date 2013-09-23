@@ -180,7 +180,7 @@ Use Google search to find the answers to the following questions. If you'd like 
 
 5. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=IrW7dlDHH28" target="_blank">Something</a>" (♫) (originally recorded by The Beatles in 1969).
 
-6. Find the **composer** and **lyricist** for the composition for "Behind the Mask" (♫), recorded by Yellow Magic Orchestra.
+6. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=7DSue36BpH8" target="_blank">Behind the Mask</a>" (♫), recorded by Yellow Magic Orchestra.
 
 7. Find the **composer** and **lyricist** for the composition for "<a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=AQZNkzP4kYw" target="_blank">Que Sera, Sera (Whatever Will Be, Will Be)</a>" (♫).
 
