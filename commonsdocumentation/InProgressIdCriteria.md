@@ -1,3 +1,18 @@
+## Table of Contents
+1. [Politician](#wiki-politician)
+2. [Issue](#wiki-issue)
+3. [Employer](#wiki-employer)
+4. [Business operation](#wiki-busoperation)
+5. [Soccer Player](#wiki-socplayer)
+6. [Organization](#wiki-organization)
+7. [Olympic Athlete](#wiki-olyathlete)
+8. [School](#wiki-school)
+9. [Tv Program](#wiki-tvprogram)
+10. [Park](#wiki-park)
+11. [US State](#wiki-usstate)
+12. [Animal Breed](#wiki-animalbreed)
+
+
 <a name="politician"/>
 ## POLITICIAN
 
@@ -1066,3 +1081,101 @@ Identity features, Patterns and Examples for following types are also applicable
 [Pattern 3](#wiki-pattern46.3) Example 3: [[Permalink|http://www.elitchgardens.com/rides/thrill-rides/sidewinder/]] Here the names of the amusement parks and one of the rides match on both the sources. Hence the parks are identical.
 
 
+<a name="usstate">
+
+## US State
+
+**[[/location/us_state|http://www.freebase.com/location/us_state]]**
+
+### Features for establishing identity relationships
+
+* _**name_match**_ : There is a _name_match_ if the name of the US States listed on both the sources match. Sometimes names may match approximately due to abbreviations or empirical names such as NC vs North Carolina or NY for New York.
+
+* _**capital_name_match**_: There is a _capital_name_match_ if the US state capital listed in Freebase property /location/us_state/capital (Capital) matches with the capital on the other source.
+
+### General guidelines for establishing identity between US States
+Here are some typical patterns for determining identity of two US states:
+
+1. <a name="pattern52.1"></a> name_match and capital_name_match
+
+
+### Additional Patterns and Features
+Identity features, Patterns and Examples for following types are also applicable for establishing identity relationships in type /location/us_state:
+* [[/location/dated_location|http://www.freebase.com/location/dated_location]] type [[identity criteria|location-dated_location-id_criteria]] .
+* [[/location/location|]] type [[identity criteria|location-location-id_criteria]].
+* [[/location/statistical_region|]] type [[identity criteria|location-statistical_region-id_criteria]].
+* [[/location/administrative_location|]] type [[identity criteria|location-administrative_location-id_criteria]].
+
+### Examples
+
+<br/><br/>
+
+<a name="example52.1"/>
+<a href="images/Example320usstate.jpg" target="_blank">
+<img src="images/Example320usstate.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 1](#wiki-pattern52.1) Example 1: [[Permalink|http://www.50states.com/scarolin.htm#.Uj0_M2RdfoA]] Here the names of the US states and their capitals match on both the sources. Hence the US states are identical.
+
+
+<a name="animalbreed">
+
+## Animal Breed
+
+**[[/biology/animal_breed|http://www.freebase.com/biology/animal_breed]]**
+
+### Features for establishing identity relationships
+
+* _**name_match**_: There is a _name_match_ if the names of the breed on both the sources are same or match approximately. 
+
+* _**breed_of_match**_: There is a _breed_of_match_ if the animal’s breed listed in Freebase property /biology/animal_breed/breed_of (Breed of) matches with the breed on the the other source.
+
+* _**registered_with_match**_: There is a registered_with_match if the organisation that animal breed registered with listed in freebase property /biology/animal_breed/registered_with(Registered with) is same on both the sources.
+
+* _**place_of_origin_match**_: There is a place_of_origin_match if the breed’s place of origin listed in freebase property/biology/animal_breed/place_of_origin(Place of origin) is same on both the sources.
+
+
+### General guidelines for establishing identity between two animal breeds
+Here are some typical patterns for determining identity of two animal breeds:
+
+1. <a name="pattern47.1"></a> _name_match_ and _breed_of_match_ 
+([Example 1](#wiki-example47.1))
+
+2. <a name="pattern47.2"></a> _name_match_ and _registered_with_match_ ([Example 2](#wiki-example47.2))
+
+3 <a name="pattern47.3"></a> _name_match_ and _place_of_origin_match_ 
+([Example 3](#wiki-example47.3))
+
+### Examples
+
+<br/><br/>
+
+<a name="example47.1"/>
+<a href="images/Example318breed.jpg" target="_blank">
+<img src="images/Example318breed.jpg" border="1" height="400" width="625">
+
+<br/><br/>
+
+[Pattern 1](#wiki-pattern47.1)  Example 1: [[Permalink|http://www.equiworld.com/ssa/andalusian/]] Here the names of the breeds and the animals they are breed of match on both the sources. Hence it is a match.
+
+<br/><br/>
+
+<a name="example47.2"/>
+<a href="images/Example319breed.jpg" target="_blank">
+<img src="images/Example319breed.jpg" border="1" height="400" width="625">
+
+<br/><br/>
+
+[Pattern 2](#wiki-pattern47.2)  Example 2: [[Permalink|http://www.akc.org/breeds/grand_basset_griffon_vendeen/index.cfm]] Here the names of the animal breeds and the registry they are registered with match on both the sources. Hence it is a match.
+
+<br/><br/>
+
+<a name="example47.3"/>
+<a href="images/Example321breed.jpg" target="_blank">
+<img src="images/Example321breed.jpg" border="1" height="400" width="625">
+
+<br/><br/>
+
+[Pattern 3](#wiki-pattern47.3)  Example 3: [[Permalink|http://www.scarletmacawpetshop.com/index.php?option=com_content&view=article&id=36:brazilian-terrier&catid=1:dogs-profiles&Itemid=8]] Here the names of the animal breeds and their countries of origin match on both the sources. Hence it is a match.
