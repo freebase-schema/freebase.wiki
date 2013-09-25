@@ -1089,22 +1089,21 @@ Identity features, Patterns and Examples for following types are also applicable
 
 ### Features for establishing identity relationships
 
-* _**name_match**_ : There is a _name_match_ if the name of the US States listed on both the sources match. Sometimes names may match approximately due to abbreviations or empirical names such as NC vs North Carolina or NY for New York.
+* _**name_match**_ : There is a _name_match_ if the names of the US States listed on both the sources match. Sometimes names may match approximately due to abbreviations or empirical names such as NC vs North Carolina or NY for New York.
 
 * _**capital_name_match**_: There is a _capital_name_match_ if the US state capital listed in Freebase property /location/us_state/capital (Capital) matches with the capital on the other source.
 
 ### General guidelines for establishing identity between US States
 Here are some typical patterns for determining identity of two US states:
 
-1. <a name="pattern52.1"></a> name_match and capital_name_match
-
+1. <a name="pattern52.1"></a> name_match and capital_name_match ([Example 1](#wiki-example52.1))
 
 ### Additional Patterns and Features
 Identity features, Patterns and Examples for following types are also applicable for establishing identity relationships in type /location/us_state:
 * [[/location/dated_location|http://www.freebase.com/location/dated_location]] type [[identity criteria|location-dated_location-id_criteria]] .
-* [[/location/location|]] type [[identity criteria|location-location-id_criteria]].
-* [[/location/statistical_region|]] type [[identity criteria|location-statistical_region-id_criteria]].
-* [[/location/administrative_location|]] type [[identity criteria|location-administrative_location-id_criteria]].
+* [[/location/location|http://www.freebase.com/location/location]] type [[identity criteria|location-location-id_criteria]].
+* [[/location/statistical_region|http://www.freebase.com/location/statistical_region]] type [[identity criteria|location-statistical_region-id_criteria]].
+* [[/location/administrative_location|http://www.freebase.com/location/administrative_location]] type [[identity criteria|location-administrative_location-id_criteria]].
 
 ### Examples
 
@@ -1130,12 +1129,11 @@ Identity features, Patterns and Examples for following types are also applicable
 
 * _**name_match**_: There is a _name_match_ if the names of the breed on both the sources are same or match approximately. 
 
-* _**breed_of_match**_: There is a _breed_of_match_ if the animal’s breed listed in Freebase property /biology/animal_breed/breed_of (Breed of) matches with the breed on the the other source.
+* _**breed_of_match**_: There is a _breed_of_match_ if the animal listed in Freebase property /biology/animal_breed/breed_of (Breed of) matches with the animal on the other source.
 
-* _**registered_with_match**_: There is a registered_with_match if the organisation that animal breed registered with listed in freebase property /biology/animal_breed/registered_with(Registered with) is same on both the sources.
+* _**registered_with_match**_: There is a _registered_with_match_ if the registry that the animal breed registered with listed in Freebase property /biology/animal_breed/registered_with (Registered with) matches with the registry on the other source.
 
-* _**place_of_origin_match**_: There is a place_of_origin_match if the breed’s place of origin listed in freebase property/biology/animal_breed/place_of_origin(Place of origin) is same on both the sources.
-
+* _**place_of_origin_match**_: There is a _place_of_origin_match_ if the breed’s place of origin listed in Freebase property /biology/animal_breed/place_of_origin (Place of origin) matches with the place of origin on the other source.
 
 ### General guidelines for establishing identity between two animal breeds
 Here are some typical patterns for determining identity of two animal breeds:
@@ -1145,7 +1143,7 @@ Here are some typical patterns for determining identity of two animal breeds:
 
 2. <a name="pattern47.2"></a> _name_match_ and _registered_with_match_ ([Example 2](#wiki-example47.2))
 
-3 <a name="pattern47.3"></a> _name_match_ and _place_of_origin_match_ 
+3. <a name="pattern47.3"></a> _name_match_ and _place_of_origin_match_ 
 ([Example 3](#wiki-example47.3))
 
 ### Examples
