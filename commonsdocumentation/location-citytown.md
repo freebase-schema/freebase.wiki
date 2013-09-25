@@ -28,6 +28,11 @@ Note: If a distinction is needed to be made between incorporated and unincorpora
 
  * Use the [[neighborhood|http://www.freebase.com/view/location/neighborhood]] type for these.
 
+* Metropolitan areas  (e.g. [[Ho Chi Minh City Metropolitan Area|https://www.freebase.com/m/047qj6k]], [[Seattle-Tacoma-Bellevue, WA Metropolitan Statistical Area|https://www.freebase.com/m/0370vy]], [[Mumbai Metropolitan Region|https://www.freebase.com/m/07gfwl]])
+
+ * Use the [[metropolitan area|http://www.freebase.com/location/metropolitan_area]] type for these.
+
+
 * Postal codes and zip codes (e.g. [[90210|http://www.freebase.com/view/en/90210]], [[99723|http://www.freebase.com/view/en/99723]])
 
  * Use the [[postal code|http://www.freebase.com/view/location/postal_code]] type for these.
