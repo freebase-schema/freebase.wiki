@@ -7,7 +7,7 @@ In Freebase, the film type has many properties, including all people who contrib
 So let’s see if we can figure out if the following are films: 
 
 ## Music videos
-What about a <a href="http://en.wikipedia.org/wiki/Music_video" target="_blank">music video  like <a href="http://www.youtube.com/watch?v=sj4zNWW2nvY" target="_blank">this one? Is that a film too ?Could we consider this as a short film, like <a href="http://www.youtube.com/watch?feature=player_embedded&v=NmxX2r-uD8I" target="_blank">Snap ?
+What about a <a href="http://en.wikipedia.org/wiki/Music_video" target="_blank">music video, like <a href="http://www.youtube.com/watch?v=sj4zNWW2nvY" target="_blank">this one? Is that a film too ?Could we consider this as a short film, like <a href="http://www.youtube.com/watch?feature=player_embedded&v=NmxX2r-uD8I" target="_blank">Snap ?
 
 
 At first glance, we would say yes, since we have actors and a plot. However, since it was created for the purpose of promoting the song, it is part of the music domain and should be typed as <a href="https://www.freebase.com/m/05k5h7g" target="_blank"> music/music_video instead.
