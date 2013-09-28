@@ -1,3 +1,3 @@
 ## Freebase Tutorials TOC 
 
-* [[Music Tutorials|Music-tutorials]]
+* [[Music Tutorials|Music-tutorial]]

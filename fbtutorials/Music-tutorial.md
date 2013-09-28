@@ -8,7 +8,7 @@ _Table of contents_
 * [[Lyricist and composer: Not always who we assume they are|Lyricist-and-composer-Not-always-who-we-assume-they-are]]  
 	* [[Questions|https://github.com/freebase-schema/freebase/wiki/Lyricist-and-composer-Not-always-who-we-assume-they-are#questions]]  
 	* [[Answers|https://github.com/freebase-schema/freebase/wiki/Tutorial-2-Lyricist-and-composer-Not-always-who-we-assume-they-are#answers]]  
-* Lab 3: Something special about classical compositions (TBA)  
+* Tutorial 3: Something special about classical compositions (TBA)  
 	* Questions (TBA)  
 	* Answers (TBA)  
 
