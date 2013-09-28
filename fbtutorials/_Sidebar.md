@@ -1,4 +1,3 @@
-## KG Labs TOC 
+## Freebase Tutorials TOC 
 
-* [[Music labs|Music labs]]
-* [[G+ pages|Gplus-pages]]
+* [[Music Tutorials|Music-tutorials]]

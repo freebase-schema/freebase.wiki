@@ -1,9 +1,5 @@
-## KG LABS 
+## FREEBASE TUTORIALS
  
-[[Music labs|Music labs]]
+[[Music tutorials|Music-tutorial]]
 
-[[G+ pages|Gplus-pages]]
-
-[[MusicBrainz Website Tutorial|MusicBrainz Website Tutorial]]
-
-[[TV and Film Domains (under construction)|TV and Film Domains (under construction)]]
+[[Tutorials In Progress and Review|UnderConstruction_tutorials]]
