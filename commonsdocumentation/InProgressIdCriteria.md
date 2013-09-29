@@ -1032,6 +1032,8 @@ Example 14: [[Permalink|http://www.imdb.com/title/tt0407304/]] Here the names of
 
 * _**rides_match**_: There is a _rides_match_ if at least one of the park’s rides listed in Freebase property /amusement_parks/park/rides (Rides) matches with the rides on the other source.
 
+* _**owner_match**_: There is an _owner_match_ if at least one of the park’s owners listed in Freebase property /amusement_parks/park/owner (Owner) or ([[business/asset/owners|http://www.freebase.com/business/asset/owners]] since it is a [[delegated property|http://wiki.freebase.com/wiki/Property_delegation]] ) matches with the owners on the other source.
+
 
 ### General guidelines for establishing identity between two Amusement Parks
 Here are some typical patterns for determining identity of two amusement parks:
@@ -1041,6 +1043,8 @@ Here are some typical patterns for determining identity of two amusement parks:
 2. <a name="pattern46.2"></a> _name_match_ and _closed_match_ ([Example 2](#wiki-example46.2))
 
 3. <a name="pattern46.3"></a> _name_match_ and _rides_match_ ([Example 3](#wiki-example46.3))
+
+4. <a name="pattern46.4"></a> _name_match_ and _rides_match_ ([Example 4](#wiki-example46.4))
 
 
 ### Additional Patterns and Features
@@ -1080,6 +1084,16 @@ Identity features, Patterns and Examples for following types are also applicable
 
 [Pattern 3](#wiki-pattern46.3) Example 3: [[Permalink|http://www.elitchgardens.com/rides/thrill-rides/sidewinder/]] Here the names of the amusement parks and one of the rides match on both the sources. Hence the parks are identical.
 
+
+<br/><br/>
+<a name="example46.4"/>
+<a href="images/Example322park.jpg" target="_blank">
+<img src="images/Example322park.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 4](#wiki-pattern46.4) Example 4: [[Permalink|https://www.carowinds.com/media-center/park-history]] Here the names of the amusement parks and their owners (business/asset/owners property value) match on both the sources. Hence the parks are identical.
 
 <a name="usstate">
 
