@@ -1044,7 +1044,7 @@ Here are some typical patterns for determining identity of two amusement parks:
 
 3. <a name="pattern46.3"></a> _name_match_ and _rides_match_ ([Example 3](#wiki-example46.3))
 
-4. <a name="pattern46.4"></a> _name_match_ and _rides_match_ ([Example 4](#wiki-example46.4))
+4. <a name="pattern46.4"></a> _name_match_ and _owner_match_ ([Example 4](#wiki-example46.4))
 
 
 ### Additional Patterns and Features
