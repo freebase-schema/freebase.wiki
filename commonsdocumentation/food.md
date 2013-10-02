@@ -4,6 +4,8 @@ This is  food and drink commons
 ## Types
 Here are the following types in Food and Drink Commons
 
+ * [[Food|food food]]
+ 
  * [[Cheese|food-cheese]]
    
  * [[Cheese texture|food-cheese_texture]]
