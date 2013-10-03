@@ -43,24 +43,24 @@ We intend for these descriptions of identity to be improving over time, based on
 | 32. | /music/musical_group | In queue  |
 | 33. | /music/artist| In queue  |
 | 34. | /music/group_member| In queue  |
-| 35. | /business/issue | Under kg review  |
+| 35. | /business/issue | Under Review  |
 | 36. | /business/issuer | [[Issuer identity criteria|business-issuer-id_criteria]] |
 | 37. | /business/employer | [[Employer identity criteria|business-employer-id_criteria]] |
-| 38. | /business/business_operation | Under team review  |
-| 39. | /organization/organization| In progress  |
+| 38. | /business/business_operation | Under Review  |
+| 39. | /organization/organization| Under Review  |
 | 40. | /soccer/football_player| [[Football Player identity criteria|soccer-football_player-id_criteria]]|
 | 41. | /music/recording| In queue  |
 | 42. | /chemistry/chemical_compound| In Progress  |
 | 43. | /government/politician |[[Politician identity criteria|government-politician-id_criteria]]|
-| 44. | /visual_art/visual_artist | In queue  |
-| 45. | /olympics/olympic_athlete | In queue  |
-| 46. | /amusement_parks/park |  In Progress |
+| 44. | /visual_art/visual_artist | In Progress  |
+| 45. | /olympics/olympic_athlete | Under Review  |
+| 46. | /amusement_parks/park |  Under Review |
 | 47. | /biology/animal_breed | In Progress  |
-| 48. | /theater/theater_actor | In queue  |
+| 48. | /theater/theater_actor | Under Review  |
 | 49. | /biology/organism_classification | In queue  |
 | 50. | /education/university|  In queue |
 | 51. | /education/school| Under Review  |
-| 52. | /location/us_state|  In queue |
+| 52. | /location/us_state|  Under Review |
 | 53. | /location/us_county|  In queue |
 | 54. | /education/educational_institution| In queue |
 | 55. | /location/dated_location | In queue |
