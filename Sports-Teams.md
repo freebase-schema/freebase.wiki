@@ -45,6 +45,7 @@ Squad number, often referred to as the uniform number, jersey number or  shirt n
 
 For example in soccer teams players often wear the same number throughout the whole period with the team while on the other hand in Rugby Union each squad number indicates a certain position. Numbers 1–8 are the 'forwards', and 9–15 the 'backs'. Rugby union even has a position named simply after the shirt normally worn by that player in the "Number 8" position. Therefore, in Rugby Union it often happens that several players wear the same number during a season.
 
+<a name="position"/>
 ## Position
 
 We already mentioned positions above.
@@ -73,6 +74,7 @@ The conclusion is that we can hardly ever compare positions across different spo
 
 Some sports have just a few positions while other sports have many more. A quick look at the American football team roster would be enough to spot the difference in number of positions when compared to a basketball team.
 
+<a name="Coaches and other staff"/>
 ## Coaches and other staff
 
 Usually, the players’ positions are determined at early stages of their career and they depend on several different factors such as height, weight, speed, technical skills and many other. But ultimately the head coach (in some sports referred to as manager) decides which formation will be applied during a game. 
@@ -109,6 +111,7 @@ Take a look at a few examples and try to answer if the person could be considere
 
 Only the first person can be considered as head coach, the others are either assistant coaches, general managers or owners of the teams.
 
+<a name="Location"/>
 ## Location
 
 Now that we went through the most important features of a sports team let’s think about the rest.
@@ -151,6 +154,7 @@ Would an average person agree with your answer? Would a true fan of those teams 
 
 We would probably get several different answers on all the questions above because there is probably no correct or wrong answer on those questions.
 
+<a name="Arena/Stadium"/>
 ## Arena/Stadium
 
 In addition to a bigger locations in which teams are based in (such as cities), most of the teams also have a home arena or stadium where they play their home games.Most, but not all.
