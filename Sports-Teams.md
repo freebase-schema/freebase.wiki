@@ -1,4 +1,8 @@
 [[TOC]]
+ 1. Introduction
+ 1. [Roster](#wiki-roster) 
+ 1. [Squad Number](#wiki-squadnumber)
+
 
 # Introduction
 
@@ -8,6 +12,8 @@ Each sports team is involved in a certain sport, e.g football, basketball,baseba
 
 # Most common features of a sports team
 
+
+<a name="roster"/>
 ##  Roster 
 
 Let’s think about what are the key "ingredients" of sports team.
@@ -30,6 +36,7 @@ Now let us look at the similarities on the 3 rosters above.
 
 Try to imagine you were a player on one of those 3 teams. What would you need to have in order to get out on the court/pitch  and take part in an official game?
 
+<a name="squadnumber"/>
 ## Squad number
 
 You would need to have a squad number assigned to you, otherwise you wouldn’t be able to participate in the game.
