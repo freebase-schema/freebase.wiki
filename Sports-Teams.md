@@ -8,7 +8,7 @@ Each sports team is involved in a certain sport, e.g football, basketball,baseba
 
 # Most common features of a sports team
 
-##  Roster <a name="Roster"/> 
+##  Roster 
 
 Let’s think about what are the key "ingredients" of sports team.
 
