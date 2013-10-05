@@ -5,3 +5,5 @@
 [[MusicBrainz Tutorials|MusicBrainz-tutorial]]
 
 [[TV and Film Domains|TV-and-Film-Domains]]
+
+[Sports Tutorials](https://github.com/freebase-schema/freebase/wiki/Sports-Tutorials)
