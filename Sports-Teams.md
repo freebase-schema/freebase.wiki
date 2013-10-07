@@ -1,4 +1,4 @@
-[[TOC]]
+[[Table of Contents]]
 *  [Introduction](#wiki-introduction)
 * [Most common features of a sports team](#wiki-most-common-features-of-a-sports-team) 
  1. [Roster](#wiki-roster) 
