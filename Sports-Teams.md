@@ -22,7 +22,7 @@ Each sports team is involved in a certain sport, e.g football, basketball,baseba
 <a name="roster"/>
 ##  Roster 
 
-Let’s think about what are the key "ingredients" of sports team.
+Let’s think about what are the key "ingredients" of a sports team.
 
 The first and the most important would be the roster, in other words the athletes who are members of the team. If there were no athletes on the team, we couldn’t call it a team.
 
@@ -36,7 +36,7 @@ Let’s take a look at a few roster examples:
 
 What is the major difference you can notice in the three rosters above?
 
-Most likely everyone will immediately notice the difference in roster size or the number of athletes on the team. American Football teams usually have huge rosters when compared to basketball or soccer teams.
+Most likely everyone will immediately notice the difference in roster size or the number of athletes on the teams. American Football teams usually have huge rosters when compared to basketball or soccer teams.
 
 Now let us look at the similarities on the 3 rosters above.
 
@@ -64,7 +64,7 @@ Let’s go back to our roster examples and take one more look at the positions.
 
 Do you notice any similarities? Can we consider a position from the soccer team roster the same as a position from a basketball team roster?
 
-Let’s take for example Sergio Ramos (#4) whose position is Defender at [Real Madrid](http://www.realmadrid.com/cs/Satellite/en/First_Team/1193041476158/Plantilla/Squad.htm) and compare it with Raymond Felton (#2) from [New York Knicks](http://www.nba.com/knicks/roster/2013) whose position is Guard (G). 
+For example we can take a look at Sergio Ramos (#4) whose position is Defender at [Real Madrid](http://www.realmadrid.com/cs/Satellite/en/First_Team/1193041476158/Plantilla/Squad.htm) and compare it with Raymond Felton (#2) from [New York Knicks](http://www.nba.com/knicks/roster/2013) whose position is Guard (G). 
 
 Now, for an average person who doesn’t follow soccer or basketball this might seem similar because the words defend and guard have a similar meaning. The definition of "to guard"  is *To keep (an opposing player) from scoring or playing efficiently, *while the definition of “to defend” is* To attempt to prevent the opposition from scoring *or* To be responsible for guarding (an opposing player).*
 
@@ -158,7 +158,7 @@ Once you answer the questions above try to think about your answers a bit more.
 
 Would an average person agree with your answer? Would a true fan of those teams agree with your answer?
 
-We would probably get several different answers on all the questions above because there is probably no correct or wrong answer on those questions.
+We would most likely get several different answers on all the questions above because there is probably no correct or wrong answer on those questions.
 
 <a name="Arena/Stadium"/>
 ## Arena/Stadium
