@@ -1,10 +1,10 @@
 [[TOC]]
  1. [Introduction](#wiki-introduction)
- 1. [Most common features of a sports team](#most-common-features-of-a-sports-team) 
- 1. [Roster](#wiki-roster) 
- 1. [Squad Number](#wiki-squadnumber)
- 1. [Position](#wiki-position) 
- 1. [Coaches and other staff](#wiki-coaches-and-other-staff)
+ 1. [Most common features of a sports team](#wiki-most-common-features-of-a-sports-team) 
+ 2. [Roster](#wiki-roster) 
+ 2. [Squad Number](#wiki-squadnumber)
+ 2. [Position](#wiki-position) 
+ 2. [Coaches and other staff](#wiki-coaches-and-other-staff)
 
 <a name="Introduction"/>
 # Introduction
