@@ -160,8 +160,7 @@ Would an average person agree with your answer? Would a true fan of those teams 
 
 We would probably get several different answers on all the questions above because there is probably no correct or wrong answer on those questions.
 
-<a name="Arena/Stadium"/>
-## Arena/Stadium
+<a name="Arena/Stadium"/>## Arena/Stadium
 
 In addition to a bigger locations in which teams are based in (such as cities), most of the teams also have a home arena or stadium where they play their home games.Most, but not all.
 
