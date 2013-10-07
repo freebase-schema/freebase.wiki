@@ -5,6 +5,8 @@
  2. [Squad Number](#wiki-squadnumber)
  2. [Position](#wiki-position) 
  2. [Coaches and other staff](#wiki-coaches-and-other-staff)
+ 2. [Location](#wiki-location) 
+ 2. [Position](#wiki-arenastadium) 
 
 <a name="Introduction"/>
 # Introduction
