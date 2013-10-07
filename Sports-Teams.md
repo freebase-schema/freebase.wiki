@@ -6,7 +6,7 @@
  2. [Position](#wiki-position) 
  2. [Coaches and other staff](#wiki-coaches-and-other-staff)
  2. [Location](#wiki-location) 
- 2. [Position](#wiki-arenastadium) 
+ 2. [Arena/Stadium](#wiki-arenastadium) 
 
 <a name="Introduction"/>
 # Introduction
