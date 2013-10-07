@@ -1,12 +1,12 @@
 [[TOC]]
- 1. [Introduction](#wiki-introduction)
- 1. [Most common features of a sports team](#wiki-most-common-features-of-a-sports-team) 
- 2. [Roster](#wiki-roster) 
- 2. [Squad Number](#wiki-squadnumber)
- 2. [Position](#wiki-position) 
- 2. [Coaches and other staff](#wiki-coaches-and-other-staff)
- 2. [Location](#wiki-location) 
- 2. [Arena/Stadium](#wiki-arenastadium) 
+*  [Introduction](#wiki-introduction)
+* [Most common features of a sports team](#wiki-most-common-features-of-a-sports-team) 
+ 1. [Roster](#wiki-roster) 
+ 1. [Squad Number](#wiki-squadnumber)
+ 1. [Position](#wiki-position) 
+ 1. [Coaches and other staff](#wiki-coaches-and-other-staff)
+ 1. [Location](#wiki-location) 
+ 1. [Arena/Stadium](#wiki-arenastadium) 
 
 <a name="Introduction"/>
 # Introduction
@@ -160,7 +160,8 @@ Would an average person agree with your answer? Would a true fan of those teams 
 
 We would probably get several different answers on all the questions above because there is probably no correct or wrong answer on those questions.
 
-<a name="Arena/Stadium"/>## Arena/Stadium
+<a name="Arena/Stadium"/>
+## Arena/Stadium
 
 In addition to a bigger locations in which teams are based in (such as cities), most of the teams also have a home arena or stadium where they play their home games.Most, but not all.
 
