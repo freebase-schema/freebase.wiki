@@ -28,11 +28,11 @@ The first and the most important would be the roster, in other words the athlete
 
 Let’s take a look at a few roster examples:
 
-[New York Knicks](http://www.nba.com/knicks/roster/2013) Basketball team
+<a href="http://www.nba.com/knicks/roster/2013" target="_blank">New York Knicks </a>  Basketball team
 
-[Baltimore Ravens](http://www.baltimoreravens.com/team/roster.html) American Football Team
+<a href="http://www.baltimoreravens.com/team/roster.html" target="_blank">Baltimore Ravens </a>  American Football Team
 
-[Real Madrid](http://www.realmadrid.com/cs/Satellite/en/First_Team/1193041476158/Plantilla/Squad.htm) Soccer team
+<a href="http://www.realmadrid.com/cs/Satellite/en/First_Team/1193041476158/Plantilla/Squad.htm" target="_blank">Real Madrid </a> Soccer team
 
 What is the major difference you can notice in the three rosters above?
 
@@ -64,7 +64,7 @@ Let’s go back to our roster examples and take one more look at the positions.
 
 Do you notice any similarities? Can we consider a position from the soccer team roster the same as a position from a basketball team roster?
 
-For example we can take a look at Sergio Ramos (#4) whose position is Defender at [Real Madrid](http://www.realmadrid.com/cs/Satellite/en/First_Team/1193041476158/Plantilla/Squad.htm) and compare it with Raymond Felton (#2) from [New York Knicks](http://www.nba.com/knicks/roster/2013) whose position is Guard (G). 
+For example we can take a look at Sergio Ramos (#4) whose position is Defender at <a href="http://www.realmadrid.com/cs/Satellite/en/First_Team/1193041476158/Plantilla/Squad.htm" target="_blank">Real Madrid </a>  and compare it with Raymond Felton (#2) from <a href="http://www.nba.com/knicks/roster/2013" target="_blank">New York Knicks </a> whose position is Guard (G). 
 
 Now, for an average person who doesn’t follow soccer or basketball this might seem similar because the words defend and guard have a similar meaning. The definition of "to guard"  is *To keep (an opposing player) from scoring or playing efficiently, *while the definition of “to defend” is* To attempt to prevent the opposition from scoring *or* To be responsible for guarding (an opposing player).*
 
@@ -72,7 +72,7 @@ But are defender (soccer) and guard (basketball) really similar positions?
 
 After watching a few minutes of a basketball and a soccer game we would have our answer. No, they are not the same positions, not even similar. 
 
-In a basketball game all 5 players on the court defend and attack. All 5 of them guard a player when the opposing team attacks. For example, a Forward in basketball usually guards  the  Forward from the opposing team when the opposing team has the ball. So, not only guards have defensive assignments in basketball but all the  other players as well. To add more to the confusion, usually the best defensive players in basketball are Forwards and Centers, which we can verify by looking at the [List of the Winners of The NBA Best Defensive Player Award](http://en.wikipedia.org/wiki/NBA_Defensive_Player_of_the_Year_Award). Out of 31 winners only 7 of them are Guards.
+In a basketball game all 5 players on the court defend and attack. All 5 of them guard a player when the opposing team attacks. For example, a Forward in basketball usually guards  the  Forward from the opposing team when the opposing team has the ball. So, not only guards have defensive assignments in basketball but all the  other players as well. To add more to the confusion, usually the best defensive players in basketball are Forwards and Centers, which we can verify by looking at the <a href="http://en.wikipedia.org/wiki/NBA_Defensive_Player_of_the_Year_Award" target="_blank">NBA Defensive Player of the Year Award </a> . Out of 31 winners only 7 of them are Guards.
 
 On the other hand, this is usually not the case in soccer. In soccer it is very unlikely that a forward(attacker) will have defensive assignments or that a pure defender will join the attack other than on few specific occasions during the game.
 
@@ -105,15 +105,15 @@ A team may also have other staff which takes care of the business side of the sp
 
 Take a look at a few examples and try to answer if the person could be considered as a head coach of the team he is currently associated with:
 
-1. [Louis van Gaal](http://en.wikipedia.org/wiki/Louis_van_Gaal)
+1. <a href="http://en.wikipedia.org/wiki/Louis_van_Gaal" target="_blank">Louis Van Gaal </a> 
 
-2. [Lou Lamoriello](http://en.wikipedia.org/wiki/Lou_Lamoriello)
+2. <a href="http://en.wikipedia.org/wiki/Lou_Lamoriello" target="_blank">Lou Lamoriello </a> 
 
-3. [Alen Bokšić](http://en.wikipedia.org/wiki/Alen_Bok%C5%A1i%C4%87)
+3. <a href="http://en.wikipedia.org/wiki/Alen_Bok%C5%A1i%C4%87" target="_blank">Alen Bokšić </a>
 
-4. [Josh McDaniels](http://en.wikipedia.org/wiki/Josh_McDaniels)
+4. <a href="http://en.wikipedia.org/wiki/Josh_McDaniels" target="_blank">Josh McDaniels </a> 
 
-5. [Michael Jordan](http://en.wikipedia.org/wiki/Michael_Jordan)
+5. <a href="http://en.wikipedia.org/wiki/Michael_Jordan" target="_blank">Michael Jordan </a> 
 
 Only the first person can be considered as head coach, the others are either assistant coaches, general managers or owners of the teams.
 
@@ -124,35 +124,35 @@ Now that we went through the most important features of a sports team let’s th
 
 What else does a sport team usually have?
 
-Each team usually has a certain location where it is based. In FB terms a [sports team location](https://www.freebase.com/sports/sports_team/location?schema=) is a location which the team represents.
+Each team usually has a certain location where it is based. In FB terms a <a href="https://www.freebase.com/sports/sports_team/location?schema=" target="_blank">Sports Team Location </a> is a location which the team represents.
 
 What does it mean? Can we say that the sports team location is always the location in which the team is located?
 
 Let us look at a few examples..
 
-[İstanbul Güngörenspor](http://en.wikipedia.org/wiki/index.html?curid=8312165) -  by looking through the article we can see that the club is based in Güngören, a district in İstanbul, economic, cultural, and historical heart of Turkey..
+<a href="http://en.wikipedia.org/wiki/index.html?curid=8312165" target="_blank">İstanbul Güngörenspor </a>  -  by looking through the article we can see that the club is based in Güngören, a district in İstanbul, Turkey.
 
 What location does the team represent? Just one of the three locations or perhaps all of them?
 
-The team name suggest that the team represents the city of Istanbul and the district of Güngören but there are many other football clubs based in Istanbul. What happens when [İstanbul Güngörenspor](http://en.wikipedia.org/wiki/index.html?curid=8312165) plays against [Galatasaray S.K.](http://en.wikipedia.org/wiki/Galatasaray_S.K._(football))? Both clubs are based in Istanbul. Can we say that the clubs represent the same location even if playing against each other?
+The team name suggest that the team represents the city of Istanbul and the district of Güngören but there are many other football clubs based in Istanbul. What happens when <a href="http://en.wikipedia.org/wiki/index.html?curid=8312165" target="_blank">İstanbul Güngörenspor </a>  plays against <a href="http://en.wikipedia.org/wiki/Galatasaray_S.K._(football)" target="_blank">Galatasaray S.K. </a> ? Both clubs are based in Istanbul. Can we say that the clubs represent the same location even if playing against each other?
 
-Furthermore, what happens when [Galatasaray S.K.](http://en.wikipedia.org/wiki/Galatasaray_S.K._(football)) competes in an international competition? Does it mean the team represents Turkey in an international competition? An average football fan outside of Turkey would probably agree to that. But, how about <a href="http://en.wikipedia.org/wiki/Fenerbah%C3%A7e_S.K._(football)" target="_blank">Fenerbahçe S.K.</a> fans ( the biggest rival of Galatasaray)? Would a Fenerbahce fan root for Galatasaray and say the team represents Turkey? Probably not.
+Furthermore, what happens when <a href="http://en.wikipedia.org/wiki/Galatasaray_S.K._(football)" target="_blank">Galatasaray S.K. </a>  competes in an international competition? Does it mean the team represents Turkey in an international competition? An average football fan outside of Turkey would probably agree to that. But, how about <a href="http://en.wikipedia.org/wiki/Fenerbah%C3%A7e_S.K._(football)" target="_blank">Fenerbahçe S.K.</a> fans ( the biggest rival of Galatasaray)? Would a Fenerbahce fan root for Galatasaray and say the team represents Turkey? Probably not.
 
-[Fitzroy City SC](http://en.wikipedia.org/wiki/index.html?curid=8309165) - at first look, this looks like a simple case of team representing the location which the team is based in.  However, is it really that simple?
+<a href="http://en.wikipedia.org/wiki/index.html?curid=8309165" target="_blank">Fitzroy City SC </a>  - at first look, this looks like a simple case of team representing the location which the team is based in.  However, is it really that simple?
 
 If we dig a bit deeper, we’ll find out that the team nickname is "Serbia", the coach and most of the players are either Serbs or of Serbian origin. If we asked 10 people from Fitzroy to answer the following question: “Does the team represent the whole city of Fitzroy or only the Serbian population of Fitzroy?” we would probably get different answers.
 
 As a short test please look at the following examples and try to answer the questions by yourself:
 
-1. Which location does  [Barnet F.C.](http://en.wikipedia.org/wiki/index.html?curid=451173) represent?
+1. Which location does  <a href="http://en.wikipedia.org/wiki/index.html?curid=451173" target="_blank">Barnet F.C. </a>  represent?
 
-2. Which location does [Chelsea FC](http://en.wikipedia.org/wiki/Chelsea_F.C) represent ?
+2. Which location does <a href="http://en.wikipedia.org/wiki/Chelsea_F.C" target="_blank">Chelsea F.C. </a> represent ?
 
-3. Which location does [Queensland Lions FC](http://en.wikipedia.org/wiki/index.html?curid=7900733) represent?
+3. Which location does <a href="http://en.wikipedia.org/wiki/index.html?curid=7900733" target="_blank">Queensland Lions FC </a> represent?
 
-4. Which location does [Texas Rangers](http://en.wikipedia.org/wiki/Texas_Rangers_(baseball)) represent?
+4. Which location does <a href="http://en.wikipedia.org/wiki/Texas_Rangers_(baseball)" target="_blank">Texas Rangers </a> represent?
 
-5. Which location does [Drapac Professional Cycling](http://en.wikipedia.org/wiki/index.html?curid=31093893) represent?
+5. Which location does <a href="http://en.wikipedia.org/wiki/index.html?curid=31093893" target="_blank">Drapac Professional Cycling </a> represent?
 
 Once you answer the questions above try to think about your answers a bit more.
 
@@ -167,7 +167,7 @@ In addition to a bigger locations in which teams are based in (such as cities), 
 
 Can you think of a sports team for which you are sure that it doesn’t have a home arena or home stadium?
 
-How about these two  [Germany National Football Team](http://en.wikipedia.org/wiki/Germany_national_football_team), [US men's National Basketball Team](http://en.wikipedia.org/wiki/United_States_men%27s_national_basketball_team)? Or this one [Astana Pro Team](http://en.wikipedia.org/wiki/Astana_Pro_Team)?
+How about these two  <a href="http://en.wikipedia.org/wiki/Germany_national_football_team" target="_blank">Germany national football team </a>, <a href="http://en.wikipedia.org/wiki/United_States_men%27s_national_basketball_team" target="_blank">United States men's national basketball team </a>? Or this one <a href="http://en.wikipedia.org/wiki/Astana_Pro_Team" target="_blank">Astana Pro Team </a>?
 
 None of the above has a home arena/stadium. The first two are national teams and in most cases national teams don’t play their home games at only one stadium or arena. They usually play at different stadiums/arenas across the country. 
 
