@@ -8,7 +8,7 @@
  1. [Location](#wiki-location) 
  1. [Arena/Stadium](#wiki-arenastadium) 
 
-<a name="Introduction"/>
+<a name="introduction"/>
 # Introduction
 
 Sports team refers to an athletic team comprised of athletes. It can be comprised of 2 athletes or even more than hundred. 
