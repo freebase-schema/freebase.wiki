@@ -130,7 +130,7 @@ What does it mean? Can we say that the sports team location is always the locati
 
 Let us look at a few examples..
 
-[İstanbul Güngörenspor](http://en.wikipedia.org/wiki/index.html?curid=8312165) -  by looking through the article we can see that the club is based in Güngören, a district in İstanbul, the capital of Turkey.
+[İstanbul Güngörenspor](http://en.wikipedia.org/wiki/index.html?curid=8312165) -  by looking through the article we can see that the club is based in Güngören, a district in İstanbul, economic, cultural, and historical heart of Turkey..
 
 What location does the team represent? Just one of the three locations or perhaps all of them?
 
