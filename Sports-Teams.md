@@ -4,7 +4,7 @@
  1. [Roster](#wiki-roster) 
  1. [Squad Number](#wiki-squadnumber)
  1. [Position](#wiki-position) 
- 1. [Coaches and other staff](#wiki-coaches and other staff)
+ 1. [Coaches and other staff](#wiki-coaches-and-other-staff)
  1. [Location](#wiki-location) 
  1. [Arena/Stadium](#wiki-arenastadium) 
 
@@ -15,7 +15,7 @@ Sports team refers to an athletic team comprised of athletes. It can be comprise
 
 Each sports team is involved in a certain sport, e.g football, basketball,baseball  etc.
 
-<a name="Most common features of a sports team"/>
+<a name="most-common-features-of-a-sports-team"/>
 # Most common features of a sports team
 
 
@@ -80,7 +80,7 @@ The conclusion is that we can hardly ever compare positions across different spo
 
 Some sports have just a few positions while other sports have many more. A quick look at the American football team roster would be enough to spot the difference in number of positions when compared to a basketball team.
 
-<a name="Coaches and other staff"/>
+<a name="coaches-and-other-staff"/>
 ## Coaches and other staff
 
 Usually, the players’ positions are determined at early stages of their career and they depend on several different factors such as height, weight, speed, technical skills and many other. But ultimately the head coach (in some sports referred to as manager) decides which formation will be applied during a game. 
