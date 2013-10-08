@@ -117,7 +117,7 @@ Take a look at a few examples and try to answer if the person could be considere
 
 Only the first person can be considered as head coach, the others are either assistant coaches, general managers or owners of the teams.
 
-<a name="Location"/>
+<a name="location"/>
 ## Location
 
 Now that we went through the most important features of a sports team let’s think about the rest.
@@ -160,7 +160,7 @@ Would an average person agree with your answer? Would a true fan of those teams 
 
 We would most likely get several different answers on all the questions above because there is probably no correct or wrong answer on those questions.
 
-<a name="Arena/Stadium"/>
+<a name="arenastadium"/>
 ## Arena/Stadium
 
 In addition to a bigger locations in which teams are based in (such as cities), most of the teams also have a home arena or stadium where they play their home games.Most, but not all.
