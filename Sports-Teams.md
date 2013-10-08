@@ -4,7 +4,7 @@
  1. [Roster](#wiki-roster) 
  1. [Squad Number](#wiki-squadnumber)
  1. [Position](#wiki-position) 
- 1. [Coaches and other staff](#wiki-coaches-and-other-staff)
+ 1. [Coaches and other staff](#wiki-coaches and other staff)
  1. [Location](#wiki-location) 
  1. [Arena/Stadium](#wiki-arenastadium) 
 
