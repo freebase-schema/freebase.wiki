@@ -30,6 +30,10 @@ A sports team is two or more athletes working toward an objective in a competiti
 
 * Teams not involved in competition (e.g.: [[The Quebecers|http://www.freebase.com/view/en/the_quebecers]] tag team in the World Wrestling Federation)
 
+* Athletic departments or "brands" of schools or universities (e.g.: [[Michigan Wolverines|https://www.freebase.com/m/06fd8x]], [[McGill Martlets|https://www.freebase.com/m/050k01]])
+
+ * This is an [[athletics brand|https://www.freebase.com/education/athletics_brand]].
+
 ## Identity Criterion
 
 * [[Sports Team Identity Criteria|sports-sports_team-id_criteria]]
