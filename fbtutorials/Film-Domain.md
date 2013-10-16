@@ -12,14 +12,20 @@ What about a <a href="http://en.wikipedia.org/wiki/Music_video" target="_blank">
 
 At first glance, we would say yes, since we have actors and a plot. However, since it was created for the purpose of promoting the song, it is part of the music domain and should be typed as <a href="https://www.freebase.com/m/05k5h7g" target="_blank"> music/music_video instead.
 
-b. Concerts	
-What about concerts that were filmed?
+=> In short, a Music Video is NOT a film
 
+b. Concerts	
+
+What about concerts that were filmed like the <a href="https://www.freebase.com/m/02r1fkd" target="_blank">Concert for Diana</a> ?
+As we can read in the FB Wiki on films, "Musical concert films, often a special broadcast on a TV network, straight-to-video release or a special film event presentation are films". 
+We should however note that we don't have actors. All musicians are entered as personal appearances with him/herself appearance.
+
+=> In short, concert films ARE valid films. 
 
 c. Documentaries
 
-Would you consider that a film is the same as a documentary ? Technically, yes, it fits the films definition
+What exactly is a documentary ? From the <a href="http://en.wikipedia.org/wiki/Documentary"target="_blank">Wiki description</a> we see that a documentary film is a  broad category of "nonfictional motion pictures intended to document some aspect of reality, primarily for the purposes of instruction or maintaining a historical record". So a documentary is a special category of films.
 
-In Freebase, documentaries are special kinds of films. They have the film type like all other films. 
+In Freebase, documentaries are films with the documentary genre. 
  
 d. TV episodes
