@@ -17,9 +17,9 @@
 
  
 
-If you were asked to identify if a topic is a film or not, you would probably say “no problem”. We all have an idea of what a film is and we can find a detailed explanation in the <a href="http://en.wikipedia.org/wiki/Film" target="_blank">Wiki definition</a> or the <a href="https://www.freebase.com/film/film" target="_blank">FB film schema definition</a>. 
+If you were asked to identify if a topic is a film or not, you would probably say “no problem”. We all have an idea of what a film is and we can find a detailed explanation in the <a href="http://en.wikipedia.org/wiki/Film" target="_blank">Wiki definition</a> or the <a href="https://www.freebase.com/film/film" target="_blank">FB film schema definition</a>. We all know that <a href"https://www.freebase.com/m/07cz2"target=_blank">The Matrix</a> and <a href="https://www.freebase.com/m/0bdjd" target=_blank">Forrest Gump</a> are films.
 
-In Freebase, the film type has many properties, including all people who contributed to the film at some point, as well as details such as the release date and runtime. But sometimes, it is not that clear if a topic is to be classified as film or not. 
+In Freebase, the film type has many properties, including the cast and crew (all people who contributed to the film at some point), and many other details such as the release date,languages and run time. But before we assign the film type to a topic, we need to be sure that it is really a film. In this section, we will try to help you decide for some edge cases if a topic should be considered as film or not.
 
 So let’s see if we can figure out if the following are films: 
 
@@ -46,7 +46,17 @@ c. Documentaries
 
 What exactly is a documentary ? From the <a href="http://en.wikipedia.org/wiki/Documentary"target="_blank">Wiki description</a> we see that a documentary film is a  broad category of "nonfictional motion pictures intended to document some aspect of reality, primarily for the purposes of instruction or maintaining a historical record". So a documentary is a special category of films.
 
-In Freebase, documentaries are films with the documentary genre. 
+In Freebase, documentaries are films with the <a=href="https://www.freebase.com/m/0jtdp"target=_blank> documentary</a> genre, like a=href"https://www.freebase.com/m/05q7yr2"target="_blank> Food,Inc</a>. Many of the properties will be the same as for all films (producer, director...), but the big difference is that we will rarely find actors in documentaries :
+- People appearing in the documentary with him/herself role will ALWAYS be personal appearances, not actors.
+- The only time we will find actors in a documentary is when a scene is enacted, and then it will be clearly stated that the actors played the role of x.
+
+=> In short, documentaries are films, but most of the time without actors, only with personal appearances.
 
 <a name="tvepisodes"/> 
 d. TV episodes
+
+According to the <a href="http://en.wikipedia.org/wiki/Episode" target=_blank>Wiki definition</a>, an "episode  is a part of a dramatic work such as a serial television or radio program". 
+So a regular tv episode is not a film as it is created as part of a TV program and not as a standalone film.
+But what about a TV pilot like <a href="https://www.freebase.com/m/05zz1_6" target=_blank>Little House on the Prairie</a> ? This episode could just as well be a film, it doesn't necessarily require the later episodes to be complete. For this kind of TV episode that can also be considered a stand-alone movie, we will consider the topic as a film and co-type with TV episode.
+
+=> In short: TV episodes are films when they are also standalone films.
