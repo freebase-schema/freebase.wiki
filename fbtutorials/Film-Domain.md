@@ -24,7 +24,8 @@ In Freebase, the film type has many properties, including the cast and crew (all
 So let’s see if we can figure out if the following are films: 
 
 <a name="musicvideos"/>
-a. ## Music videos
+## Music videos
+
 What about a <a href="http://en.wikipedia.org/wiki/Music_video" target="_blank">music video </a> like <a href="http://www.youtube.com/watch?v=sj4zNWW2nvY" target="_blank">this one? </a> Is that a film too ?Could we consider this as a short film, like <a href="http://www.youtube.com/watch?feature=player_embedded&v=NmxX2r-uD8I" target="_blank">Snap ?</a>
 
 
@@ -34,7 +35,7 @@ In the case of the music video, since it was created for the purpose of promotin
 => In short, a Music Video is NOT a film
 
 <a name="concerts"/>
-b. Concerts	
+##  Concerts	
 
 What about concerts that were filmed like the <a href="https://www.freebase.com/m/02r1fkd" target="_blank">Concert for Diana</a> ?
 As we can read in the <a href="http://wiki.freebase.com/wiki/Commons/film/film" target="_blank">FB Wiki on films</a>, "Musical concert films, often a special broadcast on a TV network, straight-to-video release or a special film event presentation **are films**". 
