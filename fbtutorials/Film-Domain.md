@@ -44,7 +44,7 @@ We should however note that we don't have actors. All musicians are entered as p
 => In short, concert films ARE valid films. 
 
 <a name="documentaries"/>
-c. Documentaries
+## Documentaries
 
 What exactly is a documentary ? From the <a href="http://en.wikipedia.org/wiki/Documentary"target="_blank">Wiki description</a> we see that a documentary film is a  broad category of "nonfictional motion pictures intended to document some aspect of reality, primarily for the purposes of instruction or maintaining a historical record". So a documentary is a special category of films like <a href"=https://www.freebase.com/m/042t_b"target="_blank">Woodstock</a> or <a href="https://www.freebase.com/m/0g49gn"target="_blank">Earthlings</a>.
 
@@ -56,7 +56,7 @@ In Freebase, documentaries are films with the <a href="https://www.freebase.com/
 => In short, documentaries are films, but most of the time without actors, only with personal appearances.
 
 <a name="tvepisodes"/> 
-d. TV episodes
+## TV episodes
 
 According to the <a href="http://en.wikipedia.org/wiki/Episode" target=_blank>Wiki definition</a>, an "episode  is a part of a dramatic work such as a serial television or radio program". 
 So a regular tv episode is not a film as it is created as part of a TV program and not as a standalone film.
