@@ -8,4 +8,4 @@
 
 [Sports Tutorials](https://github.com/freebase-schema/freebase/wiki/Sports-Tutorials)
 
-Music Tutorials
+[[Music Tutorials|Music-Pending]]
