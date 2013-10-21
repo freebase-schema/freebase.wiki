@@ -28,7 +28,8 @@ So let’s see if we can figure out if the following are films:
 What about a <a href="http://en.wikipedia.org/wiki/Music_video" target="_blank">music video </a> like <a href="http://www.youtube.com/watch?v=sj4zNWW2nvY" target="_blank">this one? </a> Is that a film too ?Could we consider this as a short film, like <a href="http://www.youtube.com/watch?feature=player_embedded&v=NmxX2r-uD8I" target="_blank">Snap ?</a>
 
 
-At first glance, we would say yes, since we have actors and a plot. However, since it was created for the purpose of promoting the song, it is part of the music domain and should be typed as <a href="https://www.freebase.com/m/05k5h7g" target="_blank"> music/music_video instead.
+At first glance, we would say yes, since we have actors and a plot. However, let us look at the first sentence of the <a href="https://www.freebase.com/film/film"target="_blank">Freebase schema definition for film </a>" : ...Film is a release of a visual narrative composed of a series of moving images that is considered a complete presentation **and is intended to be classified as a film**.
+In the case of the music video, since it was created for the purpose of promoting the song, and not with the intention to be classified as film,  it is part of the music domain and should be typed as <a href="https://www.freebase.com/m/05k5h7g" target="_blank"> music/music_video instead.
 
 => In short, a Music Video is NOT a film
 
@@ -36,7 +37,7 @@ At first glance, we would say yes, since we have actors and a plot. However, sin
 b. Concerts	
 
 What about concerts that were filmed like the <a href="https://www.freebase.com/m/02r1fkd" target="_blank">Concert for Diana</a> ?
-As we can read in the FB Wiki on films, "Musical concert films, often a special broadcast on a TV network, straight-to-video release or a special film event presentation are films". 
+As we can read in the <a href="http://wiki.freebase.com/wiki/Commons/film/film" target="_blank"FB Wiki on films</a>, "Musical concert films, often a special broadcast on a TV network, straight-to-video release or a special film event presentation **are films**". 
 We should however note that we don't have actors. All musicians are entered as personal appearances with him/herself appearance.
 
 => In short, concert films ARE valid films. 
