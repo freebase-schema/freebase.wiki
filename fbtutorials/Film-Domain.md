@@ -44,7 +44,7 @@ We should however note that we don't have actors. All musicians are entered as p
 <a name="documentaries"/>
 c. Documentaries
 
-What exactly is a documentary ? From the <a href="http://en.wikipedia.org/wiki/Documentary"target="_blank">Wiki description</a> we see that a documentary film is a  broad category of "nonfictional motion pictures intended to document some aspect of reality, primarily for the purposes of instruction or maintaining a historical record". So a documentary is a special category of films.
+What exactly is a documentary ? From the <a href="http://en.wikipedia.org/wiki/Documentary"target="_blank">Wiki description</a> we see that a documentary film is a  broad category of "nonfictional motion pictures intended to document some aspect of reality, primarily for the purposes of instruction or maintaining a historical record". So a documentary is a special category of films like <a href"=https://www.freebase.com/m/042t_b"target="_blank">Woodstock</a> or <a href="https://www.freebase.com/m/0g49gn"target="_blank">Earthlings</a>.
 
 In Freebase, documentaries are films with the <a href="https://www.freebase.com/m/0jtdp"target="_blank">documentary</a> genre like <a href="https://www.freebase.com/m/05q7yr2"target="_blank">Food,Inc</a>. Many of the properties will be the same as for all films (producer, director...), but the big difference is that we will rarely find actors in documentaries :
 
