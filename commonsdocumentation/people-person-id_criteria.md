@@ -3,42 +3,42 @@
 
 ### Features for establishing identity relationships
 
-* _**name_match**_: There is a _name_match_ if the name of a person or their aliases on both the sources match. The match may also be approximate due to the topics frequently using person’s maiden names, nick names, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
+* ***name_match***: There is a *name_match* if the name of a person or their aliases on both the sources match. The match may also be approximate due to the topics frequently using person’s maiden names, nick names, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
 
-* _**image_match**_: There is an _image_match_ if the images on both sources look like the same person.
+* ***image_match***: There is an *image_match* if the images on both sources look like the same person.
 
-* _**place_of_birth_match**_: There is a _place_of_birth_match_ if the place of birth of the person (down to the city level) listed in Freebase property /people/person/place_of_birth matches with the place on the other source.
+* ***place_of_birth_match***: There is a *place_of_birth_match* if the place of birth of the person (down to the city level) listed in Freebase property /people/person/place_of_birth matches with the place on the other source.
 
-* _**date_of_birth_match**_: There is a _date_of_birth_match_ if the date of birth of the person (to the day level) listed in Freebase property /people/person/date_of_birth matches with the date (to the day level) on the other source.
+* ***date_of_birth_match***: There is a *date_of_birth_match* if the date of birth of the person (to the day level) listed in Freebase property /people/person/date_of_birth matches with the date (to the day level) on the other source.
 
-* _**place_of_death_match**_: There is a _place_of_death_match_ if the place of death (down to the city level) of the person listed in Freebase topic matches with the place on the other source.
+* ***place_of_death_match***: There is a *place_of_death_match* if the place of death (down to the city level) of the person listed in Freebase topic matches with the place on the other source.
 
-* _**date_of_death_match**_: There is a _date_of_death_match_ if the date of death of the person (to the day level) from Freebase topic matches with the date (to the day level) on the other source.
+* ***date_of_death_match***: There is a *date_of_death_match* if the date of death of the person (to the day level) from Freebase topic matches with the date (to the day level) on the other source.
 
-* **_places_lived_match_**: There is a _places_lived_match_ if one or more places that the person lived in, listed under the Freebase property /people/person/place_lived are the same places on the other source.
+* ***places_lived_match***: There is a *places_lived_match* if one or more places that the person lived in, listed under the Freebase property /people/person/place_lived are the same places on the other source.
 
-* _**education_match**_: There is an _education_match_ if one or more of the schools (with years) attended by the person listed in the Freebase property /people/person/education matches with the schools and attending years on the other source. Sometimes if the years are approximate or missing, but the schools match completely, it is a match.
+* ***education_match***: There is an *education_match* if one or more of the schools (with years) attended by the person listed in the Freebase property /people/person/education matches with the schools and attending years on the other source. Sometimes if the years are approximate or missing, but the schools match completely, it is a match.
 
-* _**employment_match**_: There is an _employment_match_ if one or more records from employment history (employers, job titles such as Visual Graphic Artist and respective years) listed in Freebase property /people/person/employment_history match with the employer, job titles and years on the other source. Sometimes the years or titles may match approximately or will be missing.
+* ***employment_match***: There is an *employment_match* if one or more records from employment history (employers, job titles such as Visual Graphic Artist and respective years) listed in Freebase property /people/person/employment_history match with the employer, job titles and years on the other source. Sometimes the years or titles may match approximately or will be missing.
 
-* **_works_match_**: There is a _works_match_ if any creative work such as art, music, software, movie done by the person match with the creative works on the other source.
+* ***works_match***: There is a *works_match* if any creative work such as art, music, software, movie done by the person match with the creative works on the other source.
 
-* _**profession_match**_: There is a _profession_match_ if the profession of the person listed in Freebase property /people/person/profession (such as Artist, Singer, Actor, Politician, Composer, Entrepreneur) matches with the profession on the other source.
+* ***profession_match***: There is a *profession_match* if the profession of the person listed in Freebase property /people/person/profession (such as Artist, Singer, Actor, Politician, Composer, Entrepreneur) matches with the profession on the other source.
 
-* _**achievements_match**_: There is an _achievements_match_ if one or more of the achievements or awards (such as major awards, noble prize, honors, company founder, discoveries, patents) achieved by the person listed in Freebase topic match with the achievements listed on the other source.
+* ***achievements_match***: There is an *achievements_match* if one or more of the achievements or awards (such as major awards, noble prize, honors, company founder, discoveries, patents) achieved by the person listed in Freebase topic match with the achievements listed on the other source.
 
 ## General guidelines for establishing identity between two persons
 Real persons should not be matched to fictional characters ([Example 11](#wiki-example11)).
 
 Here are some typical patterns for determining identity of two persons:
 
-1. <a name="pattern1"></a> _name_match_ and _image_match_ ([Example 1](#wiki-example1))
-1. <a name="pattern2"></a> _name_match_ and _date_of_birth_match_ ([Example 2](#wiki-example2), [Example 3](#wiki-example3)). ([Example 4](#wiki-example4) for counterexample)
-1. <a name="pattern3"></a> _name_match_ and _date_of_death_match_ ([Example 5](#wiki-example5))
-1. <a name="pattern4"></a> _name_match_ and _works_match_ ([Example 6](#wiki-example6))
-1. <a name="pattern5"></a> _name_match_ and _profession_match_ and _education_match_ ([Example 7](#wiki-example7))
-1. <a name="pattern6"></a> _name_match_ and _profession_match_ and _employment_match_ ([Example 8](#wiki-example8))
-1. <a name="pattern7"></a> _name_match_ and _achievements_match_ ([Example 9](#wiki-example9), [Example 10](#wiki-example10))
+1. <a name="pattern1"></a> *name_match* and *image_match* ([Example 1](#wiki-example1))
+1. <a name="pattern2"></a> *name_match* and *date_of_birth_match* ([Example 2](#wiki-example2), [Example 3](#wiki-example3)). ([Example 4](#wiki-example4) for counterexample)
+1. <a name="pattern3"></a> *name_match* and *date_of_death_match* ([Example 5](#wiki-example5))
+1. <a name="pattern4"></a> *name_match* and *works_match* ([Example 6](#wiki-example6))
+1. <a name="pattern5"></a> *name_match* and *profession_match* and *education_match_ ([Example 7](#wiki-example7))
+1. <a name="pattern6"></a> *name_match* and *profession_match* and *employment_match_ ([Example 8](#wiki-example8))
+1. <a name="pattern7"></a> *name_match* and *achievements_match* ([Example 9](#wiki-example9), [Example 10](#wiki-example10))
 
 
 ### Examples 
