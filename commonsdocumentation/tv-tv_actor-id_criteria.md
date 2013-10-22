@@ -2,21 +2,21 @@
 
 ### Features for establishing identity relationships
 
-* _**name_match**_ : There is a _name_match_ if the names of the TV actors or aliases on both the sources are same or an approximate match. Sometimes actor names may have initials, prefix, maiden names, nick names. These should be taken into consideration.
+* ***name_match*** : There is a *name_match* if the names of the TV actors or aliases on both the sources are same or an approximate match. Sometimes actor names may have initials, prefix, maiden names, nick names. These should be taken into consideration.
 
-* _**starring_roles_match**_: There is a _starring_roles_match_ if at least one of the actor’s starring TV program performances listed in Freebase property /tv/tv_actor/starring_roles (Starring TV roles) matches with the performances on the other source.
+* ***starring_roles_match***: There is a *starring_roles_match* if at least one of the actor’s starring TV program performances listed in Freebase property /tv/tv_actor/starring_roles (Starring TV roles) matches with the performances on the other source.
 
-* _**guest_roles_match**_: There is a _guest_roles_match_ if at least one of the actor’s guest TV program performances listed in Freebase property /tv/tv_actor/guest_roles (TV episode performances) matches with the guest performances on the other source.
+* ***guest_roles_match***: There is a *guest_roles_match* if at least one of the actor’s guest TV program performances listed in Freebase property /tv/tv_actor/guest_roles (TV episode performances) matches with the guest performances on the other source.
 
-* _**awards_match**_: There is an _awards_match_ if at least one of the nominations or awards (country/association, category and year) received by the actor listed in Freebase topic matches with the nominations or awards on the other source.
+* ***awards_match***: There is an *awards_match* if at least one of the nominations or awards (country/association, category and year) received by the actor listed in Freebase topic matches with the nominations or awards on the other source.
 
 
 ### General guidelines for establishing identity between two TV actors
 Here are some typical patterns for determining identity of two TV actors:
 
-1. <a name="pattern1"></a> _name_match_ and _starring_roles_match_. ([Example 1](#wiki-example1))
-1. <a name="pattern2"></a> _name_match_ and _guest_roles_match_. ([Example 2](#wiki-example2))
-1. <a name="pattern3"></a> _name_match_ and _awards_match_. ([Example 3](#wiki-example3))
+1. <a name="pattern1"></a> *name_match* and *starring_roles_match*. ([Example 1](#wiki-example1))
+1. <a name="pattern2"></a> *name_match* and *guest_roles_match*. ([Example 2](#wiki-example2))
+1. <a name="pattern3"></a> *name_match* and *awards_match*. ([Example 3](#wiki-example3))
 
 
 ### Additional Patterns and Features
