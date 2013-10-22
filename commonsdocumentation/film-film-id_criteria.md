@@ -2,57 +2,57 @@
 
 ### Features for establishing identity relationships
 
-* _**name_match**_: There is a _name_match_ if the names of the films or aliases on both the sources are same. Some films may also have foreign translations for their names or may have been re-released with a different name. (For ex. “Mr Cat Poop” for [[As good as It Gets|http://www.imdb.com/title/tt0119822/]] or “Six Naked Pigs” for [[The Full Monty|http://www.imdb.com/title/tt0119164/]]).
+* ***name_match***: There is a *name_match* if the names of the films or aliases on both the sources are same. Some films may also have foreign translations for their names or may have been re-released with a different name. (For ex. “Mr Cat Poop” for [[As good as It Gets|http://www.imdb.com/title/tt0119822/]] or “Six Naked Pigs” for [[The Full Monty|http://www.imdb.com/title/tt0119164/]]).
 
-* _**initial_release_date_match**_: There is an _initial_release_date_match_ if the film’s earliest release date (to the day level) listed in Freebase property /film/film/initial_release_date (Initial release date) matches with the date (to the day level) on the other source. Sometimes only the year may be available in which case if it matches, it is a match.
+* ***initial_release_date_match***: There is an *initial_release_date_match* if the film’s earliest release date (to the day level) listed in Freebase property /film/film/initial_release_date (Initial release date) matches with the date (to the day level) on the other source. Sometimes only the year may be available in which case if it matches, it is a match.
 
-* _**director_match**_: There is a _director_match_ if at least one of the film directors listed in Freebase property /film/film/directed_by (Directed by) matches with the film directors on the other source.
+* ***director_match***: There is a *director_match* if at least one of the film directors listed in Freebase property /film/film/directed_by (Directed by) matches with the film directors on the other source.
 
-* _**performances_match**_: There is a _performances_match_ if at least one of the starring actors listed in Freebase property /film/film/starring (Performances) matches with the actors on the other source.
+* ***performances_match***: There is a *performances_match* if at least one of the starring actors listed in Freebase property /film/film/starring (Performances) matches with the actors on the other source.
 
-* _**executive_produced_by_match**_: There is an _executive_produced_by_match_ if at least one of the executive film producers listed in Freebase property /film/film/executive_produced_by (Executive produced by) matches with the executive film producers on the other source.
+* ***executive_produced_by_match***: There is an *executive_produced_by_match* if at least one of the executive film producers listed in Freebase property /film/film/executive_produced_by (Executive produced by) matches with the executive film producers on the other source.
 
-* **_produced_by_match_**: There is a _produced_by_match_ if at least one of the film producers listed in Freebase property /film/film/produced_by (Produced by) matches with the film producers on the other source.
+* ***produced_by_match***: There is a *produced_by_match* if at least one of the film producers listed in Freebase property /film/film/produced_by (Produced by) matches with the film producers on the other source.
 
-* _**casting_director_match**_: There is a _casting_director_match_ if at least one of the film casting directors listed in Freebase property /film/film/film_casting_director (Casting director) matches with the casting directors on the other source.
+* ***casting_director_match***: There is a *casting_director_match* if at least one of the film casting directors listed in Freebase property /film/film/film_casting_director (Casting director) matches with the casting directors on the other source.
 
-* _**cinematographer_match**_: There is a _cinematographer_match_ if at least one of the film cinematographers listed in Freebase property /film/film/cinematography (Cinematography) matches with the film cinematographers on the other source.
+* ***cinematographer_match***: There is a *cinematographer_match* if at least one of the film cinematographers listed in Freebase property /film/film/cinematography (Cinematography) matches with the film cinematographers on the other source.
 
-* _**screenplay_by_match**_: There is a _screenplay_by_match_ if at least one of the film writers listed in Freebase property /film/film/written_by (Screenplay by) matches with the film writers on the other source.
+* ***screenplay_by_match***: There is a *screenplay_by_match* if at least one of the film writers listed in Freebase property /film/film/written_by (Screenplay by) matches with the film writers on the other source.
 
-* **_edited_by_match_**: There is an _edited_by_match_ if at least one of the film editors listed in Freebase property /film/film/edited_by (Edited by) matches with the film editors on the other source.
+* ***edited_by_match***: There is an *edited_by_match* if at least one of the film editors listed in Freebase property /film/film/edited_by (Edited by) matches with the film editors on the other source.
 
-* _**production_companies_match**_: There is a _production_companies_match_ if at least one of the film production companies listed in Freebase property /film/film/production_companies (Production companies) matches with the production companies on the other source.
+* ***production_companies_match***: There is a *production_companies_match* if at least one of the film production companies listed in Freebase property /film/film/production_companies (Production companies) matches with the production companies on the other source.
 
-* _**featured_song_match**_: There is a _featured_song_match_ if at least one of the film’s songs listed in Freebase property /film/film/featured_song (Featured song) matches with the songs on the other source.
+* ***featured_song_match***: There is a *featured_song_match* if at least one of the film’s songs listed in Freebase property /film/film/featured_song (Featured song) matches with the songs on the other source.
 
-* _**music_by_match**_: There is a _music_by_match_ if at least one of the film music contributors listed in Freebase property /film/film/music (Music by) matches with the persons on the other source.
+* ***music_by_match***: There is a *music_by_match* if at least one of the film music contributors listed in Freebase property /film/film/music (Music by) matches with the persons on the other source.
 
-* _**awards_match**_: There is an _awards_match_ if at least one of the awards (including country/association, category and years) or award nominations that the film received matches with the awards on the other source.
+* ***awards_match***: There is an *awards_match* if at least one of the awards (including country/association, category and years) or award nominations that the film received matches with the awards on the other source.
 
-* _**poster_scene_match**_: There is a _poster_scene_match_ if the film poster or any other still shot from the film given in the freebase topic matches exactly with poster or shot on the other source.
+* ***poster_scene_match***: There is a *poster_scene_match* if the film poster or any other still shot from the film given in the freebase topic matches exactly with poster or shot on the other source.
 
-* _**story_by_match**_: There is a _story_by_match_ if at least one of the film story contributors listed under Freebase property /film/film/story_by (Story  by) matches with the story contributors on the other source.
+* ***story_by_match***: There is a *story_by_match* if at least one of the film story contributors listed under Freebase property /film/film/story_by (Story  by) matches with the story contributors on the other source.
 
 ### General guidelines for establishing identity between two Films
 Films should not be matched to other incompatible types such as books, or TV Programs. ([Example 17](#wiki-example17))
 
 Here are some typical patterns for determining identity of two films:
 
-1. <a name="pattern1"></a> _name_match_ and _music_by_match_ ([Example 1](#wiki-example1))
-1. <a name="pattern2"></a> _name_match_ and _awards_match_ ([Example 2](#wiki-example2))
-1. <a name="pattern3"></a> _name_match_ and _edited_by_match_ ([Example 3](#wiki-example3))
-1. <a name="pattern4"></a> _name_match_ and _initial_release_date_match_ and _screenplay_by_match_ ([Example 4](#wiki-example4), [Example 5](#wiki-example5))
-1. <a name="pattern5"></a> _name_match_ and _featured_song_match_ ([Example 6](#wiki-example6))
-1. <a name="pattern6"></a> _name_match_ and _production_companies_match_  ([Example 7](#wiki-example7))
-1. <a name="pattern7"></a> _name_match_ and _cinematographer_match_ ([Example 8](#wiki-example8))
-1. <a name="pattern8"></a> _name_match_ and _casting_director_match_ ([Example 9](#wiki-example9))
-1. <a name="pattern9"></a> _name_match_ and _produced_by_match_ ([Example 10](#wiki-example10))
-1. <a name="pattern10"></a> _name_match_ and _executive_produced_by_match_ ([Example 11](#wiki-example11))
-1. <a name="pattern11"></a> _name_match_ and _performances_match_ ([Example 12](#wiki-example12))
-1. <a name="pattern12"></a> _name_match_ and _director_match_ ([Example 13](#wiki-example13), [Example 14](#wiki-example14))
-1. <a name="pattern13"></a> _poster_scene_match_ ([Example 15](#wiki-example15))
-1. <a name="pattern14"></a> _name_match_ and _initial_release_date_match_ and _story_by_match_ ([Example 16](#wiki-example16))
+1. <a name="pattern1"></a> *name_match* and *music_by_match* ([Example 1](#wiki-example1))
+1. <a name="pattern2"></a> *name_match* and *awards_match* ([Example 2](#wiki-example2))
+1. <a name="pattern3"></a> *name_match* and *edited_by_match* ([Example 3](#wiki-example3))
+1. <a name="pattern4"></a> *name_match* and *initial_release_date_match* and *screenplay_by_match* ([Example 4](#wiki-example4), [Example 5](#wiki-example5))
+1. <a name="pattern5"></a> *name_match* and *featured_song_match* ([Example 6](#wiki-example6))
+1. <a name="pattern6"></a> *name_match* and *production_companies_match*  ([Example 7](#wiki-example7))
+1. <a name="pattern7"></a> *name_match* and *cinematographer_match* ([Example 8](#wiki-example8))
+1. <a name="pattern8"></a> *name_match* and *casting_director_match* ([Example 9](#wiki-example9))
+1. <a name="pattern9"></a> *name_match* and *produced_by_match* ([Example 10](#wiki-example10))
+1. <a name="pattern10"></a> *name_match* and *executive_produced_by_match* ([Example 11](#wiki-example11))
+1. <a name="pattern11"></a> *name_match* and *performances_match* ([Example 12](#wiki-example12))
+1. <a name="pattern12"></a> *name_match* and *director_match* ([Example 13](#wiki-example13), [Example 14](#wiki-example14))
+1. <a name="pattern13"></a> *poster_scene_match* ([Example 15](#wiki-example15))
+1. <a name="pattern14"></a> *name_match* and *initial_release_date_match* and *story_by_match* ([Example 16](#wiki-example16))
 
 ### Examples
 
