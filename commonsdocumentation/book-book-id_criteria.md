@@ -3,30 +3,30 @@
 
 ### Features for establishing identity relationships
 
-* **title_match**: There is a _title_match_ if the titles of the books on both the sources are same or match approximately.
+* **title_match**: There is a *title_match* if the titles of the books on both the sources are same or match approximately.
 
-* _**author_match**_: There is an _author_match_ if at least one of the book authors listed under Freebase property /book/written_work/author (Author) matches with the authors on the other source.
-* _**editions_match**_: There is an _editions_match_  if at least one of the book editions (with edition title, year, publisher) listed under freebase property /book/book/editions (Editions) or /book/book/first_edition (First edition) matches with the editions on the other source.
+* ***author_match***: There is an *author_match* if at least one of the book authors listed under Freebase property /book/written_work/author (Author) matches with the authors on the other source.
+* ***editions_match***: There is an _editions_match_  if at least one of the book editions (with edition title, year, publisher) listed under freebase property /book/book/editions (Editions) or /book/book/first_edition (First edition) matches with the editions on the other source.
 
-* _**first_publication_date_match**_: There is a _first_publication_date_match_ if the date (to the day level) that the book was first published in any form (i.e., hardcover, softcover, e-book) listed under freebase property /book/written_work/date_of_first_publication (Date of first publication) is same as the date on the other source. Sometimes only the year of publication may be available and if it matches on both sources, it is a match.
+* ***first_publication_date_match***: There is a *first_publication_date_match* if the date (to the day level) that the book was first published in any form (i.e., hardcover, softcover, e-book) listed under freebase property /book/written_work/date_of_first_publication (Date of first publication) is same as the date on the other source. Sometimes only the year of publication may be available and if it matches on both sources, it is a match.
 
-* _**part_of_series_match**_: There is a _part_of_series_match_ if this book is part of a series and the series listed under the Freebase property /book/written_work/part_of_series (Part of series) matches with the series on the other source.
+* ***part_of_series_match***: There is a *part_of_series_match* if this book is part of a series and the series listed under the Freebase property /book/written_work/part_of_series (Part of series) matches with the series on the other source.
 
-* _**cover_page_match**_:There is a _cover_page_match_ if the illustrated cover page of the book on freebase topic is same as the cover page illustration on the other source.
+* ***cover_page_match***:There is a *cover_page_match* if the illustrated cover page of the book on freebase topic is same as the cover page illustration on the other source.
 
-* _**awards_match**_: There is an _awards_match_ if at least one of the nominations or awards (country/association, category and year) received by the book matches with the nominations or awards on the other source.   
+* ***awards_match***: There is an *awards_match* if at least one of the nominations or awards (country/association, category and year) received by the book matches with the nominations or awards on the other source.   
 
 ### General guidelines for establishing identity between two Books
 Books should not be matched to other incompatible types such as book edition, TV program, or film ([Example 8](#wiki-example8)).
 
 Here are some typical patterns for determining identity of two books:
 
-1. <a name="pattern1"/> _title_match_ and _author_match_ ([Example 1](#wiki-example1))
-1. <a name="pattern2"/> _title_match_ and _first_publication_date_match_ ([Example 2](#wiki-example2))
-1. <a name="pattern3"/> _title_match_ and _part_of_series_match_ ([Example 3](#wiki-example3))
-1. <a name="pattern4"/> _title_match_ and _editions_match_ ([Example 4](#wiki-example4) , [Example 5](#wiki-example5))
-1. <a name="pattern5"/> _title_match_ and _awards_match_ ([Example 6](#wiki-example6))
-1. <a name="pattern6"/> _title_match_ and _cover_page_match_ ([Example 7](#wiki-example7))
+1. <a name="pattern1"/> *title_match* and *author_match* ([Example 1](#wiki-example1))
+1. <a name="pattern2"/> *title_match* and *first_publication_date_match* ([Example 2](#wiki-example2))
+1. <a name="pattern3"/> *title_match* and *part_of_series_match* ([Example 3](#wiki-example3))
+1. <a name="pattern4"/> *title_match* and *editions_match* ([Example 4](#wiki-example4) , [Example 5](#wiki-example5))
+1. <a name="pattern5"/> *title_match* and *awards_match* ([Example 6](#wiki-example6))
+1. <a name="pattern6"/> *title_match* and *cover_page_match* ([Example 7](#wiki-example7))
 
 
 ### Examples 
