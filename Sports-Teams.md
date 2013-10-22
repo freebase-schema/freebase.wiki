@@ -11,7 +11,7 @@
 <a name="introduction"/>
 # Introduction
 
-Sports team refers to an athletic team comprised of athletes. It can be comprised of 2 athletes or even more than hundred. 
+Sports team refers to an athletic team comprised of athletes. A sports team is two or more athletes working toward an objective in a competitive sport. Sports teams can be composed of professional or amateur athletes and can compete in the same sport for any period of time, even for a single match or game.
 
 Each sports team is involved in a certain sport, e.g football, basketball,baseball  etc.
 
@@ -24,7 +24,7 @@ Each sports team is involved in a certain sport, e.g football, basketball,baseba
 
 Let’s think about what are the key "ingredients" of a sports team.
 
-The first and the most important would be the roster, in other words the athletes who are members of the team. If there were no athletes on the team, we couldn’t call it a team.
+The first and the most important would be the roster, in other words the athletes who are members of the team. 
 
 Let’s take a look at a few roster examples:
 
@@ -40,7 +40,7 @@ Most likely everyone will immediately notice the difference in roster size or th
 
 Now let us look at the similarities on the 3 rosters above.
 
-Try to imagine you were a player on one of those 3 teams. What would you need to have in order to get out on the court/pitch  and take part in an official game?
+Try to imagine you were a player on one of those 3 teams. What would you need to have in order to get out on the court/playing field  and take part in an official game?
 
 <a name="squadnumber"/>
 ## Squad number
@@ -91,7 +91,7 @@ Usually, the responsibilities  of a head head coach include (but not limited to)
 
 * Selecting the team of players for matches, and their formation.
 
-* Planning the strategy, and instructing the same on the pitch.
+* Planning the strategy, and instructing the same on the field/court.
 
 * Delegating duties to the coaching and medical staff.
 
