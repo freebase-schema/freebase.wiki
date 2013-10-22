@@ -1,29 +1,28 @@
 ## Identity Criterion for Author type
 
 
+### Features for establishing identity __relationships__
+* ***name_match***: There is a *name_match* if the names of the book authors or aliases on both the sources are same or match approximately. Sometimes author names may have initials, prefix, maiden names, nick names. These should be taken into consideration.
 
-### Features for establishing identity relationships
-* _**name_match**_: There is a _name_match_ if the names of the book authors or aliases on both the sources are same or match approximately. Sometimes author names may have initials, prefix, maiden names, nick names. These should be taken into consideration.
+* ***works_written_match***: There is a *works_written_match* if at least one of the written literary works listed in Freebase property /book/author/works_written (Works written) matches with the written works on the other source.
 
-* _**works_written_match**_: There is a _works_written_match_ if at least one of the written literary works listed in Freebase property /book/author/works_written (Works written) matches with the written works on the other source.
+* ***works_edited_match***: There is a *works_edited_match* if at least one of the edited literary works listed in Freebase property /book/author/works_edited (Works edited) matches with the edited works on the other source.
 
-* _**works_edited_match**_: There is a ''works_edited_match'' if at least one of the edited literary works listed in Freebase property /book/author/works_edited (Works edited) matches with the edited works on the other source.
+* ***series_written_match***: There is a *series_written_match* if at least one of the written or contributed by literary work series listed in Freebase property /book/author/series_written_or_contributed_to (Series Written (or Contributed To))  matches with the series on the other source.
 
-* _**series_written_match**_: There is a _series_written_match_ if at least one of the written or contributed by literary work series listed in Freebase property /book/author/series_written_or_contributed_to (Series Written (or Contributed To))  matches with the series on the other source.
+* ***contributing_author_match***: There is a *contributing_author_match* if at least one of the author’s contribution work listed in Freebase property /book/author/contributing_author_match (Contributing author to)  matches with the contributing works on the other source.
 
-* _**contributing_author_match**_: There is a _contributing_author_match_ if at least one of the author’s contribution work listed in Freebase property /book/author/contributing_author_match (Contributing author to)  matches with the contributing works on the other source.
-
-* _**awards_match**_: There is an _awards_match_ if at least one of the nominations or awards (country/association, category and year) received by the author listed in Freebase topic matches with the nominations or awards on the other source.
+* ***awards_match***: There is an *awards_match* if at least one of the nominations or awards (country/association, category and year) received by the author listed in Freebase topic matches with the nominations or awards on the other source.
 
 
 ## General guidelines for establishing identity between two Authors
 Here are some typical patterns for determining identity of two book authors:
 
-1. <a name="pattern1"></a> _name_match_ and _works_written_match_. ([Example 1](#wiki-example1))
-1. <a name="pattern2"></a> _name_match_ and _works_edited_match_. ([Example 2](#wiki-example2))
-1. <a name="pattern3"></a> _name_match_ and _series_written_match_. ([Example 3](#wiki-example3))
-1. <a name="pattern4"></a> _name_match_ and _contributing_author_match_. ([Example 4](#wiki-example4))
-1. <a name="pattern5"></a> _name_match_ and _awards_match_.  ([Example 5](#wiki-example5))
+1. <a name="pattern1"></a> *name_match* and *works_written_match*. ([Example 1](#wiki-example1))
+1. <a name="pattern2"></a> *name_match* and *works_edited_match*. ([Example 2](#wiki-example2))
+1. <a name="pattern3"></a> *name_match* and *series_written_match*. ([Example 3](#wiki-example3))
+1. <a name="pattern4"></a> *name_match* and *contributing_author_match*. ([Example 4](#wiki-example4))
+1. <a name="pattern5"></a> *name_match* and *awards_match*.  ([Example 5](#wiki-example5))
 
 
 
