@@ -2,8 +2,9 @@
 
 ### Features for establishing identity relationships
 
-* **_name_match_**: There is a _name_match_ if the name of the locations or their aliases listed on both the sources match. Sometimes location names may match approximately, may be localized or may be abbreviated on the sources (For ex. SC vs South Carolina or SoCal vs Southern California) . 
-* **_geographic_region_compatibility_**: The locations listed on both the sources have _geographic_region_compatibility_ if the semantic types for external topic and freebase topic match with values in column 1 and column 2 in one of the rows in the table below, and the compatibility column has a YES in the same row.
+* ***name_match***: There is a *name_match* if the name of the locations or their aliases listed on both the sources match. Sometimes location names may match approximately, may be localized or may be abbreviated on the sources (For ex. SC vs South Carolina or SoCal vs Southern California) . 
+
+* ***geographic_region_compatibility***: The locations listed on both the sources have *geographic_region_compatibility* if the semantic types for external topic and freebase topic match with values in column 1 and column 2 in one of the rows in the table below, and the compatibility column has a YES in the same row.
 
 | External Source Type | Freebase Semantic Type | Compatibility |
 | ------------- |:-------------:|:-----:|
@@ -17,23 +18,23 @@
 | state, region, or province | /location/neighborhood | NO |
 | state, region, or province | /location/administrative_division | YES |
 
-* **_geolocation_match_**: There is a _geolocation_match_ if the latitudes and longitudes from property /location/location/geolocation match with the latitudes and longitudes of the location on the other source. In particular if the difference in distance emanating from different geocodes (computed [[here|http://www.movable-type.co.uk/scripts/latlong.html]]) is around 5% or less of the area of the entity being compared, then it is a geolocation_match. (The reason that the area of the entity is used to compare with the distance difference is that entity areas are readily available while lengths and widths of entities are difficult to find in information sources)
+* ***geolocation_match***: There is a *geolocation_match* if the latitudes and longitudes from property /location/location/geolocation match with the latitudes and longitudes of the location on the other source. In particular if the difference in distance emanating from different geocodes (computed [[here|http://www.movable-type.co.uk/scripts/latlong.html]]) is around 5% or less of the area of the entity being compared, then it is a geolocation_match. (The reason that the area of the entity is used to compare with the distance difference is that entity areas are readily available while lengths and widths of entities are difficult to find in information sources)
 
-* _**contains_match**_: There is a _contains_match_ if the Freebase location contains a smaller location listed in Freebase property /location/location/contains, and it matches with the smaller location that the location on the other source contains.
+* ***contains_match***: There is a *contains_match* if the Freebase location contains a smaller location listed in Freebase property /location/location/contains, and it matches with the smaller location that the location on the other source contains.
 
-* _**contained_by_match**_: There is a _contained_by_match_ if the Freebase location is contained by a bigger location listed in Freebase property /location/location/containedby, and it matches with the bigger location that the other source location is contained by. The contained_by location should be at fine-grained enough level so as to be discriminating, for example not as large as Earth or Northern Hemisphere.
+* ***contained_by_match***: There is a *contained_by_match* if the Freebase location is contained by a bigger location listed in Freebase property /location/location/containedby, and it matches with the bigger location that the other source location is contained by. The contained_by location should be at fine-grained enough level so as to be discriminating, for example not as large as Earth or Northern Hemisphere.
 
-* _**USBG_name_match**_: USBG is a name given to a location by the United States Board on Geographic Names. There is a _USBG_name_match_ if the USBG name in Freebase property /location/location/usbg_name matches with the USBG name on the other source.
+* ***USBG_name_match***: USBG is a name given to a location by the United States Board on Geographic Names. There is a *USBG_name_match* if the USBG name in Freebase property /location/location/usbg_name matches with the USBG name on the other source.
 
-* _**GNIS_ID_match**_: GNIS is an ID for features cataloged by the United States Geographic Names Information System. There is a _GNIS_ID_match_ if the GNIS ID for the location listed in Freebase property /location/location/gnis_feature_id is same on both the sources.
+* ***GNIS_ID_match***: GNIS is an ID for features cataloged by the United States Geographic Names Information System. There is a *GNIS_ID_match* if the GNIS ID for the location listed in Freebase property /location/location/gnis_feature_id is same on both the sources.
 
-* _**GEOnet_Feature_ID_match**_: GEOnet Feature ID is a unique Feature ID used by GeoNet for features outside of the United States. There is a _GEOnet_Feature_ID_match_ if the GEOnet Feature ID listed in Freebase property /location/location/gns_ufi matches with the GEOnet Feature ID on the other source.
+* ***GEOnet_Feature_ID_match***: GEOnet Feature ID is a unique Feature ID used by GeoNet for features outside of the United States. There is a *GEOnet_Feature_ID_match* if the GEOnet Feature ID listed in Freebase property /location/location/gns_ufi matches with the GEOnet Feature ID on the other source.
 
-* _**street_address_match**_: There is a _street_address_match_ if the complete address of the location (including street name, city, state, and country) listed in Freebase property /location/location/street_address matches with the street address on the other source.
+* ***street_address_match***: There is a *street_address_match* if the complete address of the location (including street name, city, state, and country) listed in Freebase property /location/location/street_address matches with the street address on the other source.
 
-* _**events_match**_: There is an _events_match_ between the sources if one or more events that happened at this location listed in Freebase property /location/location/events match with the events on the other source. Events should be distinctive enough such as famous conferences/treaties, wars/battles, natural calamities, big sports competitions, awards ceremonies.
+* ***events_match***: There is an *events_match* between the sources if one or more events that happened at this location listed in Freebase property /location/location/events match with the events on the other source. Events should be distinctive enough such as famous conferences/treaties, wars/battles, natural calamities, big sports competitions, awards ceremonies.
 
-* _**people_born_here_match**_: There is a _people_born_here_match_ between the sources if one or more famous people born in this location listed in the Freebase topic blurb match in both the sources.
+* ***people_born_here_match***: There is a *people_born_here_match* between the sources if one or more famous people born in this location listed in the Freebase topic blurb match in both the sources.
 
 
 ### General guidelines for establishing identity between two locations 
@@ -41,15 +42,15 @@ As a general rule of thumb, locations should not be merged if one of the topics 
 
 Here are some typical patterns for determining identity of two locations:
 
-1.  <a name="pattern1"></a> _name_match_ and  _geographic_region_compatibility_ and _geolocation_match_  ([Example 1](#wiki-example1), [Example 2](#wiki-example2)). ([Example 8](#wiki-example8) for counterexample)
-1.  <a name="pattern2"></a> _name_match_ and _geographic_region_compatibility_ and _contains_match_ ([Example 3](#wiki-example3))
-1.  <a name="pattern3"></a> _name_match_ and _geographic_region_compatibility_ and _contained_by_match_ ([Example 4](#wiki-example4))
-1.  <a name="pattern4"></a> _name_match_ and _street_address_match_ ([Example 5](#wiki-example5))
-1.  <a name="pattern5"></a> _name_match_ and _geographic_region_compatibility_ and _events_match_ ([Example 6](#wiki-example6))
-1.  <a name="pattern6"></a> _name_match_ and _USBG_name_match_ 
-1.  <a name="pattern7"></a> _GNIS_ID_match_
-1.  <a name="pattern8"></a> _GEOnet_Feature_ID_match_ 
-1.  <a name="pattern9"></a> _name_match_ and _people_born_here_match_ ([Example 7](#wiki-example7))
+1.  <a name="pattern1"></a> *name_match* and  *geographic_region_compatibility* and *geolocation_match*  ([Example 1](#wiki-example1), [Example 2](#wiki-example2)). ([Example 8](#wiki-example8) for counterexample)
+1.  <a name="pattern2"></a> *name_match* and *geographic_region_compatibility* and *contains_match* ([Example 3](#wiki-example3))
+1.  <a name="pattern3"></a> *name_match* and *geographic_region_compatibility* and *contained_by_match* ([Example 4](#wiki-example4))
+1.  <a name="pattern4"></a> *name_match* and *street_address_match* ([Example 5](#wiki-example5))
+1.  <a name="pattern5"></a> *name_match* and *geographic_region_compatibility* and *events_match* ([Example 6](#wiki-example6))
+1.  <a name="pattern6"></a> *name_match* and *USBG_name_match* 
+1.  <a name="pattern7"></a> *GNIS_ID_match*
+1.  <a name="pattern8"></a> *GEOnet_Feature_ID_match* 
+1.  <a name="pattern9"></a> *name_match* and *people_born_here_match* ([Example 7](#wiki-example7))
 
 <br/><br/>
 
