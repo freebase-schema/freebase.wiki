@@ -20,29 +20,29 @@
 
 ### Features for establishing identity relationships
 
-* _**name_match**_ : There is a _name_match_ if the names of the politicians or their aliases on both the sources match. The match may also be approximate due to the topics having politician's maiden names, nick names, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
+* ***name_match*** : There is a *name_match* if the names of the politicians or their aliases on both the sources match. The match may also be approximate due to the topics having politician's maiden names, nick names, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
 
-* _**government_positions_held_match**_ : There is a _government_positions_held_match_ if at least one of the government positions and the position tenure listed in Freebase property /government/politician/government_positions_held (Government Positions Held) matches with the government positions on the other source.
+* ***government_positions_held_match*** : There is a *government_positions_held_match* if at least one of the government positions and the position tenure listed in Freebase property /government/politician/government_positions_held (Government Positions Held) matches with the government positions on the other source.
 
-* _**party_match**_: There is a _party_match_  if at least one of the politician’s affiliated political party listed in Freebase property /government/politician/party (Party) matches with the parties on the other source.
+* ***party_match***: There is a *party_match*  if at least one of the politician’s affiliated political party listed in Freebase property /government/politician/party (Party) matches with the parties on the other source.
 
-* _**election_campaigns_match**_: There is an _election_campaign_match_  if at least one of the election campaigns listed in Freebase property /government/politician/election_campaigns (Election campaigns) matches with the election campaigns on the other source.
+* ***election_campaigns_match***: There is an *election_campaign_match* if at least one of the election campaigns listed in Freebase property /government/politician/election_campaigns (Election campaigns) matches with the election campaigns on the other source.
 
-* _**legislative_committees_served_on_match**_ : There is a _legislative_committees_served_on_match_  if at least one of the politician’s legislative committees listed in Freebase property /government/politician/legislative_committees_served_on (Legislative committees served on) matches with the legislative committees on the other source.
+* ***legislative_committees_served_on_match*** : There is a *legislative_committees_served_on_match*  if at least one of the politician’s legislative committees listed in Freebase property /government/politician/legislative_committees_served_on (Legislative committees served on) matches with the legislative committees on the other source.
 
 
 ### General guidelines for establishing identity between two politicians
 Here are some typical patterns for determining identity of two politicians:
 
 
-1. <a name="pattern43.1"></a> _name_match_ and _government_positions_held_match_
+1. <a name="pattern43.1"></a> *name_match* and *government_positions_held_match*
 ([Example 1](#wiki-example43.1))
 
-2. <a name="pattern43.2"></a> _name_match_ and _party_match_ ([Example 2](#wiki-example43.2))
+2. <a name="pattern43.2"></a> *name_match* and *party_match* ([Example 2](#wiki-example43.2))
 
-3. <a name="pattern43.3"></a> _name_match_ and _election_campaign_match_ . ([Example 3](#wiki-example43.3))
+3. <a name="pattern43.3"></a> *name_match* and *election_campaign_match* . ([Example 3](#wiki-example43.3))
 
-4. <a name="pattern43.4"></a> _name_match_ and _legislative_committees_served_on_match_ . ([Example 4](#wiki-example43.4))
+4. <a name="pattern43.4"></a> *name_match* and *legislative_committees_served_on_match* . ([Example 4](#wiki-example43.4))
 
 ### Additional Patterns and Features
 [[Identity features, patterns and examples|people-person-id_criteria]] for [[/people/person/|https://www.freebase.com/people/person]] type are also applicable for establishing identity in type [[/government/politician|http://www.freebase.com/government/politician]].
@@ -98,32 +98,32 @@ Here are some typical patterns for determining identity of two politicians:
 
 ### Features for establishing identity relationships
 
-* _**name_match**_: There is a _name_match_ if the business issues’ names match on both the sources. Sometimes issue names may include or exclude parts such as “common”, “stock”, “share” etc. For ex: “GE share’ vs “General Electric Co Common Stock”.
+* ***name_match***: There is a *name_match* if the business issues’ names match on both the sources. Sometimes issue names may include or exclude parts such as “common”, “stock”, “share” etc. For ex: “GE share’ vs “General Electric Co Common Stock”.
 
-* _**issuer_match**_: There is an _issuer_match_ if the business issuer which issued the issue listed in Freebase property /business/issue/issuer (Issuer) matches on both the sources. 
+* ***issuer_match***: There is an *issuer_match* if the business issuer which issued the issue listed in Freebase property /business/issue/issuer (Issuer) matches on both the sources. 
 
-* _**type_of_issue_match**_: There is a ''type_of_issue_match'' if the business issue type listed in freebase property/issue/type_of_issue(Type of Issue) is same on both the sources.
+* ***type_of_issue_match***: There is a *type_of_issue_match* if the business issue type listed in freebase property/issue/type_of_issue(Type of Issue) is same on both the sources.
 
-* _**trading_symbol_match**_: There is a _trading_symbol_match_ if the business trading symbol listed in Freebase property /business/issue/trading_symbol (Trading symbol) matches with the trading symbol on the other source.
+* ***trading_symbol_match***: There is a *trading_symbol_match* if the business trading symbol listed in Freebase property /business/issue/trading_symbol (Trading symbol) matches with the trading symbol on the other source.
 
-* _**holders_match**_: There is a _holders_match_ if at least one of the issue holders listed on Freebase property /business/issue/holder (Holders) matches on both the sources.
+* ***holders_match***: There is a *holders_match* if at least one of the issue holders listed on Freebase property /business/issue/holder (Holders) matches on both the sources.
 
-* _**first_issued_match**_ : There is a _first_issued_match_ if the date (year is enough) that the issue was first issued on matches with the date on the other source.
+* ***first_issued_match*** : There is a *first_issued_match* if the date (year is enough) that the issue was first issued on matches with the date on the other source.
 
-* _**cancellation_date_match**_ : There is a _cancellation_date_match_ if the date (year is enough) that the issue was cancelled on matches with the date on the other source.
+* ***cancellation_date_match*** : There is a *cancellation_date_match* if the date (year is enough) that the issue was cancelled on matches with the date on the other source.
 
 ### General guidelines for establishing identity between two business issues  
 Here are some typical patterns for determining identity of business issues:
 
-1. <a name="pattern35.1"></a> _name_match_ and _issuer_match_ and _type_of_issue_match_. ([Example 1](#wiki-example35.1))
+1. <a name="pattern35.1"></a> *name_match* and *issuer_match* and *type_of_issue_match*. ([Example 1](#wiki-example35.1))
 
-2. <a name="pattern35.2"></a> _name_match_ and _trading_symbol_match_ ([Example 2](#wiki-example35.2))
+2. <a name="pattern35.2"></a> *name_match* and *trading_symbol_match* ([Example 2](#wiki-example35.2))
 
-3. <a name="pattern35.3"></a> _name_match_ and _holders_match_ ([Example 3](#wiki-example35.3))
+3. <a name="pattern35.3"></a> *name_match* and *holders_match* ([Example 3](#wiki-example35.3))
 
-4. <a name="pattern35.4"></a> _name_match_ and _first_issued_match_ ([Example 4](#wiki-example35.4))
+4. <a name="pattern35.4"></a> *name_match* and *first_issued_match* ([Example 4](#wiki-example35.4))
 
-5. <a name="pattern35.5"></a> _name_match_ and _cancellation_date_match_ ([Example 5](#wiki-example35.5))
+5. <a name="pattern35.5"></a> *name_match* and *cancellation_date_match* ([Example 5](#wiki-example35.5))
 
 
 ### Examples
@@ -186,14 +186,14 @@ Here are some typical patterns for determining identity of business issues:
 
 ### Features for establishing identity relationships
 
-* _**name_match**_: There is a _name_match_ if the employer names or aliases match on both the sources. Sometimes the names may be abbreviated such as IBM vs International Business Machines.
+* ***name_match***: There is a *name_match* if the employer names or aliases match on both the sources. Sometimes the names may be abbreviated such as IBM vs International Business Machines.
 
-* _**employee_match**_: There is an _employee_match_ if at least one of the employees and their tenures or titles listed in Freebase property /business/employer/employees (Employees and other personnel) match on both the sources.
+* ***employee_match***: There is an *employee_match* if at least one of the employees and their tenures or titles listed in Freebase property /business/employer/employees (Employees and other personnel) match on both the sources.
 
 ### General guidelines for establishing identity between two Employers
 Here are some typical patterns for determining identity of employers:
 
-1. <a name="pattern37.1"></a> _name_match_ and _employee_match_. ([Example 1](#wiki-example37.1))
+1. <a name="pattern37.1"></a> *name_match* and *employee_match*. ([Example 1](#wiki-example37.1))
 
 ### Examples
 
@@ -216,25 +216,25 @@ Here are some typical patterns for determining identity of employers:
 
 ### Features for establishing identity relationships
 
-* _**name_match**_: There is a _name_match_ if the business operation names or aliases match on both the sources. Sometimes the names may be abbreviated such as PWC vs PricewaterhouseCoopers.
+* ***name_match***: There is a *name_match* if the business operation names or aliases match on both the sources. Sometimes the names may be abbreviated such as PWC vs PricewaterhouseCoopers.
 
-* _**major_customer_match**_: There is a _major_customer_match_ if at least one of the big customers of the business operation listed in Freebase property /business/business_operation/major_customer (Major customer) matches with the customers on the other  source.
+* ***major_customer_match***: There is a *major_customer_match* if at least one of the big customers of the business operation listed in Freebase property /business/business_operation/major_customer (Major customer) matches with the customers on the other  source.
 
-* _**industry_match**_: There is an _industry_match_ if the industry that the business operation operates in listed in Freebase property /business/business_operation/industry (Industry) matches with the industry on the other source.
+* ***industry_match***: There is an *industry_match* if the industry that the business operation operates in listed in Freebase property /business/business_operation/industry (Industry) matches with the industry on the other source.
 
-* _**competitive_space_match**_: There is a competitive_space_match if the business operation has brands and products in a competitive space listed in Freebase property /business/business_operation/competitive_space (Competitive space) and it matches with the competitive space on the other source. 
+* ***competitive_space_match***: There is a *competitive_space_match* if the business operation has brands and products in a competitive space listed in Freebase property /business/business_operation/competitive_space (Competitive space) and it matches with the competitive space on the other source. 
 
 
 ### General guidelines for establishing identity between two Business Operations
 Here are some typical patterns for determining identity of two Business Operations:
 
-1. <a name="pattern38.1"></a> _name_match_ and _major_customer_match_
+1. <a name="pattern38.1"></a> *name_match* and *major_customer_match*
 ([Example 1](#wiki-example38.1))
 
-2. <a name="pattern38.2"></a> _name_match_ and _industry_match_
+2. <a name="pattern38.2"></a> *name_match* and *industry_match*
 ([Example 2](#wiki-example38.2))
 
-3. <a name="pattern38.3"></a> _name_match_ and _competitive_space_match_ ([Example 3](#wiki-example38.3))
+3. <a name="pattern38.3"></a> *name_match* and *competitive_space_match* ([Example 3](#wiki-example38.3))
 
 
 ### Examples
@@ -277,30 +277,30 @@ Here are some typical patterns for determining identity of two Business Operatio
 
 ### Features for establishing identity relationships
 
-* _**name_match**_: There is a _name_match_ if the names or aliases of football players match on both the sources. The match may also be approximate due to the topics having player nicknames, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
+* ***name_match***: There is a *name_match* if the names or aliases of football players match on both the sources. The match may also be approximate due to the topics having player nicknames, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
 
-* _**matches_played**_: There is a _matches_played_match_ if at least one of the matches played by the player listed in Freebase property /soccer/football_player/matches_played (Matches played) match on both the sources.
+* ***matches_played***: There is a *matches_played_match* if at least one of the matches played by the player listed in Freebase property /soccer/football_player/matches_played (Matches played) match on both the sources.
 
-* _**transfers_match**_: There is a _transfers_match_ if at least one of the player's selling or purchasing teams listed in Freebase property /soccer/football_player/transfers (Transfers) matches with the selling or purchasing teams on the other source.
+* ***transfers_match***: There is a *transfers_match* if at least one of the player's selling or purchasing teams listed in Freebase property /soccer/football_player/transfers (Transfers) matches with the selling or purchasing teams on the other source.
 
-* _**loans_match**_: There is a _loans_match_ if at least one of the player’s lending or borrowing teams listed in Freebase property /soccer/football_player/loans (Loans) matches with the lending or borrowing teams on the other source. 
+* ***loans_match***: There is a *loans_match* if at least one of the player’s lending or borrowing teams listed in Freebase property /soccer/football_player/loans (Loans) matches with the lending or borrowing teams on the other source. 
 
-* _**goals_scored_match**_: There is a _goals_scored_match_ if at least one of the goals scored by the player listed in Freebase property /soccer/football_player/goals_scored (Goals scored) matches with the goals on the other source.
+* ***goals_scored_match***: There is a *goals_scored_match* if at least one of the goals scored by the player listed in Freebase property /soccer/football_player/goals_scored (Goals scored) matches with the goals on the other source.
 
-* _**disciplinary_action_match**_: There is a _disciplinary_action_match_ if at least one of the disciplinary actions taken against the player listed in Freebase property /soccer/football_player/disciplinary_action (Disciplinary action) matches with the disciplinary actions on the other source.
+* ***disciplinary_action_match***: There is a *disciplinary_action_match* if at least one of the disciplinary actions taken against the player listed in Freebase property /soccer/football_player/disciplinary_action (Disciplinary action) matches with the disciplinary actions on the other source.
 
 ### General guidelines for establishing identity between two Soccer Football Players
 Here are some typical patterns for determining identity of soccer football players:
 
-1. <a name="pattern40.1"></a>  _name_match_ and _matches_played_match_ . ([Example 1](#wiki-example40.1))
+1. <a name="pattern40.1"></a>  *name_match* and *matches_played_match* . ([Example 1](#wiki-example40.1))
 
-2. <a name="pattern40.2"></a> _name_match_ and _transfers_match_ . ([Example 2](#wiki-example40.2))
+2. <a name="pattern40.2"></a> *name_match* and *transfers_match* . ([Example 2](#wiki-example40.2))
 
-3. <a name="pattern40.3"></a> _name_match and _loans_match_ . ([Example 3](#wiki-example40.3))
+3. <a name="pattern40.3"></a> *name_match* and *loans_match* . ([Example 3](#wiki-example40.3))
 
-4. <a name="pattern40.4"></a> _name_match_ and _goals_scored_match_ . ([Example 4](#wiki-example40.4))
+4. <a name="pattern40.4"></a> *name_match* and *goals_scored_match* . ([Example 4](#wiki-example40.4))
 
-5. <a name="pattern40.5"></a> _name_match_ and _disciplinary_action_match_ . ([Example 5](#wiki-example40.5))
+5. <a name="pattern40.5"></a> *name_match* and *disciplinary_action_match* . ([Example 5](#wiki-example40.5))
 
 
 ### Additional Patterns and Features
@@ -369,92 +369,92 @@ Identity features, Patterns and Examples for following types are also applicable
 
 ### Features for establishing identity relationships
 
-* _**name_match**_: There is a _name_match_ if the names of the organizations listed on both the sources are same or match approximately. Sometimes the names may be abbreviated. For ex. EU vs European Union or UN vs United Nations.
+* ***name_match***: There is a *name_match* if the names of the organizations listed on both the sources are same or match approximately. Sometimes the names may be abbreviated. For ex. EU vs European Union or UN vs United Nations.
 
-* _**headquarters_match**_: There is a _headquarters_match_ if the organization headquarters address (including city, state, and country) listed in Freebase property /organization/organization/headquarters (Headquarters) matches with the headquarters address on the other source.
+* ***headquarters_match***: There is a *headquarters_match* if the organization headquarters address (including city, state, and country) listed in Freebase property /organization/organization/headquarters (Headquarters) matches with the headquarters address on the other source.
 
-* _**date_founded_match**_: There is a _date_founded_match_ if the organization founding date listed in Freebase property /organization/organization/date_founded (Date founded) matches with the date on the other source.
+* ***date_founded_match***: There is a *date_founded_match* if the organization founding date listed in Freebase property /organization/organization/date_founded (Date founded) matches with the date on the other source.
 
-* _**place_founded_match**_: There is a _place_founded_match_ if the organization founded place listed in Freebase property /organization/organization/place_founded (Place founded) matches with the place on the other source.
+* ***place_founded_match***: There is a *place_founded_match* if the organization founded place listed in Freebase property /organization/organization/place_founded (Place founded) matches with the place on the other source.
 
-* _**founders_match**_: There is a _founders_match_ if at least one of the organization founders listed in Freebase property /organization/organization/founder (Founder) matches with the founders on the other source.
+* ***founders_match***: There is a *founders_match* if at least one of the organization founders listed in Freebase property /organization/organization/founder (Founder) matches with the founders on the other source.
 
-* _**board_members_match**_: There is a _board_members_match_ if at least one of the organization board members listed in Freebase property /organization/organization/board_members (Board members) matches with the board members on the other source.
+* ***board_members_match***: There is a *board_members_match* if at least one of the organization board members listed in Freebase property /organization/organization/board_members (Board members) matches with the board members on the other source.
 
-* _**involved_in_merger_match**_: There is an _involved_in_merger_match_ if the organization  merger information listed in Freebase property /organization/organization/involved_in_merger  (Involved in merger) matches with the merger information on the other source.
+* ***involved_in_merger_match***: There is an *involved_in_merger_match* if the organization  merger information listed in Freebase property /organization/organization/involved_in_merger  (Involved in merger) matches with the merger information on the other source.
 
-* _**product_of_merger_match**_: There is a _product_of_merger_match_ if the organization has been created from a merger of organizations and merger information listed in Freebase property /organization/organization/product_of_merger (Product of merger) matches with the merger information on the other source.
+* ***product_of_merger_match***: There is a *product_of_merger_match* if the organization has been created from a merger of organizations and merger information listed in Freebase property /organization/organization/product_of_merger (Product of merger) matches with the merger information on the other source.
 
-* _**email_match**_: There is an _email_match_ if at least one of the organization emails listed in Freebase property /organization/organization/email (Email) matches with the emails on the other source.
+* ***email_match***: There is an *email_match* if at least one of the organization emails listed in Freebase property /organization/organization/email (Email) matches with the emails on the other source.
 
-* _**phone no_match**_: There is a _phone_no_match_ if at least one of the organization phone numbers listed in Freebase property /organization/organization/phone_number (Phone number) matches with the phone number on the other source.
+* ***phone no_match***: There is a *phone_no_match* if at least one of the organization phone numbers listed in Freebase property /organization/organization/phone_number (Phone number) matches with the phone number on the other source.
 
-* _**spun_off_from_match**_: There is a _spun_off_from_match_ if the organization has spun off from another organization and spun off information listed under Freebase property /organization/organization/spun_off_from (Spun Off from) matches with the information on the other source.
+* ***spun_off_from_match***: There is a *spun_off_from_match* if the organization has spun off from another organization and spun off information listed under Freebase property /organization/organization/spun_off_from (Spun Off from) matches with the information on the other source.
 
-* _**spin_off_match**_: There is a _spin_off_match_ if at least one of the organizations that has spun off listed in Freebase property /organization/organization/spin_off (Spin Off) matches with the spun off organization on the other source.
+* ***spin_off_match***: There is a *spin_off_match* if at least one of the organizations that has spun off listed in Freebase property /organization/organization/spin_off (Spin Off) matches with the spun off organization on the other source.
 
-* _**parent_match**_: There is a _parent_match_ if the parent organization listed in Freebase property /organization/organization/parent (Parent) matches with the parent organization on the other source.
+* ***parent_match***: There is a *parent_match* if the parent organization listed in Freebase property /organization/organization/parent (Parent) matches with the parent organization on the other source.
 
-* _**child_match**_: There is a _child_match_ if the child organization listed in Freebase property /organization/organization/child (Child) matches with the child organization on the other source.
+* ***child_match***: There is a *child_match* if the child organization listed in Freebase property /organization/organization/child (Child) matches with the child organization on the other source.
 
-* _**previous_names_match**_: There is a  _previous_names_match_ if at least one of the organization’s previous names listed in Freebase property /organization/organization/previous_names (Previous names) matches with the previous names on the other source.
+* ***previous_names_match***: There is a  *previous_names_match* if at least one of the organization’s previous names listed in Freebase property /organization/organization/previous_names (Previous names) matches with the previous names on the other source.
 
-* _**locations_match**_: There is a  _locations_match_ if at least one of the organization locations such as offices, stores, outlets, plants, campuses listed in Freebase property /organization/organization/organization_locations (Organization_location) matches with the organization locations on the other source.
+* ***locations_match***: There is a  *locations_match* if at least one of the organization locations such as offices, stores, outlets, plants, campuses listed in Freebase property /organization/organization/organization_locations (Organization_location) matches with the organization locations on the other source.
 
-* _**acquired_by_match**_: There is an _acquired_by_match_ if the organization has been acquired by another organization and the acquiring organization listed in Freebase property /organization/organization/acquired_by (Acquired_By) matches with the acquiring organization on the other source.
+* ***acquired_by_match***: There is an *acquired_by_match* if the organization has been acquired by another organization and the acquiring organization listed in Freebase property /organization/organization/acquired_by (Acquired_By) matches with the acquiring organization on the other source.
 
-* _**organizations_acquired_match**_: There is an _organizations_acquired_match_ if at least one of the acquired organizations listed in Freebase property /organization/organization/companies_acuired (Organizations acquired) matches with the acquired organizations on the other source.
+* ***organizations_acquired_match***: There is an *organizations_acquired_match* if at least one of the acquired organizations listed in Freebase property /organization/organization/companies_acuired (Organizations acquired) matches with the acquired organizations on the other source.
 
-* _**leadership_match**_: There is a  _leadership_match_ if at least one of the organization leaders listed in Freebase property /organization/organization/leadership (Leadership) matches with the leaders on the other source.
+* ***leadership_match***: There is a  *leadership_match* if at least one of the organization leaders listed in Freebase property /organization/organization/leadership (Leadership) matches with the leaders on the other source.
 
-* _**partnership_match**_: There is a _partnership_match_ if at least one of the organization partners listed in Freebase property /organization/organization/partnerships (Partnerships) match with the partners on the other source. 
+* ***partnership_match***: There is a *partnership_match* if at least one of the organization partners listed in Freebase property /organization/organization/partnerships (Partnerships) match with the partners on the other source. 
 
-* _**slogan_match**_: There is a _slogan_match_ if at least one of the company slogans listed in Freebase property /organization/organization/slogan (Slogan) match with the slogans on the other source.
+* ***slogan_match***: There is a *slogan_match* if at least one of the company slogans listed in Freebase property /organization/organization/slogan (Slogan) match with the slogans on the other source.
 
 
 ### General guidelines for establishing identity between two Organizations  
 Here are some typical patterns for determining identity of two Organizations:
 
-1. <a name="pattern39.1"></a> _name_match_ and _headquarters_match_ . ([Example 1](#wiki-example39.1))
+1. <a name="pattern39.1"></a> *name_match* and *headquarters_match* . ([Example 1](#wiki-example39.1))
   
-2. <a name="pattern39.2"></a> _name_match_ and _date_founded_match_ . ([Example 2](#wiki-example39.2))
+2. <a name="pattern39.2"></a> *name_match* and *date_founded_match* . ([Example 2](#wiki-example39.2))
 
-3. <a name="pattern39.3"></a> _name_match_ and _place_founded_match_ . ([Example 3](#wiki-example39.3))
+3. <a name="pattern39.3"></a> *name_match* and *place_founded_match* . ([Example 3](#wiki-example39.3))
 
-4. <a name="pattern39.4"></a> _name_match_ and _founders_match_ . ([Example 4](#wiki-example39.4))
+4. <a name="pattern39.4"></a> *name_match_ and _founders_match* . ([Example 4](#wiki-example39.4))
 
-5. <a name="pattern39.5"></a> _name_match_ and board_members_match_ . ([Example 5](#wiki-example39.5))  
+5. <a name="pattern39.5"></a> *name_match* and *board_members_match* . ([Example 5](#wiki-example39.5))  
 
-6. <a name="pattern39.6"></a> _name_match_ and _involved_in_merger_match_ . ([Example 6](#wiki-example39.6))
+6. <a name="pattern39.6"></a> *name_match* and *involved_in_merger_match* . ([Example 6](#wiki-example39.6))
 
-7. <a name="pattern39.7"></a> _name_match_ and _product_of_merger_match_ . 
+7. <a name="pattern39.7"></a> *name_match* and *product_of_merger_match* . 
 ([Example 7](#wiki-example39.7))
 
-8. <a name="pattern39.8"></a> _name_match_ and _email_match_ . ([Example 8](#wiki-example39.8)) 
+8. <a name="pattern39.8"></a> *name_match* and *email_match* . ([Example 8](#wiki-example39.8)) 
  
-9. <a name="pattern39.9"></a> _name_match_ and _phone_no_match_ . ([Example 9](#wiki-example39.9))
+9. <a name="pattern39.9"></a> *name_match* and *phone_no_match* . ([Example 9](#wiki-example39.9))
 
-10. <a name="pattern39.10"></a> _name_match_ and _spun_off_from_match_ . ([Example 10](#wiki-example39.10))
+10. <a name="pattern39.10"></a> *name_match_ and _spun_off_from_match_ . ([Example 10](#wiki-example39.10))
 
 11. <a name="pattern39.11"></a> _name_match_ and _spin_off_match_ . ([Example 11](#wiki-example39.11))
 
-12. <a name="pattern39.12"></a> _name_match_ and _parent_match_ . ([Example 12](#wiki-example39.12))
+12. <a name="pattern39.12"></a> *name_match* and *parent_match* . ([Example 12](#wiki-example39.12))
 
-13. <a name="pattern39.13"></a> _name_match_ and _child_match_ . ([Example 13](#wiki-example39.13))
+13. <a name="pattern39.13"></a> *name_match* and *child_match* . ([Example 13](#wiki-example39.13))
 
-14. <a name="pattern39.14"></a> _name_match_ and _previous_names_match_ . ([Example 14](#wiki-example39.14))
+14. <a name="pattern39.14"></a> *name_match* and *previous_names_match* . ([Example 14](#wiki-example39.14))
 
-15. <a name="pattern39.15"></a> _name_match_ and _locations_match_ . ([Example 15](#wiki-example39.15))
+15. <a name="pattern39.15"></a> *name_match* and *locations_match* . ([Example 15](#wiki-example39.15))
 
-16. <a name="pattern39.16"></a> _name_match_ and _acquired_by_match_ . ([Example 16](#wiki-example39.16))
+16. <a name="pattern39.16"></a> *name_match* and *acquired_by_match* . ([Example 16](#wiki-example39.16))
 
-17. <a name="pattern39.17"></a> _name_match_ and _acquired_match_ . ([Example 17](#wiki-example39.17))
+17. <a name="pattern39.17"></a> *name_match* and *acquired_match* . ([Example 17](#wiki-example39.17))
 
-18. <a name="pattern39.18"></a> _name_match_ and _leadership_match_ . ([Example 18](#wiki-example39.18))
+18. <a name="pattern39.18"></a> *name_match* and *leadership_match* . ([Example 18](#wiki-example39.18))
 
-19. <a name="pattern39.19"></a> _name_match_ and _partnership_match_ . ([Example 19](#wiki-example39.19))
+19. <a name="pattern39.19"></a> *name_match* and *partnership_match* . ([Example 19](#wiki-example39.19))
 
-20. <a name="pattern39.20"></a> _name_match_ and _slogan_match_ . ([Example 20](#wiki-example39.20))
+20. <a name="pattern39.20"></a> *name_match* and *slogan_match* . ([Example 20](#wiki-example39.20))
 
 
 ### Examples
@@ -683,28 +683,28 @@ Here are some typical patterns for determining identity of two Organizations:
 
 ### Features for establishing identity relationships
 
-* _**name_match**_: There is a _name_match_ if the names or aliases of olympic athletes match on both the sources. Sometimes names may include nicknames, prefix/suffix, or maiden names.
+* ***name_match***: There is a *name_match* if the names or aliases of olympic athletes match on both the sources. Sometimes names may include nicknames, prefix/suffix, or maiden names.
 
-* _**events_competed_in_match**_: There is an  _events_competed_in_match_ if at least one of the athlete’s olympic competing events listed in Freebase property /olympics/olympic_athlete/medals_won (Events Competed In) matches on both the sources.
+* ***events_competed_in_match***: There is an  *events_competed_in_match* if at least one of the athlete’s olympic competing events listed in Freebase property /olympics/olympic_athlete/medals_won (Events Competed In) matches on both the sources.
 
-* _**demonstration_medals_won_match**_: There is a  _demonstrations_medals_won_match_ if at least one of the athlete’s demonstration medals won listed in Freebase property /olympics/olympic_athlete/demonstration_medals_won (Demonstration medals won) matches with the demonstration medals on the other source.
+* ***demonstration_medals_won_match***: There is a  *demonstrations_medals_won_match* if at least one of the athlete’s demonstration medals won listed in Freebase property /olympics/olympic_athlete/demonstration_medals_won (Demonstration medals won) matches with the demonstration medals on the other source.
 
-* _**demonstration_events_competed_in_match**_: There is a _demonstration_events_competed_in_match_ if at least one of the demonstration events listed in Freebase property /olympics/olympic_athlete/demonstration_events_competed_in (Demonstration events competed in) matches with the demonstration events on the other source.  
+* ***demonstration_events_competed_in_match***: There is a *demonstration_events_competed_in_match* if at least one of the demonstration events listed in Freebase property /olympics/olympic_athlete/demonstration_events_competed_in (Demonstration events competed in) matches with the demonstration events on the other source.  
 
 
 ### General guidelines for establishing identity between two Olympic Athletes
 Here are some typical patterns for determining identity of olympic athletes:
  
-1. <a name="pattern45.2"></a> _name_match_ and _events_competed_in_match_ ([Example 1](#wiki-example45.1)) 
+1. <a name="pattern45.2"></a> *name_match* and *events_competed_in_match* ([Example 1](#wiki-example45.1)) 
 
-2. <a name="pattern45.2"></a> _name_match_ and _demonstration_medals_won_match_ ([Example 2](#wiki-example45.2))
+2. <a name="pattern45.2"></a> *name_match* and *demonstration_medals_won_match* ([Example 2](#wiki-example45.2))
 
-3. <a name="pattern45.3"></a> _name_match_ and _demonstration_events_competed_in_match_ ([Example 3](#wiki-example45.3))
+3. <a name="pattern45.3"></a> *name_match* and *demonstration_events_competed_in_match* ([Example 3](#wiki-example45.3))
 
 
 ### Additional Patterns and Features
 Identity features, Patterns and Examples for following types are also applicable for establishing identity relationships in type /olympics/olympic_athlete:
-* [[/people/person|http://www.freebase.com/people/person]] type [[identity criteria|https://github.com/freebase-schema/freebase/wiki/people-person-id_criteria]] .
+* [[/people/person|http://www.freebas***e.com/people/person]] type [[identity criteria|https://github.com/freebase-schema/freebase/wiki/people-person-id_criteria]] .
 * [[/sports/pro_athlete|http://www.freebase.com/sports/pro_athlete]] type [[identity criteria|https://github.com/freebase-schema/freebase/wiki/sports-athlete-id_criteria]].
 
 
@@ -748,19 +748,19 @@ Identity features, Patterns and Examples for following types are also applicable
 
 ### Features for establishing identity relationships
 
-* _**name_match**_: There is a _name_match_ if the names of the schools or their aliases listed on both the sources match. Sometimes school names may match approximately, may be localized or abbreviated.
+* ***name_match***: There is a *name_match* if the names of the schools or their aliases listed on both the sources match. Sometimes school names may match approximately, may be localized or abbreviated.
 
-* _**school_district_match**_: There is a _school_district_match_ if the school district listed in Freebase property /education/school/school_district matches with the school district on the other source.
+* ***school_district_match***: There is a *school_district_match* if the school district listed in Freebase property /education/school/school_district matches with the school district on the other source.
 
-* _**nces_school_ID_match**_: There is a _nces_school_id_match_ if the NCES school Id listed in Freebase property /education/school/nces_school_id (NCES School ID) matches with the NCES school Id on the other source.
+* ***nces_school_ID_match***: There is a *nces_school_id_match* if the NCES school Id listed in Freebase property /education/school/nces_school_id (NCES School ID) matches with the NCES school Id on the other source.
 
 
 ### General guidelines for establishing identity between two Schools:  
 Here are some typical patterns for determining identity of two Schools
 
-1. <a name="pattern51.1"></a> _name_match_ and _school_district_match_ ([Example 1](#wiki-example51.1))
+1. <a name="pattern51.1"></a> *name_match* and *school_district_match* ([Example 1](#wiki-example51.1))
 
-2. <a name="pattern51.2"></a> _name_match_ and _nces_school_ID_match_ ([Example 2](#wiki-example51.2))
+2. <a name="pattern51.2"></a> *name_match* and *nces_school_ID_match* ([Example 2](#wiki-example51.2))
 
 
 ### Additional Patterns and Features
@@ -800,35 +800,35 @@ Identity features, Patterns and Examples for following types are also applicable
 
 
 ### Features for establishing identity relationships
-* _**name_match**_: There is a _name_match_ if the names of the TV programs or aliases listed on both the sources are same or match approximately. For ex. Range Rider can be matched to The Range Rider.
+* ***name_match***: There is a *name_match* if the names of the TV programs or aliases listed on both the sources are same or match approximately. For ex. Range Rider can be matched to The Range Rider.
 
-* _**program_creator_match**_: There is a _program_creator_match_ if at least one of the creators of the TV program listed in Freebase property /tv/tv_program/program_creator (Program creator) matches with the creators on the other source.
+* ***program_creator_match***: There is a *program_creator_match* if at least one of the creators of the TV program listed in Freebase property /tv/tv_program/program_creator (Program creator) matches with the creators on the other source.
 
-* _**first_airdate_match**_: There is a _first_airdate_match_ if the TV program first aired date (down to the day level) listed in Freebase property /tv/tv_program/air_date_of_first_episode (Air date of first episode)  is same or closely matches with the date on the other source. Sometimes only the year may be available and if it matches on both sources, it is a match.
+* ***first_airdate_match***: There is a *first_airdate_match* if the TV program first aired date (down to the day level) listed in Freebase property /tv/tv_program/air_date_of_first_episode (Air date of first episode)  is same or closely matches with the date on the other source. Sometimes only the year may be available and if it matches on both sources, it is a match.
 
-* _**final_airdate_match**_: There is a _final_airdate_match_ if the TV program final aired date (down to the day level) listed in Freebase property /tv/tv_program/air_date_of_final_episode (Air date of final episode) is same or closely matches with the date on the other source.
+* ***final_airdate_match***: There is a *final_airdate_match* if the TV program final aired date (down to the day level) listed in Freebase property /tv/tv_program/air_date_of_final_episode (Air date of final episode) is same or closely matches with the date on the other source.
 
-* _**tv_producer_match**_: There is a _tv_producer_match_ if at least one of the TV producers listed in Freebase property /tv/tv_program/tv_producer (TV Producer) matches with the TV producers on the other source.
+* ***tv_producer_match***: There is a *tv_producer_match* if at least one of the TV producers listed in Freebase property /tv/tv_program/tv_producer (TV Producer) matches with the TV producers on the other source.
 
-* _**country_of_origin_match**_: There is a _country_of_origin_match_ if at least one of the TV program's countries of origin listed in Freebase property /tv/tv_program/country_of_origin (Country of origin) matches with the countries of origin on the other source.
+* ***country_of_origin_match***: There is a *country_of_origin_match* if at least one of the TV program's countries of origin listed in Freebase property /tv/tv_program/country_of_origin (Country of origin) matches with the countries of origin on the other source.
 
-* _**soundtrack_match**_: There is a _soundtrack_match_ if the TV program soundtrack listed in Freebase property /tv/tv_program/soundtrack (Soundtrack) matches with the soundtrack on the other source.
+* ***soundtrack_match***: There is a *soundtrack_match* if the TV program soundtrack listed in Freebase property /tv/tv_program/soundtrack (Soundtrack) matches with the soundtrack on the other source.
 
-* _**regular_cast_match**_: There is a _regular_cast_match_ if at least one of the TV program starring actors listed in Freebase property /tv/tv_program/regular_cast (Regular acting performances) matches with the actors on the other source.
+* ***regular_cast_match***: There is a *regular_cast_match* if at least one of the TV program starring actors listed in Freebase property /tv/tv_program/regular_cast (Regular acting performances) matches with the actors on the other source.
 
-* _**personal_appearance_match**_: There is a _personal_appearance_match_ if at least one of the  non-acting appearance listed under Freebase property /tv/tv_program/regular_personal_appearances (Regular personal appearances) matches with the people on the other source.
+* ***personal_appearance_match***: There is a *personal_appearance_match* if at least one of the  non-acting appearance listed under Freebase property /tv/tv_program/regular_personal_appearances (Regular personal appearances) matches with the people on the other source.
 
-* _**awards_match**_: There is an _awards_match_ if at least one of the nominations or awards (country/association, category, and year) received by the TV program matches with the nominations or awards on the other source.
+* ***awards_match***: There is an *awards_match* if at least one of the nominations or awards (country/association, category, and year) received by the TV program matches with the nominations or awards on the other source.
 
-* _**spun_off_from_match**_: There is a _spun_off_match_ if the spun-off TV program listed under Freebase property /tv/tv_program/spun_off (Spun-off from) is same as the spun-off tv program on the other source.
+* ***spun_off_from_match***: There is a *spun_off_match* if the spun-off TV program listed under Freebase property /tv/tv_program/spun_off (Spun-off from) is same as the spun-off tv program on the other source.
 
-* _**spin_offs_match**_: There is a _spin_offs_match_ if at least one of the spin-off TV programs listed under Freebase property /tv/tv_program/spin_offs (Spin-offs) matches with the spin-off tv programs on the other source.
+* ***spin_offs_match***: There is a *spin_offs_match* if at least one of the spin-off TV programs listed under Freebase property /tv/tv_program/spin_offs (Spin-offs) matches with the spin-off tv programs on the other source.
 
-* _**episode_match**_: There is an _episode_match_ if at least one of the episodes listed in Freebase property ''/tv/tv_program/episodes'' (Episodes) match with the episodes on the other source. It is not enough to match only the episode numbers, the names must match in order to consider it as episode_match.
+* ***episode_match***: There is an *episode_match* if at least one of the episodes listed in Freebase property ''/tv/tv_program/episodes'' (Episodes) match with the episodes on the other source. It is not enough to match only the episode numbers, the names must match in order to consider it as episode_match.
 
-* _**theme_song_match**_: There is a _theme_song_match_ if at least one of the theme songs listed in Freebase property ''/tv/tv_program/theme_song'' (Theme song) match with the theme songs on the other source.
+* ***theme_song_match***: There is a *theme_song_match* if at least one of the theme songs listed in Freebase property ''/tv/tv_program/theme_song'' (Theme song) match with the theme songs on the other source.
 
-* _**writers_match**_: There is a _writers_match_ if at least one of the writers listed in Freebase property ''/tv/tv_program/recurring_writers'' (Recurring writers) matches with the writers on the other source.
+* ***writers_match***: There is a *writers_match* if at least one of the writers listed in Freebase property ''/tv/tv_program/recurring_writers'' (Recurring writers) matches with the writers on the other source.
 
 
 ### General guidelines for establishing identity between two TV Programs
@@ -836,31 +836,31 @@ TV programs should not be matched to other incompatible types such as books, TV 
 
 Here are some typical patterns for determining identity of two TV programs:
 
-1. <a name="pattern25.1"></a> _name_match_ and _first_airdate_match_ and _country_of_origin_match_ . ([Example 1](#wiki-example25.1))
+1. <a name="pattern25.1"></a> *name_match* and *first_airdate_match* and _country_of_origin_match_ . ([Example 1](#wiki-example25.1))
 
-2. <a name="pattern25.2"></a> _name_match_ and _final_airdate_match_ and _country_of_origin_match_ . ([Example 2](#wiki-example25.2))
+2. <a name="pattern25.2"></a> *name_match* and *final_airdate_match* and _country_of_origin_match_ . ([Example 2](#wiki-example25.2))
 
-3. <a name="pattern25.3"></a> _name_match_ and _regular_cast_match_ . ([Example 3](#wiki-example25.3))
+3. <a name="pattern25.3"></a> *name_match* and *regular_cast_match* . ([Example 3](#wiki-example25.3))
 
-4. <a name="pattern25.4"></a> _name_match_ and _tv_producer_match_ . ([Example 4](#wiki-example25.4))
+4. <a name="pattern25.4"></a> *name_match* and *tv_producer_match* . ([Example 4](#wiki-example25.4))
 
-5. <a name="pattern25.5"></a> _name_match_ and _awards_match_ . ([Example 5](#wiki-example25.5))
+5. <a name="pattern25.5"></a> *name_match* and *awards_match* . ([Example 5](#wiki-example25.5))
 
-6. <a name="pattern25.6"></a> _name_match_ and _soundtrack match_ . ([Example 6](#wiki-example25.6))
+6. <a name="pattern25.6"></a> *name_match* and *soundtrack match* . ([Example 6](#wiki-example25.6))
 
-7. <a name="pattern25.7"></a> _name_match_ and _spin_offs_match_ . ([Example 7](#wiki-example25.7))
+7. <a name="pattern25.7"></a> *name_match* and *spin_offs_match* . ([Example 7](#wiki-example25.7))
 
-8. <a name="pattern25.8"></a> _name_match_ and _program_creator_match_ . ([Example 8](#wiki-example25.8))
+8. <a name="pattern25.8"></a> *name_match* and *program_creator_match* . ([Example 8](#wiki-example25.8))
 
-9. <a name="pattern25.9"></a> _name_match_ and _spun_off_match_ . ([Example 9](#wiki-example25.9))
+9. <a name="pattern25.9"></a> *name_match* and *spun_off_match* . ([Example 9](#wiki-example25.9))
 
-10. <a name="pattern25.10"></a> _name_match_ and _personal_appearance_match_ . ([Example 10](#wiki-example25.10))
+10. <a name="pattern25.10"></a> *name_match* and *personal_appearance_match* . ([Example 10](#wiki-example25.10))
 
-11. <a name="pattern25.11"></a> _name_match_ and _episodes_match_ . ([Example 11](#wiki-example25.11))
+11. <a name="pattern25.11"></a> *name_match* and *episodes_match* . ([Example 11](#wiki-example25.11))
 
-12. <a name="pattern25.12"></a> _name_match_ and _theme_song_match_ . ([Example 12](#wiki-example25.12))
+12. <a name="pattern25.12"></a> *name_match* and *theme_song_match* . ([Example 12](#wiki-example25.12))
 
-13. <a name="pattern25.13"></a> _name_match_ and _writers_match_ . ([Example 13](#wiki-example25.13))
+13. <a name="pattern25.13"></a> *name_match* and *writers_match* . ([Example 13](#wiki-example25.13))
 
 
 
@@ -1024,27 +1024,27 @@ Example 14: [[Permalink|http://www.imdb.com/title/tt0407304/]] Here the names of
 
 ### Features for establishing identity relationships
 
-* _**name_match**_: There is a _name_match_ if the names or aliases of the amusement parks match on both the sources.
+* ***name_match***: There is a *name_match* if the names or aliases of the amusement parks match on both the sources.
 
-* _**opened_match**_: There is an _opened_match_ if the park’s opened date (year is enough) listed in Freebase property /amusement_parks/park/opened (Opened) matches with the opened date on the other source.
+* ***opened_match***: There is an *opened_match* if the park’s opened date (year is enough) listed in Freebase property /amusement_parks/park/opened (Opened) matches with the opened date on the other source.
 
-* _**closed_match**_: There is a _closed_match_ if the park’s closed date (year is enough) listed in Freebase property /amusement_parks/park/closed (Closed) matches with the closed date on the other source.
+* ***closed_match***: There is a *closed_match* if the park’s closed date (year is enough) listed in Freebase property /amusement_parks/park/closed (Closed) matches with the closed date on the other source.
 
-* _**rides_match**_: There is a _rides_match_ if at least one of the park’s rides listed in Freebase property /amusement_parks/park/rides (Rides) matches with the rides on the other source.
+* ***rides_match***: There is a *rides_match* if at least one of the park’s rides listed in Freebase property /amusement_parks/park/rides (Rides) matches with the rides on the other source.
 
-* _**owner_match**_: There is an _owner_match_ if at least one of the park’s owners listed in Freebase property /amusement_parks/park/owner (Owner) or ([[business/asset/owners|http://www.freebase.com/business/asset/owners]] since it is a [[delegated property|http://wiki.freebase.com/wiki/Property_delegation]] ) matches with the owners on the other source.
+* ***owner_match***: There is an *owner_match* if at least one of the park’s owners listed in Freebase property /amusement_parks/park/owner (Owner) or ([[business/asset/owners|http://www.freebase.com/business/asset/owners]] since it is a [[delegated property|http://wiki.freebase.com/wiki/Property_delegation]] ) matches with the owners on the other source.
 
 
 ### General guidelines for establishing identity between two Amusement Parks
 Here are some typical patterns for determining identity of two amusement parks:
 
-1. <a name="pattern46.1"></a> _name_match_ and _opened_match_ ([Example 1](#wiki-example46.1))
+1. <a name="pattern46.1"></a> *name_match* and *opened_match* ([Example 1](#wiki-example46.1))
 
-2. <a name="pattern46.2"></a> _name_match_ and _closed_match_ ([Example 2](#wiki-example46.2))
+2. <a name="pattern46.2"></a> *name_match* and *closed_match* ([Example 2](#wiki-example46.2))
 
-3. <a name="pattern46.3"></a> _name_match_ and _rides_match_ ([Example 3](#wiki-example46.3))
+3. <a name="pattern46.3"></a> *name_match* and *rides_match* ([Example 3](#wiki-example46.3))
 
-4. <a name="pattern46.4"></a> _name_match_ and _owner_match_ ([Example 4](#wiki-example46.4))
+4. <a name="pattern46.4"></a> *name_match* and *owner_match* ([Example 4](#wiki-example46.4))
 
 
 ### Additional Patterns and Features
@@ -1103,14 +1103,14 @@ Identity features, Patterns and Examples for following types are also applicable
 
 ### Features for establishing identity relationships
 
-* _**name_match**_ : There is a _name_match_ if the names of the US States listed on both the sources match. Sometimes names may match approximately due to abbreviations or empirical names such as NC vs North Carolina or NY for New York.
+* ***name_match*** : There is a *name_match* if the names of the US States listed on both the sources match. Sometimes names may match approximately due to abbreviations or empirical names such as NC vs North Carolina or NY for New York.
 
-* _**capital_name_match**_: There is a _capital_name_match_ if the US state capital listed in Freebase property /location/us_state/capital (Capital) matches with the capital on the other source.
+* ***capital_name_match***: There is a *capital_name_match* if the US state capital listed in Freebase property /location/us_state/capital (Capital) matches with the capital on the other source.
 
 ### General guidelines for establishing identity between US States
 Here are some typical patterns for determining identity of two US states:
 
-1. <a name="pattern52.1"></a> name_match and capital_name_match ([Example 1](#wiki-example52.1))
+1. <a name="pattern52.1"></a> *name_match* and *capital_name_match* ([Example 1](#wiki-example52.1))
 
 ### Additional Patterns and Features
 Identity features, Patterns and Examples for following types are also applicable for establishing identity relationships in type /location/us_state:
@@ -1141,23 +1141,23 @@ Identity features, Patterns and Examples for following types are also applicable
 
 ### Features for establishing identity relationships
 
-* _**name_match**_: There is a _name_match_ if the names of the breed on both the sources are same or match approximately. 
+* ***name_match***: There is a *name_match* if the names of the breed on both the sources are same or match approximately. 
 
-* _**breed_of_match**_: There is a _breed_of_match_ if the animal listed in Freebase property /biology/animal_breed/breed_of (Breed of) matches with the animal on the other source.
+* ***breed_of_match***: There is a *breed_of_match* if the animal listed in Freebase property /biology/animal_breed/breed_of (Breed of) matches with the animal on the other source.
 
-* _**registered_with_match**_: There is a _registered_with_match_ if the registry that the animal breed registered with listed in Freebase property /biology/animal_breed/registered_with (Registered with) matches with the registry on the other source.
+* ***registered_with_match***: There is a *registered_with_match* if the registry that the animal breed registered with listed in Freebase property /biology/animal_breed/registered_with (Registered with) matches with the registry on the other source.
 
-* _**place_of_origin_match**_: There is a _place_of_origin_match_ if the breed’s place of origin listed in Freebase property /biology/animal_breed/place_of_origin (Place of origin) matches with the place of origin on the other source.
+* ***place_of_origin_match***: There is a *place_of_origin_match* if the breed’s place of origin listed in Freebase property /biology/animal_breed/place_of_origin (Place of origin) matches with the place of origin on the other source.
 
 ### General guidelines for establishing identity between two animal breeds
 Here are some typical patterns for determining identity of two animal breeds:
 
-1. <a name="pattern47.1"></a> _name_match_ and _breed_of_match_ 
+1. <a name="pattern47.1"></a> *name_match* and *breed_of_match* 
 ([Example 1](#wiki-example47.1))
 
-2. <a name="pattern47.2"></a> _name_match_ and _registered_with_match_ ([Example 2](#wiki-example47.2))
+2. <a name="pattern47.2"></a> *name_match* and *registered_with_match* ([Example 2](#wiki-example47.2))
 
-3. <a name="pattern47.3"></a> _name_match_ and _place_of_origin_match_ 
+3. <a name="pattern47.3"></a> *name_match* and *place_of_origin_match* 
 ([Example 3](#wiki-example47.3))
 
 ### Examples
