@@ -1,19 +1,20 @@
 ##Identity Criterion for Athlete type
 
 ### Features for establishing identity relationships
-* _**name_match**_: There is a _name_match_  if the names or aliases of the athletes match on both the sources. Sometimes athlete names may have initials, prefix, maiden names, nick names. These should be taken into consideration.
+* ***name_match***: There is a *name_match*  if the names or aliases of the athletes match on both the sources. Sometimes athlete names may have initials, prefix, maiden names, nick names. These should be taken into consideration.
 
-* _**team_match**_: There is a _team_match_ if at least one of the athlete teams listed in Freebase property /sports/pro_athlete/teams (Teams) matches with the teams on the other source. Very frequently the team information in Freebase topics may come from properties in different sports schemas (such as /basketball/basketball_player/team,  /american_football/football_player/current_team, /soccer/football_player/current_team)
+* ***team_match***: There is a *team_match* if at least one of the athlete teams listed in Freebase property /sports/pro_athlete/teams (Teams) matches with the teams on the other source. Very frequently the team information in Freebase topics may come from properties in different sports schemas (such as /basketball/basketball_player/team,  /american_football/football_player/current_team, /soccer/football_player/current_team)
 
-* _**hall_of_fame_match**_: There is a _hall_of_fame_match_ if at least one of the athlete hall of fame information (hall kind and year) matches with the hall of fame information on the other source.
-**'''''awards_match''''': There is an ''awards_match'' if at least one of the received awards  (including country/association, category and years) or nominations matches with the awards or nominations on the other source.
+* ***hall_of_fame_match***: There is a *hall_of_fame_match* if at least one of the athlete hall of fame information (hall kind and year) matches with the hall of fame information on the other source.
+
+* ***awards_match***: There is an *awards_match* if at least one of the received awards  (including country/association, category and years) or nominations matches with the awards or nominations on the other source.
 
 ## General guidelines for establishing identity between two Athletes
 Here are some typical patterns for determining identity of two athletes:
 
-1. <a name="pattern1"></a> _name_match_ and _hall_of_fame_match_. ([Example 1](#wiki-example1))
-1. <a name="pattern2"></a> _name_match_ and _team_match_. ([Example 2](#wiki-example2))
-1. <a name="pattern3"></a> _name_match_ and _awards_match_. ([Example 3](#wiki-example3))
+1. <a name="pattern1"></a> *name_match* and *hall_of_fame_match*. ([Example 1](#wiki-example1))
+1. <a name="pattern2"></a> *name_match* and *team_match*. ([Example 2](#wiki-example2))
+1. <a name="pattern3"></a> *name_match* and *awards_match*. ([Example 3](#wiki-example3))
 
 
 ### Additional Patterns and Features
