@@ -14,7 +14,7 @@ Here are some typical patterns for determining identity of two film directors:
 1. <a name="pattern2"></a> *name_match* and *awards_match*. ([Example 2](#wiki-example2))
 
 ### Additional Patterns and Features
-[[Identity features, patterns and examples|/people-person-id_criteria]] for [[/people/person/|https://www.freebase.com/people/person]] type are also applicable for establishing identity in type [[/film/director|http://www.freebase.com/film/director]].
+[[Identity features, patterns and examples|people-person-id_criteria]] for [[/people/person/|https://www.freebase.com/people/person]] type are also applicable for establishing identity in type [[/film/director|http://www.freebase.com/film/director]].
 
 ### Examples
 
