@@ -1,15 +1,15 @@
 ## Identity Criterion for Tourist Attraction type
 
 ### Features for establishing identity relationships 
-* _**name_match**_: There is a _name_match_ if the names of the tourist attractions or their aliases listed on both the sources match. Sometimes tourist attraction names may match approximately, may be localized or may be abbreviated on the sources.
+* ***name_match***: There is a *name_match* if the names of the tourist attractions or their aliases listed on both the sources match. Sometimes tourist attraction names may match approximately, may be localized or may be abbreviated on the sources.
 
-* _**near_travel_destination_match**_: There is a _near_travel_destination_match_ if at least one of the locations that the attraction is located in or nearby listed under the Freebase property /travel/tourist_attraction/near_travel_destination (Near Travel Destination) matches with the locations on the other source.
+* ***near_travel_destination_match***: There is a *near_travel_destination_match* if at least one of the locations that the attraction is located in or nearby listed under the Freebase property /travel/tourist_attraction/near_travel_destination (Near Travel Destination) matches with the locations on the other source.
 
 
 ### General guidelines for establishing identity between two Tourist Attractions
 Here are some typical patterns for determining identity of tourist attractions:
 
-1. <a name="pattern1"></a> _name_match_ and _near_travel_destination_match_
+1. <a name="pattern1"></a> *name_match* and *near_travel_destination_match*
 ([Example 1](#wiki-example1) )
 
 
