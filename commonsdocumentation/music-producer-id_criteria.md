@@ -2,21 +2,21 @@
 
 ### Features for establishing identity relationships
 
-* _**name_match**_: There is a _name_match_ if the names of the music producers or their aliases on both the sources match. The match may also be approximate due to the topics having person’s maiden names, nick names, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
+* ***name_match***: There is a *name_match* if the names of the music producers or their aliases on both the sources match. The match may also be approximate due to the topics having person’s maiden names, nick names, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
 
-* **_tracks_produced_match_**: There is a _tracks_produced_match_ if at least one of the produced tracks listed under Freebase property /music/producer/tracks_produced (Tracks produced) matches with the tracks listed on the other source.
+* ***tracks_produced_match***: There is a *tracks_produced_match* if at least one of the produced tracks listed under Freebase property /music/producer/tracks_produced (Tracks produced) matches with the tracks listed on the other source.
 
-* **_releases_produced_match_** : There is a _releases_produced_match_ if at least one of the produced releases listed under Freebase property /music/producer/releases_produced (Releases produced) matches with the releases listed on the other source.
+* ***releases_produced_match*** : There is a *releases_produced_match* if at least one of the produced releases listed under Freebase property /music/producer/releases_produced (Releases produced) matches with the releases listed on the other source.
 
-* _**awards_match**_: There is an _awards_match_ if at least one of the received nominations or awards (with the association/country, category and years) matches with the awards on the other source.
+* ***awards_match***: There is an *awards_match* if at least one of the received nominations or awards (with the association/country, category and years) matches with the awards on the other source.
 
 
 ### General guidelines for establishing identity between two Record Producers
 Here are some typical patterns for determining identity of record producers:
 
-1.  <a name="pattern1"></a> _name_match_ and _releases_produced_match_. ([Example 1](#wiki-example1))
-1.  <a name="pattern2"></a> _name_match_ and _tracks_produced_match_. ([Example 2](#wiki-example2))
-1.  <a name="pattern3"></a> _name_match_ and _awards_match_. ([Example 3](#wiki-example3))
+1.  <a name="pattern1"></a> *name_match* and *releases_produced_match*. ([Example 1](#wiki-example1))
+1.  <a name="pattern2"></a> *name_match* and *tracks_produced_match*. ([Example 2](#wiki-example2))
+1.  <a name="pattern3"></a> *name_match* and *awards_match*. ([Example 3](#wiki-example3))
 
 
 ### Additional patterns and features
