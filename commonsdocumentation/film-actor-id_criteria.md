@@ -2,20 +2,20 @@
 
 
 ### Features for establishing identity relationships
-* _**name_match**_: There is a _name_match_ if the names of the actors on both the sources are same or match approximately. Sometimes actors' names may have initials, prefix, maiden names, nick names. These should be taken into consideration.
+* ***name_match***: There is a *name_match* if the names of the actors on both the sources are same or match approximately. Sometimes actors' names may have initials, prefix, maiden names, nick names. These should be taken into consideration.
 
-* **_performance_match_**: There is a _performance_match_ if at least one of the actor’s film performances listed in Freebase property /film/actor/film (Film performances) matches with the film performances on the other source.
+* ***performance_match***: There is a *performance_match* if at least one of the actor’s film performances listed in Freebase property /film/actor/film (Film performances) matches with the film performances on the other source.
 
-* _**dubbing_performance_match**_: There is a _dubbing_performance_match_ if at least one of the actor’s dubbing performances listed in Freebase property /film/actor/dubbing_performances (Film dubbing performances) matches with the dubbing performances on the other source.
+* ***dubbing_performance_match***: There is a *dubbing_performance_match* if at least one of the actor’s dubbing performances listed in Freebase property /film/actor/dubbing_performances (Film dubbing performances) matches with the dubbing performances on the other source.
 
-* _**awards_match**_: There is an _awards_match_ if at least one of the nominations or awards (with country/association, category and year info) received by the actor listed in Freebase topic match with the awards on the other source.
+* ***awards_match***: There is an *awards_match* if at least one of the nominations or awards (with country/association, category and year info) received by the actor listed in Freebase topic match with the awards on the other source.
 
 ### General guidelines for establishing identity between two Film Actors
 Here are some typical patterns for determining identity of two film actors:
 
-1. <a name="pattern1"></a> _name_match_ and _performance_match_. ([Example 1](#wiki-example1))
-1. <a name="pattern2"></a> _name_match_ and _dubbing_performance_match_. ([Example 2](#wiki-example2))
-1. <a name="pattern3"></a> _name_match_ and _awards_match_. ([Example 3](#wiki-example3))
+1. <a name="pattern1"></a> *name_match* and *performance_match*. ([Example 1](#wiki-example1))
+1. <a name="pattern2"></a> *name_match* and *dubbing_performance_match*. ([Example 2](#wiki-example2))
+1. <a name="pattern3"></a> *name_match* and *awards_match*. ([Example 3](#wiki-example3))
 
 ### Additional Patterns and Features
 [[Identity features, patterns and examples|people-person-id_criteria]] for [[/people/person/|http://www.freebase.com/people/person]] type are also applicable for establishing identity relationships in type [[/film/actor|http://www.freebase.com/film/actor]].
