@@ -2,28 +2,28 @@
 
 ### Features for establishing identity relationships
 
-* _**name_match**_ : There is a _name_match_ if the names of the politicians or their aliases on both the sources match. The match may also be approximate due to the topics having politician’s maiden names, nick names, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
+* ***name_match*** : There is a *name_match* if the names of the politicians or their aliases on both the sources match. The match may also be approximate due to the topics having politician’s maiden names, nick names, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
 
-* _**government_positions_held_match**_ : There is a _government_positions_held_match_ if at least one of the government positions and the position tenure listed in Freebase property /government/politician/government_positions_held (Government Positions Held) matches with the government positions on the other source.
+* ***government_positions_held_match*** : There is a *government_positions_held_match* if at least one of the government positions and the position tenure listed in Freebase property /government/politician/government_positions_held (Government Positions Held) matches with the government positions on the other source.
 
-* _**party_match**_: There is a _party_match_  if at least one of the politician’s affiliated political parties listed in Freebase property /government/politician/party (Party) matches with the parties on the other source.
+* ***party_match***: There is a *party_match*  if at least one of the politician’s affiliated political parties listed in Freebase property /government/politician/party (Party) matches with the parties on the other source.
 
-* _**election_campaigns_match**_: There is an _election_campaign_match_  if at least one of the election campaigns listed in Freebase property /government/politician/election_campaigns (Election campaigns) matches with the election campaigns on the other source.
+* ***election_campaigns_match***: There is an *election_campaign_match*  if at least one of the election campaigns listed in Freebase property /government/politician/election_campaigns (Election campaigns) matches with the election campaigns on the other source.
 
-* _**legislative_committees_served_on_match**_ : There is a _legislative_committees_served_on_match_  if at least one of the politician’s legislative committees listed in Freebase property /government/politician/legislative_committees_served_on (Legislative committees served on) matches with the legislative committees on the other source.
+* ***legislative_committees_served_on_match*** : There is a *legislative_committees_served_on_match*  if at least one of the politician’s legislative committees listed in Freebase property /government/politician/legislative_committees_served_on (Legislative committees served on) matches with the legislative committees on the other source.
 
 
 ### General guidelines for establishing identity between two politicians
 Here are some typical patterns for determining identity of two politicians:
 
 
-1. <a name="pattern43.1"></a> _name_match_ and _government_positions_held_match_ ([Example 1](#wiki-example43.1))
+1. <a name="pattern43.1"></a> *name_match* and *government_positions_held_match* ([Example 1](#wiki-example43.1))
 
-2. <a name="pattern43.2"></a> _name_match_ and _party_match_ ([Example 2](#wiki-example43.2))
+2. <a name="pattern43.2"></a> *name_match* and *party_match* ([Example 2](#wiki-example43.2))
 
-3. <a name="pattern43.3"></a> _name_match_ and _election_campaign_match_ . ([Example 3](#wiki-example43.3))
+3. <a name="pattern43.3"></a> *name_match* and *election_campaign_match* . ([Example 3](#wiki-example43.3))
 
-4. <a name="pattern43.4"></a> _name_match_ and _legislative_committees_served_on_match_ . ([Example 4](#wiki-example43.4))
+4. <a name="pattern43.4"></a> *name_match* and *legislative_committees_served_on_match* . ([Example 4](#wiki-example43.4))
 
 
 ### Additional Patterns and Features
