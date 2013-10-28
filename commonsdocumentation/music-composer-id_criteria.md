@@ -3,15 +3,15 @@
 
 ### Features for establishing identity relationships
 
-* _**name_match**_:  There is a _name_match_ if the names of the music composers on both the sources are same or an approximate match. Sometimes composer names may have initials, prefix, maiden names, nick names. These should be taken into consideration.
-* _**works_composed_match**_ : There is a _works_composed_match_ if at least one of the composer’s composed works listed in Freebase property /music/composer/compositions (Composition)  matches with the composed works on the other source.
-* _**awards_match**_ : There is an ''awards_match'' if at least one of the nominations or awards (country/association, category, and year) received by the music composer matches with the nominations or awards on the other source.
+* ***name_match***:  There is a *name_match* if the names of the music composers on both the sources are same or an approximate match. Sometimes composer names may have initials, prefix, maiden names, nick names. These should be taken into consideration.
+* ***works_composed_match*** : There is a *works_composed_match* if at least one of the composer’s composed works listed in Freebase property /music/composer/compositions (Composition)  matches with the composed works on the other source.
+* ***awards_match*** : There is an *awards_match* if at least one of the nominations or awards (country/association, category, and year) received by the music composer matches with the nominations or awards on the other source.
 
 ### General guidelines for establishing identity between two Music Composers
 Here are some typical patterns for determining identity of music composers:
 
-1. <a name="pattern1"></a> _name_match_ and _works_composed_match_. ([Example 1](#wiki-example1))
-1. <a name="pattern2"></a> _name_match_ and _awards_match_. ([Example 2](#wiki-example2))
+1. <a name="pattern1"></a> *name_match* and *works_composed_match*. ([Example 1](#wiki-example1))
+1. <a name="pattern2"></a> *name_match* and *awards_match*. ([Example 2](#wiki-example2))
 
 
 ### Additional Patterns and Features
