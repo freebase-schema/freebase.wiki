@@ -2,18 +2,18 @@
 
 
 ### Features for establishing identity relationships
-* _**name_match**_: There is a _name_match_ if the names of the buildings or their aliases listed on both the sources match. Sometimes building names may match approximately, may be localized or may be abbreviated.
+* ***name_match***: There is a *name_match* if the names of the buildings or their aliases listed on both the sources match. Sometimes building names may match approximately, may be localized or may be abbreviated.
 
-* _**occupant_match**_: There is an _occupant_match_ if at least one of the occupants listed in Freebase property /architecture/building/occupant (Occupant) matches with the occupants on the other source.
+* ***occupant_match***: There is an *occupant_match* if at least one of the occupants listed in Freebase property /architecture/building/occupant (Occupant) matches with the occupants on the other source.
 
-* _**building_complex_match**_: There is a _building_complex_match_ if the larger building complex listed in Freebase property /architecture/building/building_complex (Building Complex) matches with the building complex on the other source.
+* ***building_complex_match***: There is a *building_complex_match* if the larger building complex listed in Freebase property /architecture/building/building_complex (Building Complex) matches with the building complex on the other source.
 
 
 ### General guidelines for establishing identity between two Buildings
 Here are some typical patterns for determining identity of two buildings:
 
-1. <a name="pattern1"></a> _name_match_ and _occupant_match_. ([Example 1](#wiki-example1))
-1. <a name="pattern2"></a> _name_match_ and _building_complex_match_. ([Example 2](#wiki-example2))
+1. <a name="pattern1"></a> *name_match* and *occupant_match*. ([Example 1](#wiki-example1))
+1. <a name="pattern2"></a> *name_match* and *building_complex_match*. ([Example 2](#wiki-example2))
 
 
 
