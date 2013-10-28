@@ -1,35 +1,35 @@
 ## Identity Criterion for Sports Team type
 
 ### Features for establishing identity relationships
-* _**name_match**_: There is a _name_match_ if both the sources have the matching names for the sports team. Sometimes names may match approximately due to abbreviations, and foreign language translations.
+* ***name_match***: There is a *name_match* if both the sources have the matching names for the sports team. Sometimes names may match approximately due to abbreviations, and foreign language translations.
 
-* _**founded_date_match**_: There is a _founded_date_match_, if the team founded date (year is enough) listed in Freebase property /sports/sports_team/founded matches with the date on the other  source.
+* ***founded_date_match***: There is a *founded_date_match*, if the team founded date (year is enough) listed in Freebase property /sports/sports_team/founded matches with the date on the other  source.
 
-* _**sport_match**_: There is a _sport_match_, if the team sport listed in Freebase property /sports/sports_team/sport (Sport) matches with the sport on the other source.
+* ***sport_match***: There is a *sport_match*, if the team sport listed in Freebase property /sports/sports_team/sport (Sport) matches with the sport on the other source.
 
-* _**sports_team_location_match**_: There is a _sports_team_location_match_, if the team location (city, state and country) listed in Freebase property /sports/sports_team/location (Sports Team Location) matches with the location on the other source.
+* ***sports_team_location_match***: There is a *sports_team_location_match*, if the team location (city, state and country) listed in Freebase property /sports/sports_team/location (Sports Team Location) matches with the location on the other source.
 
-* _**member_of_league_match**_: There is a _member_of_league_match_, if the team is a member of leagues listed in Freebase property /sports/sports_team/league (Member of) and at least one of the leagues matches with the leagues on the other source.
+* ***member_of_league_match***: There is a *member_of_league_match*, if the team is a member of leagues listed in Freebase property /sports/sports_team/league (Member of) and at least one of the leagues matches with the leagues on the other source.
 
-* _**championship_match**_: There is a _championship_match_ if at least one of the championship events listed in Freebase property /sports/sports_team/championships (Championships) matches with the championships on the other source.
+* ***championship_match***: There is a *championship_match* if at least one of the championship events listed in Freebase property /sports/sports_team/championships (Championships) matches with the championships on the other source.
 
-* _**roster_match**_: There is a _roster_match_ if at least one of the team players listed in Freebase property /sports/sports_team/roster (Roster) matches with the team players on the other source.
+* ***roster_match***: There is a *roster_match* if at least one of the team players listed in Freebase property /sports/sports_team/roster (Roster) matches with the team players on the other source.
 
-* _**coach_match**_: There is a _coach_match_ if at least one of the team coaches listed in Freebase property /sports/sports_team/coaches (Coaches) matches with the team coaches on the other source.
+* ***coach_match***: There is a *coach_match* if at least one of the team coaches listed in Freebase property /sports/sports_team/coaches (Coaches) matches with the team coaches on the other source.
 
-* _**arena_stadium_match**_: There is an _arena_stadium_match_ if at least one of the team stadiums listed in Freebase property /sports/sports_team/arena_stadium (Arena/Stadium) matches with the team arena/stadiums on the other source.
+* ***arena_stadium_match***: There is an *arena_stadium_match* if at least one of the team stadiums listed in Freebase property /sports/sports_team/arena_stadium (Arena/Stadium) matches with the team arena/stadiums on the other source.
 
 
 ### General guidelines for establishing identity between two Sports Teams
 Here are some typical patterns for determining identity of two sports teams:
 
-1. <a name="pattern1"></a> _name_match_ and _sport_match_ and _sports_team_location_match_. ([Example 1](#wiki-example1))
-1. <a name="pattern2"></a> _name_match_ and member_of_league_match. ([Example 2](#wiki-example2))
-1. <a name="pattern3"></a> _name_match_ and founded_date_match. ([Example 3](#wiki-example3))
-1. <a name="pattern4"></a> _name_match_ and championship_match. ([Example 4](#wiki-example4))
-1. <a name="pattern5"></a> _name_match_ and _roster_match_. ([Example 5](#wiki-example5)) 
-1. <a name="pattern6"></a> _name_match_ and _coach_match_. ([Example 6](#wiki-example6)) 
-1. <a name="pattern7"></a> _name_match_ and _arena_stadium_match_. ([Example 7](#wiki-example7)) 
+1. <a name="pattern1"></a> *name_match* and *sport_match* and *sports_team_location_match*. ([Example 1](#wiki-example1))
+1. <a name="pattern2"></a> *name_match* and *member_of_league_match*. ([Example 2](#wiki-example2))
+1. <a name="pattern3"></a> *name_match* and *founded_date_match*. ([Example 3](#wiki-example3))
+1. <a name="pattern4"></a> *name_match* and *championship_match*. ([Example 4](#wiki-example4))
+1. <a name="pattern5"></a> *name_match* and *roster_match*. ([Example 5](#wiki-example5)) 
+1. <a name="pattern6"></a> *name_match* and *coach_match*. ([Example 6](#wiki-example6)) 
+1. <a name="pattern7"></a> *name_match* and *arena_stadium_match*. ([Example 7](#wiki-example7)) 
 
 
 ### Examples
