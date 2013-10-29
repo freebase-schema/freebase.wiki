@@ -1,4 +1,3 @@
-
 ### Features for establishing identity relationships
 
 * ***name_match***: There is a *name_match* if the names of the film writers or their aliases on both the sources match. The match may also be approximate due to the topics having person’s maiden names, nick names, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
