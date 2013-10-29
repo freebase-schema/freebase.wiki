@@ -80,7 +80,7 @@ The conclusion is that we can hardly ever compare positions across different spo
 
 Some sports have just a few positions while other sports have many more. A quick look at the American football team roster would be enough to spot the difference in number of positions when compared to a basketball team.
 
-NOTE: Even though in team sports the athletes on the teams usually have a squad number and position assigned to them there are teams where squad numbers and positions aren't applicable. For example, in tennis doubles which are considered as sports teams there are no squad numbers nor positions.
+_**NOTE: Even though in team sports the athletes on the teams usually have a squad number and position assigned to them there are teams where squad numbers and positions aren't applicable. For example, in tennis doubles which are considered as sports teams there are no squad numbers nor positions.**_
 
 <a name="coaches-and-other-staff"/>
 ## Coaches and other staff
