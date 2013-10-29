@@ -3,23 +3,23 @@
 
 
 ### Features for establishing identity relationships
-* _**name_match**_: There is a _name_match_ if the names of the museum or their aliases on both the sources are same or close match.
+* ***name_match***: There is a *name_match* if the names of the museum or their aliases on both the sources are same or close match.
 
-* **_established_match_**: There is an _established_match_ if the museum established/opened date (year is enough) listed in Freebase property /architecture/museum/established (Established) matches with the established date on the other source.
+* ***established_match***: There is an *established_match* if the museum established/opened date (year is enough) listed in Freebase property /architecture/museum/established (Established) matches with the established date on the other source.
 
-* _**address_match**_: There is an _address_match_ if the museum address (city, state, country) listed in Freebase property /architecture/museum/address (Address) matches with the address on the other source.
+* ***address_match***: There is an *address_match* if the museum address (city, state, country) listed in Freebase property /architecture/museum/address (Address) matches with the address on the other source.
 
-* _**director_match**_: There is a _director_match_ if the museum governing body’s lead person/director listed in Freebase property /architecture/museum/director (Director) matches with the lead person/director on the other source.
+* ***director_match***: There is a *director_match* if the museum governing body’s lead person/director listed in Freebase property /architecture/museum/director (Director) matches with the lead person/director on the other source.
 
 
 ### General guidelines for establishing identity between two Museums
 Here are some typical patterns for determining identity of two museums:
 
-1. <a name="pattern1"></a> _name_match_ and _established_match_
+1. <a name="pattern1"></a> *name_match* and *established_match*
 ([Example 1](#wiki-example1))
-1. <a name="pattern2"></a> _name_match_ and _address_match_
+1. <a name="pattern2"></a> *name_match* and *address_match*
 ([Example 2](#wiki-example2))
-1. <a name="pattern3"></a> _name_match_ and _director_match_
+1. <a name="pattern3"></a> *name_match* and *director_match*
 ([Example 3](#wiki-example3))
 
 ### Additional Patterns and Features
