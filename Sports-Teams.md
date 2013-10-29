@@ -80,6 +80,8 @@ The conclusion is that we can hardly ever compare positions across different spo
 
 Some sports have just a few positions while other sports have many more. A quick look at the American football team roster would be enough to spot the difference in number of positions when compared to a basketball team.
 
+NOTE: Even though in team sports the athletes on the teams usually have a squad number and position assigned to them there are teams where squad numbers and positions aren't applicable. For example, in tennis doubles which are considered as sports teams thee are no squad numbers nor positions.
+
 <a name="coaches-and-other-staff"/>
 ## Coaches and other staff
 
@@ -173,4 +175,3 @@ None of the above has a home arena/stadium. The first two are national teams and
 
 The third example is a road racing cycling team. Even though the team might have a specific venue where they prepare for races, road cycling teams compete in road races across the World so we can’t say they have a home arena or stadium.
 
-Other sports team features  worth mentioning such as mascots, official colors, fight songs etc. will be discussed at a later point of the sports lab.
