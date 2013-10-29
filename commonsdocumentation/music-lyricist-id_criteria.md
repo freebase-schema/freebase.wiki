@@ -2,19 +2,19 @@
 
 
 ### Features for establishing identity relationships
-* _**name_match**_ : There is a _name_match_ if the names or aliases of the lyricists on both the sources match. The match may also be approximate due to the topics having person’s maiden names, nick names, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
+* ***name_match*** : There is a *name_match* if the names or aliases of the lyricists on both the sources match. The match may also be approximate due to the topics having person’s maiden names, nick names, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
 
-* _**lyrics_written_match**_: There is a _lyrics_written_match_ if at least one of the lyrics written for the composition listed in the Freebase property /music/lyricist/lyrics_written (Lyrics Written) matches with the composition on the other source.
+* ***lyrics_written_match***: There is a *lyrics_written_match* if at least one of the lyrics written for the composition listed in the Freebase property /music/lyricist/lyrics_written (Lyrics Written) matches with the composition on the other source.
 
-* **_awards_match_** : There is an _awards_match_ if at least one of the nominations or awards (country/association, category and year) received by the lyricist matches with the nominations or awards on the other source.
+* ***awards_match*** : There is an *awards_match* if at least one of the nominations or awards (country/association, category and year) received by the lyricist matches with the nominations or awards on the other source.
 
 
 ### General guidelines for establishing identity between two Lyricists  
 Here are some typical patterns for determining identity of two lyricists:
 
-1. <a name="pattern1"></a> _name_match_ and _lyrics_written_match_
+1. <a name="pattern1"></a> *name_match* and *lyrics_written_match*
 ([Example 1](#wiki-example1))
-1. <a name="pattern2"></a> _name_match_ and _awards_match_
+1. <a name="pattern2"></a> *name_match* and *awards_match*
 ([Example 2](#wiki-example2))
 
 
