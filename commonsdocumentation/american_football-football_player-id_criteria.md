@@ -2,16 +2,16 @@
 
 
 ###Features for establishing identity relationships
-* _**name_match**_: There is a _name_match_ if the names of the football players or their aliases on both the sources match. The match may also be approximate due to the topics using football players' nick names, missing/extra middle names, prefix/suffix (such as Jr., Sr.), or initials.
-* _**current_team_match**_: There is a _team_match_ if the player’s current team listed in Freebase property /american_football/football_player/current_team (Current Team) is same on both the sources.
-* _**former_team_match**_:  There is a _former_team_match_  if at least one of the player’s previous teams listed in Freebase property /american_football/football_player/former_teams (Former Teams) matches with the teams on the other source.
+* ***name_match***: There is a *name_match* if the names of the football players or their aliases on both the sources match. The match may also be approximate due to the topics using football players' nick names, missing/extra middle names, prefix/suffix (such as Jr., Sr.), or initials.
+* ***current_team_match***: There is a *current_team_match* if the player’s current team listed in Freebase property /american_football/football_player/current_team (Current Team) is same on both the sources.
+* ***former_team_match***:  There is a *former_team_match*  if at least one of the player’s previous teams listed in Freebase property /american_football/football_player/former_teams (Former Teams) matches with the teams on the other source.
 
 ### General guidelines for establishing identity between two American Football Players
 Here are some typical patterns for determining identity of american football players:
 
 
-1. <a name="pattern1"></a> _name_match_ and _current_team_match_. ([Example 1](#wiki-example1))
-1. <a name="pattern2"></a> _name_match_ and _former_team_match_. ([Example 2](#wiki-example2))
+1. <a name="pattern1"></a> *name_match* and *current_team_match*. ([Example 1](#wiki-example1))
+1. <a name="pattern2"></a> *name_match* and *former_team_match*. ([Example 2](#wiki-example2))
 
 
 ### Additional Patterns and Features
