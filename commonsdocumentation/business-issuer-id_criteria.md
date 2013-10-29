@@ -2,15 +2,15 @@
 
 ### Features for establishing identity relationships
 
-* _**name_match**_: There is a _name_match_ if the issuer name matches on both the sources or are closely match. Frequently issuers may use abbreviations such as GE for General Electric.
+* ***name_match***: There is a *name_match* if the issuer name matches on both the sources or are closely match. Frequently issuers may use abbreviations such as GE for General Electric.
 
-* _**issue_match**_: There is an _issue_match_ if at least one of the company’s issues listed in Freebase property /business/issuer/issue (Issue) matches with the issues on the other source.
+* ***issue_match***: There is an *issue_match* if at least one of the company’s issues listed in Freebase property /business/issuer/issue (Issue) matches with the issues on the other source.
 
 
 ### General guidelines for establishing identity between two issuers  
 Here are some typical patterns for determining identity of two issuers:
 
-1. <a name="pattern36.1"></a> _name_match_ and _issue_match_ . ([Example 1](#wiki-example36.1))
+1. <a name="pattern36.1"></a> *name_match* and *issue_match* . ([Example 1](#wiki-example36.1))
 
 ### Examples
 
