@@ -2,30 +2,30 @@
 ---
 ### Features for establishing identity relationships
 
-* _**name_match**_: There is a _name_match_ if the names or aliases of football players match on both the sources. The match may also be approximate due to the topics having player nicknames, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
+* ***name_match***: There is a *name_match* if the names or aliases of football players match on both the sources. The match may also be approximate due to the topics having player nicknames, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
 
-* _**matches_played**_: There is a _matches_played_match_ if at least one of the matches played by the player listed in Freebase property /soccer/football_player/matches_played (Matches played) match on both the sources.
+* ***matches_played***: There is a *matches_played_match* if at least one of the matches played by the player listed in Freebase property /soccer/football_player/matches_played (Matches played) match on both the sources.
 
-* _**transfers_match**_: There is a _transfers_match_ if at least one of the player’s selling or purchasing teams listed in Freebase property /soccer/football_player/transfers (Transfers) matches with the selling or purchasing teams on the other source.
+* ***transfers_match***: There is a *transfers_match* if at least one of the player’s selling or purchasing teams listed in Freebase property /soccer/football_player/transfers (Transfers) matches with the selling or purchasing teams on the other source.
 
-* _**loans_match**_: There is a _loans_match_ if at least one of the player’s lending or borrowing teams listed in Freebase property /soccer/football_player/loans (Loans) matches with the lending or borrowing team on the other source. 
+* ***loans_match***: There is a *loans_match* if at least one of the player’s lending or borrowing teams listed in Freebase property /soccer/football_player/loans (Loans) matches with the lending or borrowing team on the other source. 
 
-* _**goals_scored_match**_: There is a _goals_scored_match_ if at least one of the goals scored by the player listed in Freebase property /soccer/football_player/goals_scored (Goals scored) matches with the goals on the other source.
+* ***goals_scored_match***: There is a *goals_scored_match* if at least one of the goals scored by the player listed in Freebase property /soccer/football_player/goals_scored (Goals scored) matches with the goals on the other source.
 
-* _**disciplinary_action_match**_: There is a _disciplinary_action_match_ if at least one of the disciplinary actions taken against the player listed in Freebase property /soccer/football_player/disciplinary_action (Disciplinary action) matches with the disciplinary action on the other source.
+* ***disciplinary_action_match***: There is a *disciplinary_action_match* if at least one of the disciplinary actions taken against the player listed in Freebase property /soccer/football_player/disciplinary_action (Disciplinary action) matches with the disciplinary action on the other source.
 
 ### General guidelines for establishing identity between two Soccer Football Players 
 Here are some typical patterns for determining identity of soccer football players:
 
-1. <a name="pattern40.1"></a>  _name_match_ and _matches_played_match_ . ([Example 1](#wiki-example40.1))
+1. <a name="pattern40.1"></a>  *name_match* and *matches_played_match* . ([Example 1](#wiki-example40.1))
 
-2. <a name="pattern40.2"></a> _name_match_ and _transfers_match_ . ([Example 2](#wiki-example40.2))
+2. <a name="pattern40.2"></a> *name_match* and *transfers_match* . ([Example 2](#wiki-example40.2))
 
-3. <a name="pattern40.3"></a> _name_match and _loans_match_ . ([Example 3](#wiki-example40.3))
+3. <a name="pattern40.3"></a> *name_match* and *loans_match* . ([Example 3](#wiki-example40.3))
 
-4. <a name="pattern40.4"></a> _name_match_ and _goals_scored_match_ . ([Example 4](#wiki-example40.4))
+4. <a name="pattern40.4"></a> *name_match* and *goals_scored_match* . ([Example 4](#wiki-example40.4))
 
-5. <a name="pattern40.5"></a> _name_match_ and _disciplinary_action_match_ . ([Example 5](#wiki-example40.5))
+5. <a name="pattern40.5"></a> *name_match* and *disciplinary_action_match* . ([Example 5](#wiki-example40.5))
 
 
 ### Additional Patterns and Features
