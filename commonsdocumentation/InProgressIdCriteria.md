@@ -434,9 +434,9 @@ Here are some typical patterns for determining identity of two Organizations:
  
 9. <a name="pattern39.9"></a> *name_match* and *phone_no_match* . ([Example 9](#wiki-example39.9))
 
-10. <a name="pattern39.10"></a> *name_match_ and _spun_off_from_match_ . ([Example 10](#wiki-example39.10))
+10. <a name="pattern39.10"></a> *name_match* and *spun_off_from_match* . ([Example 10](#wiki-example39.10))
 
-11. <a name="pattern39.11"></a> _name_match_ and _spin_off_match_ . ([Example 11](#wiki-example39.11))
+11. <a name="pattern39.11"></a> *name_match* and *spin_off_match* . ([Example 11](#wiki-example39.11))
 
 12. <a name="pattern39.12"></a> *name_match* and *parent_match* . ([Example 12](#wiki-example39.12))
 
