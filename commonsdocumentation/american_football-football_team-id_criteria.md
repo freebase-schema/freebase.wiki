@@ -3,27 +3,27 @@
 
 ### Features for establishing identity relationships
 
-* _**name_match**_: There is a _name_match_ if the names or aliases of football teams  match on both the sources.
+* ***name_match***: There is a *name_match* if the names or aliases of football teams  match on both the sources.
 
-* _**current_head_coach_match**_: There is a _current_head_coach_match_ if the team’s current head coach listed in Freebase property /american_football/football_team/current_head_coach (Current head coach) matches with the head coach on the other source.
+* ***current_head_coach_match***: There is a *current_head_coach_match* if the team’s current head coach listed in Freebase property /american_football/football_team/current_head_coach (Current head coach) matches with the head coach on the other source.
 
-* _**current_roster_match**_: There is a _current_roster_match_ if at least one of the team’s current players listed in Freebase property /american_football/football_team/current_roster (Current roster) matches with the current players on the other source.
+* ***current_roster_match***: There is a *current_roster_match* if at least one of the team’s current players listed in Freebase property /american_football/football_team/current_roster (Current roster) matches with the current players on the other source.
 
-* **_historical_roster_match_**: There is a _historical_roster_match_ if at least one of the team’s previous players listed in Freebase property /american_football/football_team/historical_roster (Historical roster) matches with the previous players on the other source.
+* ***historical_roster_match***: There is a *historical_roster_match* if at least one of the team’s previous players listed in Freebase property /american_football/football_team/historical_roster (Historical roster) matches with the previous players on the other source.
 
-* _**historical_coaching_staff_match**_: There is a _historical_coaching_staff_match_ if at least one of the team’s previous coaches listed in Freebase property /american_football/football_team/historical_coaching_staff (Historical coaching staff) matches with the previous coaches on the other source.
+* ***historical_coaching_staff_match***: There is a *historical_coaching_staff_match* if at least one of the team’s previous coaches listed in Freebase property /american_football/football_team/historical_coaching_staff (Historical coaching staff) matches with the previous coaches on the other source.
 
 
 ### General guidelines for establishing identity between two American Football Teams
 Here are some typical patterns for determining identity of american football teams:
 
-1. <a name="pattern1"></a> _name_match_ and _current_head_coach_match_.
+1. <a name="pattern1"></a> *name_match* and *current_head_coach_match*.
 ([Example 1](#wiki-example1))
-1. <a name="pattern2"></a> _name_match_ and _current_roster_match_.
+1. <a name="pattern2"></a> *name_match* and *current_roster_match*.
 ([Example 2](#wiki-example2))
-1. <a name="pattern3"></a> _name_match_ and _historical_roster_match_.
+1. <a name="pattern3"></a> *name_match* and *historical_roster_match*.
 ([Example 3](#wiki-example3))
-1. <a name="pattern4"></a> _name_match_ and _historical_coaching_staff_match_.
+1. <a name="pattern4"></a> *name_match* and *historical_coaching_staff_match*.
 ([Example 4](#wiki-example4))
 
 
@@ -70,4 +70,4 @@ Here are some typical patterns for determining identity of american football tea
 
 
 <br/><br/>
-[Pattern 4](#wiki-pattern4) Example 4: [[Permalink|http://www.chargers.com/team/history/coaches.html]] Here the names of the football teams and some of their historical coaches match on both the sources. Hence the football teams are identical.
+[Pattern 4](#wiki-pattern4) Example 4: [[Permalink|http://www.chargers.com/team/history/coaches.html]] Here the names of the football teams and some of their historical coaches match on both the sources. Hence the football teams are identical.***
