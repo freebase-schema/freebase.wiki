@@ -2,30 +2,30 @@
 
 ### Features for establishing identity relationships
 
-* _**name_match**_: There is a _name_match_ if the names of the structures or their aliases listed on both the sources match. Sometimes structure names may match approximately, may be localized or may be abbreviated on the sources.
+* ***name_match***: There is a *name_match* if the names of the structures or their aliases listed on both the sources match. Sometimes structure names may match approximately, may be localized or may be abbreviated on the sources.
 
-* _**opened_date_match**_: There is an _opened_date_match_ if the construction completion or the structure opened date (year should be enough) listed in Freebase property /architecture/structure/opened (Opened) matches with the date on the other source.
+* ***opened_date_match***: There is an *opened_date_match* if the construction completion or the structure opened date (year should be enough) listed in Freebase property /architecture/structure/opened (Opened) matches with the date on the other source.
 
-* _**closed_date_match**_: There is a _closed_date_match_ if the structure closed or shut down date (year should be enough) listed in Freebase property /architecture/structure/closed (Closed) matches with the date on the other source.
+* ***closed_date_match***: There is a *closed_date_match* if the structure closed or shut down date (year should be enough) listed in Freebase property /architecture/structure/closed (Closed) matches with the date on the other source.
 
-* _**owner_match**_: There is an _owner_match_ if at least one of the structure owners listed in Freebase property /architecture/structure/owner (Owner) matches with the structure owners on the other source.
+* ***owner_match***: There is an *owner_match* if at least one of the structure owners listed in Freebase property /architecture/structure/owner (Owner) matches with the structure owners on the other source.
 
-* _**destruction_date_match**_: There is a _destruction_date_match_ if the structure destruction date (Year should be enough) listed in Freebase property /architecture/structure/destruction_date (Destruction Date) matches with the destruction date on the other source.
+* ***destruction_date_match***: There is a *destruction_date_match* if the structure destruction date (Year should be enough) listed in Freebase property /architecture/structure/destruction_date (Destruction Date) matches with the destruction date on the other source.
 
-* _**architect_match**_: There is an _architect_match_ if at least one of the structure architects listed in Freebase property /architecture/structure/architect (Architect) matches with the architects on the other source.
+* ***architect_match***: There is an *architect_match* if at least one of the structure architects listed in Freebase property /architecture/structure/architect (Architect) matches with the architects on the other source.
 
-* _**architecture_firm_match**_: There is an _architecture_firm_match_ if at least one of the structure architecture firms listed in Freebase property /architecture/structure/architecture_firm (Architecture Firm) matches with the architecture firms on the other source.
+* ***architecture_firm_match***: There is an *architecture_firm_match* if at least one of the structure architecture firms listed in Freebase property /architecture/structure/architecture_firm (Architecture Firm) matches with the architecture firms on the other source.
 
 
 ### General guidelines for establishing identity between two Structures
 Here are some typical patterns for determining identity of two structures:
 
-1. <a name="pattern1"></a> _name_match_ and _opened_date_match_. ([Example 1](#wiki-example1))
-1. <a name="pattern2"></a> _name_match_ and _closed_date_match_. ([Example 2](#wiki-example2))
-1. <a name="pattern3"></a> _name_match_ and _owner_match_. ([Example 3](#wiki-example3))
-1. <a name="pattern4"></a> _name_match_ and _destruction_date_match_. ([Example 4](#wiki-example4))
-1. <a name="pattern5"></a> _name_match_ and _architect_match_. ([Example 5](#wiki-example5))
-1. <a name="pattern6"></a> _name_match_ and _architecture_firm_match_. ([Example 6](#wiki-example6))
+1. <a name="pattern1"></a> *name_match* and *opened_date_match*. ([Example 1](#wiki-example1))
+1. <a name="pattern2"></a> *name_match* and *closed_date_match*. ([Example 2](#wiki-example2))
+1. <a name="pattern3"></a> *name_match* and *owner_match*. ([Example 3](#wiki-example3))
+1. <a name="pattern4"></a> *name_match* and *destruction_date_match*. ([Example 4](#wiki-example4))
+1. <a name="pattern5"></a> *name_match* and *architect_match*. ([Example 5](#wiki-example5))
+1. <a name="pattern6"></a> *name_match* and *architecture_firm_match*. ([Example 6](#wiki-example6))
 
 
 
