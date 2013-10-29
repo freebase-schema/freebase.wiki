@@ -1,15 +1,15 @@
 ## Identity Criterion for Geographical Feature type
 
 ### Features for establishing identity relationships
-* _**name_match**_: There is a _name_match_ if the names of the geographical features or their aliases on both the sources are same.
+* ***name_match***: There is a *name_match* if the names of the geographical features or their aliases on both the sources are same.
 
-* _**category_match**_: There is a _category_match_ if at least one of the geographical feature categories listed in Freebase property /geography/geographical_feature/category (Category) matches with the categories listed on the other source.
+* ***category_match***: There is a *category_match* if at least one of the geographical feature categories listed in Freebase property /geography/geographical_feature/category (Category) matches with the categories listed on the other source.
 
 
 ### General guidelines for establishing identity between two Geographical Features
 Here are some typical patterns for determining identity of geographical features:
 
-1. <a name="pattern1"></a> _name_match_ and _category_match_
+1. <a name="pattern1"></a> *name_match* and *category_match*
 ([Example 1](#wiki-example1))
 
 ### Additional Patterns and Features
