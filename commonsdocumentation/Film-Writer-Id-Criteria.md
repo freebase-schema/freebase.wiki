@@ -1,20 +1,18 @@
-## Identity Criterion for Film Writer type
-
 
 ### Features for establishing identity relationships
 
-* _**name_match**_: There is a _name_match_ if the names of the film writers or their aliases on both the sources match. The match may also be approximate due to the topics having person’s maiden names, nick names, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
+* ***name_match***: There is a *name_match* if the names of the film writers or their aliases on both the sources match. The match may also be approximate due to the topics having person’s maiden names, nick names, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
 
-* _**film_writing_credit_match**_: There is a _film_writing_credit_match_ if at least one of the contributed screenplays for the films listed in Freebase property /film/writer/film (Film writing credits) matches with the films on the other source.
+* ***film_writing_credit_match***: There is a *film_writing_credit_match* if at least one of the contributed screenplays for the films listed in Freebase property /film/writer/film (Film writing credits) matches with the films on the other source.
 
-* _**awards_match**_: There is an _awards_match_ if at least one of the received nominations or awards (with the association/country, category and years) matches with the awards on the other source.
+* ***awards_match***: There is an *awards_match* if at least one of the received nominations or awards (with the association/country, category and years) matches with the awards on the other source.
 
 
 ### General guidelines for establishing identity between two Film Writers
 Here are some typical patterns for determining identity of film writers:
 
-1. <a name="pattern1"></a> _name_match_ and _film_writing_credit_match_. ([Example 1](#wiki-example1))
-1. <a name="pattern2"></a> _name_match_ and _awards_match_. ([Example 2](#wiki-example2))
+1. <a name="pattern1"></a> *name_match* and *film_writing_credit_match*. ([Example 1](#wiki-example1))
+1. <a name="pattern2"></a> *name_match* and *awards_match*. ([Example 2](#wiki-example2))
 
 
 ### Additional patterns and features
