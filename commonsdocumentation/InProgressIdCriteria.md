@@ -11,7 +11,7 @@
 10. [Park](#wiki-park)
 11. [US State](#wiki-usstate)
 12. [Animal Breed](#wiki-animalbreed)
-
+13. [Musical Group](#wiki-musicalgroup)
 
 <a name="politician"/>
 ## POLITICIAN
@@ -1191,3 +1191,37 @@ Here are some typical patterns for determining identity of two animal breeds:
 <br/><br/>
 
 [Pattern 3](#wiki-pattern47.3)  Example 3: [[Permalink|http://www.scarletmacawpetshop.com/index.php?option=com_content&view=article&id=36:brazilian-terrier&catid=1:dogs-profiles&Itemid=8]] Here the names of the animal breeds and their countries of origin match on both the sources. Hence it is a match.
+
+
+/music/musical_group
+<a name="musicalgroup">
+
+## Musical Group
+
+**[[/music/musical_group|http://www.freebase.com/music/musical_group]]**
+### Features for establishing identity relationships
+
+* ***name_match***: There is a *name_match*  if the names of the musical groups are same or match closely on both the sources.
+.
+* ***membersof_musical_group_match***: There is a *membersof_musical_group_match* if at least one of the group members of the group listed in Freebase property /music/musical_group/member (Members of Musical Group) matches on both the sources.
+
+
+### General guidelines for establishing identity between two Musical Groups
+Here are some typical patterns for determining identity of two musical groups:
+
+1. <a name="pattern32.1"></a> *name_match* and *membersof_musical_group_match* ([Example 1](#wiki-example32.1) )
+
+### Additional Patterns and Features
+[[Identity features, patterns and examples|music-artist-id_criteria]] for [[/music/artist/|http://www.freebase.com/music/artist]] type are also applicable for establishing identity relationships in type [[/music/musical_group|http:///www.freebase.com/music/musical_group]].
+
+### Examples
+
+<br/><br/>
+<a name="example32.1"></a>
+<a href="images/Example323musicalgroup.jpg" target="_blank">
+ <img src="images/Example323musicalgroup.jpg" border="1" height="400" width="625">
+</a>
+
+
+<br/><br/>
+[Pattern 1](#wiki-pattern32.1) Example 1: [[Permalink|http://musicbrainz.org/artist/2f6d511c-0bcd-4926-b363-a98848f63edd/]] Here the names of the musical groups and several of their members match on both the sources. Hence the musical groups are identical.
