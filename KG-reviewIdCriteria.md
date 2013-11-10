@@ -1,11 +1,10 @@
 ## Table of Contents
 
-2. [Issue](#wiki-issue)
-7. [Olympic Athlete](#wiki-olyathlete)
-6. [Organization](#wiki-organization)
-
-10. [Park](#wiki-park)
-11. [US State](#wiki-usstate)
+1. [Issue](#wiki-issue)
+2. [Olympic Athlete](#wiki-olyathlete)
+3. [Organization](#wiki-organization)
+4. [Park](#wiki-park)
+5. [US State](#wiki-usstate)
 
 
 <a name="issue"/>
