@@ -1,95 +1,12 @@
 ## Table of Contents
 
-1. [Politician](#wiki-politician)
 2. [Issue](#wiki-issue)
-3. [Employer](#wiki-employer)
-4. [Business operation](#wiki-busoperation)
-5. [Soccer Player](#wiki-socplayer)
-6. [Organization](#wiki-organization)
 7. [Olympic Athlete](#wiki-olyathlete)
-8. [School](#wiki-school)
-9. [Tv Program](#wiki-tvprogram)
+6. [Organization](#wiki-organization)
+
 10. [Park](#wiki-park)
 11. [US State](#wiki-usstate)
 
-
-<a name="politician"/>
-## POLITICIAN
-
-**[[/government/politician|http://www.freebase.com/government/politician]]**
-
-### Features for establishing identity relationships
-
-* ***name_match*** : There is a *name_match* if the names of the politicians or their aliases on both the sources match. The match may also be approximate due to the topics having politician's maiden names, nick names, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
-
-* ***government_positions_held_match*** : There is a *government_positions_held_match* if at least one of the government positions and the position tenure listed in Freebase property /government/politician/government_positions_held (Government Positions Held) matches with the government positions on the other source.
-
-* ***party_match***: There is a *party_match*  if at least one of the politician’s affiliated political party listed in Freebase property /government/politician/party (Party) matches with the parties on the other source.
-
-* ***election_campaigns_match***: There is an *election_campaign_match* if at least one of the election campaigns listed in Freebase property /government/politician/election_campaigns (Election campaigns) matches with the election campaigns on the other source.
-
-* ***legislative_committees_served_on_match*** : There is a *legislative_committees_served_on_match*  if at least one of the politician’s legislative committees listed in Freebase property /government/politician/legislative_committees_served_on (Legislative committees served on) matches with the legislative committees on the other source.
-
-
-### General guidelines for establishing identity between two politicians
-Here are some typical patterns for determining identity of two politicians:
-
-
-1. <a name="pattern43.1"></a> *name_match* and *government_positions_held_match*
-([Example 1](#wiki-example43.1))
-
-2. <a name="pattern43.2"></a> *name_match* and *party_match* ([Example 2](#wiki-example43.2))
-
-3. <a name="pattern43.3"></a> *name_match* and *election_campaign_match* . ([Example 3](#wiki-example43.3))
-
-4. <a name="pattern43.4"></a> *name_match* and *legislative_committees_served_on_match* . ([Example 4](#wiki-example43.4))
-
-### Additional Patterns and Features
-[[Identity features, patterns and examples|people-person-id_criteria]] for [[/people/person/|https://www.freebase.com/people/person]] type are also applicable for establishing identity in type [[/government/politician|http://www.freebase.com/government/politician]].
-
-
-### Examples
-
-<br/><br/>
-<a name="example43.1"/>
-<a href="images/Example267politician.jpg" target="_blank">
-<img src="images/Example267politician.jpg" border="1" height="400" width="625">
-</a>
-
-<br/><br/>
-
-[Pattern 1](#wiki-pattern43.1) Example 1: [[Permalink|http://trove.nla.gov.au/people/643625?c=people]] Here the names of the politicians and one of their government positions held by them match on both the sources. Hence the politicians are identical.
-
-<br/><br/>
-
-<a name="example43.2"/>
-<a href="images/Example268politician.jpg" target="_blank">
-<img src="images/Example268politician.jpg" border="1" height="400" width="625">
-</a>
-
-<br/><br/>
-
-[Pattern 2](#wiki-pattern43.2) Example 2: [[Permalink|http://www.forbes.com/lists/2005/11/GGD7.html]] Here the names of the politicians and their party affiliations match on both the sources. Hence the politicians are identical.
-
-<br/><br/>
-<a name="example43.3"/>
-<a href="images/Example269politician.jpg" target="_blank">
-<img src="images/Example269politician.jpg" border="1" height="400" width="625">
-</a>
-
-<br/><br/>
-
-[Pattern 3](#wiki-pattern43.3) Example 3: [[Permalink|http://www.biography.com/people/bob-barr-377166]] Here the names of the politicians and one of their election campaigns match on both the sources. Hence the politicians are identical.
-
-<br/><br/>
-<a name="example43.4"/>
-<a href="images/Example270politician.jpg" target="_blank">
-<img src="images/Example270politician.jpg" border="1" height="400" width="625">
-</a>
-
-<br/><br/>
-
-[Pattern 4](#wiki-pattern43.4) Example 4: [[Permalink|http://ballotpedia.org/wiki/index.php/Christopher_Bray]] Here the names of the politicians and one of their committees match on both the sources. Hence the politicians are identical.
 
 <a name="issue"/>
 ## ISSUE
@@ -179,187 +96,72 @@ Here are some typical patterns for determining identity of business issues:
 [Pattern 5](#wiki-pattern35.5) Example 5: [[Permalink|http://shares.telegraph.co.uk/quote/?epic=CBRY]] Here the names of the issues and their cancellation dates match on both the sources. Hence the issues are identical. 
 
 
-<a name="employer"/>
-## EMPLOYER
+<a name="olyathlete">
 
-**[[/business/employer|http://www.freebase.com/business/employer]]**
+## OLYMPIC ATHLETE
 
-### Features for establishing identity relationships
-
-* ***name_match***: There is a *name_match* if the employer names or aliases match on both the sources. Sometimes the names may be abbreviated such as IBM vs International Business Machines.
-
-* ***employee_match***: There is an *employee_match* if at least one of the employees and their tenures or titles listed in Freebase property /business/employer/employees (Employees and other personnel) match on both the sources.
-
-### General guidelines for establishing identity between two Employers
-Here are some typical patterns for determining identity of employers:
-
-1. <a name="pattern37.1"></a> *name_match* and *employee_match*. ([Example 1](#wiki-example37.1))
-
-### Examples
-
-<br/><br/>
-<a name="example37.1"/>
-<a href="images/Example275employer.jpg" target="_blank">
-<img src="images/Example275employer.jpg" border="1" height="400" width="625">
-</a>
-
-<br/><br/>
-
-[Pattern 1](#wiki-pattern37.1) Example 1: [[Permalink|http://www.crunchbase.com/company/radar-networks]] Here the names of the employers and few of their employees and their titles match on both the sources. Hence the employers are identical.
-
-
-<a name="busoperation">
-
-## BUSINESS OPERATION
-
-**[[/business/business_operation|http://www.freebase.com/business/business_operation]]**
+**[[/olympics/olympic_athlete|http://www.freebase.com/olympics/olympic_athlete]]**
 
 ### Features for establishing identity relationships
 
-* ***name_match***: There is a *name_match* if the business operation names or aliases match on both the sources. Sometimes the names may be abbreviated such as PWC vs PricewaterhouseCoopers.
+* ***name_match***: There is a *name_match* if the names or aliases of olympic athletes match on both the sources. Sometimes names may include nicknames, prefix/suffix, or maiden names.
 
-* ***major_customer_match***: There is a *major_customer_match* if at least one of the big customers of the business operation listed in Freebase property /business/business_operation/major_customer (Major customer) matches with the customers on the other  source.
+* ***events_competed_in_match***: There is an  *events_competed_in_match* if at least one of the athlete’s olympic competing events listed in Freebase property /olympics/olympic_athlete/medals_won (Events Competed In) matches on both the sources.
 
-* ***industry_match***: There is an *industry_match* if the industry that the business operation operates in listed in Freebase property /business/business_operation/industry (Industry) matches with the industry on the other source.
+* ***demonstration_medals_won_match***: There is a  *demonstrations_medals_won_match* if at least one of the athlete’s demonstration medals won listed in Freebase property /olympics/olympic_athlete/demonstration_medals_won (Demonstration medals won) matches with the demonstration medals on the other source.
 
-* ***competitive_space_match***: There is a *competitive_space_match* if the business operation has brands and products in a competitive space listed in Freebase property /business/business_operation/competitive_space (Competitive space) and it matches with the competitive space on the other source. 
-
-
-### General guidelines for establishing identity between two Business Operations
-Here are some typical patterns for determining identity of two Business Operations:
-
-1. <a name="pattern38.1"></a> *name_match* and *major_customer_match*
-([Example 1](#wiki-example38.1))
-
-2. <a name="pattern38.2"></a> *name_match* and *industry_match*
-([Example 2](#wiki-example38.2))
-
-3. <a name="pattern38.3"></a> *name_match* and *competitive_space_match* ([Example 3](#wiki-example38.3))
+* ***demonstration_events_competed_in_match***: There is a *demonstration_events_competed_in_match* if at least one of the demonstration events listed in Freebase property /olympics/olympic_athlete/demonstration_events_competed_in (Demonstration events competed in) matches with the demonstration events on the other source.  
 
 
-### Examples
+### General guidelines for establishing identity between two Olympic Athletes
+Here are some typical patterns for determining identity of olympic athletes:
+ 
+1. <a name="pattern45.2"></a> *name_match* and *events_competed_in_match* ([Example 1](#wiki-example45.1)) 
 
-<br/><br/>
-<a name="example38.1"/>
-<a href="images/Example276busoperation.jpg" target="_blank">
-<img src="images/Example276busoperation.jpg" border="1" height="400" width="625">
-</a>
+2. <a name="pattern45.2"></a> *name_match* and *demonstration_medals_won_match* ([Example 2](#wiki-example45.2))
 
-<br/><br/>
-
-[Pattern 1](#wiki-pattern38.1) Example 1: [[Permalink|http://www.mondeca.com/Clients]] Here the names of the business operations and their major customers match on both the sources. Hence the business operations are identical.
-
-
-<br/><br/>
-<a name="example38.2"/>
-<a href="images/Example277busoperation.jpg" target="_blank">
-<img src="images/Example277busoperation.jpg" border="1" height="400" width="625">
-</a>
-
-<br/><br/>
-
-[Pattern 2](#wiki-pattern38.2) Example 2: [[Permalink|https://www.ubisoftgroup.com/en-us/about_ubisoft/world_presence/studio_toronto.aspx]] Here the names of the business operations and their industries match on both the sources. Hence the business operations are identical.
-
-<br/><br/>
-<a name="example38.3"/>
-<a href="images/Example278busoperation.jpg" target="_blank">
-<img src="images/Example278busoperation.jpg" border="1" height="400" width="625">
-</a>
-
-<br/><br/>
-
-[Pattern 3](#wiki-pattern38.3) Example 3: [[Permalink|http://www.npsp.com/]] Here the names of the business operations and their competitive spaces match on both the sources. Hence the business operations are identical.
-
-<a name="socplayer">
-## SOCCER PLAYER
-
-**[[/soccer/football_player|http://www.freebase.com/soccer/football_player]]**
-
-### Features for establishing identity relationships
-
-* ***name_match***: There is a *name_match* if the names or aliases of football players match on both the sources. The match may also be approximate due to the topics having player nicknames, missing/extra middle names, prefix/suffix (such as Jr., Sr.), initials, or names in different languages.
-
-* ***matches_played***: There is a *matches_played_match* if at least one of the matches played by the player listed in Freebase property /soccer/football_player/matches_played (Matches played) match on both the sources.
-
-* ***transfers_match***: There is a *transfers_match* if at least one of the player's selling or purchasing teams listed in Freebase property /soccer/football_player/transfers (Transfers) matches with the selling or purchasing teams on the other source.
-
-* ***loans_match***: There is a *loans_match* if at least one of the player’s lending or borrowing teams listed in Freebase property /soccer/football_player/loans (Loans) matches with the lending or borrowing teams on the other source. 
-
-* ***goals_scored_match***: There is a *goals_scored_match* if at least one of the goals scored by the player listed in Freebase property /soccer/football_player/goals_scored (Goals scored) matches with the goals on the other source.
-
-* ***disciplinary_action_match***: There is a *disciplinary_action_match* if at least one of the disciplinary actions taken against the player listed in Freebase property /soccer/football_player/disciplinary_action (Disciplinary action) matches with the disciplinary actions on the other source.
-
-### General guidelines for establishing identity between two Soccer Football Players
-Here are some typical patterns for determining identity of soccer football players:
-
-1. <a name="pattern40.1"></a>  *name_match* and *matches_played_match* . ([Example 1](#wiki-example40.1))
-
-2. <a name="pattern40.2"></a> *name_match* and *transfers_match* . ([Example 2](#wiki-example40.2))
-
-3. <a name="pattern40.3"></a> *name_match* and *loans_match* . ([Example 3](#wiki-example40.3))
-
-4. <a name="pattern40.4"></a> *name_match* and *goals_scored_match* . ([Example 4](#wiki-example40.4))
-
-5. <a name="pattern40.5"></a> *name_match* and *disciplinary_action_match* . ([Example 5](#wiki-example40.5))
+3. <a name="pattern45.3"></a> *name_match* and *demonstration_events_competed_in_match* ([Example 3](#wiki-example45.3))
 
 
 ### Additional Patterns and Features
-Identity features, Patterns and Examples for following types are also applicable for establishing identity relationships in type /soccer/football_player:
-* [[/people/person|http://www.freebase.com/people/person]] type [[identity criteria|https://github.com/freebase-schema/freebase/wiki/people-person-id_criteria]] .
+Identity features, Patterns and Examples for following types are also applicable for establishing identity relationships in type /olympics/olympic_athlete:
+* [[/people/person|http://www.freebas***e.com/people/person]] type [[identity criteria|https://github.com/freebase-schema/freebase/wiki/people-person-id_criteria]] .
 * [[/sports/pro_athlete|http://www.freebase.com/sports/pro_athlete]] type [[identity criteria|https://github.com/freebase-schema/freebase/wiki/sports-athlete-id_criteria]].
 
-### Examples
+
+## Examples 
 
 <br/><br/>
-<a name="example40.1"/>
-<a href="images/Example281socplayer.jpg" target="_blank">
-<img src="images/Example281socplayer.jpg" border="1" height="400" width="625">
+<a name="example45.1"/>
+<a href="images/Example306olyathlete.jpg" target="_blank">
+<img src="images/Example306olyathlete.jpg" border="1" height="400" width="625">
 </a>
 
 <br/><br/>
 
-[Pattern 1](#wiki-pattern40.1) Example 1: [[Permalink|http://www.fifa.com/worldcup/archive/southafrica2010/players/player=303034/index.html]] Here the names of the soccer football players and several of their played matches match on both the sources. Hence the soccer football players are identical.
+[Pattern 1](#wiki-pattern45.1) Example 1: [[Permalink|http://www.databaseolympics.com/players/playerpage.htm?ilkid=KOCOTBEN01]] Here the names of the olympic athletes and the events they competed in match on both the sources. Hence the olympic athletes are identical.
 
 <br/><br/>
-<a name="example40.2"/>
-<a href="images/Example280socplayer.jpg" target="_blank">
-<img src="images/Example280socplayer.jpg" border="1" height="400" width="625">
+<a name="example45.2"/>
+<a href="images/Example308olyathlete.jpg" target="_blank">
+<img src="images/Example308olyathlete.jpg" border="1" height="400" width="625">
 </a>
 
 <br/><br/>
 
-[Pattern 2](#wiki-pattern40.2) Example 2: [[Permalink|http://arshavin.eu/en/page.php?id=1]] Here the names of the soccer football players and their transfer information match on both the sources. Hence the soccer football players are identical.
+[Pattern 2](#wiki-pattern45.2) Example 2: [[Permalink|http://www.coach.ca/melissa-soligo-p143135]] Here the names of the olympic athletes and the demonstration medals won match on both the sources. Hence the olympic athletes are identical.
 
 <br/><br/>
-<a name="example40.3"/>
-<a href="images/Example282socplayer.jpg" target="_blank">
-<img src="images/Example282socplayer.jpg" border="1" height="400" width="625">
+<a name="example45.3"/>
+<a href="images/Example307olyathlete.jpg" target="_blank">
+<img src="images/Example307olyathlete.jpg" border="1" height="400" width="625">
 </a>
 
 <br/><br/>
 
-[Pattern 3](#wiki-pattern40.3) Example 3: [[Permalink|http://www.skysports.com/football/player/0,,11668_211367,00.html]] Here the names of the soccer football players and the clubs that loaned them match on both the sources. Hence the soccer football players are identical.
+[Pattern 3](#wiki-pattern45.3) Example 3: [[Permalink|http://www.sports-reference.com/olympics/athletes/no/dordi-nordby-1.html]] Here the names of the olympic athletes and one of the demonstration events competed in match on both the sources. Hence the olympic athletes are identical.
 
-<br/><br/>
-<a name="example40.4"/>
-<a href="images/Example283socplayer.jpg" target="_blank">
-<img src="images/Example283socplayer.jpg" border="1" height="400" width="625">
-</a>
 
-<br/><br/>
-
-[Pattern 4](#wiki-pattern40.4) Example 4: [[Permalink|http://www.davedavies.co.uk/products/Alan-Taylor.html]] Here the names of the soccer football players and few of the goals they scored match on both the sources. Hence the soccer football players are identical.
-
-<br/><br/>
-<a name="example40.5"/>
-<a href="images/Example284socplayer.jpg" target="_blank">
-<img src="images/Example284socplayer.jpg" border="1" height="400" width="625">
-</a>
-
-<br/><br/>
-
-[Pattern 5](#wiki-pattern40.5) Example 5: [[Permalink|http://www.gfdb.com/Player.7567.John-Heitinga.aspx
-]] Here the names of the soccer football players and few of the goals they scored match on both the sources. Hence the soccer football players are identical.
 
 
 <a name="organization">
@@ -674,346 +476,6 @@ Here are some typical patterns for determining identity of two Organizations:
 
 [Pattern 20](#wiki-pattern39.20) Example 20: [[Permalink|http://www.commonground.org/]] Here the names of the organizations and their slogans match on both the sources. Hence the organizations are identical.
 
-
-<a name="olyathlete">
-
-## OLYMPIC ATHLETE
-
-**[[/olympics/olympic_athlete|http://www.freebase.com/olympics/olympic_athlete]]**
-
-### Features for establishing identity relationships
-
-* ***name_match***: There is a *name_match* if the names or aliases of olympic athletes match on both the sources. Sometimes names may include nicknames, prefix/suffix, or maiden names.
-
-* ***events_competed_in_match***: There is an  *events_competed_in_match* if at least one of the athlete’s olympic competing events listed in Freebase property /olympics/olympic_athlete/medals_won (Events Competed In) matches on both the sources.
-
-* ***demonstration_medals_won_match***: There is a  *demonstrations_medals_won_match* if at least one of the athlete’s demonstration medals won listed in Freebase property /olympics/olympic_athlete/demonstration_medals_won (Demonstration medals won) matches with the demonstration medals on the other source.
-
-* ***demonstration_events_competed_in_match***: There is a *demonstration_events_competed_in_match* if at least one of the demonstration events listed in Freebase property /olympics/olympic_athlete/demonstration_events_competed_in (Demonstration events competed in) matches with the demonstration events on the other source.  
-
-
-### General guidelines for establishing identity between two Olympic Athletes
-Here are some typical patterns for determining identity of olympic athletes:
- 
-1. <a name="pattern45.2"></a> *name_match* and *events_competed_in_match* ([Example 1](#wiki-example45.1)) 
-
-2. <a name="pattern45.2"></a> *name_match* and *demonstration_medals_won_match* ([Example 2](#wiki-example45.2))
-
-3. <a name="pattern45.3"></a> *name_match* and *demonstration_events_competed_in_match* ([Example 3](#wiki-example45.3))
-
-
-### Additional Patterns and Features
-Identity features, Patterns and Examples for following types are also applicable for establishing identity relationships in type /olympics/olympic_athlete:
-* [[/people/person|http://www.freebas***e.com/people/person]] type [[identity criteria|https://github.com/freebase-schema/freebase/wiki/people-person-id_criteria]] .
-* [[/sports/pro_athlete|http://www.freebase.com/sports/pro_athlete]] type [[identity criteria|https://github.com/freebase-schema/freebase/wiki/sports-athlete-id_criteria]].
-
-
-## Examples 
-
-<br/><br/>
-<a name="example45.1"/>
-<a href="images/Example306olyathlete.jpg" target="_blank">
-<img src="images/Example306olyathlete.jpg" border="1" height="400" width="625">
-</a>
-
-<br/><br/>
-
-[Pattern 1](#wiki-pattern45.1) Example 1: [[Permalink|http://www.databaseolympics.com/players/playerpage.htm?ilkid=KOCOTBEN01]] Here the names of the olympic athletes and the events they competed in match on both the sources. Hence the olympic athletes are identical.
-
-<br/><br/>
-<a name="example45.2"/>
-<a href="images/Example308olyathlete.jpg" target="_blank">
-<img src="images/Example308olyathlete.jpg" border="1" height="400" width="625">
-</a>
-
-<br/><br/>
-
-[Pattern 2](#wiki-pattern45.2) Example 2: [[Permalink|http://www.coach.ca/melissa-soligo-p143135]] Here the names of the olympic athletes and the demonstration medals won match on both the sources. Hence the olympic athletes are identical.
-
-<br/><br/>
-<a name="example45.3"/>
-<a href="images/Example307olyathlete.jpg" target="_blank">
-<img src="images/Example307olyathlete.jpg" border="1" height="400" width="625">
-</a>
-
-<br/><br/>
-
-[Pattern 3](#wiki-pattern45.3) Example 3: [[Permalink|http://www.sports-reference.com/olympics/athletes/no/dordi-nordby-1.html]] Here the names of the olympic athletes and one of the demonstration events competed in match on both the sources. Hence the olympic athletes are identical.
-
-<a name="school">
-
-## SCHOOL
-
-**[[/education/school|http://www.freebase.com/education/school]]**
-
-### Features for establishing identity relationships
-
-* ***name_match***: There is a *name_match* if the names of the schools or their aliases listed on both the sources match. Sometimes school names may match approximately, may be localized or abbreviated.
-
-* ***school_district_match***: There is a *school_district_match* if the school district listed in Freebase property /education/school/school_district matches with the school district on the other source.
-
-* ***nces_school_ID_match***: There is a *nces_school_id_match* if the NCES school Id listed in Freebase property /education/school/nces_school_id (NCES School ID) matches with the NCES school Id on the other source.
-
-
-### General guidelines for establishing identity between two Schools:  
-Here are some typical patterns for determining identity of two Schools
-
-1. <a name="pattern51.1"></a> *name_match* and *school_district_match* ([Example 1](#wiki-example51.1))
-
-2. <a name="pattern51.2"></a> *name_match* and *nces_school_ID_match* ([Example 2](#wiki-example51.2))
-
-
-### Additional Patterns and Features
-Identity features, Patterns and Examples for following types are also applicable for establishing identity relationships in type /education/school:
-* [[/education/educational_institution|http://www.freebase.com/education/educational_institution]] type [[identity criteria|https://github.com/freebase-schema/freebase/wiki/education-educational_institution-id_criteria]] .
-* [[/organization/organization|http://www.freebase.com/organization/organization]] type [[identity criteria|https://github.com/freebase-schema/freebase/wiki/organization-organization-id_criteria]].
-
-
-### Examples
-
-<br/><br/>
-<a name="example51.1"/>
-<a href="images/Example310school.jpg" target="_blank">
-<img src="images/Example310school.jpg" border="1" height="400" width="625">
-</a>
-
-<br/><br/>
-
-[Pattern 1](#wiki-pattern51.1) Example 1: [[Permalink|http://www.cragmont.org/about-us/
-]] Here the names of the schools and their school districts match on both the sources. Hence the schools are identical.
-
-<br/><br/>
-<a name="example51.2"/>
-<a href="images/Example311school.jpg" target="_blank">
-<img src="images/Example311school.jpg" border="1" height="400" width="625">
-</a>
-
-<br/><br/>
-
-[Pattern 2](#wiki-pattern51.2) Example 2: [[Permalink|http://alabama.webschoolpro.com/fairhope-high-school_AL0020020065/school-characteristics.html]] Here the names of the schools and their NCES school Ids match on both the sources. Hence the schools are identical.
-
-<a name="tvprogram">
-
-## TV PROGRAM
-
-**[[/tv/tv_program|http://www.freebase.com/tv/tv_program]]**
-
-
-### Features for establishing identity relationships
-* ***name_match***: There is a *name_match* if the names of the TV programs or aliases listed on both the sources are same or match approximately. For ex. Range Rider can be matched to The Range Rider.
-
-* ***program_creator_match***: There is a *program_creator_match* if at least one of the creators of the TV program listed in Freebase property /tv/tv_program/program_creator (Program creator) matches with the creators on the other source.
-
-* ***first_airdate_match***: There is a *first_airdate_match* if the TV program first aired date (down to the day level) listed in Freebase property /tv/tv_program/air_date_of_first_episode (Air date of first episode)  is same or closely matches with the date on the other source. Sometimes only the year may be available and if it matches on both sources, it is a match.
-
-* ***final_airdate_match***: There is a *final_airdate_match* if the TV program final aired date (down to the day level) listed in Freebase property /tv/tv_program/air_date_of_final_episode (Air date of final episode) is same or closely matches with the date on the other source.
-
-* ***tv_producer_match***: There is a *tv_producer_match* if at least one of the TV producers listed in Freebase property /tv/tv_program/tv_producer (TV Producer) matches with the TV producers on the other source.
-
-* ***country_of_origin_match***: There is a *country_of_origin_match* if at least one of the TV program's countries of origin listed in Freebase property /tv/tv_program/country_of_origin (Country of origin) matches with the countries of origin on the other source.
-
-* ***soundtrack_match***: There is a *soundtrack_match* if the TV program soundtrack listed in Freebase property /tv/tv_program/soundtrack (Soundtrack) matches with the soundtrack on the other source.
-
-* ***regular_cast_match***: There is a *regular_cast_match* if at least one of the TV program starring actors listed in Freebase property /tv/tv_program/regular_cast (Regular acting performances) matches with the actors on the other source.
-
-* ***personal_appearance_match***: There is a *personal_appearance_match* if at least one of the  non-acting appearance listed under Freebase property /tv/tv_program/regular_personal_appearances (Regular personal appearances) matches with the people on the other source.
-
-* ***awards_match***: There is an *awards_match* if at least one of the nominations or awards (country/association, category, and year) received by the TV program matches with the nominations or awards on the other source.
-
-* ***spun_off_from_match***: There is a *spun_off_match* if the spun-off TV program listed under Freebase property /tv/tv_program/spun_off (Spun-off from) is same as the spun-off tv program on the other source.
-
-* ***spin_offs_match***: There is a *spin_offs_match* if at least one of the spin-off TV programs listed under Freebase property /tv/tv_program/spin_offs (Spin-offs) matches with the spin-off tv programs on the other source.
-
-* ***episode_match***: There is an *episode_match* if at least one of the episodes listed in Freebase property ''/tv/tv_program/episodes'' (Episodes) match with the episodes on the other source. It is not enough to match only the episode numbers, the names must match in order to consider it as episode_match.
-
-* ***theme_song_match***: There is a *theme_song_match* if at least one of the theme songs listed in Freebase property ''/tv/tv_program/theme_song'' (Theme song) match with the theme songs on the other source.
-
-* ***writers_match***: There is a *writers_match* if at least one of the writers listed in Freebase property ''/tv/tv_program/recurring_writers'' (Recurring writers) matches with the writers on the other source.
-
-
-### General guidelines for establishing identity between two TV Programs
-TV programs should not be matched to other incompatible types such as books, TV episodes, TV seasons, film  (Not the TV movies such as 12 Angry Men, which are compatible), music videos, radio shows, TV networks. ([Example 14](#wiki-example25.14))
-
-Here are some typical patterns for determining identity of two TV programs:
-
-1. <a name="pattern25.1"></a> *name_match* and *first_airdate_match* and _country_of_origin_match_ . ([Example 1](#wiki-example25.1))
-
-2. <a name="pattern25.2"></a> *name_match* and *final_airdate_match* and _country_of_origin_match_ . ([Example 2](#wiki-example25.2))
-
-3. <a name="pattern25.3"></a> *name_match* and *regular_cast_match* . ([Example 3](#wiki-example25.3))
-
-4. <a name="pattern25.4"></a> *name_match* and *tv_producer_match* . ([Example 4](#wiki-example25.4))
-
-5. <a name="pattern25.5"></a> *name_match* and *awards_match* . ([Example 5](#wiki-example25.5))
-
-6. <a name="pattern25.6"></a> *name_match* and *soundtrack match* . ([Example 6](#wiki-example25.6))
-
-7. <a name="pattern25.7"></a> *name_match* and *spin_offs_match* . ([Example 7](#wiki-example25.7))
-
-8. <a name="pattern25.8"></a> *name_match* and *program_creator_match* . ([Example 8](#wiki-example25.8))
-
-9. <a name="pattern25.9"></a> *name_match* and *spun_off_match* . ([Example 9](#wiki-example25.9))
-
-10. <a name="pattern25.10"></a> *name_match* and *personal_appearance_match* . ([Example 10](#wiki-example25.10))
-
-11. <a name="pattern25.11"></a> *name_match* and *episodes_match* . ([Example 11](#wiki-example25.11))
-
-12. <a name="pattern25.12"></a> *name_match* and *theme_song_match* . ([Example 12](#wiki-example25.12))
-
-13. <a name="pattern25.13"></a> *name_match* and *writers_match* . ([Example 13](#wiki-example25.13))
-
-
-
-### Examples
-
-<br/><br/>
-<a name="example25.1"/>
-<a href="images/Example222tvprogram.jpg" target="_blank">
-<img src="images/Example222tvprogram.jpg" border="1" height="400" width="625">
-</a>
-
-<br/><br/>
-
-[Pattern 1](#wiki-pattern25.1) Example 1: [[Permalink|http://www.tv.com/shows/dancing-with-the-stars-australia/]] Here the names of the TV programs, the dates (years) of their first release and their countries of origin match on both the sources. Hence the topics are identical.
-
-<br/><br/>
-
-<br/><br/>
-<a name="example25.2"/>
-<a href="images/Example223tvprogram.jpg" target="_blank">
-<img src="images/Example223tvprogram.jpg" border="1" height="400" width="625">
-</a>
-
-
-<br/><br/>
-
-[Pattern 2](#wiki-pattern25.2) Example 2:  [[Permalink|http://www.australiantelevision.net/whitecollarblue/whitecollarblue.html]] Here the names of the TV programs, the dates (years) for their final episode, and their countries of origin match on both the sources. Hence it is a match.
-
-<br/><br/>
-
-<a name="example25.3"/>
-<a href="images/Example133tvprogram.jpg" target="_blank">
-<img src="images/Example133tvprogram.jpg" border="1" height="400" width="625">
-</a>
-
-<br/><br/>
-
-[Pattern 3](#wiki-pattern25.3) Example 3: [[Permalink|http://www.imdb.com/title/tt0244926/]] Here the names of the TV programs and several of the regular cast actors match on both the sources. Hence the TV programs are identical.
-
-<br/><br/>
-
-<a name="example25.4"/>
-<a href="images/Example127tvprogram.jpg" target="_blank">
-<img src="images/Example127tvprogram.jpg" border="1" height="400" width="625">
-</a>
-
-<br/><br/>
-
-[Pattern 4](#wiki-pattern25.4) Example 4: [[Permalink|http://www.imdb.com/title/tt0123357/]] Here the names of the TV programs and one of the program producers match on both the sources. Hence the TV programs are identical.
-
-<br/><br/>
-
-<a name="example25.5"/>
-<a href="images/Example40.jpg" target="_blank">
-<img src="images/Example40.jpg" border="1" height="400" width="625">
-</a>
-
-
-
-<br/><br/>
-
-[Pattern 5](#wiki-pattern25.5) Example 5: [[Permalink|http://www.imdb.com/title/tt0081863/]] Here the names of the TV programs and one of the award nominations match on both the sources. Hence the TV programs are identical.
-
-<br/><br/>
-
-<a name="example25.6"/>
-<a href="images/Example129tvprogram.jpg" target="_blank">
-<img src="images/Example129tvprogram.jpg" border="1" height="400" width="625">
-
-<br/><br/>
-
-[Pattern 6](#wiki-pattern25.6) Example 6: [[Permalink|http://www.imdb.com/title/tt0108968/soundtrack]] Here the names of the TV programs and several track titles (tracks info from amazon) from their soundtracks match. Hence the TV programs are identical.
-
-<br/><br/>
-
-<a name="example25.7"/>
-<a href="images/Example122tvprogram.jpg" target="_blank">
-<img src="images/Example122tvprogram.jpg" border="1" height="400" width="625">
-
-<br/><br/>
-
-[Pattern 7](#wiki-pattern25.7) Example 7: [[Permalink|http://en.wikipedia.org/wiki/All_in_the_Family]] Here the names of the TV programs and several of the spin-off TV programs match on both the sources. Hence the TV programs are identical.
-
-<br/><br/>
-
-<a name="example25.8"/>
-<a href="images/Example125tvprogram.jpg" target="_blank">
-<img src="images/Example125tvprogram.jpg" border="1" height="400" width="625">
-
-<br/><br/>
-
-[Pattern 8](#wiki-pattern25.8) Example 8: [[Permalink|http://www.imdb.com/title/tt0118298/]] Here the names of the TV programs and one of the program creators match on both the sources. Hence the tv programs are identical.
-
-<br/><br/>
-
-<a name="example25.9"/>
-<a href="images/Example121tvprogram.jpg" target="_blank">
-<img src="images/Example121tvprogram.jpg" border="1" height="400" width="625">
-
-<br/><br/>
-
-[Pattern 9](#wiki-pattern25.9) Example 9: [[Permalink|http://www.imdb.com/title/tt0111892/]] Here the names of the TV programs and the programs they were spun off from match on both the sources. Hence the TV programs are identical.
-
-<br/><br/>
-
-<a name="example25.10"/>
-<a href="images/Example124tvprogram.jpg" target="_blank">
-<img src="images/Example124tvprogram.jpg" border="1" height="400" width="625">
-
-<br/><br/>
-
-[Pattern 10](#wiki-pattern25.10) Example 10: [[Permalink|http://www.imdb.com/title/tt0068120/]] Here the names of the TV programs match. Also several of the hosts listed in regular personal appearance property on Left Hand Side (LHS) match with the hosts on the Right Hand Side (RHS) source. Hence the TV programs are identical.
-
-<br/><br/>
-
-<a name="example25.11"/>
-<a href="images/Example126tvprogram.jpg" target="_blank">
-<img src="images/Example126tvprogram.jpg" border="1" height="400" width="625">
-
-
-<br/><br/>
-
-[Pattern 11](#wiki-pattern25.11) Example 11: [[Permalink|http://www.imdb.com/title/tt0462139/ Permalink] There is a name match and episodes name match between the sources. Hence the TV programs are identical.
-
-<br/><br/>
-
-<a name="example25.12"/>
-<a href="images/Example176tvprogram.jpg" target="_blank">
-<img src="images/Example176tvprogram.jpg" border="1" height="400" width="625">
-
-<br/><br/>
-
-[Pattern 12](#wiki-pattern25.12)  Example 12: [[Permalink|http://www.imdb.com/title/tt0066626/soundtrack]] Here the names of the TV programs and one of their theme songs match on both the sources. Hence it is a match.
-
-<br/><br/>
-
-<a name="example25.13"/>
-<a href="images/Example177tvprogram.jpg" target="_blank">
-<img src="images/Example177tvprogram.jpg" border="1" height="400" width="625">
-
-
-<br/><br/>
-
-[Pattern 13](#wiki-pattern25.13) Example 13: [[Permalink|http://www.imdb.com/title/tt0286486/fullcredits#cast]] Here the names of the TV programs and some of their writers match on both the sources. Hence it is a match.
-
-<br/><br/>
-
-This example needs to be changed to show imcompatibility
-<span id="6.14"></span>[[File:Example130tvprogram.jpg|border|720px]]
-
-<br/><br/>
-
-Example 14: [[Permalink|http://www.imdb.com/title/tt0407304/]] Here the names of the topics match but their types are not compatible since the topic on LHS is about a TV program while RHS is a movie topic. Hence these topics can not be reconciled.
 
 <a name="park">
 
