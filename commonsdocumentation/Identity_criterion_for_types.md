@@ -34,13 +34,13 @@ We intend for these descriptions of identity to be improving over time, based on
 | 23. | /american_football/football_team | [[American Football Team identity criteria|american_football-football_team-id_criteria]]  |
 | 24. | /american_football/football_player | [[American Football Player identity criteria|american_football-football_player-id_criteria]]  |
 | 25. | /tv/tv_program | In progress  |
-| 26. | /music/musical_release|  In queue |
+| 26. | /music/musical_release|  In Progress |
 | 27. | /music/album | In queue  |
 | 28. | /soccer/football_team | In queue  |
 | 29. | /geography/body_of_water|[[Body of Water identity criteria|geography-body_of_water-id_criteria]] |
 | 30. | /geography/island| [[Island identity criteria|geography-island-id_criteria]] |
 | 31. | /film/film_series| In queue  |
-| 32. | /music/musical_group | In queue  |
+| 32. | /music/musical_group |  Under Review  |
 | 33. | /music/artist| In queue  |
 | 34. | /music/group_member| In queue  |
 | 35. | /business/issue | Under Review  |
@@ -55,7 +55,7 @@ We intend for these descriptions of identity to be improving over time, based on
 | 44. | /visual_art/visual_artist | In Progress  |
 | 45. | /olympics/olympic_athlete | Under Review  |
 | 46. | /amusement_parks/park |  Under Review |
-| 47. | /biology/animal_breed | In Progress  |
+| 47. | /biology/animal_breed | Under Review  |
 | 48. | /theater/theater_actor | Under Review  |
 | 49. | /biology/organism_classification | In queue  |
 | 50. | /education/university|  In queue |
