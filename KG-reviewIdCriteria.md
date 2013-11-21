@@ -222,7 +222,7 @@ Here are some typical patterns for determining identity of two Organizations:
 
 3. <a name="pattern39.3"></a> *name_match* and *place_founded_match* . ([Example 3](#wiki-example39.3))
 
-4. <a name="pattern39.4"></a> *name_match_ and *founders_match* . ([Example 4](#wiki-example39.4))
+4. <a name="pattern39.4"></a> *name_match* and *founders_match* . ([Example 4](#wiki-example39.4))
 
 5. <a name="pattern39.5"></a> *name_match* and *board_members_match* . ([Example 5](#wiki-example39.5))  
 
