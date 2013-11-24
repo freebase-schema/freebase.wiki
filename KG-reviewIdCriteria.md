@@ -170,7 +170,7 @@ Identity features, Patterns and Examples for following types are also applicable
 
 ### Features for establishing identity relationships
 
-* ***name_match***: There is a *name_match* if the names or aliases of the amusement parks match on both the sources.
+* ***name_match***: There is a *name_match* if the names or aliases of the amusement parks match *exactly* on both the sources.
 
 * ***opened_match***: There is an *opened_match* if the park’s opened date (year is enough) listed in Freebase property /amusement_parks/park/opened (Opened) matches with the opened date on the other source.
 
@@ -188,9 +188,9 @@ Here are some typical patterns for determining identity of two amusement parks:
 
 2. <a name="pattern46.2"></a> *name_match* and *closed_match* ([Example 2](#wiki-example46.2))
 
-3. <a name="pattern46.3"></a> *name_match* and *rides_match* ([Example 3](#wiki-example46.3))
+3. <a name="pattern46.3"></a> *name_match* and *rides_match* ([Example 3](#wiki-example46.3), [Example 4](#wiki-example46.4))
 
-4. <a name="pattern46.4"></a> *name_match* and *owner_match* ([Example 4](#wiki-example46.4))
+4. <a name="pattern46.4"></a> *name_match* and *owner_match* ([Example 5](#wiki-example46.5))
 
 
 ### Additional Patterns and Features
@@ -230,16 +230,27 @@ Identity features, Patterns and Examples for following types are also applicable
 
 [Pattern 3](#wiki-pattern46.3) Example 3: [[Permalink|http://www.elitchgardens.com/rides/thrill-rides/sidewinder/]] Here the names of the amusement parks and one of the rides match on both the sources. Hence the parks are identical.
 
-
 <br/><br/>
 <a name="example46.4"/>
+<a href="images/Example332park.jpg" target="_blank">
+<img src="images/Example332park.jpg" border="1" height="400" width="625">
+</a>
+
+<br/><br/>
+
+[Pattern 3](#wiki-pattern46.3) Example 4: [[Permalink|http://www.themeparkreview.com/parks/park.php?pageid=181&box=7]] Here though the rides match, the names of the amusement parks do not match completely. Hence the parks are not identical.
+
+
+<br/><br/>
+<a name="example46.5"/>
 <a href="images/Example322park.jpg" target="_blank">
 <img src="images/Example322park.jpg" border="1" height="400" width="625">
 </a>
 
 <br/><br/>
 
-[Pattern 4](#wiki-pattern46.4) Example 4: [[Permalink|https://www.carowinds.com/media-center/park-history]] Here the names of the amusement parks and their owners (business/asset/owners property value) match on both the sources. Hence the parks are identical.
+[Pattern 4](#wiki-pattern46.4) Example 5: [[Permalink|https://www.carowinds.com/media-center/park-history]] Here the names of the amusement parks and their owners (business/asset/owners property value) match on both the sources. Hence the parks are identical.
+
 
 <a name="usstate">
 
