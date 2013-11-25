@@ -46,7 +46,7 @@ We intend for these descriptions of identity to be improving over time, based on
 | 35. | /business/issue | Under Review  |
 | 36. | /business/issuer | [[Issuer identity criteria|business-issuer-id_criteria]] |
 | 37. | /business/employer | [[Employer identity criteria|business-employer-id_criteria]] |
-| 38. | /business/business_operation | Under Review  |
+| 38. | /business/business_operation | [[Business operation identity criteria|business-business_operation-id_criteria]]  |
 | 39. | /organization/organization| [[Organization identity criteria|organization-organization-id_criteria]] |
 | 40. | /soccer/football_player| [[Football Player identity criteria|soccer-football_player-id_criteria]]|
 | 41. | /music/recording| In queue  |
