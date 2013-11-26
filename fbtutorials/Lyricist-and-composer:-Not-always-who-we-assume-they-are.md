@@ -101,7 +101,7 @@ Did you find the **composer**?
 
 If, based on your sources, you thought the answer was <a href="http://proguitarshop.com/media/cms/blog/prince-purple-rain.jpg" target="_blank">Prince</a>, you are correct! Prince is the **composer** for this **composition** (if you are completely on board by now, you will have also noticed that Prince is the **lyricist** too).
 
-### Note: You don’t need a pen to compose
+### Side note: You don’t need a pen to compose
 
 When we are talking about creating (composing) a song or a piece of music, we often use phrases like “I’m writing a new song,” or “Lady Gaga wrote that song with her producer”. 
 
