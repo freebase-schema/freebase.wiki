@@ -1,7 +1,7 @@
 # Introduction
 
 ## Musical recordings get all the glory
-First let’s recall that **composition** and **musical recording** are not the same thing: a **composition** is the general *concept* of a musical piece, usually represented in some form of writing.
+First let’s recall that **composition** and **musical recording** are not the same thing: a **composition** is the general *concept* of a musical piece, often represented in some form of writing (but not always!).
 
 In pop music, **musical recordings** (single instances of a recording of a **composition**) are what become famous. **Compositions** aren’t so much the focus of attention.
 
