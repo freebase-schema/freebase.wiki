@@ -18,7 +18,7 @@ Of course, The Beatles are very famous for "Yesterday", but we need to be clear 
 
 Why?
 
-Simple: The Beatles didn’t create "Yesterday". 
+Simple: The Beatles didn’t compose "Yesterday". 
 
 Have a look at <a href="http://cloud.freehandmusic.netdna-cdn.com/preview/530x4/sony/snylmyest.png" target="_blank">the written sheet music</a>. At the top right of this **composition**, you see the following text:
 >Words and music by  
