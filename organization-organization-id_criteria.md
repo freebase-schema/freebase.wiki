@@ -4,7 +4,7 @@
 
 * ***name_match***: There is a *name_match* if the names of the organizations listed on both the sources are same or match approximately. Sometimes the names may be abbreviated. For ex. EU vs European Union or UN vs United Nations.
 
-* ***headquarters_match***: There is a *headquarters_match* if the organization headquarters address (including city, state, and country) listed in Freebase property /organization/organization/headquarters (Headquarters) matches with the headquarters address on the other source.
+* ***headquarters_match***: There is a *headquarters_match* if one of the organization headquarters addresses (including city, state, and country) listed in Freebase property /organization/organization/headquarters (Headquarters) matches with ONE OF the headquarters addresses on the other source.
 
 * ***date_founded_match***: There is a *date_founded_match* if the organization founding date listed in Freebase property /organization/organization/date_founded (Date founded) matches with the date on the other source.
 
