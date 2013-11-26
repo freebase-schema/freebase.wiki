@@ -18,9 +18,9 @@ Of course, The Beatles are very famous for "Yesterday", but we need to be clear 
 
 Why?
 
-Simple: The Beatles didn’t write "Yesterday". 
+Simple: The Beatles didn’t create "Yesterday". 
 
-Have a look at <a href="http://cloud.freehandmusic.netdna-cdn.com/preview/530x4/sony/snylmyest.png" target="_blank">the written **composition**</a>. At the top right of this **composition**, you see the following text:
+Have a look at <a href="http://cloud.freehandmusic.netdna-cdn.com/preview/530x4/sony/snylmyest.png" target="_blank">the written sheet music</a>. At the top right of this **composition**, you see the following text:
 >Words and music by  
 >JOHN LENNON  
 >PAUL McCARTNEY  
@@ -35,7 +35,7 @@ Let’s look at the two kinds of people responsible for creating a **composition
 
 ## Lyricist
 
-A **lyricist** is someone who writes words that are put to music.
+A **lyricist** is someone who creates words that are put to music.
 
 Looking at our example above, who is the **lyricist** for "Yesterday"?
 
@@ -43,7 +43,7 @@ Actually, both John Lennon and Paul McCartney are: they are both credited for th
 
 ### It doesn’t matter when or why
 
-Again: A **lyricist** is someone who writes words that are put to music. 
+Again: A **lyricist** is someone who creates words that are put to music. 
 
 That means that it doesn’t matter whether they intended their words to be put to music or not. It doesn’t matter when or why the words were written. The writer becomes a lyricist when his or her words are put to music.
 
@@ -65,9 +65,9 @@ When you think of the word **composer**, you might immediately think of someone 
 
 And you are correct!
 
-But it’s not just classical music that needs a **composer**. All music does. Someone (or some group of people) must write the music for a **composition**. That person is the **composer**: all genres of music have **composers**.
+But it’s not just classical music that needs a **composer**. All music does. Someone (or some group of people) must create the music for a **composition**. That person is the **composer**: all genres of music have **composers**.
 
-Many people that you might not normally think of in this way actually do write music and are therefore **composers**: 
+Many people that you might not normally think of in this way actually do create music and are therefore **composers**: 
 - <a href="http://userserve-ak.last.fm/serve/_/76858616/Beck.png" target="_blank">Beck</a> is a composer
 - <a href="http://upload.wikimedia.org/wikipedia/commons/d/dd/Madonna_en_Chelsea.jpg" target="_blank">Madonna</a> is a composer
 
@@ -148,15 +148,15 @@ An a capella is a **composition** that uses only human voice. Most of the time t
 
 But there will always be a **composer** no matter what. Why?
 
-Because even if a **composition** only uses human voice, someone still has to write the music that those voices sing. The person who writes that music is the **composer**.
+Because even if a **composition** only uses human voice, someone still has to create the music that those voices sing. The person who creates that music is the **composer**.
 
 ### "There Are Some Men"
 
 "There Are Some Men" is an a capella you can <a href="http://quietube6.com/v.php/http://www.youtube.com/watch?v=kW5h50EYubU" target="_blank">listen to on YouTube</a> (♫). 
 
-<a href="http://upload.wikimedia.org/wikipedia/commons/5/5b/Philip_Glass_018.jpg" target="_blank">Philip Glass</a> is the **composer** of this a capella. Even though there are no instruments in an a capella, the voices are still singing music. The person who writes that music is the **composer**.
+<a href="http://upload.wikimedia.org/wikipedia/commons/5/5b/Philip_Glass_018.jpg" target="_blank">Philip Glass</a> is the **composer** of this a capella. Even though there are no instruments in an a capella, the voices are still singing music. The person who creates that music is the **composer**.
 
-The **lyricist** is <a href="http://upload.wikimedia.org/wikipedia/commons/4/4b/Leonard_Cohen17b.jpg" target="_blank">Leonard Cohen</a>. As we know, the **lyricist** writes the words that are set to music.
+The **lyricist** is <a href="http://upload.wikimedia.org/wikipedia/commons/4/4b/Leonard_Cohen17b.jpg" target="_blank">Leonard Cohen</a>. As we know, the **lyricist** creates the words that are set to music.
 
 # Schema
 
