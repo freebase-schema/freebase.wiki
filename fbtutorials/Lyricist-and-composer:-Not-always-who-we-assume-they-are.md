@@ -101,6 +101,20 @@ Did you find the **composer**?
 
 If, based on your sources, you thought the answer was <a href="http://proguitarshop.com/media/cms/blog/prince-purple-rain.jpg" target="_blank">Prince</a>, you are correct! Prince is the **composer** for this **composition** (if you are completely on board by now, you will have also noticed that Prince is the **lyricist** too).
 
+###Note: You don’t need a pen to compose
+
+When we are talking about creating (composing) a song or a piece of music, we often use phrases like “I’m writing a new song,” or “Lady Gaga wrote that song with her producer”. 
+
+We must be careful not to be tricked by the way we express this idea in daily language: “write” in this case does not necessarily mean using a pen on a sheet of paper.
+
+Instead of “write”, try substituting the word “create” or “compose”.
+
+A composition is a concept. A composition is not something that you can touch.
+
+Sheet music or any other form of pen-to-paper/fingers-to-keyboard kind of writing is considered a storage format, not a composition.
+
+Again, a composition is a concept.
+
 # Head count varies
 
 ## Case A
