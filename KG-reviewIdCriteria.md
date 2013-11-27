@@ -3,7 +3,9 @@
 1. [Issue](#wiki-issue)
 2. [Olympic Athlete](#wiki-olyathlete)
 3. [US State](#wiki-usstate)
-
+4. [Animal Breed](#wiki-animalbreed)
+5. [Musical Group](#wiki-musgroup)
+6. [Theater Actor](#wiki-theateractor)
 
 <a name="issue"/>
 ## ISSUE
@@ -196,3 +198,142 @@ Identity features, Patterns and Examples for following types are also applicable
 <br/><br/>
 
 [Pattern 1](#wiki-pattern52.1) Example 1: [[Permalink|http://www.50states.com/scarolin.htm#.Uj0_M2RdfoA]] Here the names of the US states and their capitals match on both the sources. Hence the US states are identical.
+
+<a name="animalbreed">
+
+## Animal Breed
+
+**[[/biology/animal_breed|http://www.freebase.com/biology/animal_breed]]**
+
+### Features for establishing identity relationships
+
+* ***name_match***: There is a *name_match* if the names of the breed on both the sources are same or match approximately. 
+
+* ***breed_of_match***: There is a *breed_of_match* if the animal listed in Freebase property /biology/animal_breed/breed_of (Breed of) matches with the animal on the other source.
+
+* ***registered_with_match***: There is a *registered_with_match* if the registry that the animal breed registered with listed in Freebase property /biology/animal_breed/registered_with (Registered with) matches with the registry on the other source.
+
+* ***place_of_origin_match***: There is a *place_of_origin_match* if the breed’s place of origin listed in Freebase property /biology/animal_breed/place_of_origin (Place of origin) matches with the place of origin on the other source.
+
+* ***breed_examples_match***: There is a *breed_examples_match* if at least one of the breed example animals listed in Freebase property /biology/animal_breed/examples (Examples) matches with the example animals on the other source.
+
+
+### General guidelines for establishing identity between two Animal Breeds
+Here are some typical patterns for determining identity of two animal breeds:
+
+1. <a name="pattern47.1"></a> *name_match* and *breed_of_match* 
+([Example 1](#wiki-example47.1))
+
+2. <a name="pattern47.2"></a> *name_match* and *registered_with_match* ([Example 2](#wiki-example47.2))
+
+3. <a name="pattern47.3"></a> *name_match* and *place_of_origin_match* 
+([Example 3](#wiki-example47.3))
+
+4. <a name="pattern47.4"></a> *name_match* and *breed_examples_match* 
+([Example 4](#wiki-example47.4))
+
+
+### Examples
+
+<br/><br/>
+
+<a name="example47.1"/>
+<a href="images/Example318breed.jpg" target="_blank">
+<img src="images/Example318breed.jpg" border="1" height="400" width="625">
+
+<br/><br/>
+
+[Pattern 1](#wiki-pattern47.1)  Example 1: [[Permalink|http://www.equiworld.com/ssa/andalusian/]] Here the names of the breeds and the animals they are breed of match on both the sources. Hence it is a match.
+
+<br/><br/>
+
+<a name="example47.2"/>
+<a href="images/Example319breed.jpg" target="_blank">
+<img src="images/Example319breed.jpg" border="1" height="400" width="625">
+
+<br/><br/>
+
+[Pattern 2](#wiki-pattern47.2)  Example 2: [[Permalink|http://www.akc.org/breeds/grand_basset_griffon_vendeen/index.cfm]] Here the names of the animal breeds and the registry they are registered with match on both the sources. Hence it is a match.
+
+<br/><br/>
+
+<a name="example47.3"/>
+<a href="images/Example321breed.jpg" target="_blank">
+<img src="images/Example321breed.jpg" border="1" height="400" width="625">
+
+<br/><br/>
+
+[Pattern 3](#wiki-pattern47.3)  Example 3: [[Permalink|http://www.scarletmacawpetshop.com/index.php?option=com_content&view=article&id=36:brazilian-terrier&catid=1:dogs-profiles&Itemid=8]] Here the names of the animal breeds and their countries of origin match on both the sources. Hence it is a match.
+
+<a name="example47.4"/>
+<a href="images/Example324breed.jpg" target="_blank">
+<img src="images/Example324breed.jpg" border="1" height="400" width="625">
+
+<br/><br/>
+
+[Pattern 4](#wiki-pattern47.4)  Example 4: [[Permalink|http://www.petinsurance.com/healthzone/pet-articles/pet-breeds/Portuguese-Water-Dogs.aspx]] Here the names of the animal breeds and few of the example animals match on both the sources. Hence it is a match.
+
+<a name="musgroup">
+
+## Musical Group
+
+**[[/music/musical_group|http://www.freebase.com/music/musical_group]]**
+
+### Features for establishing identity relationships
+
+* ***name_match***: There is a *name_match*  if the names of the musical groups are same or match closely on both the sources.
+
+* ***membersof_musical_group_match***: There is a *membersof_musical_group_match* if at least one of the group members of the group listed in Freebase property /music/musical_group/member (Members of Musical Group) matches on both the sources.
+
+
+### General guidelines for establishing identity between two Musical Groups
+Here are some typical patterns for determining identity of two musical groups:
+
+1. <a name="pattern32.1"></a> *name_match* and *membersof_musical_group_match* ([Example 1](#wiki-example32.1) )
+
+### Additional Patterns and Features
+[[Identity features, patterns and examples|music-artist-id_criteria]] for [[/music/artist/|http://www.freebase.com/music/artist]] type are also applicable for establishing identity relationships in type [[/music/musical_group|http:///www.freebase.com/music/musical_group]].
+
+### Examples
+
+<br/><br/>
+<a name="example32.1"></a>
+<a href="images/Example323musicalgroup.jpg" target="_blank">
+ <img src="images/Example323musicalgroup.jpg" border="1" height="400" width="625">
+</a>
+
+
+<br/><br/>
+[Pattern 1](#wiki-pattern32.1) Example 1: [[Permalink|http://musicbrainz.org/artist/2f6d511c-0bcd-4926-b363-a98848f63edd/]] Here the names of the musical groups and several of their members match on both the sources. Hence the musical groups are identical.
+
+<a name="theateractor">
+
+## Theater Actor
+
+**[[/theater/theater_actor|http://www.freebase.com/theater/theater_actor]]**
+
+### Features for establishing identity relationships
+
+* ***name_match***: There is a *name_match* if the names of the actors on both the sources are same or match approximately. Sometimes actor names may have initials, prefix, maiden names, nick names. These should be taken into consideration.
+
+* ***theater_roles_match***: There is a  *theater_roles_match* if at least one of the actor’s theater roles (role, play or both from the CVT) listed in Freebase property /theater/theater_actor/theater_roles matches with the theater roles on the other source.
+
+### General guidelines for establishing identity between two Theater Actors
+Here are some typical patterns for determining identity of two theater actors:
+
+1. <a name="pattern48.1"></a> *name_match* and *theater_roles_match* . ([Example 1](#wiki-example48.1))
+
+### Additional Patterns and Features
+[[Identity features, patterns and examples|people-person-id_criteria]] for [[/people/person|http://www.freebase.com/people/person]] type are also applicable for establishing identity relationships in type [[/theater/theater_actor|http://www.freebase.com/theater/theater_actor]].
+
+### Examples
+
+<br/><br/>
+<a name="example48.1"></a>
+<a href="images/Example331theateractor.jpg" target="_blank">
+ <img src="images/Example331theateractor.jpg" border="1" height="400" width="625">
+</a>
+
+
+<br/><br/>
+[Pattern 1](#wiki-pattern48.1) Example 1: [[Permalink|http://www.broadwayworld.com/people/Robert-Morse/]] Here the names of the theater actors and several of their theater roles match. Hence the theater actors are identical.     
