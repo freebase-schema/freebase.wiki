@@ -40,11 +40,9 @@ Individual Musical Artists can also be typed as [[Musicians|http://www.freebase.
 
  * Use the [[broadcast artist|http://www.freebase.com/view/broadcast/artist]] type for these.
 
-* Musical organizations and musical groups who are not professional performers and merely serve as musical trainers (e.g. [[Temple Square Chorale|http://www.freebase.com/view/en/the_temple_square_chorale]]).
-
 * Dancers who have released musical albums and compilations of musical tracks performed by persons other than themselves.
 
-* Collaborations.
+* Collaborations. For example, the artists [[Queen|https://www.freebase.com/m/0dbfvt]] and [[David Bowie|https://www.freebase.com/m/01vsy7t]] collaborated on a single [[Under Pressure|https://www.freebase.com/m/01sc2nw]]. They should be represented as two artists, rather than creating a new "Queen and David Bowie" artist.
 
 * Kinds of performers or groups who do not have specific persons for members such as [[troubadours|http://www.freebase.com/view/en/troubadour]], [[jug bands|http://www.freebase.com/view/en/jug_band]]).
 
