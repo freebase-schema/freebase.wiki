@@ -55,7 +55,7 @@ We intend for these descriptions of identity to be improving over time, based on
 | 44. | /visual_art/visual_artist | In Progress  |
 | 45. | /olympics/olympic_athlete | Under Review  |
 | 46. | /amusement_parks/park |  [[Amusement Park identity criteria|amusement_parks-park-id_criteria]] |
-| 47. | /biology/animal_breed | Under Review  |
+| 47. | /biology/animal_breed | [[Animal Breed identity criteria|biology-animal_breed-id_criteria]]  |
 | 48. | /theater/theater_actor | Under Review  |
 | 49. | /biology/organism_classification | In queue  |
 | 50. | /education/university|  In queue |
