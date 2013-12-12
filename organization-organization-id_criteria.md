@@ -10,7 +10,7 @@
 
 * ***place_founded_match***: There is a *place_founded_match* if the organization founded place listed in Freebase property /organization/organization/place_founded (Place founded) matches with the place on the other source.
 
-* ***founders_match***: There is a *founders_match* if at least one of the organization founders listed in Freebase property /organization/organization/founder (Founder) matches with the founders on the other source.
+* ***founders_match***: There is a *founders_match* if at least one of the organization founders listed in Freebase property /organization/organization/founder (Founder) matches with the founders on the other source. In addition to persons (/people/person), countries (/location/country), governments (/government/government), companies (/business/company) and organizations (/organization/organization) can also be organization founders as well.
 
 * ***board_members_match***: There is a *board_members_match* if at least one of the organization board members listed in Freebase property /organization/organization/board_members (Board members) matches with the board members on the other source.
 
