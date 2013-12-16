@@ -12,7 +12,7 @@ This type is primarily for people who have founded organizations. However, many 
 
 * Countries (e.g.[[United Kingdom|http://www.freebase.com/m/07ssc]])
 
-* Colleges and Universities (e.g.[[Yale University|https://www.freebase.com/m/08815]], [[Harvard University|https://www.freebase.com/m/03ksy)
+* Colleges and Universities (e.g.[[Yale University|https://www.freebase.com/m/08815]], [[Harvard University|http://www.freebase.com/m/03ksy]])
 
 * Religious organizations (e.g. [[Roman Catholic Church|http://www.freebase.com/m/02vxy_]])
 
