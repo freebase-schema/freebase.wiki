@@ -11,6 +11,7 @@ A food is any edible substance with nutritional value, usually comprised primari
 * chewing gum (?)
 * animal feed (?)
 * live animals like [cattle] (https://www.freebase.com/m/01xq0k1)
+    * use /biology/organism_classification
 * plants prior to harvesting (?)
 * medicinal products like [macrolide antibiotic] (https://www.freebase.com/m/04khrx_) or [Roxithromycin] (https://www.freebase.com/m/035m16)
     * use medical/treatment or /medicine/drug as appropriate
