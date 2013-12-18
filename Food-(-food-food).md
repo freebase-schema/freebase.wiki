@@ -12,7 +12,7 @@ A food is any edible substance with nutritional value, usually comprised primari
 * animal feed
 * live animals
 * plants prior to harvesting
-* medicinal products ie. [pharmaceutical drugs](https://www.freebase.com/m/018l35)
-* [cosmetics](https://www.freebase.com/m/014trl)
-* [tobacco](https://www.freebase.com/m/07ly_) and tobacco products
-* [narcotics](https://www.freebase.com/m/09hd8) or [psychoactive drugs](https://www.freebase.com/m/0m1vx)
+* medicinal products like [macrolide antibiotic] (https://www.freebase.com/m/04khrx_) (use medical/treatment) or [Roxithromycin] (https://www.freebase.com/m/035m16) (use /medicine/drug)
+* cosmetics
+* tobacco and tobacco products
+* narcotics or psychoactive drugs
