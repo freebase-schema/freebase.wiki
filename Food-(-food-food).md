@@ -16,7 +16,7 @@ A food is any edible substance with nutritional value, usually comprised primari
 * medicinal products like [macrolide antibiotic] (https://www.freebase.com/m/04khrx_) or [Roxithromycin] (https://www.freebase.com/m/035m16)
     * use medical/treatment or /medicine/drug as appropriate
 * cosmetics like [Seaweed Moisturizer SPF15 3/7.5/5 lotion] (https://www.freebase.com/m/0jxt6v9)
-    * use the [medicine] (https://www.freebase.com/medicine?schema=) domain for these
+    * use the /business/consumer_product
 * [tobacco](https://www.freebase.com/m/07ly_) and tobacco products
     * use  /business/consumer_product
 * narcotics like [morphine] (https://www.freebase.com/m/055pr) or psychoactive drugs like [Lysergic acid diethylamide] (https://www.freebase.com/m/04g9r)
