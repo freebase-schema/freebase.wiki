@@ -17,5 +17,5 @@ A food is any edible substance with nutritional value, usually comprised primari
     * use the [medicine] (https://www.freebase.com/medicine?schema=) domain for these
 * [tobacco](https://www.freebase.com/m/07ly_) and tobacco products
     * use  /business/consumer_product
-* narcotics like [morphine] (https://www.freebase.com/m/055pr) or [psychoactive drugs] (https://www.freebase.com/m/0m1vx)
-    *use /medicine/drug
+* narcotics like [morphine] (https://www.freebase.com/m/055pr) or psychoactive drugs
+    * use /medicine/drug
