@@ -16,4 +16,5 @@ A food is any edible substance with nutritional value, usually comprised primari
 * cosmetics like [Seaweed Moisturizer SPF15 3/7.5/5 lotion] (https://www.freebase.com/m/0jxt6v9)
     * use the [medicine] (https://www.freebase.com/medicine?schema=) domain for these
 * tobacco and tobacco products
+    * use  /business/consumer_product
 * narcotics or psychoactive drugs
