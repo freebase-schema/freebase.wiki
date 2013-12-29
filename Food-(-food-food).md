@@ -11,6 +11,7 @@ A food is any edible substance with nutritional value, usually comprised primari
 
 ## Things that are not food
 * animal feed and pet food (?) like [Whiskas with Vita-bites Dry Cat Food 400g ](https://www.freebase.com/m/09kk7xv)
+    * use /business/consumer_product
 * live animals like [cattle] (https://www.freebase.com/m/01xq0k1)
     * use /biology/organism_classification
 * plants prior to harvesting like [common nettle](https://www.freebase.com/m/027lzw), [wheat](https://www.freebase.com/m/09696) or [carrot](https://www.freebase.com/m/0fj52s)
