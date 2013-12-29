@@ -19,7 +19,7 @@ A food is any edible substance with nutritional value, usually comprised primari
     * use medical/treatment or /medicine/drug as appropriate
 * cosmetics like [Seaweed Moisturizer SPF15 3/7.5/5 lotion] (https://www.freebase.com/m/0jxt6v9)
     * use the /business/consumer_product and/or /medicine/manufactured_drug_form as appropriate
-* [tobacco](https://www.freebase.com/m/07ly_) and tobacco products
+* tobacco and tobacco products
     * use  /business/consumer_product
 * nicotine gum like [Nicotine 2 chewing gum](https://www.freebase.com/m/0hqsnmz)
     * use  /medicine/drug_formulation
