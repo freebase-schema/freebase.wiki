@@ -2,7 +2,8 @@
 A food is any edible substance with nutritional value, usually comprised primarily of carbohydrates, fats, water and/or proteins, that can be eaten or drunk by humans for nutrition and/or pleasure.
 
 ## Things that are food
-* basic foodstuff and raw ingredients like [rice](https://www.freebase.com/m/09759), [apples](https://www.freebase.com/m/014j1m) or [pork belly] (https://www.freebase.com/m/058ksc)
+* basic foodstuff and raw ingredients like [pasta](https://www.freebase.com/m/05z55), rice, apples or [pork belly] (https://www.freebase.com/m/058ksc)
+* edible plants, fruit and vegetables after harvesting like carrot root or peach - note that only the edible parts should be typed as food. Use /biology/organism_classification for the plant topic.
 * commercial and processed food products like [Pop-tarts](https://www.freebase.com/m/02rq88) or [I Can't Believe It's Not Butter](https://www.freebase.com/m/060jkb).
 * all kinds of food dishes including but not limited to meals, salads, soups, sauces, pastries and desserts like [Bolognese sauce](https://www.freebase.com/m/0416b0), [Beef Wellington] (https://www.freebase.com/m/02p4kj0),  [Caesar salad](https://www.freebase.com/m/01_9v) or [chocolate cake] (https://www.freebase.com/m/079dl7)
 * beverages such as [Coca-Cola](https://www.freebase.com/m/01yvs), [Piña colada] (https://www.freebase.com/m/0684y) or [coffee](https://www.freebase.com/m/02vqfm)
@@ -12,7 +13,8 @@ A food is any edible substance with nutritional value, usually comprised primari
 * animal feed (?)
 * live animals like [cattle] (https://www.freebase.com/m/01xq0k1)
     * use /biology/organism_classification
-* plants prior to harvesting (?)
+* plants prior to harvesting like [common nettle](https://www.freebase.com/m/027lzw), [wheat](https://www.freebase.com/m/09696) or [carrot](https://www.freebase.com/m/0fj52s)
+    * use /biology/organism_classification
 * medicinal products like [macrolide antibiotic] (https://www.freebase.com/m/04khrx_) or [Roxithromycin] (https://www.freebase.com/m/035m16)
     * use medical/treatment or /medicine/drug as appropriate
 * cosmetics like [Seaweed Moisturizer SPF15 3/7.5/5 lotion] (https://www.freebase.com/m/0jxt6v9)
