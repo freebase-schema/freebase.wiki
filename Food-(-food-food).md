@@ -7,7 +7,7 @@ A food is any edible substance with nutritional value, usually comprised primari
 * commercial and processed food products like [Pop-tarts](https://www.freebase.com/m/02rq88) or [I Can't Believe It's Not Butter](https://www.freebase.com/m/060jkb).
 * all kinds of food dishes including but not limited to meals, salads, soups, sauces, pastries and desserts like [Bolognese sauce](https://www.freebase.com/m/0416b0), [Beef Wellington] (https://www.freebase.com/m/02p4kj0),  [Caesar salad](https://www.freebase.com/m/01_9v) or [chocolate cake] (https://www.freebase.com/m/079dl7)
 * beverages such as [Coca-Cola](https://www.freebase.com/m/01yvs), [Piña colada] (https://www.freebase.com/m/0684y) or [coffee](https://www.freebase.com/m/02vqfm)
-* chewing gum like [Bazooka Bubble Gum](https://www.freebase.com/m/0cqztrs)
+* chewing gums (excluding nicotine gums) like [Bazooka Bubble Gum](https://www.freebase.com/m/0cqztrs)
 
 ## Things that are not food
 * animal feed (?)
