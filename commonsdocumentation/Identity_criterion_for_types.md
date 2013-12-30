@@ -34,7 +34,7 @@ We intend for these descriptions of identity to be improving over time, based on
 | 23. | /american_football/football_team | [[American Football Team identity criteria|american_football-football_team-id_criteria]]  |
 | 24. | /american_football/football_player | [[American Football Player identity criteria|american_football-football_player-id_criteria]]  |
 | 25. | /tv/tv_program | In Progress  |
-| 26. | /music/musical_release|  In Progress |
+| 26. | /music/release|  In Progress |
 | 27. | /music/album | In Progress  |
 | 28. | /soccer/football_team | In queue  |
 | 29. | /geography/body_of_water|[[Body of Water identity criteria|geography-body_of_water-id_criteria]] |
