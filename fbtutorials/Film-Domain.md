@@ -59,7 +59,11 @@ We should however note that we don't have actors. All musicians are entered as p
 
 What exactly is a documentary ? From the <a href="http://en.wikipedia.org/wiki/Documentary"target="_blank">Wiki description</a> we see that a documentary film is a  broad category of "nonfictional motion pictures intended to document some aspect of reality, primarily for the purposes of instruction or maintaining a historical record". So a documentary is a special category of films like <a href"=https://www.freebase.com/m/042t_b"target="_blank">Woodstock</a> or <a href="https://www.freebase.com/m/0g49gn"target="_blank">Earthlings</a>.
 
-In Freebase, documentaries are films with the <a href="https://www.freebase.com/m/0jtdp"target="_blank">documentary</a> genre like <a href="https://www.freebase.com/m/05q7yr2"target="_blank">Food,Inc</a>. Many of the properties will be the same as for all films (producer, director...), but the big difference is that we will rarely find actors in documentaries :
+In Freebase, documentaries are films with the <a href="https://www.freebase.com/m/0jtdp"target="_blank">documentary</a> genre like <a href="https://www.freebase.com/m/05q7yr2"target="_blank">Food,Inc</a>. 
+
+<a href=""http://www.youtube.com/watch?feature=player_embedded&v=5eKYyD14d_0" target="_blank"><img src="http://img.youtube.com/vi/5eKYyD14d_0/0.jpg"  alt="Food,Inc" width="240" height="180" border="10" />
+
+Many of the properties will be the same as for all films (producer, director...), but the big difference is that we will rarely find actors in documentaries :
 
 - People appearing in the documentary with him/herself role will ALWAYS be personal appearances, not actors.
 - The only time we will find actors in a documentary is when a scene is enacted, and then it will be clearly stated that the actors played the role of x.
