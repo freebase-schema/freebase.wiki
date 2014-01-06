@@ -46,7 +46,10 @@ In the case of the music video, since it was created for the purpose of promotin
 ##  Concerts	
 
 What about concerts that were filmed like the <a href="https://www.freebase.com/m/02r1fkd" target="_blank">Concert for Diana</a> ?
-As we can read in the <a href="http://wiki.freebase.com/wiki/Commons/film/film" target="_blank">FB Wiki on films</a>, "Musical concert films, often a special broadcast on a TV network, straight-to-video release or a special film event presentation **are films**". 
+
+<a href=""http://www.youtube.com/watch?feature=player_embedded&v=QV2xGqapeHk" target="_blank"><img src="http://img.youtube.com/vi/QV2xGqapeHk/0.jpg"  alt="Concert for Diana" width="240" height="180" border="10" /> </a>
+
+As we can read in the <a href="https://github.com/freebase-schema/freebase/wiki/film-film" target="_blank">Github Wiki on films</a>, "Musical concert films, often a special broadcast on a TV network, straight-to-video release or a special film event presentation **are films**". 
 We should however note that we don't have actors. All musicians are entered as personal appearances with him/herself appearance.
 
 => In short, concert films ARE valid films. 
