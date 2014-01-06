@@ -75,6 +75,10 @@ Many of the properties will be the same as for all films (producer, director...)
 
 According to the <a href="http://en.wikipedia.org/wiki/Episode" target=_blank>Wiki definition</a>, an "episode  is a part of a dramatic work such as a serial television or radio program". 
 So a regular tv episode is not a film as it is created as part of a TV program and not as a standalone film.
-But what about a TV pilot like <a href="https://www.freebase.com/m/05zz1_6" target=_blank>Little House on the Prairie</a> ? This episode could just as well be a film, it doesn't necessarily require the later episodes to be complete. For this kind of TV episode that can also be considered a stand-alone movie, we will consider the topic as a film and co-type with TV episode.
+But what about a TV pilot like <a href="https://www.freebase.com/m/05zz1_6" target=_blank>Little House on the Prairie</a> ? 
+
+<a href=""http://www.youtube.com/watch?feature=player_embedded&v=WxNBzhtOmdU" target="_blank"><img src="http://img.youtube.com/vi/WxNBzhtOmdU/0.jpg"  alt="Little House on the Prairie Pilot" width="240" height="180" border="10" />
+
+This episode could just as well be a film, it doesn't necessarily require the later episodes to be complete. For this kind of TV episode that can also be considered a stand-alone movie, we will consider the topic as a film and co-type with TV episode.
 
 => In short: TV episodes are films when they are also standalone films.
