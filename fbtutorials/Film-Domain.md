@@ -17,10 +17,11 @@
 
  
 
-If you were asked to identify if a topic is a film or not, you would probably say “no problem”. We all have an idea of what a film is and we can find a detailed explanation in the <a href="http://en.wikipedia.org/wiki/Film" target="_blank">Wiki definition</a> or the <a href="https://github.com/freebase-schema/freebase/wiki/film-film" target="_blank">FB film schema definition in the Wiki </a>. We all know that <a href="https://www.freebase.com/m/07cz2"target=_blank">The Matrix</a>
+If you were asked to identify if a topic is a film or not, you would probably say “no problem”. We all have an idea of what a film is and we can find a detailed explanation in the <a href="http://en.wikipedia.org/wiki/Film" target="_blank">Wiki definition</a> or the <a href="https://github.com/freebase-schema/freebase/wiki/film-film" target="_blank">FB film schema definition in the Wiki </a>. We all know that 
+<a href="https://www.freebase.com/m/07cz2"target=_blank">The Matrix</a>
  
-<a href= http://www.youtube.com/watch?feature=player_embedded&v=UM5yepZ21pI" target="_blank"><img src="http://img.youtube.com/vi/UM5yepZ21pI/0.jpg"  alt="The Matrix" width="240" height="180" border="10" /> </a> 
-and <a href="https://www.freebase.com/m/0bdjd" target=_blank">Forrest Gump</a>
+<a href= http://www.youtube.com/watch?feature=player_embedded&v=UM5yepZ21pI" target="_blank"><img src="http://img.youtube.com/vi/UM5yepZ21pI/0.jpg"  alt="The Matrix" width="240" height="180" border="10" /> </a> and 
+<a href="https://www.freebase.com/m/0bdjd" target=_blank">Forrest Gump</a>
 
  <a href="http://www.youtube.com/watch?feature=player_embedded&v=uPIEn0M8su0
 " target="_blank"><img src="http://img.youtube.com/vi/uPIEn0M8su0/0.jpg" 
