@@ -30,7 +30,9 @@ So let’s see if we can figure out if the following are films:
 
 What about a <a href="http://en.wikipedia.org/wiki/Music_video" target="_blank">music video </a> like </a>
 
-<a href= http://www.youtube.com/watch?feature=player_embedded&v=sj4zNWW2nvY" target="_blank"><img src="http://img.youtube.com/vi/sj4zNWW2nvY/0.jpg"  alt="Smooth Criminal" width="240" height="180" border="10" /> </a>?  Is that a film too ?Could we consider this as a short film, like <a href="http://www.youtube.com/watch?feature=player_embedded&v=NmxX2r-uD8I" target="_blank"><img src="http://img.youtube.com/vi/NmxX2r-uD8I/0.jpg"  alt="Snap" width="240" height="180" border="10" /> </a>
+<a href= http://www.youtube.com/watch?feature=player_embedded&v=sj4zNWW2nvY" target="_blank"><img src="http://img.youtube.com/vi/sj4zNWW2nvY/0.jpg"  alt="Smooth Criminal" width="240" height="180" border="10" /> </a>?  
+
+Is that a film too ?Could we consider this as a short film, like <a href="http://www.youtube.com/watch?feature=player_embedded&v=NmxX2r-uD8I" target="_blank"><img src="http://img.youtube.com/vi/NmxX2r-uD8I/0.jpg"  alt="Snap" width="240" height="180" border="10" /> </a>
 
 
 At first glance, we would say yes, since we have actors and a plot. However, let us look at the first sentence of the <a href="https://www.freebase.com/film/film"target="_blank">Freebase schema definition for film </a> : "A film is a release of a visual narrative composed of a series of moving images that is considered a complete presentation **and is intended to be classified as a film**".
