@@ -17,7 +17,7 @@
 
  
 
-If you were asked to identify if a topic is a film or not, you would probably say “no problem”. We all have an idea of what a film is and we can find a detailed explanation in the <a href="http://en.wikipedia.org/wiki/Film" target="_blank">Wiki definition</a> or the <a href="https://www.freebase.com/film/film" target="_blank">FB film schema definition</a>. We all know that <a href"https://www.freebase.com/m/07cz2"target=_blank">The Matrix</a> and <a href="https://www.freebase.com/m/0bdjd" target=_blank">Forrest Gump</a> are films.
+If you were asked to identify if a topic is a film or not, you would probably say “no problem”. We all have an idea of what a film is and we can find a detailed explanation in the <a href="http://en.wikipedia.org/wiki/Film" target="_blank">Wiki definition</a> or the <a href="https://github.com/freebase-schema/freebase/wiki/film-film" target="_blank">FB film schema definition in the Wiki </a>. We all know that <a href"https://www.freebase.com/m/07cz2"target=_blank">The Matrix</a> <iframe width="240" height="180" src="//www.youtube.com/embed/UM5yepZ21pI" frameborder="10" allowfullscreen></iframe>and <a href="https://www.freebase.com/m/0bdjd" target=_blank">Forrest Gump</a> are films.
 
 In Freebase, the film type has many properties, including the cast and crew (all people who contributed to the film at some point), and many other details such as the release date,languages and run time. But before we assign the film type to a topic, we need to be sure that it is really a film. In this section, we will try to help you decide for some edge cases if a topic should be considered as film or not.
 
