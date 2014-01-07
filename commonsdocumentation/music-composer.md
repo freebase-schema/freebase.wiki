@@ -30,7 +30,7 @@ A composer is a person or group who has created the music for a [[musical compos
 
 ### People who are NOT a Composer
 
-* Musical performers (e.g. [[The Flaming Lips|http://www.freebase.com/view/en/the_flaming_lips]], [[Radiohead|http://www.freebase.com/view/en/radiohead]], [[Yves Montand|http://www.freebase.com/view/en/yves_montand]], [[Marie N|http://www.freebase.com/view/en/marie_n]])
+* Musical performers (e.g. [[San Francisco Gay Men's Chorus|http://www.freebase.com/m/0284_yh]], [[Dread Zeppelin|http://www.freebase.com/m/01f90d]], [[Yves Montand|http://www.freebase.com/view/en/yves_montand]], [[Marie N|http://www.freebase.com/view/en/marie_n]])
 
  * Use appropriate type (e.g. [[Musician|http://www.freebase.com/view/music/group_member]] or [[Musical artist|http://www.freebase.com/view/music/artist]]) for these.
 
