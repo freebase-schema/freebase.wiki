@@ -1,4 +1,4 @@
-## [Nonprofit organization](/organization/non_profit_organization) 
+## [/organization/non_profit_organization](/organization/non_profit_organization) 
 
 A non-profit organization is a legally-constituted organization that does not make a profit from its operations. The precise legal definitions and requirements vary from place to place, and most jurisdictions have some sort of registration or certification. If an organization is recognized as a non-profit in any jurisdiction, it should be typed as a Non-profit Organization, even if it is explicitly not recognized as such in another jurisdiction.
 
@@ -40,6 +40,6 @@ A non-profit organization is a legally-constituted organization that does not ma
 * [Government agencies](https://www.freebase.com/m/02gp31) such as [Australian Secret Intelligence Service](https://www.freebase.com/m/0981q) , [Defence Infrastructure Organisation ](https://www.freebase.com/m/08xp71) and [National Internet Exchange of India](https://www.freebase.com/m/086m0h)
 
 
-### Things that are  NOT Non-Profit Organization
+### Things that are  NOT Nonprofit Organization
 
 * [Business operations](https://www.freebase.com/m/05cxd_) and all organizations incorporated to generate profits and involved in the trade of goods and services such as [Google](https://www.freebase.com/m/045c7b), [Pfizer](https://www.freebase.com/m/0gvbw) and [CBS Corporation](https://www.freebase.com/m/05th69).
