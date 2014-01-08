@@ -1,4 +1,4 @@
-## [/organization/non_profit_organization](/organization/non_profit_organization) 
+## [/organization/non_profit_organization]
 
 A non-profit organization is a legally-constituted organization that does not make a profit from its operations. The precise legal definitions and requirements vary from place to place, and most jurisdictions have some sort of registration or certification. If an organization is recognized as a non-profit in any jurisdiction, it should be typed as a Non-profit Organization, even if it is explicitly not recognized as such in another jurisdiction.
 
