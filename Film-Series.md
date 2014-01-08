@@ -1,2 +1,2 @@
-## Type Definition
+## [/film/film_series]
 A film series is a collection of related films in succession. Their relationship is not fixed, but generally share a common diegetic world.  Sometimes the work is conceived as a multiple-film work but in most cases the success of the original film inspires further films to be made (sequels, prequels).  
