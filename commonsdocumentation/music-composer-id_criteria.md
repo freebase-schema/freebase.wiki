@@ -13,10 +13,6 @@ Here are some typical patterns for determining identity of music composers:
 1. <a name="pattern1"></a> *name_match* and *works_composed_match*. ([Example 1](#wiki-example1))
 1. <a name="pattern2"></a> *name_match* and *awards_match*. ([Example 2](#wiki-example2))
 
-
-### Additional Patterns and Features
-[[Identity features, patterns and examples|people-person-id_criteria]] for [[/people/person/|http://www.freebase.com/people/person]] type are also applicable for establishing identity relationships in type [[/music/composer|http://www.freebase.com/music/composer]].
-
 ### Examples
 
 <br/><br/>
