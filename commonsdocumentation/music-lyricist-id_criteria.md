@@ -17,11 +17,6 @@ Here are some typical patterns for determining identity of two lyricists:
 1. <a name="pattern2"></a> *name_match* and *awards_match*
 ([Example 2](#wiki-example2))
 
-
-### Additional Patterns and Features
-[[Identity features, patterns and examples|people-person-id_criteria]] for [[/people/person|http://www.freebase.com/people/person]] type are also applicable for establishing identity relationships in type [[/music/lyricist|http://www.freebase.com/music/lyricist]].
-
-
 ### Examples
 
 <br/><br/>
