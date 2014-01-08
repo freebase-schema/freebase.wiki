@@ -7,10 +7,10 @@ A food is any edible substance with nutritional value, usually comprised primari
 * processed foods like [margarine] (https://www.freebase.com/m/01bfqc) or [toaster pastries] (https://www.freebase.com/m/0408vj)
 * all kinds of food dishes including but not limited to meals, salads, soups, sauces, pastries and desserts like [Bolognese sauce](https://www.freebase.com/m/0416b0), [Beef Wellington] (https://www.freebase.com/m/02p4kj0),  [Caesar salad](https://www.freebase.com/m/01_9v) or [chocolate cake] (https://www.freebase.com/m/079dl7)
 * beverages such as [Coca-Cola](https://www.freebase.com/m/01yvs), [Piña colada] (https://www.freebase.com/m/0684y) or [coffee](https://www.freebase.com/m/02vqfm)
-* chewing gums (excluding nicotine gums) like [Bazooka Bubble Gum](https://www.freebase.com/m/0cqztrs)
+* [chewing gum] (https://www.freebase.com/m/01qcsb) (excluding nicotine gums)
 
 ## Things that are not food
-* commercial food brands like [Pop-tarts](https://www.freebase.com/m/02rq88) or [I Can't Believe It's Not Butter](https://www.freebase.com/m/060jkb).
+* commercial food brands like [Pop-tarts](https://www.freebase.com/m/02rq88) or [I Can't Believe It's Not Butter](https://www.freebase.com/m/060jkb) or [Bazooka Bubble Gum](https://www.freebase.com/m/0cqztrs)
     * use /business/consumer_product
 * animal feed and pet food (?) like [Whiskas with Vita-bites Dry Cat Food 400g ](https://www.freebase.com/m/09kk7xv)
     * use /business/consumer_product
