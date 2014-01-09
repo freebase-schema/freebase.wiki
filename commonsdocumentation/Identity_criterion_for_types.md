@@ -53,14 +53,11 @@ We intend for these descriptions of identity to be improving over time, based on
 | 42. | /chemistry/chemical_compound| In Progress  |
 | 43. | /government/politician |[[Politician identity criteria|government-politician-id_criteria]]|
 | 44. | /visual_art/visual_artist | In Progress  |
-| 45. | /olympics/olympic_athlete | Under Review  |
 | 46. | /amusement_parks/park |  [[Amusement Park identity criteria|amusement_parks-park-id_criteria]] |
 | 47. | /biology/animal_breed | [[Animal Breed identity criteria|biology-animal_breed-id_criteria]]  |
-| 48. | /theater/theater_actor | Under Review  |
 | 49. | /biology/organism_classification | In queue  |
 | 50. | /education/university|  In queue |
-| 51. | /education/school| Under Review  |
-| 52. | /location/us_state|  Under Review |
+| 51. | /education/school| Review finished, waiting on included type  |
 | 53. | /location/us_county|  In queue |
 | 54. | /education/educational_institution| In queue |
 | 55. | /location/dated_location | In queue |
