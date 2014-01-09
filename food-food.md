@@ -7,7 +7,7 @@ A food is any edible substance with nutritional value, usually comprised primari
 
 ## Things that are food
 * basic foodstuff and raw ingredients like [pasta](https://www.freebase.com/m/05z55), [sugar] (https://www.freebase.com/m/06x4c), [flour](https://www.freebase.com/m/0fkw3), rice, apples or [pork belly] (https://www.freebase.com/m/058ksc)
-* edible nuts and seeds
+* edible nuts and seeds like [pine nuts] (https://www.freebase.com/m/01vg5z)
 * spices and spice mixes such as [table salt] (https://www.freebase.com/m/05g0_z), black pepper, cinnamon, [curry powder] (https://www.freebase.com/m/01vsvd)
 * edible plants, fruit and vegetables after harvesting like carrot root or peach fruit - note that only the edible parts should be typed as food. Use /biology/organism_classification for the plant topic.
 * processed foods like [margarine] (https://www.freebase.com/m/01bfqc) or [toaster pastries] (https://www.freebase.com/m/0408vj)
