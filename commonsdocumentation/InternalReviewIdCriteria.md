@@ -3,8 +3,6 @@
 12. [Animal Breed](#wiki-animalbreed)
 13. [Musical Group](#wiki-musicalgroup)
 14. [Music Release](#wiki-musicrelease)
-15. [Theater Actor](#wiki-theateractor)
-
 
 
 <a name="animalbreed">
@@ -277,33 +275,4 @@ Here are some typical patterns for determining identity of two musical groups:
 
 [Pattern 10](#wiki-pattern26.10) Example 10: [[Permalink|http://www.elusivedisc.com/WEEZER-WEEZER-BLUE-ALBUM-D-LTD-ED-180g-LP/productinfo/MFSL%201-390/]] Here the names of the music releases and their catalog numbers match. Hence the music releases are identical.  
 
-<a name="theateractor">
-
-## /theater/theater_actor
-**[[/theater/theater_actor|http://www.freebase.com/theater/theater_actor]]**
-
-### Features for establishing identity relationships
-
-* ***name_match***: There is a *name_match* if the names of the actors on both the sources are same or match approximately. Sometimes actor names may have initials, prefix, maiden names, nick names. These should be taken into consideration.
-
-* ***theater_roles_match***: There is a  *theater_roles_match* if at least one of the actor’s theater roles listed in Freebase property /theater/theater_actor/theater_roles matches with the theater roles on the other source.
-
-### General guidelines for establishing identity between two Theater Actors
-Here are some typical patterns for determining identity of two theater actors:
-
-1. <a name="pattern48.1"></a> *name_match* and *theater_roles_match* . ([Example 1](#wiki-example48.1))
-
-### Additional Patterns and Features
-[[Identity features, patterns and examples|people-person-id_criteria]] for [[/people/person|http://www.freebase.com/people/person]] type are also applicable for establishing identity relationships in type [[/theater/theater_actor|http://www.freebase.com/theater/theater_actor]].
-
-### Examples
-
-<br/><br/>
-<a name="example48.1"></a>
-<a href="images/Example331theateractor.jpg" target="_blank">
- <img src="images/Example331theateractor.jpg" border="1" height="400" width="625">
-</a>
-
-
-<br/><br/>
-[Pattern 1](#wiki-pattern48.1) Example 1: [[Permalink|http://www.broadwayworld.com/people/Robert-Morse/]] Here the names of the theater actors and several of their theater roles match. Hence the theater actors are identical.   
+ 
