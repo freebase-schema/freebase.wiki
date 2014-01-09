@@ -34,5 +34,5 @@ A food is any edible substance with nutritional value, usually comprised primari
     * use  /business/consumer_product
 * nicotine gums like [Nicotine 2 chewing gum](https://www.freebase.com/m/0hqsnmz)
     * use  /medicine/drug_formulation
-* narcotics like [morphine] (https://www.freebase.com/m/055pr) or psychoactive drugs like [Lysergic acid diethylamide] (https://www.freebase.com/m/04g9r)
+* narcotics like [morphine] (https://www.freebase.com/m/055pr) or psychoactive drugs like [lysergic acid diethylamide] (https://www.freebase.com/m/04g9r)
     * use /medicine/drug
