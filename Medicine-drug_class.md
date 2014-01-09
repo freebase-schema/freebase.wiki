@@ -2,6 +2,9 @@
 
 A drug class is a group of drugs that have certain things in common and work in a similar way.  A drug may be classified by the chemical type of the active ingredient or by the way it is used to treat a particular condition. Each drug can be classified into one or more drug classes.
 
+## Incoming Types
+[Drug](http://wiki.freebase.com/wiki/Commons/medicine/drug): A drug is a chemical substance that has a phyisological effect on an organism. Medicinal, herbal, and illegal drugs can be included in this type. 
+
 ## Things that are Drug Classes
 * Group of drugs that perform the same function such as [Antibiotics/Antibacterial](https://www.freebase.com/m/0tbr), [Antihistamines](https://www.freebase.com/m/023yhm), [Beta Blockers](https://www.freebase.com/m/018l62), [Diuretics](https://www.freebase.com/m/02hn3), [Stimulants](https://www.freebase.com/m/0hk26), [Antidepressants](https://www.freebase.com/m/0z0q).
 
