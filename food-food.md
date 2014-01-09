@@ -27,8 +27,8 @@ A food is any edible substance with nutritional value, usually comprised primari
     * use /biology/organism_classification
 * medicinal products like [macrolide antibiotic] (https://www.freebase.com/m/04khrx_) or [Roxithromycin] (https://www.freebase.com/m/035m16)
     * use medical/treatment or /medicine/drug as appropriate
-* cosmetics like [Seaweed Moisturizer SPF15 3/7.5/5 lotion] (https://www.freebase.com/m/0jxt6v9)
-    * use the /business/consumer_product and/or /medicine/manufactured_drug_form as appropriate
+* cosmetics like [moisturizer] (https://www.freebase.com/m/04k9pm)
+    * use /medicine/medical_treatment
 * tobacco and tobacco products
     * use  /business/consumer_product
 * nicotine gums like [Nicorette Mint 2 chewing gum](https://www.freebase.com/m/0hqgkr5)
