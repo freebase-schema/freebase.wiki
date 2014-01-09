@@ -1,10 +1,7 @@
 ## Table of Contents
 
 1. [Issue](#wiki-issue)
-2. [Olympic Athlete](#wiki-olyathlete)
-3. [US State](#wiki-usstate)
-4. [Musical Group](#wiki-musgroup)
-5. [Theater Actor](#wiki-theateractor)
+2. [Musical Group](#wiki-musgroup)
 
 <a name="issue"/>
 ## ISSUE
