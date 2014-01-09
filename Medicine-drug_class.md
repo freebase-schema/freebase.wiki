@@ -11,3 +11,4 @@ A drug class is a group of drugs that have certain things in common and work in 
 ## Things that are not Drug Classes
 * Generic names of medicines such as [Paracetamol](https://www.freebase.com/m/0lbt3), [Salbutamol](https://www.freebase.com/m/02ck8_), [Cefaclor](https://www.freebase.com/m/06mct6), [Guaifenesin](https://www.freebase.com/m/03pnl6).
 * Prescription drug brand names such as [Advil](https://www.freebase.com/m/02p1ht3), [Prozac](https://www.freebase.com/m/0j4t8yh), [Zithromax](https://www.freebase.com/m/0j4t8zl).
+* Chemical compounds and mixtures such as [Carbon Tetrachloride](https://www.freebase.com/m/01jzwy), [Sodium Chloride](https://www.freebase.com/m/0ksgj), [Salicylic acid](https://www.freebase.com/m/06zx7), [Ascorbic acid](https://www.freebase.com/m/0y44).
