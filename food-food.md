@@ -19,7 +19,8 @@ A food is any edible substance with nutritional value, usually comprised primari
 ## Things that are not food
 * commercial food brands like [Pop-tarts](https://www.freebase.com/m/02rq88), [Coca-Cola](https://www.freebase.com/m/01yvs), [I Can't Believe It's Not Butter](https://www.freebase.com/m/060jkb) or [Bazooka Bubble Gum](https://www.freebase.com/m/0cqztrs)
     * use /business/consumer_product
-* animal feed and pet food like [Whiskas with Vita-bites Dry Cat Food 400g ](https://www.freebase.com/m/09kk7xv)
+* animal feed and fodder like [hay] (https://www.freebase.com/m/0cl63) or [silage] (https://www.freebase.com/m/01knyw)
+* pet food brands like [Whiskas with Vita-bites Dry Cat Food 400g ](https://www.freebase.com/m/09kk7xv)
     * use /business/consumer_product
 * live animals like [cattle] (https://www.freebase.com/m/01xq0k1)
     * use /biology/organism_classification
