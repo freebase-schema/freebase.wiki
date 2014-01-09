@@ -6,15 +6,17 @@ A food is any edible substance with nutritional value, usually comprised primari
 ## Identity Criterion
 
 ## Things that are food
-* basic foodstuff and raw ingredients like [pasta](https://www.freebase.com/m/05z55), [flour](https://www.freebase.com/m/0fkw3), rice, apples or [pork belly] (https://www.freebase.com/m/058ksc)
+* basic foodstuff and raw ingredients like [pasta](https://www.freebase.com/m/05z55), [sugar] (https://www.freebase.com/m/06x4c), [flour](https://www.freebase.com/m/0fkw3), rice, apples or [pork belly] (https://www.freebase.com/m/058ksc)
+* edible nuts and seeds
+* spices and spice mixes such as [table salt] (https://www.freebase.com/m/05g0_z), black pepper, cinnamon, [curry powder] (https://www.freebase.com/m/01vsvd)
 * edible plants, fruit and vegetables after harvesting like carrot root or peach fruit - note that only the edible parts should be typed as food. Use /biology/organism_classification for the plant topic.
 * processed foods like [margarine] (https://www.freebase.com/m/01bfqc) or [toaster pastries] (https://www.freebase.com/m/0408vj)
 * all kinds of food dishes including but not limited to meals, salads, soups, sauces, pastries and desserts like [Bolognese sauce](https://www.freebase.com/m/0416b0), [Beef Wellington] (https://www.freebase.com/m/02p4kj0),  [Caesar salad](https://www.freebase.com/m/01_9v) or [chocolate cake] (https://www.freebase.com/m/079dl7)
-* beverages such as [Coca-Cola](https://www.freebase.com/m/01yvs), [Piña colada] (https://www.freebase.com/m/0684y) or [coffee](https://www.freebase.com/m/02vqfm)
-* [chewing gum] (https://www.freebase.com/m/01qcsb) (excluding nicotine gums)
+* beverages such as [cola](https://www.freebase.com/m/023ls), [Piña colada] (https://www.freebase.com/m/0684y) or [coffee](https://www.freebase.com/m/02vqfm)
+* [chewing gum] (https://www.freebase.com/m/01qcsb) (excluding nicotine gums) 
 
 ## Things that are not food
-* commercial food brands like [Pop-tarts](https://www.freebase.com/m/02rq88) or [I Can't Believe It's Not Butter](https://www.freebase.com/m/060jkb) or [Bazooka Bubble Gum](https://www.freebase.com/m/0cqztrs)
+* commercial food brands like [Pop-tarts](https://www.freebase.com/m/02rq88), [Coca-Cola](https://www.freebase.com/m/01yvs), [I Can't Believe It's Not Butter](https://www.freebase.com/m/060jkb) or [Bazooka Bubble Gum](https://www.freebase.com/m/0cqztrs)
     * use /business/consumer_product
 * animal feed and pet food like [Whiskas with Vita-bites Dry Cat Food 400g ](https://www.freebase.com/m/09kk7xv)
     * use /business/consumer_product
