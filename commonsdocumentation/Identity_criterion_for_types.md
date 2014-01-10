@@ -52,7 +52,6 @@ We intend for these descriptions of identity to be improving over time, based on
 | 41. | /music/recording| In queue  |
 | 42. | /chemistry/chemical_compound| In Progress  |
 | 43. | /government/politician |[[Politician identity criteria|government-politician-id_criteria]]|
-| 44. | /visual_art/visual_artist | In Progress  |
 | 46. | /amusement_parks/park |  [[Amusement Park identity criteria|amusement_parks-park-id_criteria]] |
 | 47. | /biology/animal_breed | [[Animal Breed identity criteria|biology-animal_breed-id_criteria]]  |
 | 49. | /biology/organism_classification | In queue  |
