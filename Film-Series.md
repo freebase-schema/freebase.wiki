@@ -5,7 +5,7 @@ A Film Series is a collection of related films and sometimes may be referred as 
 
 ### Things that are Film Series
 * Succession of related films such as [Before Trilogy](https://www.freebase.com/m/0xmc1s4), [Underworld](https://www.freebase.com/m/0czdfzy), [Harry Potter](https://www.freebase.com/m/02676m4) and [The Bourne Films](https://www.freebase.com/m/04cxzzb).
-* Multiple Film works like [Three Colors](https://www.freebase.com/m/036nm_), [Shake, Rattle & Roll](https://www.freebase.com/m/026_zsw).
+* Multiple Film works like [Three Colors](https://www.freebase.com/m/036nm_)and [Shake, Rattle & Roll](https://www.freebase.com/m/026_zsw).
 
 ### Things that are not Film Series
 * Television Series/Program such as [Supernatural](https://www.freebase.com/m/06s3sm) and [Game of Thrones](https://www.freebase.com/m/0524b41).
