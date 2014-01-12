@@ -10,4 +10,4 @@ A Film Series is a collection of related films and sometimes may be referred as 
 ### Things that are not Film Series
 * Television Series/Program such as [Supernatural](https://www.freebase.com/m/06s3sm) and [Game of Thrones](https://www.freebase.com/m/0524b41).
 * [Fictional Universe](https://www.freebase.com/m/02h7ll5?schema=) such as [Oz Universe](https://www.freebase.com/m/02k82ff). The Film [Oz: The Great and Powerful](https://www.freebase.com/m/0gysshc) and [The Wizard of Oz](https://www.freebase.com/m/0gysshc) are set in the same fictional universe but they are not consider as part of a same Film series.
-* A Film and its remake(s)/reboot(s) are not considered as part of the same Film series, i.e. [Total Recall](https://www.freebase.com/m/0fd4x) and [Total Recall(2012)](https://www.freebase.com/m/0gvrws1) can't be considered as Total Recall Series.   
+* A Film and its remake(s)/reboot(s) are not considered as a Film series, i.e. [Total Recall](https://www.freebase.com/m/0fd4x) and [Total Recall(2012)](https://www.freebase.com/m/0gvrws1) can't be considered as Total Recall Series.   
