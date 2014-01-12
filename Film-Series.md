@@ -1,11 +1,11 @@
 ## [/film/film_series]
 
 ### Type Definition
-A film series is a collection of related films in succession. Their relationship is not fixed, but generally share a common diegetic world.  Sometimes the work is conceived as a multiple-film work but in most cases the success of the original film inspires further films to be made (sequels, prequels).  
+A Film Series is a collection of related films and sometimes may be referred as "franchise".  These are often films in succession, a film and its sequels and/or its prequels, but sometimes are installment of films with stories not directly connected/related to each other.  
 
 ### Things that are Film Series
 * Succession of related films such as [Before Trilogy](https://www.freebase.com/m/0xmc1s4), [Underworld](https://www.freebase.com/m/0czdfzy), [Harry Potter](https://www.freebase.com/m/02676m4) and [The Bourne Films](https://www.freebase.com/m/04cxzzb).
-* Multiple Film works like [Three Colors](https://www.freebase.com/m/036nm_)
+* Multiple Film works like [Three Colors](https://www.freebase.com/m/036nm_), [Shake, Rattle & Roll](https://www.freebase.com/m/026_zsw).
 
 ### Things that are not Film Series
 * Television Series/Program such as [Supernatural](https://www.freebase.com/m/06s3sm) and [Game of Thrones](https://www.freebase.com/m/0524b41).
