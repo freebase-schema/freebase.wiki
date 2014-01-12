@@ -29,12 +29,34 @@
 
 
 #Introduction
-[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Gplus-pages#table-of-contents)
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
 
 The automotive industry began in the 1890s with hundreds of manufacturers that pioneered the horseless carriage. For many decades, the United States led the world in total automobile production. In 1929 before the Great Depression, the world had 32,028,500 automobiles in use, and the U.S. automobile industry produced over 90% of them. At that time the U.S. had one car per 4.87 persons. After World War II, the U.S. produced about 75 percent of world's auto production. In 1980, the U.S. was overtaken by Japan and became world's leader again in 1994. In 2006, Japan narrowly passed the U.S. in production and held this rank until 2009, when China took the top spot with 13.8 million units. With 19.3 million units manufactured in 2012, China almost doubled the U.S. production, with 10.3 million units, while Japan was in third place with 9.9 million units (reference [Wikipedia](http://en.wikipedia.org/wiki/Automotive_industry)).
 
 ##Automotive industry in Freebase
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
+
 [Automotive domain](https://www.freebase.com/automotive?schema=&lang=en) in Freebase has many different types needed to describe automotive industry and currently contains about 9500 topics (as of 1/12/2014).
 
 
+##Automotive company
 
+#Type definition
+[Automotive Company](https://www.freebase.com/automotive/company?schema=) is a company that manufactures motor-powered vehicles (eg., cars, motorcycles, buses, trucks and motorized bikes).
+
+There are 535 automotive companies in Freebase (as of 1/12/2014).
+
+Main feature of an automotive company is a list of makes produced by this company.
+
+
+##Examples
+
+*Ford Motor Company* is an American multinational automaker headquartered in Dearborn, Michigan, a suburb of Detroit. It was founded by Henry Ford and incorporated on June 16, 1903. The company sells automobiles and commercial vehicles under the Ford brand and luxury cars under the Lincoln brand.
+
+There is an equivalent topic in Freebase for Ford Motor Company: [/m/02zs4](https://www.freebase.com/m/02zs4). It is a topic for an automotive company and is not the same as an automotive make Ford [/en/ford](https://www.freebase.com/en/ford). Company and make are incompatible and should not be matched.
+
+
+
+Bayerische Motoren Werke AG, commonly known as *BMW* or BMW AG, is a German automobile, motorcycle and engine manufacturing company founded in 1916. BMW is headquartered in Munich, Bavaria, Germany. It also owns and produces Mini cars, and is the parent company of Rolls-Royce Motor Cars.
+
+There is an equivalent topic in Freebase for BMW automotive company: [/m/017yh](https://www.freebase.com/m/017yh). It is a topic for an automotive company and is not the same as an automotive make BMW [/m/0h6dlrc](https://www.freebase.com/m/0h6dlrc). 
