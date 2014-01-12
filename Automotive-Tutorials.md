@@ -51,7 +51,7 @@ Main feature of an automotive company is a list of makes produced by this compan
 
 ##Examples
 
-*Ford Motor Company* is an American multinational automaker headquartered in Dearborn, Michigan, a suburb of Detroit. It was founded by Henry Ford and incorporated on June 16, 1903. The company sells automobiles and commercial vehicles under the Ford brand and luxury cars under the Lincoln brand.
+**Ford Motor Company** is an American multinational automaker headquartered in Dearborn, Michigan, a suburb of Detroit. It was founded by Henry Ford and incorporated on June 16, 1903. The company sells automobiles and commercial vehicles under the Ford brand and luxury cars under the Lincoln brand.
 
 There is an equivalent topic in Freebase for Ford Motor Company: [/m/02zs4](https://www.freebase.com/m/02zs4). It is a topic for an automotive company and is not the same as an automotive make Ford [/en/ford](https://www.freebase.com/en/ford). Company and make are incompatible and should not be matched.
 
