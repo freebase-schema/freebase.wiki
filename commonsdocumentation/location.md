@@ -197,3 +197,5 @@ Here are the following types in Location Commons
  * [[Turkish district|location-tr_district]]
    
  * [[Malaysian state|location-my_state]]
+
+* [[Statistical region|location-statistical_region]]
