@@ -60,3 +60,26 @@ There is an equivalent topic in Freebase for Ford Motor Company: [/m/02zs4](http
 Bayerische Motoren Werke AG, commonly known as *BMW* or BMW AG, is a German automobile, motorcycle and engine manufacturing company founded in 1916. BMW is headquartered in Munich, Bavaria, Germany. It also owns and produces Mini cars, and is the parent company of Rolls-Royce Motor Cars.
 
 There is an equivalent topic in Freebase for BMW automotive company: [/m/017yh](https://www.freebase.com/m/017yh). It is a topic for an automotive company and is not the same as an automotive make BMW [/m/0h6dlrc](https://www.freebase.com/m/0h6dlrc). 
+
+
+#Automotive make
+
+##Type definition
+[Automotive Make](https://www.freebase.com/automotive/make?schema=): An automotive make is a specific car line a manufacturer produces. For example, Pontiac, Chevrolet, Audi and Volkswagen are all makes.
+
+There are 565 automotive makes in Freebase (as of 1/12/2014).
+
+Main features of an automotive make are a parent company and a list of models.
+
+
+##Examples
+
+**GMC** is a manufacturer of pickup and commercial trucks, buses, vans, military vehicles, and sport utility vehicles marketed in North America and the Middle East by General Motors. In January 2007, GMC was GM's second-largest-selling North American vehicle division after Chevrolet, ahead of Pontiac.
+
+Equivalent topic in Freebase: GMC [/m/0j72pxm](https://www.freebase.com/m/0j72pxm). Parent company is General Motors [/m/035nm](https://www.freebase.com/m/035nm) and models are Opel Sintra, GMC Chevette, GMC Envoy, GMC Terrain and others.
+
+
+**Maserati** (Italian pronunciation: [mazeˈraːti]) is an Italian luxury car manufacturer established on December 1, 1914, in Bologna. The company's headquarters are now in Modena, and its emblem is a trident. It has been owned by the Italian car giant Fiat S.p.A. since 1993.
+
+Equivalent topic in Freebase: Maserati [/m/0h5z1qm](https://www.freebase.com/m/0h5z1qm). Parent company is Maserati [/m/0h4c9](https://www.freebase.com/m/0h4c9) and models are Maserati GranTurismo, Maserati Quattroporte, Maserati 350S and others.
+
