@@ -39,9 +39,9 @@ The automotive industry began in the 1890s with hundreds of manufacturers that p
 [Automotive domain](https://www.freebase.com/automotive?schema=&lang=en) in Freebase has many different types needed to describe automotive industry and currently contains about 9500 topics (as of 1/12/2014).
 
 
-##Automotive company
+#Automotive company
 
-#Type definition
+##Type definition
 [Automotive Company](https://www.freebase.com/automotive/company?schema=) is a company that manufactures motor-powered vehicles (eg., cars, motorcycles, buses, trucks and motorized bikes).
 
 There are 535 automotive companies in Freebase (as of 1/12/2014).
