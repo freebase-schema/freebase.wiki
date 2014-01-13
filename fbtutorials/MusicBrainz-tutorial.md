@@ -165,7 +165,7 @@ A Musical Release is specifically a release of a particular [Musical Album](http
 
 **Comparision - MusicBrainz and Freebase**
 
-![MusicBrainz and Freebase Comparision](https://sites.google.com/a/teraneuro.com/musicbrianz-tutorial/home/image_1.png)
+![MusicBrainz and Freebase Comparision](https://86406db0-a-c1214573-s-sites.googlegroups.com/a/teraneuro.com/musicbrianz-tutorial/home/image_1.png?attachauth=ANoY7cppe4O7hwLOJ8ulJ7qV2z7oK9VrdXaY25MxfscCOwje0zD95YiWIxdLVEFVbHaU4rs7jo95CzeZ4K7pfUPXfuyK2PQYgBJw_xQQ6zKedsXR5ObKUR6EV3GE4DyWGSaAH9rsOr0Ttoe0DvOxPtYeshfO45GKLbw8SOPdtK4Z0bK57dmeqyFmqNhksFOUufIBN7ZJUfdjsqdcyvw-po7kpl6ePtTNGZSuW3i0nVHejhYY1wYZAbI%3D&attredirects=0)
 
 **Legend for above Image**
 
