@@ -43,7 +43,6 @@
        * [[Examples|https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#examples-3]]
 
 #Introduction
-[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
 
 The automotive industry began in the 1890s with hundreds of manufacturers that pioneered the horseless carriage. For many decades, the United States led the world in total automobile production. In 1929 before the Great Depression, the world had 32,028,500 automobiles in use, and the U.S. automobile industry produced over 90% of them. At that time the U.S. had one car per 4.87 persons. After World War II, the U.S. produced about 75 percent of world's auto production. In 1980, the U.S. was overtaken by Japan and became world's leader again in 1994. In 2006, Japan narrowly passed the U.S. in production and held this rank until 2009, when China took the top spot with 13.8 million units. With 19.3 million units manufactured in 2012, China almost doubled the U.S. production, with 10.3 million units, while Japan was in third place with 9.9 million units (reference [Wikipedia](http://en.wikipedia.org/wiki/Automotive_industry)).
 
@@ -54,7 +53,6 @@ The automotive industry began in the 1890s with hundreds of manufacturers that p
 
 
 #Automotive company
-[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
 
 ##Type definition
 [go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
@@ -81,7 +79,6 @@ There is an equivalent topic in Freebase for BMW automotive company: [/m/017yh](
 
 
 #Automotive make
-[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
 
 ##Type definition
 [go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
@@ -107,7 +104,6 @@ Equivalent topic in Freebase: Maserati [/m/0h5z1qm](https://www.freebase.com/m/0
 
 
 #Automotive model
-[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
 
 ##Type definition
 [go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
@@ -135,7 +131,6 @@ Car model series such as [BMW 5 Series](https://www.freebase.com/m/02mjpr) is co
 
 
 ##Examples
-[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
 
 The **Ford Taurus** is an automobile manufactured by the Ford Motor Company in the United States. Originally introduced in the 1986 model year, it has remained in near-continuous production for more than two decades, making it the fourth oldest nameplate that is currently sold in the North American Ford lineup.
 Equivalent topic in Freebase is Ford Taurus [/m/014_d3](https://www.freebase.com/m/014_d3).
@@ -146,10 +141,9 @@ Mini Cooper is an automotive model and has different trims (Base, S, John Cooper
 Equivalent topic in Freebase is Mini Cooper [/m/0hf2p](https://www.freebase.com/m/0hf2p).
 
 
-##Automotive engine
-[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
+#Automotive engine
 
-#Type definition
+##Type definition
 [go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
 
 [Automotive engine](https://www.freebase.com/automotive/engine?schema=): The engine type is to be used to classify specific powerplants used in an automobile. These may be year-specific, but more frequently they often span multiple years, models, makes and generations.
