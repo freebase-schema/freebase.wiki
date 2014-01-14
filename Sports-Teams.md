@@ -49,7 +49,7 @@ You would need to have a squad number assigned to you, otherwise you wouldn’t 
 
 Squad number, often referred to as the uniform number, jersey number or  shirt number  is the number worn on a player's uniform, to identify and distinguish each player (and sometimes others, such as coaches and officials) from others wearing the same or similar uniforms.It is used to identify the player to officials, other players, official scorers, and spectators; in some sports such as American Football or Rugby, it is also indicative of the player's position.
 
-For example in soccer teams players often wear the same number throughout the whole period with the team while on the other hand in Rugby Union each squad number indicates a certain position. Numbers 1–8 are the 'forwards', and 9–15 the 'backs'. Rugby union even has a position named simply after the shirt normally worn by that player in the "Number 8" position. Therefore, in Rugby Union it often happens that several players wear the same number during a season.
+For example in soccer teams players often wear the same number throughout the whole period with the team, while on the other hand in Rugby Union, each squad number indicates a certain position. Numbers 1–8 are the 'forwards', and 9–15 the 'backs'. Rugby union even has a position named simply after the shirt normally worn by that player in the "Number 8" position. Therefore, in Rugby Union it often happens that several players wear the same number during a season.
 
 <a name="position"/>
 ## Position
