@@ -54,8 +54,11 @@ The automotive industry began in the 1890s with hundreds of manufacturers that p
 
 
 #Automotive company
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
 
 ##Type definition
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
+
 [Automotive Company](https://www.freebase.com/automotive/company?schema=) is a company that manufactures motor-powered vehicles (eg., cars, motorcycles, buses, trucks and motorized bikes).
 
 There are 535 automotive companies in Freebase (as of 1/12/2014).
@@ -64,6 +67,7 @@ Main feature of an automotive company is a list of makes produced by this compan
 
 
 ##Examples
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
 
 **Ford Motor Company** is an American multinational automaker headquartered in Dearborn, Michigan, a suburb of Detroit. It was founded by Henry Ford and incorporated on June 16, 1903. The company sells automobiles and commercial vehicles under the Ford brand and luxury cars under the Lincoln brand.
 
@@ -77,8 +81,11 @@ There is an equivalent topic in Freebase for BMW automotive company: [/m/017yh](
 
 
 #Automotive make
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
 
 ##Type definition
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
+
 [Automotive Make](https://www.freebase.com/automotive/make?schema=): An automotive make is a specific car line a manufacturer produces. For example, Pontiac, Chevrolet, Audi and Volkswagen are all makes.
 
 There are 565 automotive makes in Freebase (as of 1/12/2014).
@@ -87,6 +94,7 @@ Main features of an automotive make are a parent company and a list of models.
 
 
 ##Examples
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
 
 **GMC** is a manufacturer of pickup and commercial trucks, buses, vans, military vehicles, and sport utility vehicles marketed in North America and the Middle East by General Motors. In January 2007, GMC was GM's second-largest-selling North American vehicle division after Chevrolet, ahead of Pontiac.
 
@@ -99,8 +107,11 @@ Equivalent topic in Freebase: Maserati [/m/0h5z1qm](https://www.freebase.com/m/0
 
 
 #Automotive model
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
 
 ##Type definition
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
+
 [Automotive Model](https://www.freebase.com/automotive/model?schema=): A model is a specific car carried under a make. For example, a Mustang is a model of a Ford. Models are further broken down into generations classifying styling and platform changes. 
 
 It is very important to understand the difference between the model, trim and body style and other auto schema classifications.
@@ -124,6 +135,7 @@ Car model series such as [BMW 5 Series](https://www.freebase.com/m/02mjpr) is co
 
 
 ##Examples
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
 
 The **Ford Taurus** is an automobile manufactured by the Ford Motor Company in the United States. Originally introduced in the 1986 model year, it has remained in near-continuous production for more than two decades, making it the fourth oldest nameplate that is currently sold in the North American Ford lineup.
 Equivalent topic in Freebase is Ford Taurus [/m/014_d3](https://www.freebase.com/m/014_d3).
@@ -135,7 +147,11 @@ Equivalent topic in Freebase is Mini Cooper [/m/0hf2p](https://www.freebase.com/
 
 
 ##Automotive engine
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
+
 #Type definition
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
+
 [Automotive engine](https://www.freebase.com/automotive/engine?schema=): The engine type is to be used to classify specific powerplants used in an automobile. These may be year-specific, but more frequently they often span multiple years, models, makes and generations.
 
 Automotive engine has the following features:
@@ -150,6 +166,7 @@ Automotive engine has the following features:
 
 
 ##Examples
+[go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
 
 **Maybach 5.5L 12 Cylinder 543 hp 664 ft-lbs Turbo** is an automotive engine with the following features:
 * make is Maybach
