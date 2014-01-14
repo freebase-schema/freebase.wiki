@@ -9,3 +9,5 @@
 [Sports Tutorials](https://github.com/freebase-schema/freebase/wiki/Sports-Tutorials)
 
 [[Music Tutorials|Music-Pending]]
+
+[[Automotive tutorials|Automotive-Tutorials]]
