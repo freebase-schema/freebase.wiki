@@ -92,16 +92,21 @@ Equivalent topic in Freebase: Maserati [/m/0h5z1qm](https://www.freebase.com/m/0
 It is very important to understand the difference between the model, trim and body style and other auto schema classifications.
 
 1. Auto Model vs. [Automotive Generation](https://www.freebase.com/base/cars_refactor/generation?schema=) 
+
 If an entity is described as a version of a specific model, it doesn't automatically mean the entity is another model or a model's trim level rather an indication that it is a start of a new auto generation. Any model might have multiple incarnations over the course of their existence and these incarnations are referred to as automotive generation. An automotive generation describes a group of years in which a car line maintained the same general platform, size, shape and features. Example: [Porsche 997](https://www.freebase.com/m/0327v_) : A version of the auto model [Porsche 911](https://www.freebase.com/m/065qh) manufactured between years 2004 and 2012.
 
+
 2. Auto Model vs. [Auto Model Year](https://www.freebase.com/base/cars_refactor/model?schema=)
+
 An auto model year is the version of a car made in a specific year. Generally, year before the model name is an indicator that an auto entity is a year model. Based on the [Porsche 911](https://www.freebase.com/m/065qh) example, auto model year example is [2006 Porsche 997 GT3](http://en.wikipedia.org/wiki/index.html?curid=679275#GT3) and this model year belongs to the automotive generation [Porsche 997](https://www.freebase.com/m/0327v_) of the auto model [Porsche 911](https://www.freebase.com/m/065qh). However, when we say Porsche 997 GT3, we can classify it as an auto model. It is a general label for a sub model manufactured under the parent model [Porsche 911](https://www.freebase.com/m/065qh) during the [Porsche 997](https://www.freebase.com/m/0327v_) automotive generation. Since we currently do not have distinction between parent and sub models, both can be typed as auto model.
 
-Auto Model vs. Trim Level
-A trim level is a version or level of a particular automotive model year. Trim levels are usually defined by different combinations of dimensions, equipment, driveline, engine, transmission, top speed and acceleration. In the context of  Porsche 911 example, the Porsche 997 GT3 RS is a version of the model year 2010 Porsche 997 GT3  and described to have “a slightly different engine specification to the GT3. The cylinder heads of the GT3 RS have reshaped intake and exhaust ports for race homologation. Porsche claim the same 381 hp (284 kW) power output as the standard GT3 but Porsche's control dyno showed a jump to nearly 400 hp (298 kW)”  in Wikipedia.
 
-Hybrids as Auto Model vs. Trim Level
+3. Auto Model vs. [Trim Level](https://www.freebase.com/automotive/trim_level?schema=)
+
+A trim level is a version or level of a particular automotive model year. Trim levels are usually defined by different combinations of dimensions, equipment, driveline, engine, transmission, top speed and acceleration. In the context of [Porsche 911](https://www.freebase.com/m/065qh) example, the Porsche 997 GT3 RS is a version of the model year 2010 Porsche 997 GT3  and described to have “a slightly different engine specification to the GT3. The cylinder heads of the GT3 RS have reshaped intake and exhaust ports for race homologation. Porsche claim the same 381 hp (284 kW) power output as the standard GT3 but Porsche's control dyno showed a jump to nearly 400 hp (298 kW)”  in Wikipedia.
+
+4. Hybrids as Auto Model vs. [Trim Level](https://www.freebase.com/automotive/trim_level?schema=)
 Hybrids are automotive vehicles with engines capable of running through electricity and conventional vehicle fuel. Usually, auto versions with engine modifications are classified as trim levels, in the case of hybrids, we recognize it as a model since it carries a special type of engine and not just a difference of dimensions, equipment, driveline, engine, transmission, top speed and acceleration which are often the basis to identify a trim level.
 
-Model Series as Auto Model 
-Car model series such as BMW 5 Series is considered as auto model as it carries a specific automotive design or marketed by an auto company in a specific model group. Just like individual models, it can be sold in different body styles and have its own auto generations and sub models.
+5. Model Series as Auto Model 
+Car model series such as [BMW 5 Series](https://www.freebase.com/m/02mjpr) is considered as auto model as it carries a specific automotive design or marketed by an auto company in a specific model group. Just like individual models, it can be sold in different body styles and have its own auto generations and sub models.
