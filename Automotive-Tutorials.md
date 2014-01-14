@@ -27,6 +27,13 @@
 
 ### Table of contents
 
+* [[Introduction|https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#introduction]] 
+       * [[Automotive industry in Freebase|https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#automotive-industry-in-freebase]]
+
+*[[Automotive company|https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#automotive-company]]
+       * [[Type definition|https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#type-definition]]
+       * [[Examples|https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#examples]]
+
 
 #Introduction
 [go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
