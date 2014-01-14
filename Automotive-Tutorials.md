@@ -107,3 +107,16 @@ Hybrids are automotive vehicles with engines capable of running through electric
 
 5. **Model Series as Auto Model**. 
 Car model series such as [BMW 5 Series](https://www.freebase.com/m/02mjpr) is considered as auto model as it carries a specific automotive design or marketed by an auto company in a specific model group. Just like individual models, it can be sold in different body styles and have its own auto generations and sub models.
+
+
+##Examples
+
+The **Ford Taurus** is an automobile manufactured by the Ford Motor Company in the United States. Originally introduced in the 1986 model year, it has remained in near-continuous production for more than two decades, making it the fourth oldest nameplate that is currently sold in the North American Ford lineup.
+
+Equivalent topic in Freebase is Ford Taurus [/m/014_d3](https://www.freebase.com/m/014_d3).
+
+
+**Mini Cooper** was created by John Cooper and Alec Issigonis and debuted in 1961. It is currently produced by BMW automotive company.
+Mini Cooper is an automotive model and has different trims (Base, S, John Cooper Works) and body styles (Hatchback, Convertible, Coupe).
+
+Equivalent topic in Freebase is Mini Cooper [/m/0hf2p](https://www.freebase.com/m/0hf2p).
