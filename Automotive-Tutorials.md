@@ -51,7 +51,6 @@ The automotive industry began in the 1890s with hundreds of manufacturers that p
 
 [Automotive domain](https://www.freebase.com/automotive?schema=&lang=en) in Freebase has many different types needed to describe automotive industry and currently contains about 9500 topics (as of 1/12/2014).
 
-
 #Automotive company
 
 ##Type definition
@@ -158,6 +157,7 @@ Automotive engine has the following features:
 * fuels used
 * trim levels it was used in
 
+We only have 349 engine topics in Freebase now (as of 1/12/2014) but last year we had about 5000 of them. Most of those topics didn't have enough information filled in and were only linked to specific model years. We cleaned up /automotive/engine type and removed most topics with missing information to avoid any confusion.
 
 ##Examples
 [go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
