@@ -112,11 +112,44 @@ Car model series such as [BMW 5 Series](https://www.freebase.com/m/02mjpr) is co
 ##Examples
 
 The **Ford Taurus** is an automobile manufactured by the Ford Motor Company in the United States. Originally introduced in the 1986 model year, it has remained in near-continuous production for more than two decades, making it the fourth oldest nameplate that is currently sold in the North American Ford lineup.
-
 Equivalent topic in Freebase is Ford Taurus [/m/014_d3](https://www.freebase.com/m/014_d3).
 
 
 **Mini Cooper** was created by John Cooper and Alec Issigonis and debuted in 1961. It is currently produced by BMW automotive company.
 Mini Cooper is an automotive model and has different trims (Base, S, John Cooper Works) and body styles (Hatchback, Convertible, Coupe).
-
 Equivalent topic in Freebase is Mini Cooper [/m/0hf2p](https://www.freebase.com/m/0hf2p).
+
+
+##Automotive engine
+#Type definition
+[Automotive engine](https://www.freebase.com/automotive/engine?schema=): The engine type is to be used to classify specific powerplants used in an automobile. These may be year-specific, but more frequently they often span multiple years, models, makes and generations.
+
+Automotive engine has the following features:
+* make produced this engine
+* size in liters
+* horsepower
+* torque in ft-lbs
+* engine type
+* models it was used in
+* fuels used
+* trim levels it was used in
+
+
+##Examples
+
+**Maybach 5.5L 12 Cylinder 543 hp 664 ft-lbs Turbo** is an automotive engine with the following features:
+* make is Maybach
+* size is 5.5L
+* 543 hoursepower
+* torque 664 ft-lbs
+
+There is an equivalent topic in Freebase for this engine: [/m/040fm07](https://www.freebase.com/m/040fm07).
+
+
+**Mercedes-Benz 6.2L 8 Cylinders 451 hp 443 ft-lbs** is an automotive engine with the following features:
+* make is Mercedes-Benz
+* size is 6.2L
+* 451 hoursepower
+* torque 443 ft-lbs
+
+There is an equivalent topic in Freebase for this engine: [/m/04llybm](https://www.freebase.com/m/04llybm).
