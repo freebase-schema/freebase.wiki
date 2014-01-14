@@ -32,7 +32,9 @@
 * [[Automotive company|https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#automotive-company]]
        * [[Type definition|https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#type-definition]]
        * [[Examples|https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#examples]]
-
+* [[Automotive make|https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#automotive-make]]
+       * [[Type definition|https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#type-definition-1]]
+       * [[Examples|https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#examples-1]]
 
 #Introduction
 [go to the table of contents](https://github.com/freebase-schema/freebase/wiki/Automotive-Tutorials#table-of-contents)
