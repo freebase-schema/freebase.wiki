@@ -1,2 +1,2 @@
 # Introduction
-A disease is an abnormal condition of the body of an organism that causes impaired function, discomfort, and in some cases, death.  
+A disease is an abnormal condition of the body of an organism that causes impaired function, discomfort, pain, and in some cases, death.  It may be caused by external factors like bacteria or virus or internal dysfunctions of the body.
