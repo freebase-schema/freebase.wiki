@@ -1,6 +1,6 @@
 ## [/medicine/drug_class]
 
-A drug class is a group of drugs that have certain things in common and function in the same way.  Drugs may be classified by their active ingredient or by the way they are used to treat a particular condition. Each drug may have one or more drug class.
+A drug class is a group of drugs that have certain things in common and function in the same way.  Drugs may be classified by their active ingredient, chemical composition, or by the way they are used to treat a particular medical condition. Each drug may have one or more drug class.
 
 ## Incoming Types
 [Drug](http://wiki.freebase.com/wiki/Commons/medicine/drug): A drug is a chemical substance that has a phyisological effect on an organism. Medicinal, herbal, and illegal drugs can be included in this type. 
