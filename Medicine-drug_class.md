@@ -10,6 +10,8 @@ A drug class is a group of drugs that have certain things in common and function
 
 ## Things that are not Drug Classes
 * Generic names of medicines such as [Paracetamol](https://www.freebase.com/m/0lbt3), [Salbutamol](https://www.freebase.com/m/02ck8_), [Cefaclor](https://www.freebase.com/m/06mct6), [Guaifenesin](https://www.freebase.com/m/03pnl6).
-* Prescription drug brand names such as [Advil](https://www.freebase.com/m/02p1ht3), [Prozac](https://www.freebase.com/m/0j4t8yh), [Zithromax](https://www.freebase.com/m/0j4t8zl).
-* Specific Vitamins and Nutrients such as [Vitamin C](https://www.freebase.com/m/07zqy), [Riboflavin](https://www.freebase.com/m/06jry), [Niacin](https://www.freebase.com/m/09gvd), [Biotin](https://www.freebase.com/m/0f4ml).
-* Chemical compounds and mixtures such as [Salicylic acid](https://www.freebase.com/m/06zx7), [Ascorbic acid](https://www.freebase.com/m/0y44), [Beta-carotene](https://www.freebase.com/m/02y_3rf), [Ascorbyl stearate](https://www.freebase.com/m/09vgkc).
+* Drug brands such as [Advil](https://www.freebase.com/m/02p1ht3), [Prozac](https://www.freebase.com/m/0j4t8yh), [Zithromax](https://www.freebase.com/m/0j4t8zl).
+* Nutrients such as [Vitamin C](https://www.freebase.com/m/07zqy), [Riboflavin](https://www.freebase.com/m/06jry), [Niacin](https://www.freebase.com/m/09gvd), [Biotin](https://www.freebase.com/m/0f4ml).
+* Chemical compounds such as [Salicylic acid](https://www.freebase.com/m/06zx7), [Ascorbic acid](https://www.freebase.com/m/0y44), [Beta-carotene](https://www.freebase.com/m/02y_3rf), [Ascorbyl stearate](https://www.freebase.com/m/09vgkc).
+* Drug ingredients such as [Aspirin](https://www.freebase.com/m/0qkc), [Caffeine](https://www.freebase.com/m/01_7l), [Lepirudin](https://www.freebase.com/m/0fmcz1), [Choline hydroxide](https://www.freebase.com/m/0hqvh04), [Nifedipine](https://www.freebase.com/m/035bjg).
+* Drug formulations such as [Triclosan 7.5 liquid](https://www.freebase.com/m/0hqr591), [Acarbose 100 tablet](https://www.freebase.com/m/0hqr5ch), [Ethyl alcohol 65 cloth](https://www.freebase.com/m/0hqr5cw), [Dimethicone 50 cream](https://www.freebase.com/m/0hqr5k3).
