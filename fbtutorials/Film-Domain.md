@@ -47,7 +47,8 @@ In the case of the music video, since it was created for the purpose of promotin
 
 What about concerts that were filmed like the <a href="https://www.freebase.com/m/02r1fkd" target="_blank">Concert for Diana</a> ?
 
-<a href=""http://www.youtube.com/watch?feature=player_embedded&v=QV2xGqapeHk" target="_blank"><img src="http://img.youtube.com/vi/QV2xGqapeHk/0.jpg"  alt="Concert for Diana" width="240" height="180" border="10" /> </a>
+<a href= http://www.youtube.com/watch?feature=player_embedded&v=QV2xGqapeHk" target="_blank"><img src="http://img.youtube.com/vi/QV2xGqapeHk/0.jpg"  alt="Concert for Diana" width="240" height="180" border="10" /> </a>
+
 
 As we can read in the <a href="https://github.com/freebase-schema/freebase/wiki/film-film" target="_blank">Github Wiki on films</a>, "Musical concert films, often a special broadcast on a TV network, straight-to-video release or a special film event presentation **are films**". 
 We should however note that we don't have actors. All musicians are entered as personal appearances with him/herself appearance.
@@ -61,7 +62,7 @@ What exactly is a documentary ? From the <a href="http://en.wikipedia.org/wiki/D
 
 In Freebase, documentaries are films with the <a href="https://www.freebase.com/m/0jtdp"target="_blank">documentary</a> genre like <a href="https://www.freebase.com/m/05q7yr2"target="_blank">Food,Inc</a>. 
 
-<a href=""http://www.youtube.com/watch?feature=player_embedded&v=5eKYyD14d_0" target="_blank"><img src="http://img.youtube.com/vi/5eKYyD14d_0/0.jpg"  alt="Food,Inc" width="240" height="180" border="10" />
+<a href= http://www.youtube.com/watch?feature=player_embedded&v=5eKYyD14d_0" target="_blank"><img src="http://img.youtube.com/vi/5eKYyD14d_0/0.jpg"  alt="Food,Inc" width="240" height="180" border="10" />
 
 Many of the properties will be the same as for all films (producer, director...), but the big difference is that we will rarely find actors in documentaries :
 
@@ -77,7 +78,7 @@ According to the <a href="http://en.wikipedia.org/wiki/Episode" target=_blank>Wi
 So a regular tv episode is not a film as it is created as part of a TV program and not as a standalone film.
 But what about a TV pilot like <a href="https://www.freebase.com/m/05zz1_6" target=_blank>Little House on the Prairie</a> ? 
 
-<a href=""http://www.youtube.com/watch?feature=player_embedded&v=WxNBzhtOmdU" target="_blank"><img src="http://img.youtube.com/vi/WxNBzhtOmdU/0.jpg"  alt="Little House on the Prairie Pilot" width="240" height="180" border="10" />
+<a href= http://www.youtube.com/watch?feature=player_embedded&v=WxNBzhtOmdU" target="_blank"><img src="http://img.youtube.com/vi/WxNBzhtOmdU/0.jpg"  alt="Little House on the Prairie Pilot" width="240" height="180" border="10" />
 
 This episode could just as well be a film, it doesn't necessarily require the later episodes to be complete. For this kind of TV episode that can also be considered a stand-alone movie, we will consider the topic as a film and co-type with TV episode.
 
