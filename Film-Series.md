@@ -7,7 +7,7 @@ A Film Series is a collection of related films, Duologies, Trilogies, etc.  Thes
 * Succession of related films such as [Before Trilogy](https://www.freebase.com/m/0xmc1s4), [Underworld](https://www.freebase.com/m/0czdfzy), [Harry Potter](https://www.freebase.com/m/02676m4) and [The Bourne Films](https://www.freebase.com/m/04cxzzb).
 * Multiple Film works like [Three Colors](https://www.freebase.com/m/036nm_) and [Shake, Rattle & Roll](https://www.freebase.com/m/026_zsw).
 * Film Projects consisting of multiple compilation feature films like [Ten Minutes Older](https://www.freebase.com/m/01h5v8).
-* Documentary Films that shares the same theme or about the same subject matter, [The Black Man's Land](https://www.freebase.com/m/0hr6mlk).
+* Documentary Films that shares the same theme or about the same subject matter such as [The Black Man's Land] (https://www.freebase.com/m/0hr6mlk) and [Why Democracy?](https://www.freebase.com/m/02vr0yt).
 
 ### Things that are not Film Series
 * Television Series/Program such as [Supernatural](https://www.freebase.com/m/06s3sm) and [Game of Thrones](https://www.freebase.com/m/0524b41).
