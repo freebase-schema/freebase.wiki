@@ -1,45 +1,37 @@
-## [/organization/non_profit_organization]
+[/organization/non_profit_organization](https://www.freebase.com/m/04gb4fx)
+
+### Current Definition:
 
 A non-profit organization is a legally-constituted organization that does not make a profit from its operations. The precise legal definitions and requirements vary from place to place, and most jurisdictions have some sort of registration or certification. If an organization is recognized as a non-profit in any jurisdiction, it should be typed as a Non-profit Organization, even if it is explicitly not recognized as such in another jurisdiction.
 
-### Incoming Types
+### Proposed Definition: 
 
-[Organization](https://www.freebase.com/organization/organization?schema=) : An organization is an organized body of members or people with a particular purpose; in the Freebase context, a organization doesn't have a business association, like a company. Companies have their own type in the business domain, located here. In addition, many types of organizations have their own, more specialized co-types that give them additional properties.
+A non-profit organization is a legally-constituted organization within the civil society, can be secular or religious, operating and using its revenue and gains to preserve its existence, expand and implement its plans to achieve its philanthropic, social, academic or environmental goals.  Unlike businesses, profits that may generate from its operations become part of its funds rather than benefit its founders or key people. This type of organization varies in structures, purpose and legal definition depending on jurisdiction. As long as an organization is acknowledged as non-profit in one jurisdiction, it can be typed as Non-profit regardless if it is not recognized as such in other jurisdictions. 
 
-[Employer ](https://www.freebase.com/m/022qzh8) : An employer is any entity that can or has paid people to work for it.
+## Things that are Non-Profit Organization
 
+* [Non-governmental organizations](https://www.freebase.com/m/0ckys) ( NGO’s ) such as : 
 
-### Things that are Nonprofit organization
+* * Private [Charitable Organizations](https://www.freebase.com/m/04dp32) and [Foundations](https://www.freebase.com/m/0339xs)  with philanthropic goals such as  [The Hunger Project ](https://www.freebase.com/m/0277_0)  and  [Bill & Melinda Gates Foundation](https://www.freebase.com/m/012mjr) 
+* * Private Voluntary Aid and Humanitarian Agencies that may be working with government agencies in distributing aid. Fundings for these organizations may come from governments, private individuals and businesses. Some examples are  [World Vision International](https://www.freebase.com/m/02gd3y),  [Oxfam](https://www.freebase.com/m/01gqgz), [Habitat for Humanity](https://www.freebase.com/m/029x8f) and  [ActionAid](https://www.freebase.com/m/048b0r) 
+* * [Advocacy groups](https://www.freebase.com/m/03tp2y) trying to influence governments on social, political and environmental issues but are not a part or hold no power in the government.  Examples are [Greenpeace](https://www.freebase.com/m/036qv), [PETA](https://www.freebase.com/m/0gj8r) and [StWC ](https://www.freebase.com/m/01lfj1)
 
-* [Non-governmental organizations ](https://www.freebase.com/m/0ckys) ( NGO’s ) such as [Jordanian Interfaith Coexistence Research Center](https://www.freebase.com/m/0glqwyz), [Relief Society of Tigray](https://www.freebase.com/m/0hr8w5l) and [Economic Club of Pittsburgh](https://www.freebase.com/m/0vpwnlg) 
+* [Voluntary Associations](https://www.freebase.com/m/01thj8) or [Service Clubs](https://www.freebase.com/m/096qt) serving as [Benefit Societies](https://www.freebase.com/m/04_7w5) whose beneficiaries may be members or non-members.
 
-* [Charitable organizations](https://www.freebase.com/m/04dp32) , [Aid agencies](https://www.freebase.com/m/042wf0) and [Foundations](https://www.freebase.com/m/0339xs) such as [Bill & Melinda Gates Foundation](https://www.freebase.com/m/012mjr) , [American Red Cross](https://www.freebase.com/m/0by8vb) and [The Hunger Project](https://www.freebase.com/m/0277_0) 
+* * [Fraternities](https://www.freebase.com/m/04gw9jc) ( or Sororities) such as [Rotary International](https://www.freebase.com/m/01nsmg) , [Knights of Columbus](https://www.freebase.com/m/049fg) and [Freemasonry](https://www.freebase.com/m/02_l9)
+* * * Collegiate fraternities or sororities are co-typed as [Fraternity/Sorority](https://www.freebase.com/education/fraternity_sorority?schema=)such as [Alpha Phi Omega](https://www.freebase.com/m/02bk96)
+* * [Trade Unions](https://www.freebase.com/m/04gny) such as [Screen Actors Guild](https://www.freebase.com/m/0ywmt)and [Swedish Municipal Workers' Union](https://www.freebase.com/m/09jmxz)
+* * * Co-typed with [Trade union](https://www.freebase.com/business/trade_union?schema=)
+* * [Professional associations](https://www.freebase.com/m/0216nq) such as [National Rural Health Association](https://www.freebase.com/m/02z5xt6) and [Australian Centre for Psychoanalysis](https://www.freebase.com/m/0k6zyjg)
+* * [Learned societies](https://www.freebase.com/m/01_td3) such as [Saudi Geographical Society](https://www.freebase.com/m/02rl6st) and [Illuminating Engineering Society of North America](https://www.freebase.com/m/02vxk7x)
+* * [Community associations ](https://www.freebase.com/m/0ghdg4) such as homeowners associations and neighborhood watch  
+* * [Community based organizations](https://www.freebase.com/m/0cjk32) such as [Karen Human Rights Group](https://www.freebase.com/m/0520_k2)and [Operation Better Block (East Pittsburgh, PA)](https://www.freebase.com/m/043xd3)
 
-* [Fraternities/sororities](https://www.freebase.com/m/01y2hmn) and [Benefit Societies](https://www.freebase.com/m/04_7w5) such as [Knights of Columbus](https://www.freebase.com/m/049fg) , [Alpha Phi Omega](https://www.freebase.com/m/02bk96) and [Sigma Tau Gamma](https://www.freebase.com/m/03cxqg)
+* [Public-benefit nonprofit corporations](https://www.freebase.com/m/02v_4tr) chartered by state governments such [KZFR](https://www.freebase.com/m/05fkk7) and [Portland Streetcar Incorporated](https://www.freebase.com/m/01cnyn)
 
-* [Religious orders](https://www.freebase.com/m/05bg37n) such as [Order of Saint Benedict](https://www.freebase.com/m/01cfj) , [Carmelites](https://www.freebase.com/m/0bxwf)  and [Passionists](https://www.freebase.com/m/05y7mn)
-
-* [Professional associations](https://www.freebase.com/m/0216nq), [Learned societies](https://www.freebase.com/m/01_td3) and [Trade unions](https://www.freebase.com/m/04gny) such as [Rotary International](https://www.freebase.com/m/01nsmg), [Screen Actors Guild](https://www.freebase.com/m/0ywmt), [British Computer Society](https://www.freebase.com/m/02p7dl) and [National Weather Association](https://www.freebase.com/m/07g4jp)
-
-* [Special Interest Groups](https://www.freebase.com/m/01v3mh) and [Clubs](https://www.freebase.com/m/0c2lp) such as [Dorian Society](https://www.freebase.com/m/04gkdhf) , [Union League of Philadelphia](https://www.freebase.com/m/06z_nrd), [Space Renaissance International](https://www.freebase.com/m/0g4zkny) and [Cosmopolitan Club](https://www.freebase.com/m/03qnfdk)
-
-* Social, Political and Environmental [Advocacy groups](https://www.freebase.com/m/03tp2y) and organizations such as [Greenpeace](https://www.freebase.com/m/036qv), [Pennsylvania Abolition Society](https://www.freebase.com/m/04q4_v) , [Peace One Day](https://www.freebase.com/m/02dyp0) and [Stop the War Coalition](https://www.freebase.com/m/01lfj1)
-
-* [Community associations](https://www.freebase.com/m/0ghdg4) and [Community organizations](https://www.freebase.com/m/0cjk32) such as homeowners associations and neighborhood watch  
-
-* [Military organizations](https://www.freebase.com/m/0gjwxv) and [Military units](https://www.freebase.com/m/05g_c_h) such as [US Marines](https://www.freebase.com/m/01skqzw) , [48th Infantry Division](https://www.freebase.com/m/0v3gj4h) and [Royal Australian Air Force](https://www.freebase.com/m/06kht)
-
-* Amateur and College Sports Teams such as [Anchorage Glacier Pilots](https://www.freebase.com/m/0b14cc) and [Florida Gators men's basketball](https://www.freebase.com/m/02q6by8?i18n=)
-
-* Sports Committees such as [National Olympic Committee](https://www.freebase.com/m/04j68r) and [International Paralympic Committee ](https://www.freebase.com/m/0hs6h)
-
-* [Political parties](https://www.freebase.com/m/05_5d) such as [Liberal Democrats](https://www.freebase.com/m/01f53) and [National Rainbow Coalition](https://www.freebase.com/m/015n8l) and [Political organisations](https://www.freebase.com/m/03vz3g) such as [Australian Christian Lobby](https://www.freebase.com/m/0frmzy) and [Singapore Malay National Organisation](https://www.freebase.com/m/025d54)
-
-* [Regulatory agencies](https://www.freebase.com/m/082dmr) that are codifying and enforcing rules and regulations and imposing supervision or oversight for the benefit of the public at large such as the [Food and Drug Administration](https://www.freebase.com/m/032mx)
-
-* [Government agencies](https://www.freebase.com/m/02gp31) such as [Australian Secret Intelligence Service](https://www.freebase.com/m/0981q) , [Defence Infrastructure Organisation ](https://www.freebase.com/m/08xp71) and [National Internet Exchange of India](https://www.freebase.com/m/086m0h)
+* [Religious corporations](https://www.freebase.com/m/039n1r) such as [Catholic Health Initiatives](https://www.freebase.com/m/0415j_z) and [Religious Technology Center](https://www.freebase.com/m/052nd5)
 
 
-### Things that are  NOT Nonprofit Organization
+## Things that are NOT Non-Profit Organization
 
-* [Business operations](https://www.freebase.com/m/05cxd_) and all organizations incorporated to generate profits and involved in the trade of goods and services such as [Google](https://www.freebase.com/m/045c7b), [Pfizer](https://www.freebase.com/m/0gvbw) and [CBS Corporation](https://www.freebase.com/m/05th69).
+* [Business Operations](https://www.freebase.com/m/07vr92g?schema=) and all organizations incorporated to generate profits and involved in the trade of goods and services such as [Google](https://www.freebase.com/m/045c7b) , [Pfizer](https://www.freebase.com/m/0gvbw) and [CBS Corporation](https://www.freebase.com/m/05th69).
