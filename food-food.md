@@ -10,7 +10,8 @@ A food is any edible substance with nutritional value, usually comprised primari
 * meat products such as [pork belly] (https://www.freebase.com/m/058ksc) or [chicken meat] (https://www.freebase.com/m/0f25w9)
 * edible nuts and seeds like [pine nuts] (https://www.freebase.com/m/01vg5z) or almonds
 * spices and spice mixes such as [table salt] (https://www.freebase.com/m/05g0_z), black pepper, cinnamon, [curry powder] (https://www.freebase.com/m/01vsvd)
-* edible plants, fruit and vegetables after harvesting like carrot root or peach fruit - note that only the edible parts should be typed as food. Use /biology/organism_classification for the plant topic.
+* edible plants, fruit and vegetables after harvesting like [apple] (https://www.freebase.com/m/014j1m),  [orange] (https://www.freebase.com/m/0cyhj_), carrot root or nettle leaves. 
+    * Note that only the edible parts should be typed as food. Use /biology/organism_classification for the plant topic and link to the edible part topic via /biology/organism_part
 * processed foods like [margarine] (https://www.freebase.com/m/01bfqc) or [toaster pastries] (https://www.freebase.com/m/0408vj)
 * all kinds of food dishes including but not limited to meals, salads, soups, sauces, pastries and desserts like [Bolognese sauce](https://www.freebase.com/m/0416b0), [Beef Wellington] (https://www.freebase.com/m/02p4kj0),  [Caesar salad](https://www.freebase.com/m/01_9v) or [chocolate cake] (https://www.freebase.com/m/079dl7)
 * beverages such as [cola](https://www.freebase.com/m/023ls), [Piña colada] (https://www.freebase.com/m/0684y) or [coffee](https://www.freebase.com/m/02vqfm)
@@ -24,7 +25,7 @@ A food is any edible substance with nutritional value, usually comprised primari
     * use /business/consumer_product
 * live animals like [cattle] (https://www.freebase.com/m/01xq0k1) or [sheep] (https://www.freebase.com/m/07bgp)
     * use /biology/organism_classification
-* plants prior to harvesting like [common nettle](https://www.freebase.com/m/027lzw), [wheat](https://www.freebase.com/m/09696) or [carrot](https://www.freebase.com/m/0fj52s)
+* plants prior to harvesting like [apple tree](https://www.freebase.com/m/0b6y3h3) or [orange tree] (https://www.freebase.com/m/0k6dk9b)
     * use /biology/organism_classification
 * medicinal products like [macrolide antibiotic] (https://www.freebase.com/m/04khrx_) or [Roxithromycin] (https://www.freebase.com/m/035m16)
     * use medical/treatment or /medicine/drug as appropriate
