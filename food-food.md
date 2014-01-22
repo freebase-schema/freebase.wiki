@@ -23,7 +23,7 @@ A food is any edible substance with nutritional value, usually comprised primari
 * animal feed and fodder like [hay] (https://www.freebase.com/m/0cl63) or [silage] (https://www.freebase.com/m/01knyw)
 * pet foods like [Whiskas with Vita-bites Dry Cat Food 400g ](https://www.freebase.com/m/09kk7xv)
     * use /business/consumer_product
-* live animals (that are not intended to be consumed while alive) like [cattle] (https://www.freebase.com/m/01xq0k1) or [sheep] (https://www.freebase.com/m/07bgp)
+* live animals (that are not meant to be consumed while alive) like [cattle] (https://www.freebase.com/m/01xq0k1) or [sheep] (https://www.freebase.com/m/07bgp)
     * use /biology/organism_classification
 * plants prior to harvesting like [apple tree](https://www.freebase.com/m/0b6y3h3) or [orange tree] (https://www.freebase.com/m/0k6dk9b)
     * use /biology/organism_classification
