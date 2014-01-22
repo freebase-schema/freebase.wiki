@@ -11,7 +11,7 @@ A food is any edible substance with nutritional value, usually comprised primari
 * edible nuts and seeds like [pine nuts] (https://www.freebase.com/m/01vg5z) or almonds
 * spices and spice mixes such as [table salt] (https://www.freebase.com/m/05g0_z), black pepper, cinnamon, [curry powder] (https://www.freebase.com/m/01vsvd)
 * edible plants, fruit and vegetables after harvesting like [apple] (https://www.freebase.com/m/014j1m),  [orange] (https://www.freebase.com/m/0cyhj_), carrot root or nettle leaves. 
-    * Note that only the edible parts should be typed as food. Use /biology/organism_classification for the plant topic and link to the edible part topic via /biology/organism_part
+    * Note that only the edible parts should be typed as food. Use /biology/organism_classification for the plant topic and link it to the edible part topic via /biology/organism_part
 * processed foods like [margarine] (https://www.freebase.com/m/01bfqc) or [toaster pastries] (https://www.freebase.com/m/0408vj)
 * all kinds of food dishes including but not limited to meals, salads, soups, sauces, pastries and desserts like [Bolognese sauce](https://www.freebase.com/m/0416b0), [Beef Wellington] (https://www.freebase.com/m/02p4kj0),  [Caesar salad](https://www.freebase.com/m/01_9v) or [chocolate cake] (https://www.freebase.com/m/079dl7)
 * beverages such as [cola](https://www.freebase.com/m/023ls), [Piña colada] (https://www.freebase.com/m/0684y) or [coffee](https://www.freebase.com/m/02vqfm)
