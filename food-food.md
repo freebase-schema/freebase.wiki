@@ -16,10 +16,10 @@ A food is any edible substance with nutritional value, usually comprised primari
 * edible consumer products such as [Kellogg's Pop-Tarts Chocolate Chip Cookie Dough Toaster Pastries] (https://www.freebase.com/m/0rgjcm9) or [Nabisco Snackwell's Fat Free Devil's Food Cookie Cakes] (https://www.freebase.com/m/0rfyl0s)
 * all kinds of food dishes including but not limited to meals, salads, soups, sauces, pastries and desserts like [Bolognese sauce](https://www.freebase.com/m/0416b0), [Beef Wellington] (https://www.freebase.com/m/02p4kj0),  [Caesar salad](https://www.freebase.com/m/01_9v) or [chocolate cake] (https://www.freebase.com/m/079dl7)
 * beverages such as [cola](https://www.freebase.com/m/023ls), [Piña colada] (https://www.freebase.com/m/0684y) or [coffee](https://www.freebase.com/m/02vqfm)
-* [chewing gum] (https://www.freebase.com/m/01qcsb) (excluding nicotine gums) 
+* chewing gum like [Bazooka Bubble Gum] (https://www.freebase.com/m/0cqztrs) (excluding nicotine gums) 
 
 ## Things that are not food
-* commercial food brands like [Pop-tarts](https://www.freebase.com/m/02rq88), [Coca-Cola](https://www.freebase.com/m/01yvs), [I Can't Believe It's Not Butter](https://www.freebase.com/m/060jkb) or [Bazooka Bubble Gum](https://www.freebase.com/m/0cqztrs)
+* commercial food brands like [Pop-tarts](https://www.freebase.com/m/02rq88), [Coca-Cola](https://www.freebase.com/m/01yvs), [I Can't Believe It's Not Butter](https://www.freebase.com/m/060jkb) or [Bazooka](https://www.freebase.com/m/02l1v_)
     * use /business/consumer_product or /business/brand as appropriate
 * animal feed and fodder like [hay] (https://www.freebase.com/m/0cl63) or [silage] (https://www.freebase.com/m/01knyw)
 * pet foods like [Whiskas with Vita-bites Dry Cat Food 400g ](https://www.freebase.com/m/09kk7xv)
