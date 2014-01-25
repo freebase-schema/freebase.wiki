@@ -12,6 +12,7 @@
 # Introduction
 
 Sports team refers to an athletic team comprised of athletes. A sports team is two or more athletes working toward an objective in a competitive sport. Sports teams can be composed of professional or amateur athletes and can compete in the same sport for any period of time, even for a single match or game.
+A useful metric for deciding team-ness is whether the entity changes if the roster changes. If not, it's a team. If it does change, it's something else.
 
 Each sports team is involved in a certain sport, e.g football, basketball,baseball  etc.
 
@@ -45,7 +46,7 @@ Try to imagine you were a player on one of those 3 teams. What would you need to
 <a name="squadnumber"/>
 ## Squad number
 
-You would need to have a squad number assigned to you, otherwise you wouldn’t be able to participate in the game.
+Usually, you would need to have a squad number assigned to you, otherwise you wouldn’t be able to participate in the game.
 
 Squad number, often referred to as the uniform number, jersey number or  shirt number  is the number worn on a player's uniform, to identify and distinguish each player (and sometimes others, such as coaches and officials) from others wearing the same or similar uniforms.It is used to identify the player to officials, other players, official scorers, and spectators; in some sports such as American Football or Rugby, it is also indicative of the player's position.
 
@@ -76,11 +77,16 @@ In a basketball game all 5 players on the court defend and attack. All 5 of them
 
 On the other hand, this is usually not the case in soccer. In soccer it is very unlikely that a forward(attacker) will have defensive assignments or that a pure defender will join the attack other than on few specific occasions during the game.
 
-The conclusion is that we can hardly ever compare positions across different sports, even if they have a similar or even the same name. 
+The conclusion is that we usually can not compare positions across different sports, even if they have a similar or even the same name. 
+However, there are some exceptions. Here are are few examples:
+Goalkeeper in Soccer vs Goalkeeper in Futsal,
+Center in American Football vs Center in Canadian Football or
+Firstbase in Baseball vs Firstbase in Softball.
+Since the sports are basically variations of each other or they are closely related we can consider the positions above as same.
 
 Some sports have just a few positions while other sports have many more. A quick look at the American football team roster would be enough to spot the difference in number of positions when compared to a basketball team.
 
-_**NOTE: Even though in team sports the athletes on the teams usually have a squad number and position assigned to them there are teams where squad numbers and positions aren't applicable. For example, in tennis doubles which are considered as sports teams there are no squad numbers nor positions.**_
+_**NOTE: Even though in team sports the athletes on the teams usually have a squad number and position assigned to them there are teams where squad numbers and positions aren't applicable. **_
 
 <a name="coaches-and-other-staff"/>
 ## Coaches and other staff
