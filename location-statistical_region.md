@@ -6,7 +6,7 @@ A Statistical Region is any area of the earth for statistics have been or may be
 ### Locations that are Statistical regions
 
 * Administrative division (e.g.: [[Metropolitan Borough of Bolton|https://www.freebase.com/m/02z2gx]])
-* City/town/village (e.g.: [[Dayton|https://www.freebase.com/m/029cr]], [[Novena|https://www.freebase.com/m/06jnwv]] )
+* City/town/village (e.g.: [[Dayton|https://www.freebase.com/m/029cr]], [[Novena|https://www.freebase.com/m/06jnwv]], [[Bayi|https://www.freebase.com/m/02z9fzk]] )
 * Country (e.g.: [[Luxembourg|https://www.freebase.com/m/04g61]], [[Gambia|https://www.freebase.com/m/0hdx8]])
 * Borough (e.g.: [[London Borough of Harrow|https://www.freebase.com/m/0nd80]])
 * Continent (e.g.: [[South America|https://www.freebase.com/m/06n3y]])
