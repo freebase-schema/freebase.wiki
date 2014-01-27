@@ -6,7 +6,7 @@ A non-profit organization is a legally-constituted organization that does not ma
 
 ### Proposed Definition: 
 
-A non-profit organization is a legally-constituted organization within the civil society, can be secular or religious, operating and using its revenue and gains to preserve its existence, expand and implement its plans to achieve its philanthropic, social, academic or environmental goals.  Unlike businesses, profits that may generate from its operations become part of its funds rather than benefit its founders or key people. This type of organization varies in structures, purpose and legal definition depending on jurisdiction. As long as an organization is acknowledged as non-profit in one jurisdiction, it can be typed as Non-profit regardless if it is not recognized as such in other jurisdictions. 
+A non-profit organization is a legally-constituted organization within the civil society, can be secular or religious, operating and using its revenue and gains to preserve its existence, expand and implement its plans to achieve its philanthropic, social, academic or environmental goals.  Unlike businesses, profits that may generate from its operations become part of its funds rather than benefit its founders or key people. This type of organization varies in structure, purpose and legal definition depending on jurisdiction. As long as an organization is acknowledged as non-profit in one jurisdiction, it can be typed as Non-profit regardless if it is not recognized as such in other jurisdictions. 
 
 ## Things that are Non-Profit Organization
 
