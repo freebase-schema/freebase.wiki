@@ -21,3 +21,4 @@ A Statistical Region is any area of the earth for statistics have been or may be
 
 ### Locations that are NOT Statistical regions
 * Rural Communities under Municipalities (e.g.: [[Country Harbour|https://www.freebase.com/m/03l796]], [[Country Harbour Lake|https://www.freebase.com/m/05sxrct]], [[Cross Roads Country Harbour|https://www.freebase.com/m/05szmcy]], [[Middle Country Harbour|https://www.freebase.com/m/05szbss]], [[Country Harbour Mines|https://www.freebase.com/m/05sy1g7]])
+* Survey Township (Congressional township)
