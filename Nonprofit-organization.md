@@ -12,20 +12,20 @@ A non-profit organization is a legally-constituted organization within the civil
 
 * [Non-governmental organizations](https://www.freebase.com/m/0ckys) ( NGO’s ) such as : 
 
-* * Private [Charitable Organizations](https://www.freebase.com/m/04dp32) and [Foundations](https://www.freebase.com/m/0339xs)  with philanthropic goals such as  [The Hunger Project ](https://www.freebase.com/m/0277_0)  and  [Bill & Melinda Gates Foundation](https://www.freebase.com/m/012mjr) 
-* * Private Voluntary Aid and Humanitarian Agencies that may be working with government agencies in distributing aid. Fundings for these organizations may come from governments, private individuals and businesses. Some examples are  [World Vision International](https://www.freebase.com/m/02gd3y),  [Oxfam](https://www.freebase.com/m/01gqgz), [Habitat for Humanity](https://www.freebase.com/m/029x8f) and  [ActionAid](https://www.freebase.com/m/048b0r) 
-* * [Advocacy groups](https://www.freebase.com/m/03tp2y) trying to influence governments on social, political and environmental issues but are not a part or hold no power in the government.  Examples are [Greenpeace](https://www.freebase.com/m/036qv), [PETA](https://www.freebase.com/m/0gj8r) and [StWC ](https://www.freebase.com/m/01lfj1)
+ * Private [Charitable Organizations](https://www.freebase.com/m/04dp32) and [Foundations](https://www.freebase.com/m/0339xs)  with philanthropic goals such as  [The Hunger Project ](https://www.freebase.com/m/0277_0)  and  [Bill & Melinda Gates Foundation](https://www.freebase.com/m/012mjr) 
+ * Private Voluntary Aid and Humanitarian Agencies that may be working with government agencies in distributing aid. Fundings for these organizations may come from governments, private individuals and businesses. Some examples are  [World Vision International](https://www.freebase.com/m/02gd3y),  [Oxfam](https://www.freebase.com/m/01gqgz), [Habitat for Humanity](https://www.freebase.com/m/029x8f) and  [ActionAid](https://www.freebase.com/m/048b0r) 
+ * [Advocacy groups](https://www.freebase.com/m/03tp2y) trying to influence governments on social, political and environmental issues but are not a part or hold no power in the government.  Examples are [Greenpeace](https://www.freebase.com/m/036qv), [PETA](https://www.freebase.com/m/0gj8r) and [StWC ](https://www.freebase.com/m/01lfj1)
 
 * [Voluntary Associations](https://www.freebase.com/m/01thj8) or [Service Clubs](https://www.freebase.com/m/096qt) serving as [Benefit Societies](https://www.freebase.com/m/04_7w5) whose beneficiaries may be members or non-members.
 
-* * [Fraternities](https://www.freebase.com/m/04gw9jc) ( or Sororities) such as [Rotary International](https://www.freebase.com/m/01nsmg) , [Knights of Columbus](https://www.freebase.com/m/049fg) and [Freemasonry](https://www.freebase.com/m/02_l9)
-* * * Collegiate fraternities or sororities are co-typed as [Fraternity/Sorority](https://www.freebase.com/education/fraternity_sorority?schema=)such as [Alpha Phi Omega](https://www.freebase.com/m/02bk96)
-* * [Trade Unions](https://www.freebase.com/m/04gny) such as [Screen Actors Guild](https://www.freebase.com/m/0ywmt)and [Swedish Municipal Workers' Union](https://www.freebase.com/m/09jmxz)
-* * * Co-typed with [Trade union](https://www.freebase.com/business/trade_union?schema=)
-* * [Professional associations](https://www.freebase.com/m/0216nq) such as [National Rural Health Association](https://www.freebase.com/m/02z5xt6) and [Australian Centre for Psychoanalysis](https://www.freebase.com/m/0k6zyjg)
-* * [Learned societies](https://www.freebase.com/m/01_td3) such as [Saudi Geographical Society](https://www.freebase.com/m/02rl6st) and [Illuminating Engineering Society of North America](https://www.freebase.com/m/02vxk7x)
-* * [Community associations ](https://www.freebase.com/m/0ghdg4) such as homeowners associations and neighborhood watch  
-* * [Community based organizations](https://www.freebase.com/m/0cjk32) such as [Karen Human Rights Group](https://www.freebase.com/m/0520_k2)and [Operation Better Block (East Pittsburgh, PA)](https://www.freebase.com/m/043xd3)
+ * [Fraternities](https://www.freebase.com/m/04gw9jc) ( or Sororities) such as [Rotary International](https://www.freebase.com/m/01nsmg) , [Knights of Columbus](https://www.freebase.com/m/049fg) and [Freemasonry](https://www.freebase.com/m/02_l9)
+   * Collegiate fraternities or sororities are co-typed as [Fraternity/Sorority](https://www.freebase.com/education/fraternity_sorority?schema=)such as [Alpha Phi Omega](https://www.freebase.com/m/02bk96)
+ * [Trade Unions](https://www.freebase.com/m/04gny) such as [Screen Actors Guild](https://www.freebase.com/m/0ywmt)and [Swedish Municipal Workers' Union](https://www.freebase.com/m/09jmxz)
+  * Co-typed with [Trade union](https://www.freebase.com/business/trade_union?schema=)                      
+ * [Professional associations](https://www.freebase.com/m/0216nq) such as [National Rural Health Association](https://www.freebase.com/m/02z5xt6) and [Australian Centre for Psychoanalysis](https://www.freebase.com/m/0k6zyjg)
+ * [Learned societies](https://www.freebase.com/m/01_td3) such as [Saudi Geographical Society](https://www.freebase.com/m/02rl6st) and [Illuminating Engineering Society of North America](https://www.freebase.com/m/02vxk7x)
+ * [Community associations ](https://www.freebase.com/m/0ghdg4) such as homeowners associations and neighborhood watch  
+ * [Community based organizations](https://www.freebase.com/m/0cjk32) such as [Karen Human Rights Group](https://www.freebase.com/m/0520_k2)and [Operation Better Block (East Pittsburgh, PA)](https://www.freebase.com/m/043xd3)
 
 * [Public-benefit nonprofit corporations](https://www.freebase.com/m/02v_4tr) chartered by state governments such [KZFR](https://www.freebase.com/m/05fkk7) and [Portland Streetcar Incorporated](https://www.freebase.com/m/01cnyn)
 
