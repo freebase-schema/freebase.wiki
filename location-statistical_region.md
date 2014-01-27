@@ -12,7 +12,6 @@ A Statistical Region is any area of the earth for statistics have been or may be
 * Continent (e.g.: [[South America|https://www.freebase.com/m/06n3y]])
 * States  in various regions (e.g.: [[Kelantan|https://www.freebase.com/m/01qb_x]] , [[Ocnița District|https://www.freebase.com/m/082dyv]], [[West Virginia|https://www.freebase.com/m/081mh]])
 * Districts in various countries (e.g.: [[Crawley|https://www.freebase.com/m/014kj2]], [[Bandarban District|https://www.freebase.com/m/014kj2]], [[Kwai Tsing District|https://www.freebase.com/m/015_lp]])
-* Region (e.g.: [[|]])
 * Provinces under various countries and systems (e.g.: [[Saskatchewan|https://www.freebase.com/m/06nrt]], [[Province of Barcelona|https://www.freebase.com/m/0123_x]], [[Haskovo Province|https://www.freebase.com/m/02syp3]], [[Ceredigion|https://www.freebase.com/m/0144sv]])
 * Territory (e.g.: [[Rhodope|https://www.freebase.com/m/02c9s9]], [[Jervis Bay Territory|https://www.freebase.com/m/0pmwq]], [[Puerto Rico|https://www.freebase.com/m/05r7t]]) 
 * County (e.g.: [[Cattaraugus County|https://www.freebase.com/m/0drs7]], [[Flagler County|https://www.freebase.com/m/0jj10]])
