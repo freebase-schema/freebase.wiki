@@ -1,0 +1,1 @@
+* [Disease or Medical Condition](https://github.com/freebase-schema/freebase/wiki/medicine-disease)
