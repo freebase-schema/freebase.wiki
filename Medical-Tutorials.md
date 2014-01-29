@@ -1,4 +1,4 @@
-* [Disease or Medical Condition](https://github.com/freebase-schema/freebase/wiki/medicine-disease)
-* [Symptoms](https://github.com/freebase-schema/freebase/wiki/medicine-symptom)
-* [Medical Treatment](https://github.com/freebase-schema/freebase/wiki/medicine-medical-treatment)
-* [Disease Vector](https://github.com/freebase-schema/freebase/wiki/medicine-disease-vector)
+* <a href="https://github.com/freebase-schema/freebase/wiki/medicine-disease" target="_blank">Disease or Medical Condition</a>
+* <a href="https://github.com/freebase-schema/freebase/wiki/medicine-symptom" target="_blank">Symptoms</a>
+* <a href="https://github.com/freebase-schema/freebase/wiki/medicine-medical-treatment" target="_blank">Medical Treatment</a>
+* <a href="https://github.com/freebase-schema/freebase/wiki/medicine-disease-vector" target="_blank">Disease Vector</a>
