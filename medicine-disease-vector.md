@@ -4,3 +4,5 @@
 A vector is an organism that carries and transmits disease by carrying infectious pathogens and transmitting them from one living organism to another.
 
 ### Things that are disease vectors:
+* Insects like <a href="https://www.freebase.com/m/09f96" target="_blank">mosquitos</a>, <a href="https://www.freebase.com/m/0k8by" target="_blank">fleas</a>, <a href="https://www.freebase.com/m/0175cv" target="_blank">ticks</a>.
+* Mammals like <a href="https://www.freebase.com/m/01h44" target="_blank">bats</a>, <a href="https://www.freebase.com/m/02h411" target="_blank">white-headed capuchin</a>, even <a href="https://www.freebase.com/m/09g5pq" target="_blank">people</a>.
