@@ -3,7 +3,7 @@
 
 ### Features for establishing identity relationships
 
-* ***title_match***: There is a *title_match* if the titles of the books on both the sources are same or match approximately.
+* ***title_match***: There is a *title_match* if the titles of the books on both the sources are same or match approximately. Translated titles or localized titles are considered matches. *Harry Potter and the Philospher's Stone* and *Harry Potter and the Sorcerer's Stone* are a match. *One Hundred Years of Solitude* and *Cien años de soledad* are a match.
 
 * ***author_match***: There is an *author_match* if at least one of the book authors listed under Freebase property /book/written_work/author (Author) matches with the authors on the other source.
 * ***editions_match***: There is an _editions_match_  if at least one of the book editions (with edition title, year, publisher) listed under freebase property /book/book/editions (Editions) or /book/book/first_edition (First edition) matches with the editions on the other source.
