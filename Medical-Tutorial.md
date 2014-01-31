@@ -16,3 +16,5 @@ A disease is an abnormal condition of the human body that causes discomfort or i
           * illness
           * sickness
           * medical condition
+
+     Causes
