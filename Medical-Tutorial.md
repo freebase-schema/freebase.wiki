@@ -19,8 +19,10 @@ A disease is an abnormal condition of the human body that causes discomfort or i
 
 ### Causes
 
-Infectious diseases are caused by pathogens like bacteria, viruses, protozoa and fungi.  These are contagious and can be passed on from one person to another and in some cases, between one organism to another.
+Infectious and contagious diseases are caused by pathogens like bacteria, viruses, protozoa and fungi.  These are transmitted by direct contact with materials that harbour pathogens, through <a href="https://github.com/freebase-schema/freebase/wiki/medicine-disease-vector" target="_blank">disease vectors</a>, or from contaminated food and water.
 
 **Examples of Infectious Diseases:**
+* <a href="https://www.freebase.com/m/01r6j" target="_blank">Chickenpox</a>
+* <a href="https://www.freebase.com/m/0542n" target="_blank">Malaria</a>
 
-Non-infectious diseases, like most types of cancer, are caused by genetics, lifestyle, and other environmental factors.  
+Non-infectious diseases are caused by genetics, lifestyle, and other environmental factors.  
