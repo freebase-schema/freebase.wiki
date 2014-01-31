@@ -11,7 +11,6 @@ Medicine is called the science of healing.  It involves the diagnosis, treatment
 
 ### <a href="https://github.com/freebase-schema/freebase/wiki/medicine-disease" target="_blank">Disease</a>
 A disease is an abnormal condition of the human body that causes discomfort or impairs bodily functions. This type also includes medical conditions such as injuries, disabilities, disorders, syndromes, etc. that affect the normal functioning of a person, whether physically or mentally.
-
      Aliases, synonyms and lay terms 
           * illness
           * sickness
