@@ -2,7 +2,7 @@
 Medicine is called the science of healing.  It involves the diagnosis, treatment, and prevention of disease as well as the promotion of health.  The practice of medicine is focused and devoted to the health and well-being of patients by maintaining and restoring the healthy functions of the human body.
 
 ## Entity Types
-* <a href="https://github.com/freebase-schema/freebase/wiki/medicine-disease" target="_blank">Disease or Medical Condition</a>
+* <a href="https://github.com/freebase-schema/freebase/wiki/medicine-disease" target="_blank">Disease or Medical Condition</a> 
 * <a href="https://github.com/freebase-schema/freebase/wiki/medicine-symptom" target="_blank">Symptoms</a>
 * <a href="https://github.com/freebase-schema/freebase/wiki/medicine-medical-treatment" target="_blank">Medical Treatment</a>
 * <a href="https://github.com/freebase-schema/freebase/wiki/medicine-disease-vector" target="_blank">Disease Vector</a>
