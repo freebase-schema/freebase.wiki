@@ -2,7 +2,7 @@
 ***
 ## Type Definition 
 
-A symptom is a sign or indication of the existence of a [[disease or medical condition|http://www.freebase.com/view/medicine/disease]]. A symptom can be either a sensation, a change in health function or a physical condition which indicates a particular illness or disorder in humans.
+A symptom is an indication of the existence of a [[disease or medical condition|http://www.freebase.com/view/medicine/disease]]. A symptom can be either a sensation, a change in health function or a physical condition which indicates a particular illness or disorder in humans.
 
 ### Things that are a Symptom
 
