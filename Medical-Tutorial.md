@@ -36,3 +36,4 @@ Non-infectious diseases are caused by genetics, lifestyle, and social and enviro
 * <a href="https://www.freebase.com/m/04psf" target="_blank">Leukemia</a>
 
 ### <a href="https://github.com/freebase-schema/freebase/wiki/medicine-symptom" target="_blank">Symptoms</a>
+A symptom is an indication of the existence of a disease or medical condition. A symptom can be either a sensation, a change in health function or a physical condition which indicates a particular illness or disorder in humans.
