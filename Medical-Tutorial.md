@@ -34,3 +34,5 @@ Non-infectious diseases are caused by genetics, lifestyle, and social and enviro
 * <a href="https://www.freebase.com/m/029sk" target="_blank">Dyslexia</a>
 * <a href="https://www.freebase.com/m/04p3w" target="_blank">Lung cancer</a>
 * <a href="https://www.freebase.com/m/04psf" target="_blank">Leukemia</a>
+
+### <a href="https://github.com/freebase-schema/freebase/wiki/medicine-symptom" target="_blank">Symptoms</a>
