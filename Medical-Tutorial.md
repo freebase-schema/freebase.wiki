@@ -24,5 +24,13 @@ Infectious and contagious diseases are caused by pathogens like bacteria, viruse
 **Examples of Infectious Diseases:**
 * <a href="https://www.freebase.com/m/01r6j" target="_blank">Chickenpox</a>
 * <a href="https://www.freebase.com/m/0542n" target="_blank">Malaria</a>
+* <a href="https://www.freebase.com/m/020gv" target="_blank">Candidiasis</a>
+* <a href="https://www.freebase.com/m/024c2" target="_blank">Cholera</a>
 
-Non-infectious diseases are caused by genetics, lifestyle, and other environmental factors.  
+Non-infectious diseases are caused by genetics, lifestyle, and social and environmental factors.  
+
+**Examples of Non-infectious Diseases:**
+* <a href="https://www.freebase.com/m/01g2q" target="_blank">Bipolar disorder</a>
+* <a href="https://www.freebase.com/m/029sk" target="_blank">Dyslexia</a>
+* <a href="https://www.freebase.com/m/04p3w" target="_blank">Lung cancer</a>
+* <a href="https://www.freebase.com/m/04psf" target="_blank">Leukemia</a>
