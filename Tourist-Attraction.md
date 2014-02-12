@@ -6,7 +6,7 @@ A tourist attraction is a sight or feature that you might visit as a tourist. Ex
 
 ### Proposed Definition:
 
-A tourist attraction is a sight, feature, event or place of interest that generates tourist visits. It can be of historical, cultural, artistic, scientific, environmental significant or even of novelty value. Examples include monuments, parks, museums, and the like. Usually, these topics are co-typed with Location. Unless it is an event, it should be co-typed with Recurring Event and not Location.
+A tourist attraction is a sight, feature, event or place of interest that generates tourist visits. It can be of historical, cultural, artistic, scientific, environmental significance or even of novelty value. Examples include monuments, parks, museums, and the like. Usually, these topics are co-typed with Location. Unless it is an event, it should be co-typed with Recurring Event and not Location.
 
 ## Things that are Tourist Attraction :
 
