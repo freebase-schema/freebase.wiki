@@ -3,7 +3,10 @@
 A drug class is a group of drugs that have certain things in common and function in the same way.  Drugs may be classified by their active ingredient, chemical composition, pharmacological action, or by the way they are used to treat a particular medical condition. Each drug may have one or more drug class.
 
 ## Things that are Drug Classes
-* Group of drugs that perform the same function such as <a href="https://www.freebase.com/m/0tbr" target="_blank">Antibiotics/Antibacterial</a>, <a href="https://www.freebase.com/m/023yhm" target="_blank">Antihistamines</a>, <a href="https://www.freebase.com/m/018l62" target="_blank">Beta Blockers</a>, <a href="https://www.freebase.com/m/02hn3" target="_blank">Diuretics</a>, <a href="https://www.freebase.com/m/0hk26" target="_blank">Stimulants</a>, <a href="https://www.freebase.com/m/05ngw" target="_blank">Estrogens</a>, <a href="https://www.freebase.com/m/02cgll" target="_blank">Decongestant</a>, <a href="https://www.freebase.com/m/07zry" target="_blank">Vitamins</a>.
+* Group of drugs that perform the same function such as <a href="https://www.freebase.com/m/0tbr" target="_blank">Antibiotics/Antibacterial</a>, <a href="https://www.freebase.com/m/02hn3" target="_blank">Diuretics</a>, <a href="https://www.freebase.com/m/0hk26" target="_blank">Stimulants</a>, <a href="https://www.freebase.com/m/05ngw" target="_blank">Estrogens</a>, <a href="https://www.freebase.com/m/07zry" target="_blank">Vitamins</a>.
+* Group of drugs that have the same active ingredients such as <a href="https://www.freebase.com/m/023yhm" target="_blank">Antihistamines</a>
+* Group of drugs that have the same chemical composition such as <a href="https://www.freebase.com/m/018l62" target="_blank">Beta Blockers</a>
+* Group of drugs that treat a particular medical condition such as <a href="https://www.freebase.com/m/02cgll" target="_blank">Decongestant</a>
 
 ## Things that are not Drug Classes
 * Generic names of medicines such as <a href="https://www.freebase.com/m/0lbt3" target="_blank">Paracetamol</a>, <a href="https://www.freebase.com/m/02ck8_" target="_blank">Salbutamol</a>, <a href="https://www.freebase.com/m/06mct6" target="_blank">Cefaclor</a>, <a href="https://www.freebase.com/m/03pnl6" target="_blank">Guaifenesin</a>.
