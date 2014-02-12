@@ -37,7 +37,7 @@ A non-profit organization is a legally-constituted organization operating for ei
 
 ## Things that are NOT Non-Profit Organization
 
-* [Business Operations](https://www.freebase.com/m/07vr92g?schema=) and all organizations incorporated to generate profits and involved in the trade of goods and services such as [Google](https://www.freebase.com/m/045c7b) , [Pfizer](https://www.freebase.com/m/0gvbw) and [CBS Corporation](https://www.freebase.com/m/05th69).
+* [Business Operations](https://www.freebase.com/m/07vr92g?schema=) and all profit motivated organizations  involved in the trade of goods and services such as [Google](https://www.freebase.com/m/045c7b) , [Pfizer](https://www.freebase.com/m/0gvbw) and [CBS Corporation](https://www.freebase.com/m/05th69).
 
 * [Governments](https://www.freebase.com/m/036nz) such as [Federal government of the United States](https://www.freebase.com/m/01bqks), [Government of Australia](https://www.freebase.com/m/04jrx3) and [Government of India](https://www.freebase.com/m/02pbmw)
 
