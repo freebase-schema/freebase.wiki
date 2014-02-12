@@ -22,7 +22,7 @@ A non-profit organization is a legally-constituted organization established and 
    * Collegiate fraternities or sororities are co-typed as [Fraternity/Sorority](https://www.freebase.com/education/fraternity_sorority?schema=) such as  [Alpha Phi Omega](https://www.freebase.com/m/02bk96)
  * [Trade Unions](https://www.freebase.com/m/04gny)  such as [Canadian Union of Public Employees](https://www.freebase.com/m/03jj1f) and [Swedish Municipal Workers' Union](https://www.freebase.com/m/09jmxz)
    * Co-typed with [Trade union](https://www.freebase.com/business/trade_union?schema=)  
- * [Trade associations](https://www.freebase.com/m/02mrym) such as[Screen Actors Guild](https://www.freebase.com/m/0ywmt), [Canadian Federation of Independent Business](https://www.freebase.com/m/03cnm54) and [European Policy Centre](https://www.freebase.com/m/027c5mc)          
+ * [Trade associations](https://www.freebase.com/m/02mrym) such as [Screen Actors Guild](https://www.freebase.com/m/0ywmt), [Canadian Federation of Independent Business](https://www.freebase.com/m/03cnm54) and [European Policy Centre](https://www.freebase.com/m/027c5mc)          
  * [Professional associations](https://www.freebase.com/m/0216nq) such as [National Rural Health Association](https://www.freebase.com/m/02z5xt6) and [Australian Centre for Psychoanalysis](https://www.freebase.com/m/0k6zyjg)
  * [Learned societies](https://www.freebase.com/m/01_td3) such as [Saudi Geographical Society](https://www.freebase.com/m/02rl6st) and [Illuminating Engineering Society of North America](https://www.freebase.com/m/02vxk7x)
  * [Community associations ](https://www.freebase.com/m/0ghdg4) such as homeowners associations and neighborhood watch  
