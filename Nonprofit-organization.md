@@ -41,6 +41,6 @@ A non-profit organization is a legally-constituted organization operating for ei
 
 * [Governments](https://www.freebase.com/m/036nz) such as [Federal government of the United States](https://www.freebase.com/m/01bqks), [Government of Australia](https://www.freebase.com/m/04jrx3) and [Government of India](https://www.freebase.com/m/02pbmw)
 
-* [Government-owned corporations](https://www.freebase.com/m/01d1z6) that are owned, run and funded by the government such as [Korea Post](https://www.freebase.com/m/027jgcy), [National Bank of Belize](https://www.freebase.com/m/0wxy7_m) and [Pertamina](https://www.freebase.com/m/0bf3q_).
+* [Government-owned corporations](https://www.freebase.com/m/01d1z6) run and funded by the government such as [Korea Post](https://www.freebase.com/m/027jgcy), [National Bank of Belize](https://www.freebase.com/m/0wxy7_m) and [Pertamina](https://www.freebase.com/m/0bf3q_).
 
 * [Government Agencies](https://www.freebase.com/m/02gp31) such as [Spain's Ministry of Education](https://www.freebase.com/m/0523pv0), [Swedish International Development Cooperation Agency](https://www.freebase.com/m/04d1t3) and [Unidad de Inteligencia Financiera](https://www.freebase.com/m/0b4thl)
