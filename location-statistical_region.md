@@ -1,13 +1,15 @@
 ## Statistical region (/location/statistical_region)
 ***
 ## Type Definition
-A Statistical Region is any area of the earth for which statistics have been or may be gathered. These include political divisions (such as countries, cities, provinces, etc.) and regions created specifically for statistical purposes, such as census areas.
+A Statistical Region is an inhabited area (irrespective of its size) of the planed earth for which statistics have been or may be gathered. These include political divisions (such as countries, cities, provinces, counties, districts, municipalities) and regions created specifically for statistical purposes, such as census areas.
 
 ### Locations that are Statistical regions
 
+* Earth ()
+* Countries (e.g.: [[Luxembourg|https://www.freebase.com/m/04g61]], [[Gambia|https://www.freebase.com/m/0hdx8]])
 * Administrative divisions (e.g.: [[Metropolitan Borough of Bolton|https://www.freebase.com/m/02z2gx]])
 * City/town/village (e.g.: [[Dayton|https://www.freebase.com/m/029cr]], [[Novena|https://www.freebase.com/m/06jnwv]], [[Bayi|https://www.freebase.com/m/02z9fzk]] )
-* Countries (e.g.: [[Luxembourg|https://www.freebase.com/m/04g61]], [[Gambia|https://www.freebase.com/m/0hdx8]])
+
 * Boroughs (e.g.: [[London Borough of Harrow|https://www.freebase.com/m/0nd80]])
 * Continents (e.g.: [[South America|https://www.freebase.com/m/06n3y]])
 * States  in various regions (e.g.: [[Kelantan|https://www.freebase.com/m/01qb_x]] , [[Ocnița District|https://www.freebase.com/m/082dyv]], [[West Virginia|https://www.freebase.com/m/081mh]])
