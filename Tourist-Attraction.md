@@ -38,6 +38,8 @@ A tourist attraction is a sight, feature, event or place of interest that genera
 
 * Other notable events ( can be social, historical, cultural, scientific, environmental, artistic, etc. ) that generate tourist visits. Examples are specific royal weddings, travel events, art exhibits, etc. 
 
+* Sites or specific areas within the vicinity of an administrative area or geographical areas that have historical, cultural, scientific, artistic or environmental significance. These includes historical sites such as location of castle ruins, shipwrecks, alleged UFO landing sites, alleged mythological sites, battle sites, etc.
+
 ## Things that are NOT Tourist Attraction :
 
 * Administrative areas wherein the tourist attraction is located such as towns, cities, regions or countries. Examples are [Siem Reap](https://www.freebase.com/m/0ggdlz) where [Angkor Wat](https://www.freebase.com/m/019xfl) is located, [London](https://www.freebase.com/m/04jpl) where [Big Ben](https://www.freebase.com/m/026ydc) can be found and [Orlando](https://www.freebase.com/m/0ply0) where [Walt Disney World](https://www.freebase.com/m/09b1k) is located. These should be typed as [tourist destination](https://www.freebase.com/travel/travel_destination?schema=).
@@ -50,6 +52,6 @@ A tourist attraction is a sight, feature, event or place of interest that genera
 
 * Venues using the tourist attraction as a theme for their parties or events.
 
-* Individual components of the tourist attraction such as one animal in a zoo, the individual shops in Chinatown, paintings or valuable objects in a museum or a specific area in the mountain. They can be highlights but not considered as a tourist attraction itself. 
+* Individual components of the tourist attraction such as one animal in a zoo, the individual shops in Chinatown, paintings or valuable objects in a museum. They can be highlights but not considered as a tourist attraction itself. 
 
 * Activities being done to reach, view or experience the tourist attraction such as cruising, hot air balloon flying, horseback riding, sailing, gambling, hiking, etc.
