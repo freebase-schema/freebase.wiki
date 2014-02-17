@@ -38,7 +38,7 @@ A tourist attraction is a sight, feature, event or place of interest that genera
 
 * Other notable events ( can be social, historical, cultural, scientific, environmental, artistic, etc. ) that generate tourist visits. Examples are specific royal weddings, travel events, art exhibits, etc. 
 
-* Sites or specific areas within the vicinity of an administrative area or geographical areas that have historical, cultural, scientific, artistic or environmental significance. These includes historical sites such as location of castle ruins, shipwrecks, alleged UFO landing sites, alleged mythological sites, battle sites, etc.
+* Sites or specific areas within the vicinity of an administrative area or geographical areas that have historical, cultural, scientific, artistic or environmental significance. These includes historical sites such as location of castle ruins, shipwreck sites, alleged UFO landing sites, alleged mythological sites, battle sites, etc.
 
 ## Things that are NOT Tourist Attraction :
 
