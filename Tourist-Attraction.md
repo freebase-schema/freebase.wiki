@@ -36,6 +36,7 @@ A tourist attraction is a sight, feature, event or place of interest that genera
 
 * Railways and transits that are notable for their engineering or aesthetic design or historical and cultural significance such as [Puffing Billy Railway](https://www.freebase.com/m/02l_p7) and [Polybahn funicular](https://www.freebase.com/m/0h79x9).
 
+* Other notable events ( can be social, historical, cultural, scientific, environmental, artistic, etc. ) that generate tourist visits. Examples are specific royal weddings, travel events, art exhibits, etc. 
 
 ## Things that are NOT Tourist Attraction :
 
