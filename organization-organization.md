@@ -12,9 +12,11 @@ There are a variety of legal types of organizations, including:
    **Note**: These topics are also typed as <a href="https://www.freebase.com/business/business_operation" target="_blank">/business/business_operation</a>.
 * Educational institutions; they can be schools, such as: <a href="https://www.freebase.com/m/076ndm_" target="_blank">Gerald R. Ford Elementary School</a>, <a href="https://www.freebase.com/m/080ggd5" target="_blank">Thomas Jefferson Middle School</a>, <a href="https://www.freebase.com/m/03dtmp" target="_blank">Royal High School of Edinburgh</a>, or colleges and universities, such as: <a href="https://www.freebase.com/m/02py9_v" target="_blank">PATTS College of Aeronautics</a>, <a href="https://www.freebase.com/m/09b_0m" target="_blank">National and Kapodistrian University of Athens</a>.  
    **Note**: Schools are also typed as <a href="https://www.freebase.com/education/school" target="_blank">/education/school</a>, and Colleges/Universities are also typed as <a href="https://www.freebase.com/education/university" target="_blank">/education/university</a>.
-* school district
-* political party
+* Nonprofit organizations, such as: <a href="https://www.freebase.com/m/012mjr" target="_blank">Bill & Melinda Gates Foundation</a>, <a href="https://www.freebase.com/m/03xcc" target="_blank">International Olympic Committee</a>, <a href="https://www.freebase.com/m/027m_21" target="_blank">WikiLeaks</a>.  
+   **Note**: These topics are also typed as <a href="https://www.freebase.com/organization/non_profit_organization" target="_blank">/organization/non_profit_organization</a>.
+* Political party
 * religious order, religious organization
+* school district
 * School or University systems
 * sport club
 * terrorist organization
