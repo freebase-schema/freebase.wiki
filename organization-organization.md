@@ -8,10 +8,10 @@ An organization is a structured group of people with a common need or goal. It i
 
 ## Things that are Organizations
 There are a variety of legal types of organizations, including:
-* Corporations, such as: <a href="https://www.freebase.com/m/045c7b" target="_blank">Google</a> and <a href="https://www.freebase.com/m/0k8z" target="_blank">Apple</a>.
- * **Note**: These topics are also typed as <a href="https://www.freebase.com/business/business_operation" target="_blank">Business Operation</a>.
-* Educational institutions; they can be schools, such as: <a href="https://www.freebase.com/m/076ndm_" target="_blank">Gerald R. Ford Elementary School</a>, <a href="https://www.freebase.com/m/080ggd5" target="_blank">Thomas Jefferson Middle School</a>, <a href="https://www.freebase.com/m/03dtmp" target="_blank">Royal High School of Edinburgh</a>, or colleges and universities, such as: <a href="https://www.freebase.com/m/02py9_v" target="_blank">PATTS College of Aeronautics</a>, <a href="https://www.freebase.com/m/09b_0m" target="_blank">National and Kapodistrian University of Athens</a>.
- * **Note**: Schools are also typed as <a href="https://www.freebase.com/m/09b_0m" target="_blank"></a>, and Colleges/Universities are also typed as <a href="https://www.freebase.com/m/09b_0m" target="_blank"></a>.
+* Corporations, such as: <a href="https://www.freebase.com/m/045c7b" target="_blank">Google</a> and <a href="https://www.freebase.com/m/0k8z" target="_blank">Apple</a>.  
+   **Note**: These topics are also typed as <a href="https://www.freebase.com/business/business_operation" target="_blank">/business/business_operation</a>.
+* Educational institutions; they can be schools, such as: <a href="https://www.freebase.com/m/076ndm_" target="_blank">Gerald R. Ford Elementary School</a>, <a href="https://www.freebase.com/m/080ggd5" target="_blank">Thomas Jefferson Middle School</a>, <a href="https://www.freebase.com/m/03dtmp" target="_blank">Royal High School of Edinburgh</a>, or colleges and universities, such as: <a href="https://www.freebase.com/m/02py9_v" target="_blank">PATTS College of Aeronautics</a>, <a href="https://www.freebase.com/m/09b_0m" target="_blank">National and Kapodistrian University of Athens</a>.  
+   **Note**: Schools are also typed as <a href="https://www.freebase.com/education/school" target="_blank">/education/school</a>, and Colleges/Universities are also typed as <a href="https://www.freebase.com/education/university" target="_blank">/education/university</a>.
 * school district
 * political party
 * religious order, religious organization
