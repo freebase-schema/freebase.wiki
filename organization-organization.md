@@ -8,7 +8,7 @@ An organization is a structured group of people with a common need or goal. It i
 
 ## Things that are Organizations
 There are a variety of legal types of organizations, including:
-* Corporations, such as: <a href="https://www.freebase.com/m/045c7b" target="_blank">Google</a> and <a href="https://www.freebase.com/m/0k8z" target="_blank">Apple</a>.  
+* Corporations, such as: <a href="https://www.freebase.com/m/0k8z" target="_blank">Apple</a>, <a href="https://www.freebase.com/m/045c7b" target="_blank">Google</a> and <a href="https://www.freebase.com/m/04mm6c" target="_blank">PSA Peugeot Citroën</a>.  
    **Note**: These topics are also typed as <a href="https://www.freebase.com/business/business_operation" target="_blank">/business/business_operation</a>.
 * Educational institutions, which can be schools, such as: <a href="https://www.freebase.com/m/076ndm_" target="_blank">Gerald R. Ford Elementary School</a>, <a href="https://www.freebase.com/m/080ggd5" target="_blank">Thomas Jefferson Middle School</a> and <a href="https://www.freebase.com/m/03dtmp" target="_blank">Royal High School of Edinburgh</a>, or colleges and universities, such as: <a href="https://www.freebase.com/m/02py9_v" target="_blank">PATTS College of Aeronautics</a> and <a href="https://www.freebase.com/m/09b_0m" target="_blank">National and Kapodistrian University of Athens</a>.  
    **Note**: Schools are also typed as <a href="https://www.freebase.com/education/school" target="_blank">/education/school</a>, and Colleges/Universities are also typed as <a href="https://www.freebase.com/education/university" target="_blank">/education/university</a>.
@@ -20,11 +20,15 @@ There are a variety of legal types of organizations, including:
    **Note**: These topics are also typed as <a href="https://www.freebase.com/government/political_party" target="_blank">/government/political_party</a>.
 * Religious orders, such as: <a href="https://www.freebase.com/m/01qn5t" target="_blank">Bektashi Order</a>, <a href="https://www.freebase.com/m/04bfkn" target="_blank">Hurufism</a> and <a href="https://www.freebase.com/m/023w_j" target="_blank">Trappists</a>, and religious organizations, such as: <a href="https://www.freebase.com/m/01wdbc" target="_blank">Ahmadiyya</a>, <a href="https://www.freebase.com/m/012rww" target="_blank">Orthodox Church in America</a> and <a href="https://www.freebase.com/m/07c_1g" target="_blank">Saint Louis Jewish Community</a>.  
    **Note**: Religious orders are also typed as <a href="https://www.freebase.com/religion/religious_order" target="_blank">/religion/religious_order</a>, and Religious organizations are also typed as <a href="https://www.freebase.com/religion/religious_organization" target="_blank">/religion/religious_organization</a>.
-* school district
+* School districts, such as: <a href="https://www.freebase.com/m/072w2m" target="_blank">Galveston Independent School District</a>, <a href="https://www.freebase.com/m/06v21y" target="_blank">North Clackamas School District</a> and <a href="https://www.freebase.com/m/07z3s7" target="_blank">Vancouver School Board</a>.  
+   **Note**: These topics are also typed as <a href="https://www.freebase.com/education/school_district" target="_blank">/education/school_district</a>.
 * School or University systems
 * sport club
 
-Organizations may also operate in secret and/or illegally in the case of secret societies, criminal organizations and resistance movements, such as: <a href="https://www.freebase.com/m/02rtg_" target="_blank">Cambridge Apostles</a>, <a href="https://www.freebase.com/m/017l66" target="_blank">Skull and Bones</a>, <a href="" target="_blank"></a>, <a href="" target="_blank"></a>, <a href="" target="_blank"></a> and <a href="" target="_blank"></a>.
+Organizations may also operate in secret and/or illegally in the case of:
+* Criminal organizations, such as: <a href="https://www.freebase.com/m/0c7jp" target="_blank">Camorra</a> and <a href="https://www.freebase.com/m/01_0pz" target="_blank">Medellín Cartel</a>.
+* Resistance movements, such as: <a href="https://www.freebase.com/m/01gm1l" target="_blank">Carbonari</a> and <a href="https://www.freebase.com/m/08cv1d" target="_blank">French Forces of the Interior</a>.
+* Secret societies, such as: <a href="https://www.freebase.com/m/02rtg_" target="_blank">Cambridge Apostles</a> and <a href="https://www.freebase.com/m/017l66" target="_blank">Skull and Bones</a>.
 
 ## Things that are NOT Organizations
 * (to discuss further) building<a href="" target="_blank"></a>
