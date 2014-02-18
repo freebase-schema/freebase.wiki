@@ -12,6 +12,8 @@ There are a variety of legal types of organizations, including:
    **Note**: These topics are also typed as <a href="https://www.freebase.com/business/business_operation" target="_blank">/business/business_operation</a>.
 * Educational institutions, which can be schools, such as: <a href="https://www.freebase.com/m/076ndm_" target="_blank">Gerald R. Ford Elementary School</a>, <a href="https://www.freebase.com/m/080ggd5" target="_blank">Thomas Jefferson Middle School</a> and <a href="https://www.freebase.com/m/03dtmp" target="_blank">Royal High School of Edinburgh</a>, or colleges and universities, such as: <a href="https://www.freebase.com/m/02py9_v" target="_blank">PATTS College of Aeronautics</a> and <a href="https://www.freebase.com/m/09b_0m" target="_blank">National and Kapodistrian University of Athens</a>.  
    **Note**: Schools are also typed as <a href="https://www.freebase.com/education/school" target="_blank">/education/school</a>, and Colleges/Universities are also typed as <a href="https://www.freebase.com/education/university" target="_blank">/education/university</a>.
+* Fraternities and sororities, such as: <a href="https://www.freebase.com/m/031n6y" target="_blank">Beta Theta Pi</a> and <a href="https://www.freebase.com/m/05trf5" target="_blank">Student African American Brotherhood</a>.  
+   **Note**: These topics are also typed as <a href="https://www.freebase.com/education/fraternity_sorority" target="_blank">/education/fraternity_sorority</a>.
 * Nonprofit organizations, such as: <a href="https://www.freebase.com/m/012mjr" target="_blank">Bill & Melinda Gates Foundation</a>, <a href="https://www.freebase.com/m/03xcc" target="_blank">International Olympic Committee</a> and <a href="https://www.freebase.com/m/027m_21" target="_blank">WikiLeaks</a>.  
    **Note**: These topics are also typed as <a href="https://www.freebase.com/organization/non_profit_organization" target="_blank">/organization/non_profit_organization</a>.
 * Political parties, such as: <a href="https://www.freebase.com/m/01y1xp" target="_blank">Green Party of Aotearoa New Zealand</a>, <a href="https://www.freebase.com/m/027__3" target="_blank">Party of the European Left</a> and <a href="https://www.freebase.com/m/07wbk" target="_blank">Republican Party</a>.  
@@ -21,11 +23,13 @@ There are a variety of legal types of organizations, including:
 * school district
 * School or University systems
 * sport club
-* terrorist organization
+
+Organizations may also operate in secret and/or illegally in the case of secret societies, criminal organizations and resistance movements, such as: <a href="https://www.freebase.com/m/02rtg_" target="_blank">Cambridge Apostles</a>, <a href="https://www.freebase.com/m/017l66" target="_blank">Skull and Bones</a>, <a href="" target="_blank"></a>, <a href="" target="_blank"></a>, <a href="" target="_blank"></a> and <a href="" target="_blank"></a>.
 
 ## Things that are NOT Organizations
 * (to discuss further) building<a href="" target="_blank"></a>
 * Book
+* Brand
 * Competition
 * Composition
 * Literary Series
