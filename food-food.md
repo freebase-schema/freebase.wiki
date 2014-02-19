@@ -7,7 +7,7 @@ A food is any edible substance with nutritional value, usually comprised primari
 
 ## Things that are food
 * basic foodstuff and raw ingredients like [pasta](https://www.freebase.com/m/05z55), [sugar] (https://www.freebase.com/m/06x4c), [flour](https://www.freebase.com/m/0fkw3), rice
-* meat products such as [pork belly] (https://www.freebase.com/m/058ksc), [oysters] (https://www.freebase.com/m/0_cp5) or [chicken meat] (https://www.freebase.com/m/0f25w9)
+* meat products such as [pork belly] (https://www.freebase.com/m/058ksc) or [chicken meat] (https://www.freebase.com/m/0f25w9)
 * edible nuts and seeds like [pine nuts] (https://www.freebase.com/m/01vg5z) or almonds
 * spices and spice mixes such as [table salt] (https://www.freebase.com/m/05g0_z), black pepper, cinnamon, [curry powder] (https://www.freebase.com/m/01vsvd)
 * edible plants, fruit and vegetables after harvesting like [apple] (https://www.freebase.com/m/014j1m),  [orange] (https://www.freebase.com/m/0cyhj_), carrot root or nettle leaves. 
@@ -20,7 +20,7 @@ A food is any edible substance with nutritional value, usually comprised primari
 
 ## Things that are not food
 * commercial food brands like [Pop-tarts](https://www.freebase.com/m/02rq88), [Coca-Cola](https://www.freebase.com/m/01yvs), [I Can't Believe It's Not Butter](https://www.freebase.com/m/060jkb) or [Bazooka](https://www.freebase.com/m/02l1v_)
-    * use /business/consumer_product or /business/brand as appropriate
+    * use /business/brand
 * animal feed and fodder like [hay] (https://www.freebase.com/m/0cl63) or [silage] (https://www.freebase.com/m/01knyw)
 * pet foods like [Whiskas with Vita-bites Dry Cat Food 400g ](https://www.freebase.com/m/09kk7xv)
     * use /business/consumer_product
