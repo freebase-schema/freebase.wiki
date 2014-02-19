@@ -16,6 +16,7 @@ A cyclist is a person who competes in cycling events, whether professional or am
 * Amateur cyclists who race in non-professional competitions
 
 ## People/things that are not cyclists
-* Animals
+* Animals like [Bo](https://www.freebase.com/m/05t073s)
+   * type as /biology/organism
 * Sports teams
-   *type as /sports/sports_team
+   * type as /sports/sports_team
