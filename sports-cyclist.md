@@ -12,8 +12,8 @@ A cyclist is a person who competes in cycling events, whether professional or am
    * cycle speedway
 
 ## People who are cyclists
-* Professional cyclists who compete in bicycle racing on a professional level, for example [Emma Dean](https://www.freebase.com/m/0xnldnw), [Steve Smith](https://www.freebase.com/m/0x275zn) and [Miguel Indurain](https://www.freebase.com/m/02dc_7)
-* Amateur cyclists who race in non-professional competitions
+* Professional cyclists who compete in bicycle racing on a professional level, for example [Steve Smith](https://www.freebase.com/m/0x275zn) and [Miguel Indurain](https://www.freebase.com/m/02dc_7)
+* Amateur cyclists who race in non-professional competitions, for example [Kenny Williams] (https://www.freebase.com/m/03hnb6c) and [Sakie Tsukuda] (https://www.freebase.com/m/0yns055)
 
 ## People/things that are not cyclists
 * Animals like [Bo](https://www.freebase.com/m/05t073s)
