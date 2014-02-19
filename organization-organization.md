@@ -35,7 +35,8 @@ Organizations may also operate in secret and/or illegally in the case of:
 ## Things that are NOT Organizations
 * (to discuss further) building<a href="" target="_blank"></a>
 * Book
-* Brand
+* Brands, such as: <a href="https://www.freebase.com/m/03_k9h" target="_blank">Cheetos</a>, <a href="https://www.freebase.com/m/08dcs_" target="_blank">Nespresso</a> and <a href="https://www.freebase.com/m/0nk4b" target="_blank">Panasonic</a>.
+ * Please, use the **Brand** (<a href="https://www.freebase.com/business/brand" target="_blank">/business/brand</a>) type for these, and connect them to the organization that owns them via the **Owner(s)** (<a href="https://www.freebase.com/business/brand/owner_s" target="_blank">/business/brand/owner_s</a>) property.
 * Competition
 * Composition
 * Literary Series
