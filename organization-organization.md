@@ -34,24 +34,30 @@ Organizations may also operate in secret and/or illegally in the case of:
 
 ## Things that are NOT Organizations
 * (to discuss further) Buildings <a href="" target="_blank"></a>
-* (to discuss further) Government bodies (cities, towns, administrative divisions), countries; these can be organization founders but not organizations.
 * Books, such as: <a href="https://www.freebase.com/m/01xwkd_" target="_blank">Bicycle Haiku</a>, <a href="https://www.freebase.com/m/0616bj" target="_blank">The Elephant Vanishes</a> and <a href="https://www.freebase.com/m/0f3dt" target="_blank">Ulysses</a>.  
    Please, use the **Book** (<a href="https://www.freebase.com/book/book" target="_blank">/book/book</a>) type for these.
 * Brands, such as: <a href="https://www.freebase.com/m/03_k9h" target="_blank">Cheetos</a>, <a href="https://www.freebase.com/m/08dcs_" target="_blank">Nespresso</a> and <a href="https://www.freebase.com/m/0nk4b" target="_blank">Panasonic</a>.  
    Please, use the **Brand** (<a href="https://www.freebase.com/business/brand" target="_blank">/business/brand</a>) type for these, and connect them to the organization that owns them via the **Owner(s)** (<a href="https://www.freebase.com/business/brand/owner_s" target="_blank">/business/brand/owner_s</a>) property.
+* Character Occupations, which cover all sort of occupations, whether real or fictional, held by a fictional character, such as: <a href="https://www.freebase.com/m/01l9rr" target="_blank">Bounty hunter</a> and <a href="https://www.freebase.com/m/02kx318" target="_blank">Starship captain</a>.  
+   Please, use the **Character Occupation** (<a href="https://www.freebase.com/fictional_universe/character_occupation" target="_blank">/fictional_universe/character_occupation</a>) type for these.
 * Competition
 * Composition
-* Literary Series
+* Literary Series, such as: <a href="https://www.freebase.com/m/01t4d_" target="_blank">d'Artagnan Romances</a>, <a href="https://www.freebase.com/m/03pzlj" target="_blank">Dune prequel series</a> and <a href="https://www.freebase.com/m/07k3w" target="_blank">The Chronicles of Narnia</a>.  
+   Please, use the **Literary Series** (<a href="https://www.freebase.com/book/literary_series" target="_blank">/book/literary_series</a>) type for these.
+* Organism Classifications, such as: <a href="https://www.freebase.com/m/033p3j" target="_blank">Aptenodytes</a>, <a href="https://www.freebase.com/m/03154" target="_blank">Fungus</a> and <a href="https://www.freebase.com/m/07c35j" target="_blank">Laurasiatheria</a>.  
+   Please, use the **Organism Classification** (<a href="https://www.freebase.com/biology/organism_classification" target="_blank">/biology/organism_classification</a>) type for these.
 * Periodicals, journals, magazines and newspapers, such as: <a href="https://www.freebase.com/m/02q1k_l" target="_blank">Journal of Behavioral Finance</a>, <a href="https://www.freebase.com/m/05lr56" target="_blank">Marie Claire</a> and <a href="https://www.freebase.com/m/026vkzh" target="_blank">Udayavani</a>.  
    Please, use **Periodical** (<a href="https://www.freebase.com/book/periodical" target="_blank">/book/periodical</a>), **Journal** (<a href="https://www.freebase.com/book/journal" target="_blank">/book/journal</a>), **Magazine** (<a href="https://www.freebase.com/book/magazine" target="_blank">/book/magazine</a>) and **Newspaper** (<a href="https://www.freebase.com/book/newspaper" target="_blank">/book/newspaper</a>) types for these respectively.
 * People, a person such as: <a href="https://www.freebase.com/m/0680zl" target="_blank">Ariën Van Weesenbeek</a> and <a href="https://www.freebase.com/m/04y2r_" target="_blank">Đorđe Jokić</a>, or a group of people such as: <a href="https://www.freebase.com/m/040cv" target="_blank">Coen brothers</a> and <a href="https://www.freebase.com/m/0wln" target="_blank">The Lumière brothers</a>.  
    Please, use **Person** (<a href="https://www.freebase.com/people/person" target="_blank">/people/person</a>) and **Group** (<a href="https://www.freebase.com/people/group" target="_blank">/people/group</a>) types for these respectively.
-* Profession
+* Professions, such as: <a href="https://www.freebase.com/m/0h9c" target="_blank">Astronomer</a>, <a href="https://www.freebase.com/m/019x4f" target="_blank">Carpenter</a> and <a href="https://www.freebase.com/m/037ngc" target="_blank">Patent attorney</a>.  
+   Please, use the **Profession** (<a href="https://www.freebase.com/people/profession" target="_blank">/people/profession</a>) type for these.
 * Projects, such as: <a href="https://www.freebase.com/m/05g_byf" target="_blank">Design and Construction of the Alaska Highway</a>, <a href="https://www.freebase.com/m/05bkv1_" target="_blank">Design and Construction of The Dome of Discovery</a> and <a href="https://www.freebase.com/m/05g_y35" target="_blank">Design and Construction of the Johor-Singapore Causeway</a>; an organization can participate in a project, but it is not the project itself.  
-   Please, use the **Project** (<a href="https://www.freebase.com/projects/project" target="_blank">/projects/project</a>) type for these, and connect them to the organization that takes part in them via the **Participants** (<a href="https://www.freebase.com/projects/project/participants" target="_blank">/projects/project/participants</a>) property.
-* Ship
+   Please, use the **Project** (<a href="https://www.freebase.com/projects/project" target="_blank">/projects/project</a>) type for these, and connect them to the organization that takes part via the **Participants** (<a href="https://www.freebase.com/projects/project/participants" target="_blank">/projects/project/participants</a>) property.
+* Ships, such as: <a href="https://www.freebase.com/m/02bpq_" target="_blank">Italian training ship Amerigo Vespucci</a>, <a href="https://https://www.freebase.com/m/02zb0l" target="_blank">Japanese submarine I-25</a> and <a href="https://www.freebase.com/m/077zy" target="_blank">Soviet aircraft carrier Varyag</a>.  
+   Please, use the **Ship** (<a href="https://www.freebase.com/boats/ship" target="_blank">/boats/ship</a>) type for these.
 * TV Program
-* Websites, such as: <a href="https://www.freebase.com/m/076rcf" target="_blank">GameFront</a>, <a href="https://www.freebase.com/m/06dg9z" target="_blank">The Escapist</a> and <a href="https://www.freebase.com/m/01wlhc" target="_blank">Wikibooks</a>.  
+* Websites, such as: <a href="https://www.freebase.com/m/076rcf" target="_blank">GameFront</a>, <a href="https://www.freebase.com/m/06dg9z" target="_blank">The Escapist</a> and <a href="https://www.freebase.com/m/01wlhc" target="_blank">Wikibooks</a>. Sometimes, the organization name and the domain name are the same, but they are distinct concepts.  
    Please, use the **Website** (<a href="https://www.freebase.com/internet/website" target="_blank">/internet/website</a>) type for these, and connect them to the organization that owns them via the **Owner new** (<a href="https://www.freebase.com/internet/website/owner_new" target="_blank">/internet/website/owner_new</a>) property.
 
 ## Identity Criterion
