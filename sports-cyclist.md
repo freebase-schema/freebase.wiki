@@ -1,3 +1,5 @@
+## Cyclist (/sports/cyclist)
+***
 ## Type Definition
 A cyclist is a person who competes in cycling events, whether professional or amateur, including but not limited to categories such as 
    * road bicycle racing
