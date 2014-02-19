@@ -33,7 +33,6 @@ Organizations may also operate in secret and/or illegally in the case of:
 * Secret societies, such as: <a href="https://www.freebase.com/m/02rtg_" target="_blank">Cambridge Apostles</a> and <a href="https://www.freebase.com/m/017l66" target="_blank">Skull and Bones</a>.
 
 ## Things that are NOT Organizations
-* (to discuss further) Buildings <a href="" target="_blank"></a>
 * Books, such as: <a href="https://www.freebase.com/m/01xwkd_" target="_blank">Bicycle Haiku</a>, <a href="https://www.freebase.com/m/0616bj" target="_blank">The Elephant Vanishes</a> and <a href="https://www.freebase.com/m/0f3dt" target="_blank">Ulysses</a>.  
    Please, use the **Book** (<a href="https://www.freebase.com/book/book" target="_blank">/book/book</a>) type for these.
 * Brands, such as: <a href="https://www.freebase.com/m/03_k9h" target="_blank">Cheetos</a>, <a href="https://www.freebase.com/m/08dcs_" target="_blank">Nespresso</a> and <a href="https://www.freebase.com/m/0nk4b" target="_blank">Panasonic</a>.  
