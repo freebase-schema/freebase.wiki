@@ -20,4 +20,4 @@ A cyclist is a person who competes in cycling events, whether professional or am
    * type as /biology/organism
 * Cycling teams like [Blanco Pro Cycling Team] (https://www.freebase.com/m/0761x1)
    * type as /sports/sports_team
-* People not participating in the sport like sports journalists, eg. [Jeff Stelling] (https://www.freebase.com/m/06y_9f)
+* People not participating in the sport like sports journalist [Jeff Stelling] (https://www.freebase.com/m/06y_9f) or sports manager [Pat Henderson] (https://www.freebase.com/m/02qp7zj)
