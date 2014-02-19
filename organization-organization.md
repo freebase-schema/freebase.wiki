@@ -33,7 +33,8 @@ Organizations may also operate in secret and/or illegally in the case of:
 * Secret societies, such as: <a href="https://www.freebase.com/m/02rtg_" target="_blank">Cambridge Apostles</a> and <a href="https://www.freebase.com/m/017l66" target="_blank">Skull and Bones</a>.
 
 ## Things that are NOT Organizations
-* (to discuss further) building<a href="" target="_blank"></a>
+* (to discuss further) Buildings<a href="" target="_blank"></a>
+* (to discuss further) Government bodies (cities, towns, administrative divisions), countries; these can be organization founders but not organizations.
 * Books, such as: <a href="https://www.freebase.com/m/01xwkd_" target="_blank">Bicycle Haiku</a>, <a href="https://www.freebase.com/m/0616bj" target="_blank">The Elephant Vanishes</a> and <a href="https://www.freebase.com/m/0f3dt" target="_blank">Ulysses</a>.  
    Please, use the **Book** (<a href="https://www.freebase.com/book/book" target="_blank">/book/book</a>) type for these.
 * Brands, such as: <a href="https://www.freebase.com/m/03_k9h" target="_blank">Cheetos</a>, <a href="https://www.freebase.com/m/08dcs_" target="_blank">Nespresso</a> and <a href="https://www.freebase.com/m/0nk4b" target="_blank">Panasonic</a>.  
@@ -43,9 +44,10 @@ Organizations may also operate in secret and/or illegally in the case of:
 * Literary Series
 * Periodicals, journals, magazines and newspapers, such as: <a href="https://www.freebase.com/m/02q1k_l" target="_blank">Journal of Behavioral Finance</a>, <a href="https://www.freebase.com/m/05lr56" target="_blank">Marie Claire</a> and <a href="https://www.freebase.com/m/026vkzh" target="_blank">Udayavani</a>.  
    Please, use the **Periodical** (<a href="https://www.freebase.com/book/periodical" target="_blank">/book/periodical</a>), **Journal** (<a href="https://www.freebase.com/book/journal" target="_blank">/book/journal</a>), **Magazine** (<a href="https://www.freebase.com/book/magazine" target="_blank">/book/magazine</a>) and **Newspaper** (<a href="https://www.freebase.com/book/newspaper" target="_blank">/book/newspaper</a>) types for these respectively.
-* Person
+* People, a person such as: <a href="https://www.freebase.com/m/0680zl" target="_blank">Ariën Van Weesenbeek</a> and <a href="https://www.freebase.com/m/04y2r_" target="_blank">Đorđe Jokić</a>, or a group of people such as: <a href="https://www.freebase.com/m/040cv" target="_blank">Coen brothers</a> and <a href="https://www.freebase.com/m/0wln" target="_blank">The Lumière brothers</a>.  
+   Please, use the **Person** (<a href="https://www.freebase.com/people/person" target="_blank">/people/person</a>) and **Group** (<a href="https://www.freebase.com/people/group" target="_blank">/people/group</a>) types for these respectively.
 * Profession
-* Project
+* Projects ; an organization can participate in a project, but it is not the project itself.
 * Ship
 * TV Program
 * Websites, such as: <a href="https://www.freebase.com/m/076rcf" target="_blank">GameFront</a>, <a href="https://www.freebase.com/m/06dg9z" target="_blank">The Escapist</a> and <a href="https://www.freebase.com/m/01wlhc" target="_blank">Wikibooks</a>.  
