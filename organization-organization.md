@@ -47,7 +47,7 @@ Organizations may also operate in secret and/or illegally in the case of:
 * Project
 * Ship
 * TV Program
-* Websites, such as: <a href="" target="_blank"></a>, <a href="" target="_blank"></a> and <a href="" target="_blank"></a>.
+* Websites, such as: <a href="https://www.freebase.com/m/076rcf" target="_blank">GameFront</a>, <a href="https://www.freebase.com/m/06dg9z" target="_blank">The Escapist</a> and <a href="https://www.freebase.com/m/01wlhc" target="_blank">Wikibooks</a>.
  * Please, use the **Website** (<a href="https://www.freebase.com/internet/website" target="_blank">/internet/website</a>) type for these, and connect them to the organization that owns them via the **Owner new** (<a href="https://www.freebase.com/internet/website/owner_new" target="_blank">/internet/website/owner_new</a>) property.
 
 ## Identity Criterion
