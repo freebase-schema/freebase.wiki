@@ -4,7 +4,7 @@
 An organization is an organized body of members or people with a particular purpose; in the Freebase context, a organization doesn't have a business association, like a company. Companies have their own type in the business domain, located here. In addition, many types of organizations have their own, more specialized co-types that give them additional properties.
 
 ## Proposed Definition:
-An organization is a structured group of people with a common need or goal. It is an open system, linked to an external environment, which it affects and it is affected by. All organizations have a specific structure that defines relationships between its members and activities, assigns roles and responsibilities in order to carry out particular tasks.
+An organization is a structured group of people with a common need or goal. It is an open system, linked to an external environment, which it affects and it is affected by. All organizations have a specific structure that defines relationships between its members and activities, assigns roles and responsibilities in order to carry out particular tasks. In the Freebase context, a organization doesn't have a business association, like a company. Companies have their own type in the business domain, located here. In addition, many types of organizations have their own, more specialized co-types that give them additional properties.
 
 ## Things that are Organizations
 There are a variety of legal types of organizations, including:
@@ -43,8 +43,6 @@ Organizations may also operate in secret and/or illegally in the case of:
    Please, use the **Chivalric Order Member** (<a href="https://www.freebase.com/royalty/chivalric_order_member" target="_blank">/royalty/chivalric_order_member</a>) type for these.
 * Compositions, such as: <a href="https://www.freebase.com/m/02wjg8" target="_blank">Johnny B. Goode</a>, <a href="https://www.freebase.com/m/02kb3v2" target="_blank">Knocking at Your Back Door</a> and <a href="https://www.freebase.com/m/02k9b73" target="_blank">Let's Live For Today</a>.  
    Please, use the **Composition** (<a href="https://www.freebase.com/music/composition" target="_blank">/music/composition</a>) type for these.
-* Images, such as: <a href="https://www.freebase.com/m/0kjjbc" target="_blank">RC Surfing at the Walker Art Center</a> and <a href="https://www.freebase.com/m/0kjl0q" target="_blank">The Matrix Reloaded</a>.  
-   Please, use the **Image** (<a href="https://www.freebase.com/common/image" target="_blank">/common/image</a>) type for these.
 * Literary Series, such as: <a href="https://www.freebase.com/m/01t4d_" target="_blank">d'Artagnan Romances</a>, <a href="https://www.freebase.com/m/03pzlj" target="_blank">Dune prequel series</a> and <a href="https://www.freebase.com/m/07k3w" target="_blank">The Chronicles of Narnia</a>.  
    Please, use the **Literary Series** (<a href="https://www.freebase.com/book/literary_series" target="_blank">/book/literary_series</a>) type for these.
 * Organism Classifications, such as: <a href="https://www.freebase.com/m/033p3j" target="_blank">Aptenodytes</a>, <a href="https://www.freebase.com/m/03154" target="_blank">Fungus</a> and <a href="https://www.freebase.com/m/07c35j" target="_blank">Laurasiatheria</a>.  
