@@ -26,5 +26,5 @@ A Statistical Region is an inhabited area of the planet earth (at least bigger t
 ### Locations that are NOT Statistical regions
 * Rural Communities under Municipalities (e.g.: [[Country Harbour|https://www.freebase.com/m/03l796]], [[Country Harbour Lake|https://www.freebase.com/m/05sxrct]], [[Cross Roads Country Harbour|https://www.freebase.com/m/05szmcy]], [[Middle Country Harbour|https://www.freebase.com/m/05szbss]], [[Country Harbour Mines|https://www.freebase.com/m/05sy1g7]])
 * Survey Townships (Congressional township)
-* Neighborhood (e.g. [[Ivy Hill|https://www.freebase.com/m/08cfhs]], [[Dupont Circle|http://www.freebase.com/m/01_qb6]],) 
-* Building ([[Isokon|https://www.freebase.com/m/03cr0v]])
+* Neighborhood/Apartment Complex (e.g. [[Ivy Hill|https://www.freebase.com/m/08cfhs]], [[Dupont Circle|http://www.freebase.com/m/01_qb6]],[[Parkmerced|https://www.freebase.com/m/0plzrjb]]) 
+* Building ([[Isokon|https://www.freebase.com/m/03cr0v]], [[OKO|https://www.freebase.com/m/0vsgf8v]])
