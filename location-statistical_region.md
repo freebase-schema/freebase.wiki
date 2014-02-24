@@ -8,19 +8,18 @@ A Statistical Region is an inhabited area of the planet earth (at least bigger t
 * [[Earth|https://www.freebase.com/m/02j71]]
 * Continents (e.g.: [[South America|https://www.freebase.com/m/06n3y]])
 * Countries (e.g.: [[Luxembourg|https://www.freebase.com/m/04g61]], [[Gambia|https://www.freebase.com/m/0hdx8]])
-* Administrative divisions of different kinds in various countries
+* [[Administrative division|https://www.freebase.com/location/administrative_division]] of different kinds in various countries
  * UK statistical locations (e.g.: [[Aberdeen|https://www.freebase.com/m/0rng]], [[Oxford|https://www.freebase.com/m/05l5n]])
  * English metropolitan boroughs (e.g.: [[Metropolitan Borough of Bolton|https://www.freebase.com/m/02z2gx]], [[London Borough of Harrow|https://www.freebase.com/m/0nd80]])
  * States (e.g.: [[Kelantan|https://www.freebase.com/m/01qb_x]] ,  [[West Virginia|https://www.freebase.com/m/081mh]])
- * Districts (e.g.: [[Crawley|https://www.freebase.com/m/014kj2]], [[Ocnița District|https://www.freebase.com/m/082dyv]],[[Bandarban District|https://www.freebase.com/m/014kj2]], [[Kwai Tsing District|https://www.freebase.com/m/015_lp]])
- * Provinces (e.g.: [[Saskatchewan|https://www.freebase.com/m/06nrt]], [[Province of Barcelona|https://www.freebase.com/m/0123_x]], [[Haskovo Province|https://www.freebase.com/m/02syp3]])
+ * Districts (e.g.: [[Crawley|https://www.freebase.com/m/014kj2]], [[Ocnița District|https://www.freebase.com/m/082dyv]], [[Bandarban District|https://www.freebase.com/m/014kj2]], [[Kwai Tsing District|https://www.freebase.com/m/015_lp]])
+ * Provinces (e.g.: [[Canton of Zurich|https://www.freebase.com/m/01kk32]], [[Masovian Voivodeship|https://www.freebase.com/m/0bdd_]], [[Saskatchewan|https://www.freebase.com/m/06nrt]], [[Province of Barcelona|https://www.freebase.com/m/0123_x]], [[Haskovo Province|https://www.freebase.com/m/02syp3]])
  * Territories (e.g.: [[Rhodope|https://www.freebase.com/m/02c9s9]], [[Jervis Bay Territory|https://www.freebase.com/m/0pmwq]], [[Puerto Rico|https://www.freebase.com/m/05r7t]]) 
  * Counties (e.g.: [[Cattaraugus County|https://www.freebase.com/m/0drs7]], [[Flagler County|https://www.freebase.com/m/0jj10]])
-* Political Districts (e.g.: [[Division of Bennelong|https://www.freebase.com/m/04408s]], [[Anhalt-Bitterfeld|https://www.freebase.com/m/02vmpr9]], [[Texas's 14th congressional district|https://www.freebase.com/m/06jj88]])
+* Political Districts/[[Electoral district|https://www.freebase.com/m/04lcnlf]]/constituency/riding (e.g.: [[Electoral district of Perth|https://www.freebase.com/m/0bvhp9]], [[Cape Breton Center|https://www.freebase.com/m/0bf6nq]], [[Division of Bennelong|https://www.freebase.com/m/04408s]], [[Anhalt-Bitterfeld|https://www.freebase.com/m/02vmpr9]], [[Texas's 14th congressional district|https://www.freebase.com/m/06jj88]])
 * City/town/villages (e.g.: [[Dayton|https://www.freebase.com/m/029cr]], [[Novena|https://www.freebase.com/m/06jnwv]], [[Bayi|https://www.freebase.com/m/02z9fzk]] )
 * Census Designated Places (e.g.: [[Oakport|https://www.freebase.com/m/0vxqd]], [[Spring|https://www.freebase.com/m/0102qq]] )
 * Dated locations (e.g.: [[Kingdom of Hawaii|https://www.freebase.com/m/01hlvc]])
-* Electoral district/constituency/riding (e.g.: [[Cape Breton Center|https://www.freebase.com/m/0bf6nq]])
 * Political Membership Organizations (e.g.: [[European Union|https://www.freebase.com/m/0_6t_z8]], [[African Union|https://www.freebase.com/m/0gkjy]])
 
 ### Locations that are NOT Statistical regions
