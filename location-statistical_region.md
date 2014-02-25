@@ -8,7 +8,7 @@ A Statistical Region is an inhabited area of the planet earth for which statisti
 * [[Earth|https://www.freebase.com/m/02j71]]
 * Continents (e.g.: [[South America|https://www.freebase.com/m/06n3y]])
 * Countries (e.g.: [[Luxembourg|https://www.freebase.com/m/04g61]], [[Gambia|https://www.freebase.com/m/0hdx8]])
-* [[Administrative divisions|https://www.freebase.com/location/administrative_division]] of different kinds in various countries
+* [[Administrative divisions|https://www.freebase.com/location/administrative_division]] of different kinds and levels in various countries
  * UK statistical locations (e.g.: [[Aberdeen|https://www.freebase.com/m/0rng]], [[Oxford|https://www.freebase.com/m/05l5n]])
  * English metropolitan boroughs (e.g.: [[Metropolitan Borough of Bolton|https://www.freebase.com/m/02z2gx]], [[London Borough of Harrow|https://www.freebase.com/m/0nd80]])
  * States (e.g.: [[Kelantan|https://www.freebase.com/m/01qb_x]] ,  [[West Virginia|https://www.freebase.com/m/081mh]])
