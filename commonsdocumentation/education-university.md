@@ -29,8 +29,11 @@ A College/University is an educational institution offering tertiary education, 
 * Vocational and technical high schools (e.g. [[Benson Polytechnic High School|http://www.freebase.com/view/en/benson_polytechnic_high_school]], [[Burgard Vocational High School|http://www.freebase.com/view/m/0bbxjcf]], [[Shohoku College|http://www.freebase.com/view/en/shohoku_college]])
  * Use the [[school|http://www.freebase.com/view/education/school]] type for these.
 
-* Colleges not pertaining to tertiary institutions such as [[Sixth form|http://www.freebase.com/view/en/sixth_form_college]] and [[Junior colleges|http://www.freebase.com/view/en/junior_college]] (region specific such as in India and Singapore) (e.g. [[Hereford Sixth form College|http://www.freebase.com/view/en/hereford_sixth_form_college]], [[National Junior College|http://www.freebase.com/view/en/national_junior_college]], [[Santa Sabina College|http://www.freebase.com/view/en/santa_sabina_college]])
+* Colleges not pertaining to tertiary institutions such as [[Sixth form|http://www.freebase.com/view/en/sixth_form_college]] and [[Junior colleges|http://www.freebase.com/view/en/junior_college]] (excluding USA and Japan, region specific such as in India and Singapore) (e.g. [[Hereford Sixth form College|http://www.freebase.com/viewen/hereford_sixth_form_college]], [[National Junior College|http://www.freebase.com/view/en/national_junior_college]], [[Santa Sabina College|http://www.freebase.com/view/en/santa_sabina_college]])
  * Use the [[school|http://www.freebase.com/view/education/school]] type for these.
+
+*Divisions within colleges/universities such as academic departments. Usually, the name of the topic includes the name of the College/University. (e.g. [[Harvard University Department of Astronomy|http://https://www.freebase.com/m/0_89vct]], [[Department of Computer Science UBIT, University of Karachi|http://www.freebase.com/m/0kvby5w]])
+ * Use the [[department|http://www.freebase.com/view/education/department]] type for these.
 
 * University systems which are sets of affiliated independent universities and colleges. University systems should not be confused with multi-campus universities that are merely single universities with more than one campus. (e.g. [[National University of Ireland|http://www.freebase.com/view/en/national_university_of_ireland]], [[Oregon University System|http://www.freebase.com/view/en/oregon_university_system]])
  * Use the [[university system|http://www.freebase.com/view/education/views/university_system]] type for these.
