@@ -14,7 +14,7 @@ A tourist attraction is a feature sight, event or place of interest that serves 
 
 * [Museums](https://www.freebase.com/m/09cmq) exhibiting historical, cultural, artistic, scientific or novelty collections in indoor galleries such as [Salvador Dali Museum](https://www.freebase.com/m/06bv9k), [Viking Ship Museum](https://www.freebase.com/m/0b2q2n) and [East Slovak Museum](https://www.freebase.com/m/0b8lsd). These are co-typed as [Museum](https://www.freebase.com/m/01y2hbz) and [Structure](https://www.freebase.com/m/01xljx3). 
 
-**  [Open-air museums and living history museums](https://www.freebase.com/m/051xr7) that display collections of structures, mostly building complexes, or other outdoor artifacts. They showcase or recreate conditions of a specific culture, natural environment or historical period. Examples are [Skansen](https://www.freebase.com/m/037wvw) , [Nazareth Village](https://www.freebase.com/m/063yfp6) and [Winsen Museum Farm](https://www.freebase.com/m/06w7n_5). These are co-typed as [Museum](https://www.freebase.com/m/01y2hbz) .
+ *  [Open-air museums and living history museums](https://www.freebase.com/m/051xr7) that display collections of structures, mostly building complexes, or other outdoor artifacts. They showcase or recreate conditions of a specific culture, natural environment or historical period. Examples are [Skansen](https://www.freebase.com/m/037wvw) , [Nazareth Village](https://www.freebase.com/m/063yfp6) and [Winsen Museum Farm](https://www.freebase.com/m/06w7n_5). These are co-typed as [Museum](https://www.freebase.com/m/01y2hbz) .
 
 * Geographical features such as land formation, body of water, underwater landforms, caves, etc. that show natural beauty or has historical, cultural or scientific significance. Examples are [Canadian Rockies](https://www.freebase.com/m/01z_51), [Bondi Beach](https://www.freebase.com/m/020772) and [Lérins Islands](https://www.freebase.com/m/01988p). These are co-typed as [Geographical Feature](https://www.freebase.com/geography/geographical_feature?schema=).
 
@@ -30,9 +30,9 @@ A tourist attraction is a feature sight, event or place of interest that serves 
 
 * Other notable events ( can be social, historical, cultural, scientific, environmental, artistic, etc. ) that generate tourist visits. Examples are specific royal weddings, travel events, art exhibits, etc. 
 
-**  Notable Sports Events such as [Monaco Grand Prix](https://www.freebase.com/m/02ynz), [Olympic Games](https://www.freebase.com/m/05nd_) and [FIFA World Cup](https://www.freebase.com/m/030q7). These are co-typed as [Recurring Event](https://www.freebase.com/time/recurring_event?schema=).
+ *  Notable Sports Events such as [Monaco Grand Prix](https://www.freebase.com/m/02ynz), [Olympic Games](https://www.freebase.com/m/05nd_) and [FIFA World Cup](https://www.freebase.com/m/030q7). These are co-typed as [Recurring Event](https://www.freebase.com/time/recurring_event?schema=).
 
-**  Notable Festivals such as [Oktoberfest](https://www.freebase.com/m/05mw0), [Cannes Film Festival](https://www.freebase.com/m/0prpt) and [Les Azuriales Opera Festival](https://www.freebase.com/m/0bblbp). These are co-typed as [Recurring Event](https://www.freebase.com/time/recurring_event?schema=).
+ *  Notable Festivals such as [Oktoberfest](https://www.freebase.com/m/05mw0), [Cannes Film Festival](https://www.freebase.com/m/0prpt) and [Les Azuriales Opera Festival](https://www.freebase.com/m/0bblbp).  These are co-typed as [Recurring Event](https://www.freebase.com/time/recurring_event?schema=).
 
 * Roads and streets that are notable for their historical, cultural, engineering or artistic value such as [Champs-Élysées](https://www.freebase.com/m/0jd4j),[ Appian Way](https://www.freebase.com/m/0cspx) and [Great Ocean Road](https://www.freebase.com/m/0h9v1).
 
