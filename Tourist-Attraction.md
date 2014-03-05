@@ -28,17 +28,17 @@ A tourist attraction is a feature sight, event or place of interest that serves 
 
 * Districts and neighborhoods that are of cultural and historical significance such as [Gamla stan](https://www.freebase.com/m/01g04x), [Times Square](https://www.freebase.com/m/07qdr) and [Japantown](https://www.freebase.com/m/03rvy1). 
 
-* Other notable events ( can be social, historical, cultural, scientific, environmental, artistic, etc. ) that generate tourist visits. Examples are specific royal weddings, travel events, art exhibits, etc. 
-
- *  Notable Sports Events such as [Monaco Grand Prix](https://www.freebase.com/m/02ynz), [Olympic Games](https://www.freebase.com/m/05nd_) and [FIFA World Cup](https://www.freebase.com/m/030q7). These are co-typed as [Recurring Event](https://www.freebase.com/time/recurring_event?schema=).
-
- *  Notable Festivals such as [Oktoberfest](https://www.freebase.com/m/05mw0), [Cannes Film Festival](https://www.freebase.com/m/0prpt) and [Les Azuriales Opera Festival](https://www.freebase.com/m/0bblbp).  These are co-typed as [Recurring Event](https://www.freebase.com/time/recurring_event?schema=).
-
 * Roads and streets that are notable for their historical, cultural, engineering or artistic value such as [Champs-Élysées](https://www.freebase.com/m/0jd4j),[ Appian Way](https://www.freebase.com/m/0cspx) and [Great Ocean Road](https://www.freebase.com/m/0h9v1).
 
 * Railways and transits that are notable for their engineering or aesthetic design or historical and cultural significance such as [Puffing Billy Railway](https://www.freebase.com/m/02l_p7) and [Polybahn funicular](https://www.freebase.com/m/0h79x9).
 
 * Sites or specific areas within the vicinity of an administrative area or geographical areas that have historical, cultural, scientific, artistic or environmental significance. These include historical sites such as location of castle ruins, shipwreck sites, alleged UFO landing sites, alleged mythological sites, battle sites, etc.
+
+* Notable events ( can be social, historical, cultural, scientific, environmental, artistic, etc. ) that generate tourist visits. Examples are specific royal weddings, travel events, art exhibits, etc. 
+
+ *  Notable Sports Events such as [Monaco Grand Prix](https://www.freebase.com/m/02ynz), [Olympic Games](https://www.freebase.com/m/05nd_) and [FIFA World Cup](https://www.freebase.com/m/030q7). These are co-typed as [Recurring Event](https://www.freebase.com/time/recurring_event?schema=).
+
+ *  Notable Festivals such as [Oktoberfest](https://www.freebase.com/m/05mw0), [Cannes Film Festival](https://www.freebase.com/m/0prpt) and [Les Azuriales Opera Festival](https://www.freebase.com/m/0bblbp).  These are co-typed as [Recurring Event](https://www.freebase.com/time/recurring_event?schema=).
 
 ## Things that are NOT Tourist Attraction :
 
