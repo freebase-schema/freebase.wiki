@@ -52,6 +52,6 @@ A tourist attraction is a feature sight, event or place of interest that serves 
 
 * Venues using the tourist attraction as a theme for their parties or events.
 
-* Individual components of the tourist attraction such as one animal in a zoo, the individual shops in Chinatown, paintings or valuable objects in a museum. It can be highlights but not considered as a tourist attraction itself. 
+* Individual components of the tourist attraction such as one animal in a zoo, the individual shops in Chinatown, paintings or valuable objects in a museum. These can be highlights but not considered as tourist attraction. 
 
 * Activities being done to reach, view or experience the tourist attraction such as cruising, hot air balloon flying, horseback riding, sailing, gambling, hiking, etc.
