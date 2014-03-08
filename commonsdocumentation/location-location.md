@@ -17,7 +17,7 @@ The Location type is used for any topic with a fixed location on the planet Eart
 
 * Geographic coordinates (e.g. [[36th parallel south|http://www.freebase.com/view/en/36th_parallel_south]] and [[160th meridian east|http://www.freebase.com/view/en/160th_meridian_east]]).
 
-* Area codes (e.g. [[Area code 415|http://www.freebase.com/view/en/area_code_415]])
+* Area codes (e.g. [[Area code 415|http://www.freebase.com/view/en/area_code_415]], [[Area code 216 and 267|https://www.freebase.com/m/0bt7sm]])
 
 ### Things That Are NOT Locations
 
