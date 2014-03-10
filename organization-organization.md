@@ -4,7 +4,7 @@
 An organization is an organized body of members or people with a particular purpose; in the Freebase context, a organization doesn't have a business association, like a company. Companies have their own type in the business domain, located here. In addition, many types of organizations have their own, more specialized co-types that give them additional properties.
 
 ## Proposed Definition:
-An organization is a structured group of people with a common need or goal. It is an open system, linked to an external environment, which it affects and it is affected by. All organizations have a specific structure that defines relationships between its members and activities, assigns roles and responsibilities in order to carry out particular tasks. In the Freebase context, a organization doesn't have a business association, like a company. Companies have their own type in the business domain, located here. In addition, many types of organizations have their own, more specialized co-types that give them additional properties.
+An organization is a social entity that has a collective goal and is linked to an external environment. In the Freebase context, a organization doesn't have a business association, like a company. Companies have their own type in the business domain, located here. In addition, many types of organizations have their own, more specialized co-types that give them additional properties.
 
 ## Things that are Organizations
 There are a variety of legal types of organizations, including:
