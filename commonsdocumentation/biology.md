@@ -63,6 +63,10 @@ Here are the following types in Biology Commons
  * [[Breed registration|biology-breed_registration]]
    
  * [[Breed registry|biology-breed_registry]]
+
+ * [[Breed coloring|biology-breed_coloring]]
+
+ * [[Breed temperament|biology-breed_temperament]]
    
  * [[Owned animal|biology-owned_animal]]
    
@@ -95,8 +99,6 @@ Here are the following types in Biology Commons
  * [[Plant Disease Conditions|biology-plant_disease_conditions]]
    
  * [[Plant Disease Host|biology-plant_disease_host]]
-   
- * [[Plant disease documentation|biology-plant_disease_documentation)]
    
  * [[Organism part|biology-organism_part]]
    
