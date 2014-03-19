@@ -1,8 +1,5 @@
 [/travel/tourist_attraction](https://www.freebase.com/m/03yw861?schema=)
 
-### Current Definition:
-
-A tourist attraction is a sight or feature that you might visit as a tourist. Examples include monuments, parks, museums, and the like. This type includes Location, which means it is usually used for things which are themselves locations (like those described above), but in the occasional cases where the attraction is not a location, eg. for festivals or other events, you can use this type and then remove the Location type.
 
 ### Proposed Definition:
 
