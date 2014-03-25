@@ -90,9 +90,6 @@ Here are some typical patterns for determining identity of two Organizations:
 20. <a name="pattern39.20"></a> *name_match* and *slogan_match* . ([Example 20](#wiki-example39.20))
 
 
-### Additional Patterns and Features
-
-
 ### Examples
 
 <br/><br/>
