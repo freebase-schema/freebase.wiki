@@ -1,7 +1,11 @@
 ## Statistical region (/location/statistical_region)
 ***
-## Type Definition
-A Statistical Region is an inhabited area of the planet earth for which statistics have been or may be gathered. These include political divisions (such as countries, cities, provinces, counties, districts, municipalities) and regions created specifically for statistical purposes, such as census areas. 
+
+## Old Type Definition
+A Statistical Region is any area of the earth for statistics have been or may be gathered. These include political divisions (such as countries, cities, provinces, etc.) and regions created specifically for statistical purposes, such as census areas.
+
+## Proposed Type Definition
+A Statistical Region is an inhabited area of the planet earth for which statistics have been or may be gathered for any purpose. These areas may be political divisions (such as countries, cities, various kind of provinces and states, counties, districts, municipalities), combinations of them (such as Eurasia made up from joining Europe and Asia)  or regions created specifically for statistical purposes, such as census areas. All the statistical regions are co-typed as /location/location.
 
 ### Locations that are Statistical regions
 
