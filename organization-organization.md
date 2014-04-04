@@ -4,10 +4,10 @@
 An organization is an organized body of members or people with a particular purpose; in the Freebase context, a organization doesn't have a business association, like a company. Companies have their own type in the business domain, located here. In addition, many types of organizations have their own, more specialized co-types that give them additional properties.
 
 ## Proposed Definition:
-An organization is a social entity that has a collective goal and is linked to an external environment. In the Freebase context, an organization doesn't have a business association, like a company. Companies have their own type in the business domain, located here. In addition, many types of organizations have their own, more specialized co-types that give them additional properties.
+An organization is an organized body of one or more members or people with a particular purpose. In the Freebase context, an organization may not necessarily have a business association, like a company. Companies have their own type in the business domain (/business/business_operation). In addition, many types of organizations have their own, more specialized co-types that give them additional properties.
 
 ## Things that are Organizations
-There are a variety of legal types of organizations, including:
+There is a variety of organizations, including:
 * Corporations, such as: <a href="https://www.freebase.com/m/0k8z" target="_blank">Apple</a>, <a href="https://www.freebase.com/m/045c7b" target="_blank">Google</a> and <a href="https://www.freebase.com/m/04mm6c" target="_blank">PSA Peugeot Citroën</a>. All organizations that have operations with the intention of earning revenue are considered companies.  
    Note: These topics are also typed as <a href="https://www.freebase.com/business/business_operation" target="_blank">/business/business_operation</a>. Depending on the industry they currently belong, they may further be typed as:
  * Airline (<a href="https://www.freebase.com/aviation/airline" target="_blank">/aviation/airline</a>), such as: <a href="https://www.freebase.com/m/0155kt" target="_blank">Air Mauritius</a>, <a href="https://www.freebase.com/m/023_kw" target="_blank">Air Namibia</a> and <a href="https://www.freebase.com/m/04053_k" target="_blank">Shorouk Air</a>.
