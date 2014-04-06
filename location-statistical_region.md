@@ -10,7 +10,7 @@ A Statistical Region is an inhabited area of the planet earth for which statisti
 ### Locations that are Statistical regions
 
 * <a href="https://www.freebase.com/m/02j71" target="_blank">Earth</a>
-* Continents (e.g.: <a href="https://www.freebase.com/m/06n3y" target="_blank">South America</a>, <a href="https://www.freebase.com/m/0jfx" target="_blank">Antarctica</a>)
+* Continents (e.g.: <a href="https://www.freebase.com/m/06n3y" target="_blank">South America</a>)
 * Countries (e.g.: <a href="https://www.freebase.com/m/04g61" target="_blank">Luxembourg</a>, <a href="https://www.freebase.com/m/0hdx8" target="_blank">Gambia</a>)
 * <a href="https://www.freebase.com/location/administrative_division" target="_blank">Administrative divisions</a> of different kinds and levels in various countries
  * UK statistical locations (e.g.: <a href="https://www.freebase.com/m/0rng" target="_blank">Aberdeen</a>, <a href="https://www.freebase.com/m/05l5n" target="_blank">Oxford</a>)
@@ -40,3 +40,5 @@ A Statistical Region is an inhabited area of the planet earth for which statisti
 * Non-Political Membership Organizations (e.g.: <a href="https://www.freebase.com/m/015_0_" target="_blank">Barbershop Harmony Society</a>, <a href="https://www.freebase.com/m/01nsmg" target="_blank">Rotary International</a>)
 * Organizations (e.g.: <a href="https://www.freebase.com/m/02xmb" target="_blank">Federal Reserve System</a>, <a href="https://www.freebase.com/m/03ll74" target="_blank">Ecma International</a>)
 * Uninhabited <a href="https://www.freebase.com/geography/geographical_feature" target="_blank">geographical features</a> (e.g.: <a href="https://www.freebase.com/m/0gzt4b" target="_blank">Gorham's Cave</a>, <a href="https://www.freebase.com/m/09glw" target="_blank">Himalayas</a>, <a href="https://www.freebase.com/m/033wdh" target="_blank">Devon Island</a>, <a href="https://www.freebase.com/m/0h55v1l" target="_blank">Goat Island</a>, <a href="https://www.freebase.com/m/0gzdn" target="_blank">Perejil Island</a>, <a href="https://www.freebase.com/m/04cw7" target="_blank">Kalahari Desert</a>, <a href="https://www.freebase.com/m/03yb0n" target="_blank">Molokini Islet in Hawaii</a>, <a href="https://www.freebase.com/m/01yzfk" target="_blank">Senkaku Islands</a>) 
+
+* <a href="https://www.freebase.com/m/0jfx" target="_blank">Antarctica</a>
