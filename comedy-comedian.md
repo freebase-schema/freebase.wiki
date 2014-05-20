@@ -20,7 +20,7 @@ Acting in comedic film or television show does not necessarily make someone a co
 
 * Comedy writers whether their work is intended to be performed or not (e.g. [[Dave Barry|http://en.wikipedia.org/wiki/Dave_Barry]] or [[Robert Carlock|http://en.wikipedia.org/wiki/Robert_Carlock]]
 
-* Guest appearances in a sketch comedy show
+* Guest appearances in a sketch comedy show (e.g. Alec Baldwin guest hosting "Saturday Night Live")
 
 * Clowns
 
