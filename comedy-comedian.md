@@ -16,7 +16,7 @@ Acting in comedic film or television show does not necessarily make someone a co
 
 ### Entities That Are NOT Comedians  
 
-* People acting in a comedic role in a film, television program, or theater production (e.g. [[Keanu Reeve's role in Bill & Ted's Excellent Adventure_|http://en.wikipedia.org/wiki/Bill_%26_Ted%27s_Excellent_Adventure]] or [[Charlie Sheen's role in Two and a Half Men|http://en.wikipedia.org/wiki/Two_and_a_Half_Men]]
+* People acting in a comedic role in a film, television program, or theater production (e.g. [[Keanu Reeve's role in Bill & Ted's Excellent Adventure|http://en.wikipedia.org/wiki/Bill_%26_Ted%27s_Excellent_Adventure]] or [[Charlie Sheen's role in Two and a Half Men|http://en.wikipedia.org/wiki/Two_and_a_Half_Men]]
 
 * Comedy writers whether their work is intended to be performed or not (e.g. [[Dave Barry|http://en.wikipedia.org/wiki/Dave_Barry]] or [[Robert Carlock|http://en.wikipedia.org/wiki/Robert_Carlock]]
 
