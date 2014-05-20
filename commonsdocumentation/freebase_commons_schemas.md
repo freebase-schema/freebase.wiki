@@ -24,6 +24,7 @@ This wiki contains documentation for freebase commons schemas. There are current
 ## **C**
 * [[Celebrities|celebrities]]
 * [[Chemistry|chemistry]]
+* [[Comedy|comedy]]
 * [[Comics|comic_books]]
 * [[Computers|computer]]
 * [[Conferences and Conventions|conferences]]
