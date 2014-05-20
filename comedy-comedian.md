@@ -2,7 +2,7 @@
 ***
 
 ## Type Definition
-A comedian is a person who performs or performed comedy as a performing art. The performance may be before a live audience or recorded. Comedians may tell jokes or perform sketch comedy.
+A comedian is a person who performs or performed comedy as a performing art with the intent of making people laugh. The performance may be before a live audience or recorded. Comedians may tell jokes or perform sketch comedy.
 
 Acting in comedic film or television show does not necessarily make someone a comedian. See below.
 
