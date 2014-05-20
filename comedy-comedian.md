@@ -10,7 +10,7 @@ Acting in comedic film or television show does not necessarily make someone a co
 
 * People who perform comedy for a live group either solo or as a group (e.g. [[Louis C.K.|http://www.louisck.net/]])
 
-* People whose comedic performance has been recorded on a visual or audio format, either solo or as a group (e.g. [[Eddie Murphy in _Delirious_|http://en.wikipedia.org/wiki/Eddie_Murphy_Delirious]] or [[Tommy Chong in the album _Cheech_ _and_ _Chong_|http://en.wikipedia.org/wiki/Cheech_and_Chong_(album)]]
+* People whose comedic performance has been recorded on a visual or audio format, either solo or as a group (e.g. [[Eddie Murphy in *Delirious*|http://en.wikipedia.org/wiki/Eddie_Murphy_Delirious]] or [[Tommy Chong in the album _Cheech_ _and_ _Chong_|http://en.wikipedia.org/wiki/Cheech_and_Chong_(album)]]
 
 * People who perform sketch comedy either solo or as a group (e.g. [[regular cast members of _Saturday_ _Night_ _Live_|http://en.wikipedia.org/wiki/Saturday_Night_Live]] or [[members of Monty Python|http://en.wikipedia.org/wiki/Monty_python]])
 
