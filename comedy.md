@@ -5,6 +5,6 @@ This is the comedy commons
 Here are the following types in Comedy Commons
 
 * [[Comedian|comedy-comedian]]
-* [[Comedian|comedy-comedy_group]]
-* [[Comedian|comedy-comedy_genre]]
-* [[Comedian|comedy-comedy_group_membership]]
+* [[Comedy Genre|comedy-comedy_genre]]
+* [[Comedy Group|comedy-comedy_group]]
+* [[Comedy Group Membership|comedy-comedy_group_membership]]
