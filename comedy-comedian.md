@@ -14,9 +14,10 @@ Acting in comedic film or television show does not necessarily make someone a co
 
 ### Entities That Are NOT Comedians  
 
-* People acting in a comedic role in a film, television program, or theater production (e.g. [[Keanu Reeve's role in Bill & Ted's Excellent Adventure|http://en.wikipedia.org/wiki/Bill_%26_Ted%27s_Excellent_Adventure]] or [[Charlie Sheen's role in Two and a Half Men|http://en.wikipedia.org/wiki/Two_and_a_Half_Men]])
+* People acting in a comedic role in a fictional film, television program, or theater production (e.g. [[Keanu Reeve's role in Bill & Ted's Excellent Adventure|http://en.wikipedia.org/wiki/Bill_%26_Ted%27s_Excellent_Adventure]] or [[Charlie Sheen's role in Two and a Half Men|http://en.wikipedia.org/wiki/Two_and_a_Half_Men]])
 * Comedy writers whether their work is intended to be performed or not (e.g. [[Dave Barry|http://en.wikipedia.org/wiki/Dave_Barry]] or [[Robert Carlock|http://en.wikipedia.org/wiki/Robert_Carlock]])
 * Guest appearances in a sketch comedy show (e.g. Alec Baldwin guest hosting "Saturday Night Live")
+* Non-comedic appearances in a variety show (e.g. the musical guest on "Saturday Night Live")
 * Clowns
 
 ## Identity Criterion
