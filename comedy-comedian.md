@@ -20,6 +20,8 @@ Note: None of the criteria below disqualify a person from being typed as a comed
 * Guest appearances in a sketch comedy show (e.g. Alec Baldwin guest hosting "Saturday Night Live")
 * Non-comedic appearances in a variety show (e.g. the musical guest on "Saturday Night Live")
 * Clowns
+* Animals
+* Puppets
 
 ## Identity Criterion
 
