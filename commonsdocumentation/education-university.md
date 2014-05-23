@@ -27,7 +27,7 @@ A College/University is an educational institution offering tertiary education, 
 * Schools offering only K-12 education (e.g. [[Palmetto Middle School|http://www.freebase.com/view/en/palmetto_middle_school]], [[Fairhope High School|http://www.freebase.com/view/en/fairhope_high_school]], [[Indian High School|http://www.freebase.com/view/en/the_indian_high_school_dubai]])
  * Use the [[school|http://www.freebase.com/view/education/school]] type for these.
 
-* Vocational and technical high schools (e.g. [[Benson Polytechnic High School|http://www.freebase.com/view/en/benson_polytechnic_high_school]], [[Burgard Vocational High School|http://www.freebase.com/view/m/0bbxjcf]], [[Shohoku College|http://www.freebase.com/view/en/shohoku_college]])
+* Vocational and technical high schools (e.g. [[Benson Polytechnic High School|http://www.freebase.com/view/en/benson_polytechnic_high_school]], [[Burgard Vocational High School|http://www.freebase.com/view/m/0bbxjcf]])
  * Use the [[school|http://www.freebase.com/view/education/school]] type for these.
 
 * Colleges not pertaining to tertiary institutions such as [[Sixth form|http://www.freebase.com/view/en/sixth_form_college]] and [[Junior colleges|http://www.freebase.com/view/en/junior_college]] (excluding USA and Japan, region specific such as in India and Singapore) (e.g. [[Hereford Sixth form College|http://www.freebase.com/viewen/hereford_sixth_form_college]], [[National Junior College|http://www.freebase.com/view/en/national_junior_college]], [[Santa Sabina College|http://www.freebase.com/view/en/santa_sabina_college]])
