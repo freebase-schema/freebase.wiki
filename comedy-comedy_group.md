@@ -10,7 +10,7 @@ Acting in comedic film or television show does not necessarily qualify a group a
 
 * Comedy troupes who perform or performed live (e.g. [[Kids in the Hall|http://en.wikipedia.org/wiki/The_Kids_in_the_Hall]] or [[Second City|http://en.wikipedia.org/wiki/The_Second_City]])
 * Comedy troupes whose comedic performance has been recorded on a visual or audio format (e.g.[[Monty Python|http://en.wikipedia.org/wiki/Monty_Python]])
-* Duos who meet the requirements above (e.g. The [[Smothers Brothers|http://en.wikipedia.org/wiki/Smothers_Brothers]]
+* Duos who meet the requirements above (e.g. The [[Smothers Brothers|http://en.wikipedia.org/wiki/Smothers_Brothers]])
 
 ### Entities That Are NOT Comedy Groups 
 
