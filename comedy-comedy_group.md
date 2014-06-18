@@ -2,7 +2,7 @@
 ***
 
 ## Type Definition
-A comedy group is a group of two or more people who performs or performed comedy as a performing art with the intent of making people laugh. The performance may be before a live audience or recorded. Comedy groups may tell jokes or perform sketch comedy.
+A comedy group is a group or troupe of two or more people who performs or performed comedy as a performing art with the intent of making people laugh. The performance may be before a live audience or recorded. Comedy groups may tell jokes or perform sketch comedy.
 
 Acting in comedic film or television show does not necessarily qualify a group as a comedy group. See below.
 
