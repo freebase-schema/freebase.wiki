@@ -18,8 +18,8 @@ Here are some typical patterns for determining identity of two comedy groups:
 
 <br/><br/>
 <a name="example1"></a>
-<a href="images/Example334comedycomedian.jpg" target="_blank">
- <img src="images/Example334comedycomedian.jpg" border="1" height="400" width="625">
+<a href="images/Example335comedycomedian.jpg" target="_blank">
+ <img src="images/Example335comedycomedian.jpg" border="1" height="400" width="625">
 </a>
 
 <br/><br/>
@@ -27,8 +27,8 @@ Here are some typical patterns for determining identity of two comedy groups:
 
 <br/><br/>
 <a name="example2"></a>
-<a href="images/Example333comedycomedian.jpg" target="_blank">
- <img src="images/Example333comedycomedian.jpg" border="1" height="400" width="625">
+<a href="images/Example336comedycomedian.jpg" target="_blank">
+ <img src="images/Example336comedycomedian.jpg" border="1" height="400" width="625">
 </a>
 
 <br/><br/>
