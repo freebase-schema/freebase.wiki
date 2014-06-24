@@ -32,4 +32,4 @@ Here are some typical patterns for determining identity of two comedy groups:
 </a>
 
 <br/><br/>
-[Pattern 3](#wiki-pattern2) Example 2: Here the names of the comedy groups and awards and nominations received by them match on both the sources. Hence the comedy groups are identical.
+[Pattern 2](#wiki-pattern2) Example 2: Here the names of the comedy groups and awards and nominations received by them match on both the sources. Hence the comedy groups are identical.
