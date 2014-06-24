@@ -15,15 +15,15 @@ Here are some typical patterns for determining identity of two comedians:
 1. <a name="pattern2"></a> *name_match* and *awards_match*. ([Example 2](#wiki-example2))
 
 ### Additional Patterns and Features
-[[Identity features, patterns and examples|people-person-id_criteria]] for [[/people/person/|http://www.freebase.com/people/person]] type are also applicable for establishing identity relationships in type [[/film/actor|http://www.freebase.com/comedy/comedian]].
+[[Identity features, patterns and examples|people-person-id_criteria]] for [[/people/person/|http://www.freebase.com/people/person]] type are also applicable for establishing identity relationships in type [[/comedy/comedian|http://www.freebase.com/comedy/comedian]].
 
 
 ### Examples
 
 <br/><br/>
 <a name="example1"></a>
-<a href="images/Example334.jpg" target="_blank">
- <img src="images/Example334.jpg" border="1" height="400" width="625">
+<a href="images/Example334comedycomedian.jpg" target="_blank">
+ <img src="images/Example334comedycomedian.jpg" border="1" height="400" width="625">
 </a>
 
 <br/><br/>
