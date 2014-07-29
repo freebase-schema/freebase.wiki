@@ -11,10 +11,3 @@ A marketplace that facilitates the trading of securities, commodities, derivativ
 
 
 ## Identity Criterion
-
-
-
-
-
-
-A marketplace that facilitates the trading of securities, commodities, derivatives and other financial instruments.
