@@ -21,6 +21,8 @@ Here are the following types in Time Commons
  * [[Commemorative event| time-commemorative_event]]	
    
  * [[Time Zone| time-time_zone]]
+
+ * [[Tzdata time zone| time-tzdata_time_zone]]
    
  * [[Geologic time period| time-geologic_time_period]]
    
