@@ -103,3 +103,5 @@ Here are the following types in Sports Commons
  * [[Sports team coach tenure|sports-sports_team_coach_tenure]]
 
  * [[Coaching position|sports-coaching_position]]
+
+ * [[Sports gender|sports-sports_gender]]
