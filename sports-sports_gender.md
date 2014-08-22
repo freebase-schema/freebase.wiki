@@ -6,7 +6,7 @@ The gender of the athletes in the context of sports (sports team, leagues, tourn
 
 ### Things That Have A Sports Gender 
 
-* Professional sports teams (e.g.: [[Boston Red Sox|http://www.freebase.com/view/en/boston_red_sox]])
+* Most (if not all) professional sports teams (e.g.: [[Boston Red Sox|http://www.freebase.com/view/en/boston_red_sox]])
 
 
 ### Things That Do NOT Have A Sports Gender  
