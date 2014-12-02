@@ -8,7 +8,7 @@ Mostly they are a governmental organization or film industry committees, includi
 * Film industry organizations, such as: [MPAA](http://www.freebase.com/m/0k24c).
 * Non-governmental organization, such as: [British Board of Film Classification](http://www.freebase.com/m/01bwfy).
 * Governmental organizations, such as: [Brazilian Advisory Rating System](http://www.freebase.com/m/04npnj)
-* Non-organizational rating systems, such as: Canadian Home Video Rating System
+* Non-organizational rating systems, such as: [Canadian Home Video Rating System] (https://www.freebase.com/m/03pnxb)
 
 ## Things that are NOT Organizations
 * Music sales certification rating systems, such as: [RIAA certification](http://www.freebase.com/m/01stpq)
