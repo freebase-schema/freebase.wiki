@@ -2,7 +2,7 @@
 ***
 One of the strengths of Freebase’s data model is the ability to show translators as separate creators than a work’s author.This applies to any type of written work – books, stories, essays, plays, comics, etc.
 
-* To enter data for a translation of a work, first add the type [Translated Work|http://www.freebase.com/type/schema/publishing/translated_work] to the topic about that work.
+* To enter data for a translation of a work, first add the type [[Translated Work|http://www.freebase.com/type/schema/publishing/translated_work]] to the topic about that work.
 
 * The property “translations” should now appear, and you can enter the translation, language it was translated into, and translator there.
 
