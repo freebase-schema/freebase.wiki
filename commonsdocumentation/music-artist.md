@@ -14,15 +14,15 @@ Individual Musical Artists can also be typed as [[Musicians|http://www.freebase.
 
 * Individual musicians and groups that don't have any released musical albums but have regularly performed in front of an audience such as in music festivals, concerts and tours (e.g. [[Cormac McCarthy|http://www.freebase.com/view/m/08y_mk]], [[Mariachi Rosas Divinas|http://www.freebase.com/view/en/mariachi_rosas_divinas]]).
 
+* Supporting musicians and members of professional musical groups who have performed on an album or recording (e.g. [[Adam Clayton|http://www.freebase.com/view/en/adam_clayton]], [[Adrian Young|http://www.freebase.com/view/en/adrian_young]]).
+
+ * These should also be typed as [[musician|http://www.freebase.com/view/music/group_member]].
+
 * Musical projects (e.g. [[Era|http://www.freebase.com/view/m/01krpvl]], [[Pain|http://www.freebase.com/view/m/0bfcgc]])
 
 ### Things that are NOT musical artists
 
 * Any person who can just sing or play musical instruments but has not released any musical albums/tracks and do not regularly perform on concerts would not be considered a musical artist. A good example of this would be [[Bill Clinton|http://www.freebase.com/view/en/bill_clinton#music]], a former U.S. president and a saxophone player.
-
-* Supporting musicians and members of professional musical groups are not musical artists  (e.g. [[Adam Clayton|http://www.freebase.com/view/en/adam_clayton]], [[Adrian Young|http://www.freebase.com/view/en/adrian_young]]) unless they have launched their own solo careers.
-
- * Use the [[musician|http://www.freebase.com/view/music/group_member]] type for these.
 
 * Classical composers and librettists (e.g. [[Franz Schubert|http://www.freebase.com/view/en/franz_schubert]], [[Lorenzo Da Ponte|http://www.freebase.com/view/en/lorenzo_da_ponte]])
 
