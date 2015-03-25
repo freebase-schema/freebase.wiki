@@ -24,11 +24,11 @@ Here are the following types in Business Commons
  
  * [[Asset Ownership|business-asset_ownership]]
    
- * [[Oil Field|business-oil_field]   
+ * [[Oil Field|business-oil_field]]
 
- * [[Consumer product|business-consumer_product]
+ * [[Consumer product|business-consumer_product]]
    
- * [[Shopping center|business-shopping_center]
+ * [[Shopping center|business-shopping_center]]
    
  * [[Shopping center owner|business-shopping_center_owner]]
    
