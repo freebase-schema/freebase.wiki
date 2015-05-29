@@ -21,6 +21,8 @@ The political party type is used for any organized political group that primaril
 
 ### Things that are NOT Political parties 
 
+* "[[Independent|http://www.freebase.com/view/m/075qbd2]]," in the sense of lacking membership in, or affiliation with, any political party. Any property that has /government/political_party as an expected type should use has_no_value to express lack of party affiliation.
+
 * Groups of political parties such as multi-party coalitions (e.g. [[Jamhoori Ittehad|http://www.freebase.com/view/en/islami_jamhoori_ittehad Islami]], [[United Democratic Madhesi Front|http://www.freebase.com/view/en/united_democratic_madhesi_front]], [[Party of European Socialists|http://www.freebase.com/view/en/party_of_european_socialists]], [[United Progressive Alliance|http://www.freebase.com/view/en/united_progressive_alliance]])
  * Use the [[organization|http://www.freebase.com/view/organization/organization]] and [[membership organization|http://www.freebase.com/view/organization/views/membership_organization]] type for these.
 
